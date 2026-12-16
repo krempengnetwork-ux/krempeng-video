@@ -1,6 +1,6 @@
 import sys,json,base64,subprocess,warnings;warnings.filterwarnings('ignore')
 exec(open('n.py').read().split("\nfor k,t in L:")[0]);exec(open('naskah.py').read())
-F[:0]=[('ˈɛmpat','əmpˈat'),('mənˈɛmbus','mənˈəmbus'),('pˈɛndək','pˈɛndɛk'),('dˈɛkat','dəkˈat'),('sˈɛriŋ','sˈəriŋ'),('disˈɛbut','disˈəbut'),('ˈaksəs','ˈaksɛs'),('intˈɛrnət','intˈɛrnɛt')]
+F[:0]=[('lˈɛmah','ləmˈah'),('rˌoutˈɛrɲa','roˈutərɲa'),('tˈɛŋah','təŋˈah'),('tˈɛbal','təbˈal'),('pˈɛrlu','pərlˈu'),('bˈɛli ','bəlˈi '),('disˈɛbar','disˈəbar'),('mənˌɛrdʒ','mənərdʒ'),('bˈɛsar','bəsˈar'),('kˈɛtʃil','kətʃˈil'),('bˈɛlas','bəlˈas'),('tˈɛnaŋ','tənˈaŋ'),('sərvˈɛrɲa','sˈərvərɲa'),('kətˈɛmu','kətˈəmu'),('ˈadrəs','ˈadrɛs'),('dˈɛtik','dətˈik'),('ˈɛmpat','əmpˈat'),('mənˈɛmbus','mənˈəmbus'),('pˈɛndək','pˈɛndɛk'),('dˈɛkat','dəkˈat'),('sˈɛriŋ','sˈəriŋ'),('disˈɛbut','disˈəbut'),('ˈaksəs','ˈaksɛs'),('intˈɛrnət','intˈɛrnɛt')]
 v=sys.argv[1];R=44100
 if sys.argv[2]=='audio':
     T=0;tl=[];clips=[]

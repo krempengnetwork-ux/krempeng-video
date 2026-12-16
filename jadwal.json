@@ -1,5 +1,5 @@
 {
-  "2026-12-17_12-00": {
+  "2026-12-17_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/01.mp4",
     "title": "WiFi Penuh tapi Lemot? Cek 3 Hal Ini",
     "description": "Sinyal penuh belum tentu internetnya kencang. Ping router, ping internet, lalu bandingin WiFi sama kabel.\n\nPunya kasus jaringan sendiri? Tulis di komentar.\nSubscribe buat kasus berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#jaringan #networking #wifi #shorts",
@@ -13,7 +13,7 @@
       "speedtest"
     ]
   },
-  "2026-12-17_17-00": {
+  "2026-12-17_10-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/02.mp4",
     "title": "Router, Switch, Access Point: Apa Bedanya?",
     "description": "Router nyambungin jaringan rumah ke internet, switch nambah port kabel, access point nyebarin WiFi. Di rumah, ketiganya sering jadi satu alat.\n\nPunya kasus jaringan sendiri? Tulis di komentar.\nSubscribe buat kasus berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#jaringan #networking #wifi #shorts",
@@ -27,7 +27,7 @@
       "access point"
     ]
   },
-  "2026-12-17_20-00": {
+  "2026-12-17_12-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/03.mp4",
     "title": "WiFi 2.4 GHz atau 5 GHz? Jangan Salah Pilih",
     "description": "2.4 GHz jangkauannya lebih jauh, 5 GHz biasanya lebih kencang di jarak dekat. Pilih sesuai posisi lo.\n\nPunya kasus jaringan sendiri? Tulis di komentar.\nSubscribe buat kasus berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#jaringan #networking #wifi #shorts",
@@ -39,6 +39,90 @@
       "wifi 5ghz",
       "wifi 2.4ghz",
       "frekuensi wifi"
+    ]
+  },
+  "2026-12-17_15-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/04.mp4",
+    "title": "WiFi Lemah di Kamar? Cek Posisi Router Lo",
+    "description": "Posisi di tengah rumah, agak tinggi, dan terbuka bikin sinyal lebih rata. Jauhin dari benda logam, microwave, dan tembok tebal.\n\nPunya kasus jaringan sendiri? Tulis di komentar.\nSubscribe buat kasus berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#jaringan #networking #wifi #shorts",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "posisi router",
+      "sinyal wifi",
+      "wifi lemah"
+    ]
+  },
+  "2026-12-17_17-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/05.mp4",
+    "title": "IP Address Itu Apa? Bedanya IP Lokal dan Publik",
+    "description": "IP address itu kayak alamat rumah buat perangkat. IP lokal dipakai di dalam rumah, IP publik dipakai di internet.\n\nPunya kasus jaringan sendiri? Tulis di komentar.\nSubscribe buat kasus berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#jaringan #networking #wifi #shorts",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ip address",
+      "ip publik",
+      "ip lokal"
+    ]
+  },
+  "2026-12-17_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/06.mp4",
+    "title": "Internet Nyala tapi Web Nggak Kebuka? Cek DNS",
+    "description": "DNS nerjemahin nama web jadi alamat IP. Kalau ping bisa tapi web gagal dibuka, DNS patut dicurigai.\n\nPunya kasus jaringan sendiri? Tulis di komentar.\nSubscribe buat kasus berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#jaringan #networking #wifi #shorts",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "dns",
+      "ganti dns",
+      "web tidak bisa dibuka"
+    ]
+  },
+  "2026-12-18_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/07.mp4",
+    "title": "Connected, No Internet? Cek Urut dari Sini",
+    "description": "Cek HP lain, restart router, lalu lihat lampu modem. Lampu LOS merah biasanya tanda jalur fiber bermasalah.\n\nPunya kasus jaringan sendiri? Tulis di komentar.\nSubscribe buat kasus berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#jaringan #networking #wifi #shorts",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "connected no internet",
+      "lampu los merah",
+      "restart router"
+    ]
+  },
+  "2026-12-18_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/08.mp4",
+    "title": "Paket 100 Mbps, Kok Download Cuma 12 MB/s?",
+    "description": "1 byte sama dengan 8 bit. Jadi 100 Mbps dibagi 8, batas teorinya 12,5 MB per detik.\n\nPunya kasus jaringan sendiri? Tulis di komentar.\nSubscribe buat kasus berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#jaringan #networking #wifi #shorts",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "mbps",
+      "kecepatan internet",
+      "megabit megabyte"
+    ]
+  },
+  "2026-12-18_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/09.mp4",
+    "title": "VLAN Itu Apa? Pisahin WiFi Tamu dan Kantor",
+    "description": "VLAN misahin jaringan kantor dan tamu di switch yang sama. Lo butuh managed switch, router yang dukung VLAN, dan aturan blokirnya.\n\nPunya kasus jaringan sendiri? Tulis di komentar.\nSubscribe buat kasus berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#jaringan #networking #wifi #shorts",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "vlan",
+      "jaringan kantor",
+      "managed switch"
     ]
   }
 }

@@ -1,12 +1,12 @@
 # Panduan bikin video harian
 
 Channel: Perjalanan Krempeng (YouTube). Topik: jaringan komputer buat pemula, bahasa santai (lo, nggak).
-Zapier membaca `jadwal.json` jam 23.30 WIB, lalu memasukkan video besok ke YouTube sebagai Private dengan jam tayang 08.00, 08.30, 09.00, 09.30, 10.00 WIB (5 video per hari, batas Zapier trial). Setelah jam itu video jadi Public otomatis. Push harus selesai sebelum 23.15 WIB. Entri yang punya `youtube` sudah ada di YouTube; jangan diubah.
+Zapier membaca `jadwal.json` jam 23.30 WIB, lalu memasukkan video besok ke YouTube sebagai Private dengan jam tayang 08.00, 08.30, 09.00, 09.30, 10.00 WIB (5 video per hari, batas Zapier trial). Setelah jam itu video jadi Public otomatis. Push untuk slot besok harus selesai sebelum 23.00 WIB; lewat itu skrip memakai lusa. Entri yang punya `youtube` sudah ada di YouTube; jangan diubah.
 Apa pun yang masuk `jadwal.json` di branch main akan tayang tanpa dicek orang lagi. Lebih baik sedikit daripada salah.
 
 ## Langkah
 1. `bash kode/siapkan.sh`, lalu `python3 kode/jadwalkan.py status`.
-2. Isi slot kosong besok, paling banyak 9 video per sesi. Kalau besok sudah penuh, berhenti.
+2. Bikin stok ke depan, paling banyak 6 video per sesi, sampai stok 35 video (lihat `status`). Jangan berhenti hanya karena besok sudah penuh; `jadwalkan.py tambah` otomatis memakai slot kosong paling awal.
 3. Pilih topik yang belum ada di daftar judul. Ide di bawah.
 4. Tambah naskah di akhir `kode/naskah.py` dengan `N.update({'NN':[[kalimat, kalimat], ...]})`: 5 adegan, tiap adegan 2 kalimat pendek. Total 32-50 detik. Adegan terakhir selalu ditutup 'Follow, buat kasus berikutnya.'
 5. Bikin `kode/vNN.js` berisi `const V=[[warna,(t,q)=>{...}], ...]`, satu entri per adegan. `t` detik dalam adegan, `q[i]` waktu mulai kalimat ke-i. Contoh: v04.js sampai v09.js. Fungsi gambar ada di core.js.

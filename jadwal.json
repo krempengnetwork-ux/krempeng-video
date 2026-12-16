@@ -189,5 +189,35 @@
       "web palsu",
       "keamanan internet"
     ]
+  },
+  "2026-12-19_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/14.mp4",
+    "title": "Kabel LAN Cat5e vs Cat6: Mana yang Cukup Buat di Rumah?",
+    "description": "Cat5e aman buat 1 Gbps sampai 100 meter. Cat6 bisa 10 Gbps, tapi jaraknya paling jauh sekitar 50 meter dan tergantung kondisi pemasangan. Kalau port router cuma 1 Gbps, hasilnya tetap mentok di situ.\n\nCek kulit kabel LAN lo, tulisannya Cat berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KabelLAN #Cat5e #Cat6",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "kabel lan",
+      "cat5e vs cat6",
+      "kabel cat6",
+      "kabel internet"
+    ]
+  },
+  "2026-12-19_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/15.mp4",
+    "title": "Salah Colok Satu Kabel, Jaringan Kantor Lumpuh: Loop Switch",
+    "description": "Loop terjadi kalau dua ujung kabel masuk ke switch yang sama, atau dua switch disambung dobel tanpa pengaturan khusus. Data siaran berputar terus sampai jaringan macet. Cabut kabel yang terakhir dipasang, lalu tes lagi.\n\nSwitch di kantor lo udah punya fitur STP atau loop prevention belum?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LoopSwitch #BroadcastStorm #STP #JaringanKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "loop switch",
+      "broadcast storm",
+      "stp",
+      "jaringan kantor lumpuh"
+    ]
   }
 }

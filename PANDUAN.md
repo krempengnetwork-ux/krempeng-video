@@ -1,7 +1,7 @@
 # Panduan bikin video harian
 
 Channel: Perjalanan Krempeng (YouTube). Topik: jaringan komputer buat pemula, bahasa santai (lo, nggak).
-Zapier membaca `jadwal.json` jam 23.30 WIB, lalu memasukkan video besok ke YouTube sebagai Private dengan jam tayang 08.00, 08.30, 09.00, 09.30, 10.00, 10.30 WIB. Setelah jam itu video jadi Public otomatis. Push harus selesai sebelum 23.15 WIB. Entri yang punya `youtube` sudah ada di YouTube; jangan diubah.
+Zapier membaca `jadwal.json` jam 23.30 WIB, lalu memasukkan video besok ke YouTube sebagai Private dengan jam tayang 08.00, 08.30, 09.00, 09.30, 10.00 WIB (5 video per hari, batas Zapier trial). Setelah jam itu video jadi Public otomatis. Push harus selesai sebelum 23.15 WIB. Entri yang punya `youtube` sudah ada di YouTube; jangan diubah.
 Apa pun yang masuk `jadwal.json` di branch main akan tayang tanpa dicek orang lagi. Lebih baik sedikit daripada salah.
 
 ## Langkah

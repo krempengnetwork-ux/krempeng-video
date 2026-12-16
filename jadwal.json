@@ -74,20 +74,6 @@
     ],
     "youtube": "QWWoacyhBRA"
   },
-  "2026-12-17_10-30": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/06.mp4",
-    "title": "Internet Nyala tapi Web Nggak Kebuka? Cek DNS",
-    "description": "DNS nerjemahin nama web jadi alamat IP. Kalau ping bisa tapi web gagal dibuka, DNS patut dicurigai.\n\nPunya kasus jaringan sendiri? Tulis di komentar.\nSubscribe buat kasus berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#jaringan #networking #wifi #shorts",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "dns",
-      "ganti dns",
-      "web tidak bisa dibuka"
-    ]
-  },
   "2026-12-18_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/07.mp4",
     "title": "Connected, No Internet? Cek Urut dari Sini",
@@ -128,6 +114,20 @@
       "vlan",
       "jaringan kantor",
       "managed switch"
+    ]
+  },
+  "2026-12-18_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/06.mp4",
+    "title": "Internet Nyala tapi Web Nggak Kebuka? Cek DNS",
+    "description": "DNS nerjemahin nama web jadi alamat IP. Kalau ping bisa tapi web gagal dibuka, DNS patut dicurigai.\n\nPunya kasus jaringan sendiri? Tulis di komentar.\nSubscribe buat kasus berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#jaringan #networking #wifi #shorts",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "dns",
+      "ganti dns",
+      "web tidak bisa dibuka"
     ]
   }
 }

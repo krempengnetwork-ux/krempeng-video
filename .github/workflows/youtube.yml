@@ -1,0 +1,45 @@
+name: Upload ke YouTube
+on:
+  workflow_dispatch:
+    inputs:
+      perintah:
+        description: Cek login saja, atau upload
+        type: choice
+        options: [cek, upload]
+        default: cek
+      jumlah:
+        description: Jumlah video kalau upload (paling banyak 15)
+        default: "1"
+  # Jadwal otomatis dinyalakan setelah tes berhasil dan upload Zapier dimatikan.
+permissions:
+  contents: write
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+jobs:
+  youtube:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Jalankan konektor
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          PERINTAH: ${{ inputs.perintah }}
+          JUMLAH: ${{ inputs.jumlah }}
+        run: python3 konektor/youtube.py "$PERINTAH" "$JUMLAH"
+      - name: Simpan catatan jadwal
+        if: always() && inputs.perintah == 'upload'
+        run: |
+          python3 kode/jadwalkan.py status > /dev/null
+          git config user.name "konektor-youtube"
+          git config user.email "konektor-youtube@users.noreply.github.com"
+          git add jadwal.json STOK.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Catat video yang sudah masuk YouTube"
+          git pull --rebase origin main
+          git push origin HEAD:main

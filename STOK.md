@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **9 video**. Tekan judul untuk menonton.
+Total di jadwal: **11 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -20,3 +20,10 @@ Total di jadwal: **9 video**. Tekan judul untuk menonton.
 | 08.30 | [Paket 100 Mbps, Kok Download Cuma 12 MB/s?](video/08.mp4) |
 | 09.00 | [VLAN Itu Apa? Pisahin WiFi Tamu dan Kantor](video/09.mp4) |
 | 09.30 | [Internet Nyala tapi Web Nggak Kebuka? Cek DNS](video/06.mp4) |
+| 10.00 | [Game Lag Padahal Internet Kencang? Kenali Ping dan Jitter](video/10.mp4) |
+
+## Sabtu, 19-12-2026
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [DHCP Itu Apa? Cara Router Ngasih IP Otomatis ke HP](video/11.mp4) |

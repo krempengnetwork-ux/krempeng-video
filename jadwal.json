@@ -129,5 +129,35 @@
       "ganti dns",
       "web tidak bisa dibuka"
     ]
+  },
+  "2026-12-18_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/10.mp4",
+    "title": "Game Lag Padahal Internet Kencang? Kenali Ping dan Jitter",
+    "description": "Game online masih lag walaupun Mbps gede? Cek ping, jitter, dan packet loss. Ping itu waktu bolak-balik data, jitter itu ping yang naik turun, dan packet loss itu data yang hilang di jalan.\n\nGame apa yang paling sering lag di tempat lo, dan ping-nya berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#GameLag #PingGame #Jitter #PacketLoss",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "game lag",
+      "ping tinggi",
+      "jitter",
+      "packet loss"
+    ]
+  },
+  "2026-12-19_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/11.mp4",
+    "title": "DHCP Itu Apa? Cara Router Ngasih IP Otomatis ke HP",
+    "description": "DHCP itu layanan yang minjemin alamat IP otomatis ke perangkat yang baru nyambung. Di rumah, biasanya ini tugas router. Karena ada masa pinjamnya, IP lokal HP lo bisa berubah sewaktu-waktu.\n\nCoba buka detail WiFi di HP lo. Angka paling belakang IP-nya berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DHCP #IPOtomatis #IPAddress #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "dhcp",
+      "apa itu dhcp",
+      "lease time",
+      "ip otomatis"
+    ]
   }
 }

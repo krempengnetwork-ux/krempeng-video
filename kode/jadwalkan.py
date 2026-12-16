@@ -17,7 +17,15 @@ besok=WIB.date()+d.timedelta(days=2 if WIB.hour>=23 else 1)
 BATAS=70  # stok paling banyak, sekitar 14 hari
 stok=sum(k[:10]>=str(besok) for k in J)
 kosong=[k for i in range(30) for s in S if (k:=f"{besok+d.timedelta(days=i)}_{s}") not in J]
+def daftar():
+    HR=['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu'];o=['# Stok video Perjalanan Krempeng','',f'Total di jadwal: **{len(J)} video**. Tekan judul untuk menonton.'];t=''
+    for k,v in sorted(J.items()):
+        if k[:10]!=t:t=k[:10];x=d.date.fromisoformat(t);o+=['',f"## {HR[x.weekday()]}, {x.strftime('%d-%m-%Y')}",'','| Jam (WIB) | Video |','|---|---|']
+        u=f"https://www.youtube.com/watch?v={v['youtube']}" if v.get('youtube') else 'video/'+v['video'].split('/')[-1]
+        o.append(f"| {k[11:].replace('-','.')} | [{v['title'].replace('|','/')}]({u}) |")
+    open('../STOK.md','w').write('\n'.join(o)+'\n')
 if sys.argv[1]=='status':
+    daftar()
     print(f'stok {stok} dari {BATAS}, masih boleh tambah {max(0,BATAS-stok)}')
     print('slot mulai',besok,'| slot kosong besok:',[k for k in kosong if k.startswith(str(besok))])
     print('nomor berikutnya: %02d'%(max(int(v['video'][-6:-4]) if v['video'][-7]=='/' else int(v['video'].split('/')[-1][:-4]) for v in J.values())+1))
@@ -40,4 +48,4 @@ else:
         sama={h.lower() for h in H}&{h.lower() for h in re.findall(r'#\w+',v['description'])}
         assert len(sama)<=2,f'hashtag terlalu sama dengan {k}: {sama}'
     J[kosong[0]]=dict(video=U+n+'.mp4',title=i['title'],description='\n\n'.join([i['intro'],i['ajakan'],AI,' '.join(H)]),tags=B+i['tags'])
-    json.dump(dict(sorted(J.items())),open(P,'w'),ensure_ascii=False,indent=2);print(n,'->',kosong[0],i['title'])
+    json.dump(dict(sorted(J.items())),open(P,'w'),ensure_ascii=False,indent=2);print(n,'->',kosong[0],i['title']);daftar()

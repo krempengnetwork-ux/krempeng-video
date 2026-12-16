@@ -1,7 +1,7 @@
 # Panduan bikin video harian
 
 Channel: Perjalanan Krempeng (YouTube). Topik: jaringan komputer buat pemula, bahasa santai (lo, nggak).
-Zapier membaca `jadwal.json` dan meng-upload sebagai Public jam 08.00, 10.00, 12.00, 15.00, 17.00, 20.00 WIB.
+Zapier membaca `jadwal.json` dan meng-upload sebagai Public jam 08.00, 08.30, 09.00, 09.30, 10.00, 10.30 WIB.
 Apa pun yang masuk `jadwal.json` di branch main akan tayang tanpa dicek orang lagi. Lebih baik sedikit daripada salah.
 
 ## Langkah

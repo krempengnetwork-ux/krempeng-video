@@ -5,7 +5,7 @@ info.json: {"title": "...", "intro": "...", "tags": ["...", "..."]}
 """
 import sys,json,os,datetime as d
 os.chdir(os.path.dirname(os.path.abspath(__file__)));P='../jadwal.json';J=json.load(open(P))
-S=["08-00","10-00","12-00","15-00","17-00","20-00"]
+S=["08-00","08-30","09-00","09-30","10-00","10-30"]
 U="https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/"
 F="\n\nPunya kasus jaringan sendiri? Tulis di komentar.\nSubscribe buat kasus berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#jaringan #networking #wifi #shorts"
 B=["jaringan","networking","belajar jaringan","perjalanan krempeng"]

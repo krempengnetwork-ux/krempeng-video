@@ -1,13 +1,15 @@
 """Kelola ../jadwal.json.
   python3 jadwalkan.py status                       stok dan slot kosong sampai besok malam
   python3 jadwalkan.py tambah NN info.json          pasang video NN di slot kosong paling awal (mulai besok)
-info.json: {"title": "...", "intro": "...", "tags": ["...", "..."]}
+info.json: {"title": "...", "intro": "2-3 kalimat isi video", "ajakan": "pertanyaan atau ajakan khusus topik ini",
+            "hashtags": ["#TopikUtama", "..."], "tags": ["kata kunci pencarian", "..."]}
+Judul, intro, ajakan, dan susunan hashtag wajib beda dari semua video lain.
 """
-import sys,json,os,datetime as d
+import sys,json,os,re,difflib,datetime as d
 os.chdir(os.path.dirname(os.path.abspath(__file__)));P='../jadwal.json';J=json.load(open(P))
 S=["08-00","08-30","09-00","09-30","10-00"]
 U="https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/"
-F="\n\nPunya kasus jaringan sendiri? Tulis di komentar.\nSubscribe buat kasus berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#jaringan #networking #wifi #shorts"
+AI="Animasi dan suara dibuat dengan bantuan AI."
 B=["jaringan","networking","belajar jaringan","perjalanan krempeng"]
 WIB=d.datetime.now(d.timezone.utc)+d.timedelta(hours=7)
 # lewat jam 23 WIB, Zapier sudah mengambil jadwal besok, jadi mulai dari lusa
@@ -26,5 +28,16 @@ else:
     assert os.path.getsize(f'../video/{n}.mp4')>500000,'video belum ada'
     assert 0<len(i['title'])<=90 and '<' not in i['title'],'judul tidak sesuai'
     assert not any(v['title']==i['title'] or v['video']==U+n+'.mp4' for v in J.values()),'sudah ada di jadwal'
-    J[kosong[0]]=dict(video=U+n+'.mp4',title=i['title'],description=i['intro']+F,tags=B+i['tags'])
+    for f in('intro','ajakan','hashtags','tags'):assert i.get(f),f'isi {f} di info.json'
+    assert len(i['intro'])>=80 and len(i['ajakan'])>=20,'intro minimal 80 huruf, ajakan minimal 20 huruf'
+    H=i['hashtags'];assert 3<=len(H)<=5 and len({h.lower() for h in H})==len(H) and all(re.fullmatch(r'#\w+',h) for h in H),'pakai 3-5 hashtag tanpa spasi'
+    bersih=lambda x:re.sub(r'[^a-z0-9 ]','',x.lower())
+    for k,v in J.items():
+        bagian=v['description'].split('\n\n')
+        for nama,baru,lama,batas in(('judul',i['title'],v['title'],.75),('intro',i['intro'],bagian[0],.7),('ajakan',i['ajakan'],bagian[1],.8)):
+            m=difflib.SequenceMatcher(None,bersih(baru),bersih(lama)).ratio()
+            assert m<batas,f'{nama} terlalu mirip dengan {k} ({m:.0%}): {lama}'
+        sama={h.lower() for h in H}&{h.lower() for h in re.findall(r'#\w+',v['description'])}
+        assert len(sama)<=2,f'hashtag terlalu sama dengan {k}: {sama}'
+    J[kosong[0]]=dict(video=U+n+'.mp4',title=i['title'],description='\n\n'.join([i['intro'],i['ajakan'],AI,' '.join(H)]),tags=B+i['tags'])
     json.dump(dict(sorted(J.items())),open(P,'w'),ensure_ascii=False,indent=2);print(n,'->',kosong[0],i['title'])

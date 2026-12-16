@@ -23,6 +23,13 @@ waifai, i-pe ditulis "ai pi", HP "ha pe", DNS "de en es", TV "ti fi", CCTV "si s
 - Isi di antara y=200 dan y=1500, sisanya ketutup tombol aplikasi. Logo ada di kanan atas (y 80-180).
 - Teks tidak boleh kepotong, ketumpuk, atau ketutup gambar.
 
+## Judul, deskripsi, hashtag
+- Semuanya wajib beda dari video lain; `jadwalkan.py tambah` menolak yang mirip. Kalau ditolak, tulis ulang, jangan cuma ganti satu kata.
+- Judul: 35-70 huruf, kata kunci utama di depan, sebut masalah atau manfaat nyata. Jangan menjanjikan hal yang tidak dijawab di video, jangan huruf besar semua. Variasikan bentuknya: pertanyaan, perbandingan, kesalahan umum, langkah, angka.
+- intro: 2-3 kalimat yang merangkum jawaban video, pakai kata yang biasa diketik orang saat mencari.
+- ajakan: pertanyaan khusus topik itu supaya orang mau komentar. Jangan pakai kalimat yang sama berulang.
+- hashtags: 3-5, dari yang paling spesifik ke umum, misalnya #DHCP #IPAddress #BelajarJaringan. Harus sesuai isi. Jangan pakai #viral, #fyp, atau merek yang tidak dibahas. Paling banyak 2 hashtag sama dengan video lain.
+
 ## Syarat masuk jadwal
 - Fakta teknis benar. Kalau ragu, cari sumber resmi atau ganti topik. Pakai "biasanya" atau "bisa jadi" kalau tidak selalu berlaku.
 - Tidak ada topik menembus, menyadap, atau memakai jaringan orang lain, tidak ada cara melewati blokir, tidak ada pekerjaan listrik.

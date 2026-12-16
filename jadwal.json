@@ -159,5 +159,35 @@
       "lease time",
       "ip otomatis"
     ]
+  },
+  "2026-12-19_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/12.mp4",
+    "title": "NAT di Router: Kenapa Serumah Bisa Pakai Satu IP Publik?",
+    "description": "NAT mengganti alamat lokal jadi IP publik waktu data keluar rumah, lalu router nyatat data itu punya siapa. Makanya balasan bisa balik ke perangkat yang benar. Di sebagian provider, satu IP publik bahkan dibagi lagi ke beberapa pelanggan.\n\nAda berapa perangkat yang nyambung bareng di rumah lo saat ini?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NAT #CaraKerjaRouter #IPPublik #NetworkingPemula",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "nat",
+      "apa itu nat",
+      "ip publik",
+      "ip lokal"
+    ]
+  },
+  "2026-12-19_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/13.mp4",
+    "title": "HTTP vs HTTPS: Beda Satu Huruf, Cek Sebelum Isi Password",
+    "description": "HTTPS mengacak data di perjalanan, sedangkan HTTP mengirimnya apa adanya. Tapi web palsu juga bisa pakai HTTPS. Jadi sebelum isi kata sandi, cek huruf S dan baca nama webnya pelan-pelan.\n\nLo biasanya ngecek alamat web dulu atau langsung login?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HTTPS #KeamananInternet #WebPalsu",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "https",
+      "http vs https",
+      "web palsu",
+      "keamanan internet"
+    ]
   }
 }

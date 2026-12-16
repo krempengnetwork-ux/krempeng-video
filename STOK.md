@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **11 video**. Tekan judul untuk menonton.
+Total di jadwal: **13 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -27,3 +27,5 @@ Total di jadwal: **11 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [DHCP Itu Apa? Cara Router Ngasih IP Otomatis ke HP](video/11.mp4) |
+| 08.30 | [NAT di Router: Kenapa Serumah Bisa Pakai Satu IP Publik?](video/12.mp4) |
+| 09.00 | [HTTP vs HTTPS: Beda Satu Huruf, Cek Sebelum Isi Password](video/13.mp4) |

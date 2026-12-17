@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **104 video**. Tekan judul untuk menonton.
+Total di jadwal: **105 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -100,6 +100,7 @@ Total di jadwal: **104 video**. Tekan judul untuk menonton.
 | 14.00 | [WiFi Bandara Aman Nggak? Ini Bahaya yang Masih Tersisa](video/102.mp4) |
 | 16.00 | [Laptop Masih Windows 10? Ini 3 Pilihan Biar Tetap Aman](video/103.mp4) |
 | 18.00 | [AI di HP vs AI di Cloud: Tes Pakai Mode Pesawat](video/104.mp4) |
+| 20.00 | [Port 2.5G di Router Baru: Kapan Beneran Kepakai?](video/105.mp4) |
 
 ## Kamis, 24-12-2026
 

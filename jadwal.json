@@ -2725,5 +2725,21 @@
       "login dua langkah",
       "least privilege"
     ]
+  },
+  "2027-01-03_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/166.mp4",
+    "title": "Cara Bagikan Password WiFi Pakai Kode QR dari HP Android",
+    "description": "Password WiFi nggak perlu didikte. Di HP Android, buka setelan WiFi, tekan nama jaringan, lalu pilih bagikan atau kode QR. Kode itu berisi password, jadi lebih aman dibuat untuk WiFi tamu dan jangan diunggah.\n\nPassword WiFi lo tipe yang gampang dieja atau yang bikin tamu nyerah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KodeQR #BagiWiFi #TipsAndroid",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cara bagikan password wifi",
+      "kode qr wifi",
+      "share wifi android",
+      "wifi tamu",
+      "scan qr wifi iphone"
+    ]
   }
 }

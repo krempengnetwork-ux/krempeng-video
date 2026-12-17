@@ -3604,5 +3604,20 @@
       "kabel lan petir",
       "cctv kena petir"
     ]
+  },
+  "2027-01-08_18-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/224.mp4",
+    "title": "Server Python Lambat Saat Ramai? Satu Baris Ini Bedanya",
+    "description": "TCPServer bawaan Python melayani tamu satu per satu, jadi tamu ketiga menunggu 6 detik. Dengan ThreadingTCPServer, tiga tamu dilayani barengan dan semuanya selesai di detik kedua.\n\nAplikasi lo pernah lemot begitu dipakai rame-rame? Ceritain pakai bahasa apa.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ThreadingPython #SocketServer #BelajarPython #Backend",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "threadingtcpserver",
+      "socketserver python",
+      "server lambat banyak user",
+      "thread python"
+    ]
   }
 }

@@ -150,6 +150,21 @@
     ],
     "youtube": "xz7Kj_hoPic"
   },
+  "2026-12-18_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/76.mp4",
+    "title": "IP 169.254 di Laptop: Kenapa Muncul dan Cara Beresinnya",
+    "description": "Alamat 169.254.x.x artinya Windows nggak dapat IP dari DHCP router, lalu bikin alamat sendiri. WiFi kelihatan tersambung tapi internet kosong. Cek kabel, restart router, lalu sambungkan ulang jaringannya.\n\nLo pernah lihat alamat 169.254 waktu ngetik ipconfig? Kejadiannya di satu alat atau semuanya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#APIPA #IP169254 #InternetMati",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ip 169.254",
+      "apipa",
+      "laptop tidak dapat ip",
+      "dhcp tidak jalan"
+    ]
+  },
   "2026-12-19_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/11.mp4",
     "title": "DHCP Itu Apa? Cara Router Ngasih IP Otomatis ke HP",

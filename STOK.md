@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **75 video**. Tekan judul untuk menonton.
+Total di jadwal: **76 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -21,6 +21,7 @@ Total di jadwal: **75 video**. Tekan judul untuk menonton.
 | 09.00 | [VLAN Itu Apa? Pisahin WiFi Tamu dan Kantor](https://www.youtube.com/watch?v=gNlX1eNXDbM) |
 | 09.30 | [Internet Nyala tapi Web Nggak Kebuka? Cek DNS](https://www.youtube.com/watch?v=M7C5si9SeYw) |
 | 10.00 | [Game Lag Padahal Internet Kencang? Kenali Ping dan Jitter](https://www.youtube.com/watch?v=xz7Kj_hoPic) |
+| 12.00 | [IP 169.254 di Laptop: Kenapa Muncul dan Cara Beresinnya](video/76.mp4) |
 
 ## Sabtu, 19-12-2026
 

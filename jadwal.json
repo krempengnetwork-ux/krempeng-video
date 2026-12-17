@@ -3244,5 +3244,20 @@
       "daftar ulang nomor lama",
       "cek nik dipakai nomor"
     ]
+  },
+  "2027-01-06_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/200.mp4",
+    "title": "Cari IP Gagal Login di Log Pakai Python dan Regex",
+    "description": "Daripada membaca log ribuan baris satu per satu, minta Python mengambil alamat IP dari baris yang gagal login lalu menghitung yang paling sering. Cukup re.findall dan Counter bawaan.\n\nLog apa yang paling sering lo baca di tempat kerja?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AnalisaLog #RegexPython #TeknisiJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "analisa log python",
+      "regex ip address",
+      "counter most_common",
+      "log gagal login"
+    ]
   }
 }

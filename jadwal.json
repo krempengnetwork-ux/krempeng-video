@@ -919,5 +919,20 @@
       "setting ulang router"
     ],
     "youtube": "JilfPuMAQ_k"
+  },
+  "2026-12-28_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/59.mp4",
+    "title": "Lebar Channel WiFi 20, 40, atau 80 MHz: Pilih yang Mana?",
+    "description": "Lebar channel menentukan seberapa banyak data yang lewat, tapi makin lebar makin gampang bentrok. Di 2.4 GHz pakai 20 MHz, dan di 5 GHz coba 80 MHz lalu turunkan ke 40 MHz kalau sering putus.\n\nSetelan lebar channel di router lo sekarang auto atau dipilih manual?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LebarChannel #80MHz #OptimasiWiFi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "channel width",
+      "20 40 80 mhz",
+      "lebar channel wifi",
+      "setting wifi 5 ghz"
+    ]
   }
 }

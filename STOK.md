@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **139 video**. Tekan judul untuk menonton.
+Total di jadwal: **140 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -205,6 +205,7 @@ Total di jadwal: **139 video**. Tekan judul untuk menonton.
 | 14.00 | [OFDMA di WiFi 6: Kenapa Banyak Alat Nggak Lama Antre?](video/136.mp4) |
 | 16.00 | [Cara Pakai nslookup Buat Cek DNS Bermasalah di Windows](video/138.mp4) |
 | 18.00 | [Printer Kantor Offline Padahal Nyala? Cek Alamat IP-nya](video/139.mp4) |
+| 20.00 | [Kenapa HP Nyambung Sendiri ke WiFi Umum dan Risikonya](video/140.mp4) |
 
 ## Kamis, 31-12-2026
 

@@ -2125,6 +2125,22 @@
       "port printer windows"
     ]
   },
+  "2026-12-30_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/140.mp4",
+    "title": "Kenapa HP Nyambung Sendiri ke WiFi Umum dan Risikonya",
+    "description": "HP bisa menempel otomatis ke WiFi terbuka yang pernah dipakai, dan umumnya yang dicocokkan cuma namanya. Orang lain bisa membuat WiFi dengan nama sama. Hapus WiFi umum lama dari daftar, atau matikan sambung otomatis.\n\nCoba buka daftar WiFi tersimpan di HP lo. Nama paling lama dari tahun berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WiFiUmum #SambungOtomatis #TipsAndroid",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "hp nyambung wifi sendiri",
+      "hapus wifi tersimpan",
+      "wifi terbuka",
+      "evil twin wifi",
+      "auto connect wifi"
+    ]
+  },
   "2026-12-31_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/71.mp4",
     "title": "Topologi Star: Satu Kabel Rusak, yang Lain Tetap Jalan",

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **149 video**. Tekan judul untuk menonton.
+Total di jadwal: **150 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -230,3 +230,4 @@ Total di jadwal: **149 video**. Tekan judul untuk menonton.
 | 08.30 | [HTTP/3 dan QUIC: Kenapa Pindah WiFi Nggak Bikin Web Putus?](video/147.mp4) |
 | 09.00 | [WPA Enterprise: Karyawan Keluar, Password WiFi Nggak Diganti](video/148.mp4) |
 | 09.30 | [Duplex Mismatch: Kabel Normal tapi Transfer File Lambat](video/149.mp4) |
+| 10.00 | [Lampu LOS Merah di Modem? Ini Artinya dan yang Harus Dicek](video/150.mp4) |

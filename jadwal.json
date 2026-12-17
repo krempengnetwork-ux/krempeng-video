@@ -2364,5 +2364,21 @@
       "auto negotiation",
       "transfer file lambat"
     ]
+  },
+  "2027-01-01_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/150.mp4",
+    "title": "Lampu LOS Merah di Modem? Ini Artinya dan yang Harus Dicek",
+    "description": "Lampu LOS merah berarti modem tidak menerima sinyal cahaya dari kabel fiber provider. Pastikan colokan kabelnya rapat dan tidak tertekuk tajam. Kalau tetap merah, foto lampunya lalu lapor, jangan potong atau sambung sendiri.\n\nModem lo pernah LOS merah? Berapa lama sampai teknisinya datang?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LOSMerah #ModemFiber #InternetMati",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "los merah",
+      "lampu los modem",
+      "modem indihome los",
+      "internet fiber mati",
+      "kabel fiber bengkok"
+    ]
   }
 }

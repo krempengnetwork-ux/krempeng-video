@@ -499,6 +499,21 @@
     ],
     "youtube": "eJdPWb95wMg"
   },
+  "2026-12-20_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/86.mp4",
+    "title": "Three-Way Handshake: Salaman 3 Langkah Sebelum Web Kebuka",
+    "description": "Koneksi TCP dibuka lewat SYN, SYN-ACK, lalu ACK sebelum data mengalir. Web yang memakai HTTP/3 menggabungkan salaman dengan pengamanan, jadi prosesnya lebih singkat.\n\nKalau SYN itu 'halo', menurut lo ACK paling pas diartikan apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ThreeWayHandshake #TCP #SYNACK",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "three way handshake",
+      "syn syn-ack ack",
+      "tcp handshake",
+      "http3 quic"
+    ]
+  },
   "2026-12-21_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/21.mp4",
     "title": "Firewall Itu Apa? Satpam Router yang Nyaring Data Masuk",

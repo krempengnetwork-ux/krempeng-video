@@ -502,5 +502,20 @@
       "protokol udp",
       "beda tcp dan udp"
     ]
+  },
+  "2026-12-23_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/34.mp4",
+    "title": "Cara Pakai Tracert Buat Nyari di Mana Internet Lo Macet",
+    "description": "Traceroute menampilkan router yang dilewati data dari rumah sampai web tujuan. Di Windows ketik tracert lalu nama webnya. Kalau baris pertama sudah lambat, masalahnya dekat dari lo. Tanda bintang belum tentu rusak.\n\nCoba tracert ke web favorit lo, ada berapa baris sampai tujuan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Traceroute #Tracert #CommandPrompt",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "tracert",
+      "traceroute",
+      "cara baca tracert",
+      "internet lambat"
+    ]
   }
 }

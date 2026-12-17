@@ -855,5 +855,20 @@
       "instalasi jaringan"
     ],
     "youtube": "EzBblxG3ezA"
+  },
+  "2026-12-27_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/55.mp4",
+    "title": "Switch Managed vs Unmanaged: Mana yang Pas Buat Tempat Lo?",
+    "description": "Switch unmanaged tinggal colok tanpa bisa diatur, cocok buat rumah. Switch managed bisa bikin VLAN, cek tiap port, dan mencegah loop. Smart switch ada di tengahnya dan pas buat kantor kecil.\n\nSwitch di tempat lo tinggal colok atau bisa dibuka halaman pengaturannya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SwitchManaged #SwitchUnmanaged #SmartSwitch",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "managed switch",
+      "unmanaged switch",
+      "smart switch",
+      "beda switch"
+    ]
   }
 }

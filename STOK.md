@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **144 video**. Tekan judul untuk menonton.
+Total di jadwal: **145 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -220,3 +220,4 @@ Total di jadwal: **144 video**. Tekan judul untuk menonton.
 | 14.00 | [Kerja Like Video Dibayar? Begini Pola Penipuan Tugas Online](video/142.mp4) |
 | 16.00 | [Bukti Transfer Palsu di Toko: Cek Uang Masuk, Bukan Gambar](video/143.mp4) |
 | 18.00 | [Zona Cloud Itu Apa? Biar Aplikasi Nggak Mati Sekaligus](video/144.mp4) |
+| 20.00 | [Serangan DDoS Kini Singkat: Web Tumbang Sebelum Sempat Dicek](video/145.mp4) |

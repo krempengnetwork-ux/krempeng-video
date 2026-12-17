@@ -2284,5 +2284,21 @@
       "server cloud mati",
       "redundansi cloud"
     ]
+  },
+  "2026-12-31_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/145.mp4",
+    "title": "Serangan DDoS Kini Singkat: Web Tumbang Sebelum Sempat Dicek",
+    "description": "Kebanyakan serangan DDoS sekarang selesai dalam sepuluh menit, jadi penanganan manual sering terlambat. Pakai perlindungan yang selalu aktif dari hosting atau CDN, lalu batasi halaman berat seperti login dan pencarian.\n\nWeb lo pernah tiba-tiba mati lalu normal sendiri? Ketemu penyebabnya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DDoS #KeamananWeb #PemilikWebsite",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "serangan ddos",
+      "web tumbang",
+      "perlindungan ddos",
+      "rate limit",
+      "cdn keamanan"
+    ]
   }
 }

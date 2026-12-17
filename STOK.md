@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **186 video**. Tekan judul untuk menonton.
+Total di jadwal: **187 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -287,3 +287,4 @@ Total di jadwal: **186 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Error 502, 503, 504: Salah Siapa, dan Lo Harus Ngapain?](video/186.mp4) |
+| 08.30 | [Cara Aplikasi Coba Ulang yang Benar: Backoff dan Jitter](video/187.mp4) |

@@ -3049,5 +3049,20 @@
       "504 gateway timeout",
       "arti kode http"
     ]
+  },
+  "2027-01-05_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/187.mp4",
+    "title": "Cara Aplikasi Coba Ulang yang Benar: Backoff dan Jitter",
+    "description": "Kalau semua aplikasi mencoba lagi di detik yang sama, server yang baru bangun bisa tumbang lagi. Exponential backoff bikin jedanya makin lama, dan jitter menambah angka acak supaya nggak datang barengan.\n\nMenurut lo, berapa kali aplikasi boleh mencoba lagi sebelum menyerah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ExponentialBackoff #BackendDeveloper #BelajarCoding",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "exponential backoff",
+      "jitter python",
+      "retry api",
+      "coba ulang koneksi"
+    ]
   }
 }

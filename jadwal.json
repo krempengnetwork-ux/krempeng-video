@@ -2973,5 +2973,20 @@
       "recv python",
       "delimiter socket"
     ]
+  },
+  "2027-01-04_14-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/182.mp4",
+    "title": "Paket Karangan AI: Cek Ini Sebelum Ketik pip install",
+    "description": "AI bisa menyebut nama paket yang nggak pernah ada, lalu orang jahat mendaftarkan nama itu dan mengisinya dengan program berbahaya. Cek pembuat, umur, dan dokumentasi resminya sebelum memasang paket apa pun.\n\nLo biasanya langsung salin perintah dari AI atau dicek dulu? Jujur ya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Slopsquatting #KeamananKode #CodingPakaiAI",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "slopsquatting",
+      "paket palsu pip",
+      "ai halusinasi paket",
+      "keamanan python"
+    ]
   }
 }

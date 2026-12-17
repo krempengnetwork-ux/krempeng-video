@@ -4438,5 +4438,21 @@
       "fungsi cloud",
       "scale to zero"
     ]
+  },
+  "2027-01-13_14-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/423.mp4",
+    "title": "Harddisk Server Penuh Gara-gara Log? Batasi Ukurannya",
+    "description": "Log aplikasi yang nggak pernah dipotong bisa memenuhi harddisk sampai server berhenti. Di Docker, atur ukuran maksimal dan jumlah file log, lalu pasang peringatan sebelum penuh.\n\nPernah nemu file log raksasa di server? Ukurannya sampai berapa GB?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LogRotation #Docker #LinuxServer",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "harddisk server penuh",
+      "log rotation",
+      "docker log max-size",
+      "max-file",
+      "disk full linux"
+    ]
   }
 }

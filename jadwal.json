@@ -214,6 +214,21 @@
     ],
     "youtube": "I6LvNBUWZtM"
   },
+  "2026-12-18_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/80.mp4",
+    "title": "Internet Putus Sebentar-sebentar? Buktikan Pakai Ping -t",
+    "description": "Jalankan ping -t ke router dan ke internet di dua jendela Command Prompt. Kalau dua-duanya putus, curigai WiFi atau kabel. Kalau cuma internet yang putus, kemungkinan ada di jalur provider.\n\nInternet di tempat lo paling sering putus jam berapa? Coba tulis hasil ping lo.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PingT #InternetPutus #CommandPrompt",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ping -t",
+      "internet putus nyambung",
+      "cek koneksi internet",
+      "lapor provider"
+    ]
+  },
   "2026-12-19_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/11.mp4",
     "title": "DHCP Itu Apa? Cara Router Ngasih IP Otomatis ke HP",

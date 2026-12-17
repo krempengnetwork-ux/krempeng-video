@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **140 video**. Tekan judul untuk menonton.
+Total di jadwal: **141 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -216,3 +216,4 @@ Total di jadwal: **140 video**. Tekan judul untuk menonton.
 | 09.00 | [ISP dan IXP: Kenapa Data Antar Provider Nggak Muter Jauh?](https://www.youtube.com/watch?v=CsBTIPHT7H8) |
 | 09.30 | [VPN Kantor Itu Apa? Cara Aman Buka Data Kantor dari Rumah](https://www.youtube.com/watch?v=9YVouP-jk18) |
 | 10.00 | [Tombol WPS di Router: Kenapa Sebaiknya Dimatikan?](https://www.youtube.com/watch?v=NXK5iD0rItA) |
+| 12.00 | [Ada Uang Salah Transfer Masuk? Jangan Balikin Sendiri Dulu](video/141.mp4) |

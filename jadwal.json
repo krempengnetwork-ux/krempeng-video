@@ -999,5 +999,20 @@
       "port terbuka"
     ],
     "youtube": "Z3M1gDGB14g"
+  },
+  "2026-12-29_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/64.mp4",
+    "title": "Smart TV Buffering: Lebih Bagus Pakai Kabel LAN atau WiFi?",
+    "description": "Port LAN di banyak smart TV cuma 100 Mbps, jadi angka tesnya bisa kalah dari WiFi 5 GHz. Tapi nonton 4K umumnya cukup sekitar 25 Mbps, dan kabel lebih stabil sehingga buffering berkurang.\n\nTV di rumah lo nyambung pakai kabel atau WiFi?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SmartTV #Buffering #Nonton4K",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "smart tv buffering",
+      "tv pakai kabel lan",
+      "internet tv lemot",
+      "streaming 4k"
+    ]
   }
 }

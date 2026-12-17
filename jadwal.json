@@ -3923,5 +3923,20 @@
       "laporan gangguan jaringan",
       "internet kantor sering mati"
     ]
+  },
+  "2027-01-10_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/237.mp4",
+    "title": "Pindah Password Manager, Apakah Passkey Ikut Kebawa?",
+    "description": "Passkey sekarang bisa dipindah langsung antar aplikasi password lewat standar Credential Exchange di iOS 26 dan Android 14 ke atas, asal dua aplikasinya mendukung. Hindari ekspor ke file biasa yang isinya terbuka.\n\nLo simpan password di mana sekarang? Browser, aplikasi khusus, atau masih di buku?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Passkey #PasswordManager #CredentialExchange #AkunAman",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "pindah passkey",
+      "credential exchange protocol",
+      "ekspor password aman",
+      "password manager android ios"
+    ]
   }
 }

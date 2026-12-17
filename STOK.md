@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **86 video**. Tekan judul untuk menonton.
+Total di jadwal: **87 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -52,6 +52,7 @@ Total di jadwal: **86 video**. Tekan judul untuk menonton.
 | 09.30 | [Printer Bisa, Internet Mati? Cek Default Gateway di Laptop](https://www.youtube.com/watch?v=gsCuR691xCo) |
 | 10.00 | [255.255.255.0 Artinya Apa? Subnet Mask Buat Pemula](https://www.youtube.com/watch?v=vMHqkr6ClAo) |
 | 12.00 | [Router di Samping Akuarium? Ini Alasan Sinyal WiFi Melemah](https://www.youtube.com/watch?v=4k9iXu4njAI) |
+| 14.00 | [Cara Cek Siapa yang Pakai WiFi Rumah Lo Lewat Router](video/82.mp4) |
 
 ## Senin, 21-12-2026
 

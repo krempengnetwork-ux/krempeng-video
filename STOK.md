@@ -140,4 +140,4 @@ Total di jadwal: **70 video**. Tekan judul untuk menonton.
 | 08.30 | [Internet Mati Jam 3 Pagi? Syslog Bisa Kasih Tahu Penyebabnya](https://www.youtube.com/watch?v=ghKZU2_PsBU) |
 | 09.00 | [Kabel Straight vs Cross: Masih Perlu Dibedain Nggak?](https://www.youtube.com/watch?v=KGTR3xnOLKU) |
 | 09.30 | [Patch Panel Buat Apa? Biar Kabel Kantor Nggak Kusut Lagi](https://www.youtube.com/watch?v=S7lj4snAXZk) |
-| 10.00 | [Web Bisa Dibuka Orang Lain tapi Lo Nggak? Coba Flush DNS](video/70.mp4) |
+| 10.00 | [Web Bisa Dibuka Orang Lain tapi Lo Nggak? Coba Flush DNS](https://www.youtube.com/watch?v=jOodKRXdL08) |

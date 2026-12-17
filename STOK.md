@@ -16,7 +16,7 @@ Total di jadwal: **15 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Connected, No Internet? Cek Urut dari Sini](video/07.mp4) |
+| 08.00 | [Connected, No Internet? Cek Urut dari Sini](https://www.youtube.com/watch?v=AzdckoBeXIo) |
 | 08.30 | [Paket 100 Mbps, Kok Download Cuma 12 MB/s?](video/08.mp4) |
 | 09.00 | [VLAN Itu Apa? Pisahin WiFi Tamu dan Kantor](video/09.mp4) |
 | 09.30 | [Internet Nyala tapi Web Nggak Kebuka? Cek DNS](video/06.mp4) |

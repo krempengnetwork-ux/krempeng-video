@@ -3154,5 +3154,20 @@
       "await artinya",
       "event loop"
     ]
+  },
+  "2027-01-05_18-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/194.mp4",
+    "title": "Perlindungan Lanjutan Android: Satu Tombol, Banyak Pengaman",
+    "description": "Mode Perlindungan Lanjutan memblokir aplikasi dari luar toko resmi, menutup jaringan 2G, dan memaksa web lewat HTTPS. Di Android 17 terbaru fitur ini bisa dijeda tiga jam lalu menyala lagi sendiri.\n\nMau lo nyalakan di HP sendiri atau di HP orang tua dulu?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PerlindunganLanjutan #KeamananAndroid #HPOrangTua",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "advanced protection android",
+      "perlindungan lanjutan",
+      "keamanan hp android",
+      "android 17"
+    ]
   }
 }

@@ -3998,5 +3998,20 @@
       "socket sock_dgram",
       "belajar socket udp"
     ]
+  },
+  "2027-01-10_18-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/242.mp4",
+    "title": "Ping Bisa tapi Aplikasi Gagal? Tes Port di Windows Begini",
+    "description": "Ping hanya memastikan alat menjawab, sedangkan aplikasi butuh port yang terbuka. Test-NetConnection di PowerShell mengecek satu port tanpa instal aplikasi tambahan: True berarti terbuka, False berarti tertutup atau tertahan.\n\nPort berapa yang paling sering bikin lo pusing di kantor?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PowerShell #TestNetConnection #CekPort #Windows",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "test-netconnection port",
+      "cek port windows",
+      "tcptestsucceeded false",
+      "ping bisa aplikasi tidak"
+    ]
   }
 }

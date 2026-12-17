@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **182 video**. Tekan judul untuk menonton.
+Total di jadwal: **183 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -278,3 +278,4 @@ Total di jadwal: **182 video**. Tekan judul untuk menonton.
 | 10.00 | [Rekaman CCTV Cloud Bolong-bolong? Hitung Dulu Upload Lo](video/180.mp4) |
 | 12.00 | [Dua Pesan TCP Nempel Jadi Satu? Ini Sebab dan Solusinya](video/181.mp4) |
 | 14.00 | [Paket Karangan AI: Cek Ini Sebelum Ketik pip install](video/182.mp4) |
+| 16.00 | [Headset Bluetooth Putus-putus? Bisa Jadi Rebutan Sama WiFi](video/183.mp4) |

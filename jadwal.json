@@ -512,7 +512,8 @@
       "syn syn-ack ack",
       "tcp handshake",
       "http3 quic"
-    ]
+    ],
+    "youtube": "yd-YjjqCT0w"
   },
   "2026-12-21_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/21.mp4",

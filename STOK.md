@@ -110,4 +110,4 @@ Total di jadwal: **55 video**. Tekan judul untuk menonton.
 | 08.30 | [Simpan Foto di Cloud atau NAS? Kenali Plus Minusnya](https://www.youtube.com/watch?v=OtKXBgHLxGY) |
 | 09.00 | [Port WAN dan LAN di Router: Salah Colok, Internet Nggak Jalan](https://www.youtube.com/watch?v=Y6JrF8i-sHk) |
 | 09.30 | [Panjang Maksimal Kabel LAN 100 Meter, Lewat Itu Gimana?](https://www.youtube.com/watch?v=EzBblxG3ezA) |
-| 10.00 | [Switch Managed vs Unmanaged: Mana yang Pas Buat Tempat Lo?](video/55.mp4) |
+| 10.00 | [Switch Managed vs Unmanaged: Mana yang Pas Buat Tempat Lo?](https://www.youtube.com/watch?v=4gBGNQf0o1I) |

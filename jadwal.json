@@ -321,5 +321,20 @@
       "firewall router",
       "beda firewall dan antivirus"
     ]
+  },
+  "2026-12-21_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/22.mp4",
+    "title": "Extender atau Mesh? Solusi WiFi Nggak Sampai Lantai 2",
+    "description": "WiFi extender memancarkan ulang sinyal router dan cocok buat satu titik lemah. Mesh memakai beberapa alat dengan satu nama WiFi dan lebih enak buat satu rumah. Taruh alatnya di tengah jalan, bukan di titik yang sinyalnya sudah jelek.\n\nTitik mana di rumah lo yang sinyalnya paling parah: lantai atas, dapur, atau kamar mandi?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WiFiMesh #WiFiExtender #PenguatSinyal #WiFiRumah",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "wifi extender",
+      "wifi mesh",
+      "beda extender dan mesh",
+      "wifi lantai 2"
+    ]
   }
 }

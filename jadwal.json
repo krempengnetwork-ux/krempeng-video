@@ -411,5 +411,21 @@
       "192.168.1.1",
       "ganti sandi router"
     ]
+  },
+  "2026-12-22_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/28.mp4",
+    "title": "PoE Itu Apa? CCTV Nyala Cuma Pakai Satu Kabel LAN",
+    "description": "Power over Ethernet mengirim data dan daya lewat satu kabel LAN. Sumbernya bisa dari switch PoE atau injektor. Cocokkan standar 802.3af, at, atau bt, dan jaga total daya di bawah batas switch.\n\nAlat apa yang pengin lo pasang pakai PoE: CCTV, access point, atau telepon?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PoE #PowerOverEthernet #CCTVIP #SwitchPoE",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "poe",
+      "power over ethernet",
+      "switch poe",
+      "cctv poe",
+      "injektor poe"
+    ]
   }
 }

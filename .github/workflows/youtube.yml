@@ -10,7 +10,13 @@ on:
       jumlah:
         description: Jumlah video kalau upload (paling banyak 15)
         default: "1"
-  # Jadwal otomatis dinyalakan setelah tes berhasil dan upload Zapier dimatikan.
+  # Langsung jalan begitu ada video baru di jadwal.
+  push:
+    branches: [main]
+    paths: [jadwal.json]
+  # Cadangan tiap hari jam 22.47 WIB, untuk video yang kena batas harian YouTube.
+  schedule:
+    - cron: "47 15 * * *"
 permissions:
   contents: write
 concurrency:
@@ -29,11 +35,11 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          PERINTAH: ${{ inputs.perintah }}
-          JUMLAH: ${{ inputs.jumlah }}
+          PERINTAH: ${{ inputs.perintah || 'upload' }}
+          JUMLAH: ${{ inputs.jumlah || '15' }}
         run: python3 konektor/youtube.py "$PERINTAH" "$JUMLAH"
       - name: Simpan catatan jadwal
-        if: always() && inputs.perintah == 'upload'
+        if: always() && inputs.perintah != 'cek'
         run: |
           python3 kode/jadwalkan.py status > /dev/null
           git config user.name "konektor-youtube"

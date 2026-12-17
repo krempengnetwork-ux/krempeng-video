@@ -12,8 +12,7 @@ U="https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/vide
 AI="Animasi dan suara dibuat dengan bantuan AI."
 B=["jaringan","networking","belajar jaringan","perjalanan krempeng"]
 WIB=d.datetime.now(d.timezone.utc)+d.timedelta(hours=7)
-# lewat jam 23 WIB, Zapier sudah mengambil jadwal besok, jadi mulai dari lusa
-besok=WIB.date()+d.timedelta(days=2 if WIB.hour>=23 else 1)
+besok=WIB.date()+d.timedelta(days=1)
 BATAS=70  # stok paling banyak, sekitar 14 hari
 stok=sum(k[:10]>=str(besok) for k in J)
 kosong=[k for i in range(30) for s in S if (k:=f"{besok+d.timedelta(days=i)}_{s}") not in J]

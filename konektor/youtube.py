@@ -125,6 +125,9 @@ def main():
         raise Gagal("perintah hanya cek atau upload")
     simpan(j)
     for k in antre[: max(0, min(int(sys.argv[2]), 15))]:
+        if not os.path.exists(os.path.join(ROOT, "video", os.path.basename(j[k]["video"]))):
+            print(f"Dilewati {k}: file video belum ada")
+            continue
         j[k]["youtube"] = upload(auth, k, j[k])
         simpan(j)
         print(f"Terjadwal {k}: {j[k]['title']} https://www.youtube.com/watch?v={j[k]['youtube']}")

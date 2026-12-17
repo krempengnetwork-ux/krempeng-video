@@ -70,7 +70,7 @@ Total di jadwal: **95 video**. Tekan judul untuk menonton.
 | 14.00 | [Internet FWA vs Fiber: Mana yang Cocok Buat Rumah Lo?](https://www.youtube.com/watch?v=QSMAxgi0UNo) |
 | 16.00 | [Passkey Itu Apa? Login Tanpa Password yang Susah Dipancing](https://www.youtube.com/watch?v=J8RJrQxF42c) |
 | 18.00 | [Suara Keluarga Minta Transfer? Awas Kloning Suara Pakai AI](https://www.youtube.com/watch?v=2LLvEY5K8rE) |
-| 20.00 | [Router Lama Nggak Dapat Update Lagi? Begini Cara Ngeceknya](video/95.mp4) |
+| 20.00 | [Router Lama Nggak Dapat Update Lagi? Begini Cara Ngeceknya](https://www.youtube.com/watch?v=OUsU0VLTi9Y) |
 
 ## Selasa, 22-12-2026
 

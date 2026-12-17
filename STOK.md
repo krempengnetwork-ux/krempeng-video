@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **287 video**. Tekan judul untuk menonton.
+Total di jadwal: **288 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -1048,3 +1048,9 @@ Total di jadwal: **287 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Target Internet 100 Mbps di 2028: Apa Artinya Buat Rumah Lo?](video/430.mp4) |
+
+## Selasa, 18-05-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [Ganti Router Baru, Kamera dan TV Nggak Nyambung? Samakan Nama WiFi](video/431.mp4) |

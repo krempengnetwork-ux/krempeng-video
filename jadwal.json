@@ -4686,5 +4686,21 @@
       "apjii kecepatan internet rumah",
       "pilih paket internet rumah"
     ]
+  },
+  "2027-05-18_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/431.mp4",
+    "title": "Ganti Router Baru, Kamera dan TV Nggak Nyambung? Samakan Nama WiFi",
+    "description": "Setelah ganti router atau pindah provider, alat pintar seperti kamera, printer, dan TV sering gagal tersambung karena masih mencari nama dan password WiFi lama. Pakai nama dan password yang sama persis, matikan WiFi router lama, restart alat yang belum nyambung, dan pilih mode keamanan WPA2/WPA3 kalau ada alat lama.\n\nWaktu ganti router, alat apa yang paling susah disambungin lagi di rumah lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#GantiRouter #NamaWiFi #SmartHome #TipsWiFi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ganti router alat tidak konek",
+      "pindah provider wifi",
+      "samakan ssid dan password",
+      "cctv tidak konek setelah ganti router",
+      "smart tv tidak nyambung wifi baru"
+    ]
   }
 }

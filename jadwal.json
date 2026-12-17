@@ -4592,5 +4592,21 @@
       "upload wifi pelan",
       "transfer file antar laptop"
     ]
+  },
+  "2027-01-14_14-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/424.mp4",
+    "title": "Data Hilang Setelah Container Dihapus? Pakai Docker Volume",
+    "description": "Data yang ditulis di dalam container ikut hilang waktu container dihapus. Simpan database dan file pengguna di volume supaya tetap ada, dan tetap bikin backup di tempat lain.\n\nData apa yang pernah hilang gara-gara lo lupa pasang volume?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DockerVolume #Docker #Database",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "docker volume adalah",
+      "data container hilang",
+      "persist data docker",
+      "database di docker",
+      "backup volume"
+    ]
   }
 }

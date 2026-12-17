@@ -622,5 +622,20 @@
       "internet saat mati lampu",
       "ups modem"
     ]
+  },
+  "2026-12-25_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/42.mp4",
+    "title": "CDN Itu Apa? Kenapa Video dari Luar Negeri Tetap Cepat",
+    "description": "CDN menyimpan salinan konten di banyak kota, jadi data diambil dari lokasi yang dekat. Server pusat jadi lebih ringan, dan kalau satu titik bermasalah biasanya dialihkan ke titik lain.\n\nWeb apa yang menurut lo paling cepat kebuka? Kemungkinan pakai CDN.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CDN #ServerInternet #CaraKerjaInternet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cdn adalah",
+      "content delivery network",
+      "fungsi cdn",
+      "server luar negeri"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **123 video**. Tekan judul untuk menonton.
+Total di jadwal: **124 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -159,6 +159,7 @@ Total di jadwal: **123 video**. Tekan judul untuk menonton.
 | 12.00 | [Cara Cek Nomor Rekening Penipu Sebelum Transfer, Gratis](video/121.mp4) |
 | 14.00 | [Kasir Toko Sering Putus Waktu Ramai? Pisahkan WiFi-nya](video/122.mp4) |
 | 16.00 | [Password WiFi Kuat Masih Bisa Ditembus? Cek Celah Router Ini](video/123.mp4) |
+| 18.00 | [Instal APK Ditolak di Android? Aturan Baru di Indonesia](video/124.mp4) |
 
 ## Senin, 28-12-2026
 

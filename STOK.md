@@ -127,4 +127,4 @@ Total di jadwal: **62 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [WiFi 5 vs WiFi 6: Perlu Ganti Router Sekarang?](https://www.youtube.com/watch?v=gvI2bIt56OU) |
-| 08.30 | [Beamforming di Router: Sinyal WiFi Diarahkan ke HP Lo](video/62.mp4) |
+| 08.30 | [Beamforming di Router: Sinyal WiFi Diarahkan ke HP Lo](https://www.youtube.com/watch?v=7QgB9pAlnns) |

@@ -138,4 +138,4 @@ Total di jadwal: **68 video**. Tekan judul untuk menonton.
 |---|---|
 | 08.00 | [SNMP Itu Apa? Cara Pantau Puluhan Alat Jaringan Sekaligus](https://www.youtube.com/watch?v=4OFQONka8dE) |
 | 08.30 | [Internet Mati Jam 3 Pagi? Syslog Bisa Kasih Tahu Penyebabnya](https://www.youtube.com/watch?v=ghKZU2_PsBU) |
-| 09.00 | [Kabel Straight vs Cross: Masih Perlu Dibedain Nggak?](video/68.mp4) |
+| 09.00 | [Kabel Straight vs Cross: Masih Perlu Dibedain Nggak?](https://www.youtube.com/watch?v=KGTR3xnOLKU) |

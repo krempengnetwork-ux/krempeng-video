@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **209 video**. Tekan judul untuk menonton.
+Total di jadwal: **210 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -320,3 +320,4 @@ Total di jadwal: **209 video**. Tekan judul untuk menonton.
 | 08.30 | [Auracast: Satu HP Siaran ke Banyak Headset Sekaligus](video/208.mp4) |
 | 09.00 | [File YAML Gagal Padahal Benar? Hitung Lagi Spasinya](video/209.mp4) |
 | 09.30 | [Limit Paylater Dicairkan Orang Asing? Kenali Modusnya](video/210.mp4) |
+| 10.00 | [Address Already in Use: Kenapa Server Nggak Mau Nyala Lagi?](video/211.mp4) |

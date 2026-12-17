@@ -3394,5 +3394,20 @@
       "modus otp",
       "lapor iasc ojk"
     ]
+  },
+  "2027-01-07_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/211.mp4",
+    "title": "Address Already in Use: Kenapa Server Nggak Mau Nyala Lagi?",
+    "description": "Error ini muncul karena port masih dipegang program lama, atau sistem masih menahannya sebentar dalam status TIME_WAIT. Cek dulu pemakai portnya, lalu tunggu, jangan terus-terusan ganti nomor port.\n\nPort berapa yang paling sering bentrok di laptop lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AddressInUse #LocalServer #TipsProgrammer",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "address already in use",
+      "errno 98",
+      "port sudah dipakai",
+      "time_wait"
+    ]
   }
 }

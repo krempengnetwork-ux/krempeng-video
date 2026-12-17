@@ -3831,5 +3831,20 @@
       "wpa3 alat lama",
       "jaringan iot router"
     ]
+  },
+  "2027-01-09_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/233.mp4",
+    "title": "Setelan 50 Cabang Cukup Satu Pola: Template di Python",
+    "description": "Kalau setelan tiap cabang cuma beda nama dan nomor jaringan, cukup bikin satu pola dengan string.Template. Python mengisi bagian yang beda dan memberi KeyError kalau ada yang lupa diisi.\n\nKerjaan berulang apa di kantor lo yang paling pengin dibikin otomatis?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TemplatePython #NetworkAutomation #OtomasiJaringan #BelajarPython",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "string template python",
+      "template config router",
+      "otomasi konfigurasi switch",
+      "python network engineer"
+    ]
   }
 }

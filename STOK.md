@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **212 video**. Tekan judul untuk menonton.
+Total di jadwal: **213 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -323,3 +323,4 @@ Total di jadwal: **212 video**. Tekan judul untuk menonton.
 | 10.00 | [Address Already in Use: Kenapa Server Nggak Mau Nyala Lagi?](video/211.mp4) |
 | 12.00 | [L4S Itu Apa? Standar Baru Biar Rapat Online Nggak Patah](video/212.mp4) |
 | 14.00 | [Telanjur Transfer ke Penipu? Lakukan 3 Langkah Ini Sekarang](video/213.mp4) |
+| 16.00 | [Program Python Diam Menunggu Terus? Pasang Timeout](video/214.mp4) |

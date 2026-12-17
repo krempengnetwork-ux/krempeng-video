@@ -3439,5 +3439,20 @@
       "blokir rekening penipu",
       "uang ketipu bisa kembali"
     ]
+  },
+  "2027-01-07_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/214.mp4",
+    "title": "Program Python Diam Menunggu Terus? Pasang Timeout",
+    "description": "Socket secara bawaan menunggu tanpa batas, jadi program bisa kelihatan nyangkut kalau server nggak pernah menjawab. Pasang settimeout, tangkap TimeoutError, lalu beri pesan yang jelas ke pengguna.\n\nMenurut lo, berapa detik batas sabar orang nunggu aplikasi?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TimeoutPython #BugProgram #NgodingSantai",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "timeout python socket",
+      "program hang",
+      "settimeout",
+      "timeouterror"
+    ]
   }
 }

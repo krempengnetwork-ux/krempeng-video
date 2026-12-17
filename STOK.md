@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **55 video**. Tekan judul untuk menonton.
+Total di jadwal: **56 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -111,3 +111,9 @@ Total di jadwal: **55 video**. Tekan judul untuk menonton.
 | 09.00 | [Port WAN dan LAN di Router: Salah Colok, Internet Nggak Jalan](https://www.youtube.com/watch?v=Y6JrF8i-sHk) |
 | 09.30 | [Panjang Maksimal Kabel LAN 100 Meter, Lewat Itu Gimana?](https://www.youtube.com/watch?v=EzBblxG3ezA) |
 | 10.00 | [Switch Managed vs Unmanaged: Mana yang Pas Buat Tempat Lo?](https://www.youtube.com/watch?v=4gBGNQf0o1I) |
+
+## Senin, 28-12-2026
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [Kabel LAN Gigabit Cuma Dapat 100 Mbps? Cek Penyebabnya](video/56.mp4) |

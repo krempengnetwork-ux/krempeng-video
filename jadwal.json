@@ -871,5 +871,20 @@
       "beda switch"
     ],
     "youtube": "4gBGNQf0o1I"
+  },
+  "2026-12-28_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/56.mp4",
+    "title": "Kabel LAN Gigabit Cuma Dapat 100 Mbps? Cek Penyebabnya",
+    "description": "Koneksi gigabit butuh delapan kabel kecil di dalam kabel LAN. Kalau satu putus, kecepatannya biasanya turun ke 100 Mbps. Cek kecepatan link di detail jaringan, lalu coba ganti kabel atau pindah port.\n\nKecepatan link di laptop lo tertulis berapa: 100 atau 1000?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Gigabit #KabelLANRusak #KecepatanLink",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "kabel lan 100 mbps",
+      "gigabit ethernet",
+      "lan mentok 100 mbps",
+      "link speed"
+    ]
   }
 }

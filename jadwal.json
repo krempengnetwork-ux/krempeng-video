@@ -4500,5 +4500,20 @@
       "data center outage 2026",
       "cadangan listrik server"
     ]
+  },
+  "2027-01-14_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/252.mp4",
+    "title": "Stop Kontak Anti Petir Cukup Buat Router? Ini Batasnya",
+    "description": "Pelindung lonjakan biasa membantu untuk lonjakan kecil, tapi tidak untuk sambaran petir langsung. Kabel LAN dari luar rumah juga bisa menjadi jalan masuk, jadi cabut semuanya sebelum badai datang.\n\nRouter atau TV lo pernah mati habis hujan petir? Waktu itu pakai pelindung nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SurgeProtector #StopKontak #AmanDariPetir",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "stop kontak anti petir",
+      "surge protector router",
+      "router rusak kena petir",
+      "pelindung lonjakan"
+    ]
   }
 }

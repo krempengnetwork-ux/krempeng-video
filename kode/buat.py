@@ -27,6 +27,10 @@ def say(t):
     x=np.array(T.generate(t,C).samples)
     x=g.sosfilt(g.butter(2,65,'highpass',fs=R,output='sos'),x)
     nz=np.where(abs(x)>.012)[0];return x[max(0,nz[0]-900):nz[-1]+3000]
+def peramban(p):
+    """Pakai browser bawaan Playwright; kalau versinya tidak ada, pakai yang sudah terpasang."""
+    v='/opt/pw-browsers/chromium_headless_shell'
+    return v if os.path.exists(v) else None
 def audio(v):
     T=0;tl=[];clips=[]
     for s in N[v]:
@@ -56,7 +60,7 @@ def audio(v):
 def halaman(p,v):
     tl=json.load(open(W+f'tl{v}.json'))
     open(D+f'_p{v}.html','w').write(f'<body style="margin:0"><canvas id=c width=1080 height=1920></canvas><script src=core.js></script><script src=v{v}.js></script><script>start(V,{json.dumps(tl)})</script>')
-    g=p.chromium.launch(args=['--allow-file-access-from-files']).new_page();g.on('pageerror',lambda e:print('ERROR JS:',e));g.goto('file://'+D+f'_p{v}.html')
+    g=p.chromium.launch(args=['--allow-file-access-from-files'],executable_path=peramban(p)).new_page();g.on('pageerror',lambda e:print('ERROR JS:',e));g.goto('file://'+D+f'_p{v}.html')
     g.evaluate("()=>{for(const f of ['700 20px Poppins','500 20px Poppins','700 20px \"DejaVu Sans Mono\"'])c.font=f,c.fillText('a',0,0)}");g.evaluate('LG.decode()')
     return tl,lambda T:base64.b64decode(g.evaluate(f"grab({T})"))
 def cek(v):

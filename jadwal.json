@@ -4608,5 +4608,21 @@
       "database di docker",
       "backup volume"
     ]
+  },
+  "2027-01-14_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/428.mp4",
+    "title": "Lima Layanan 99,9% Digabung, Kok Jadi 99,5%? Ini Hitungannya",
+    "description": "Kalau aplikasi butuh lima layanan sekaligus, ketersediaannya dikalikan, jadi 99,9 persen bisa turun ke 99,5 persen. Kurangi yang wajib dan siapkan cadangan untuk bagian yang paling penting.\n\nAplikasi lo bergantung ke berapa layanan luar? Coba hitung dan tulis.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Availability #ArsitekturAplikasi #Reliability",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "menghitung availability",
+      "ketergantungan layanan",
+      "99.9 persen uptime",
+      "redundansi sistem",
+      "python hitung uptime"
+    ]
   }
 }

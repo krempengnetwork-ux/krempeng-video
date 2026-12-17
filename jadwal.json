@@ -3409,5 +3409,20 @@
       "port sudah dipakai",
       "time_wait"
     ]
+  },
+  "2027-01-07_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/212.mp4",
+    "title": "L4S Itu Apa? Standar Baru Biar Rapat Online Nggak Patah",
+    "description": "L4S memberi tanda sebelum jaringan macet supaya aplikasi mengurangi kiriman lebih awal dan antrean tetap pendek. Semua bagian harus mendukung, dari aplikasi sampai provider, jadi belum terasa di semua tempat.\n\nRapat online lo lebih sering patah di suara atau di gambar?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#L4S #InternetStabil #RapatOnline",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "l4s adalah",
+      "low latency low loss",
+      "internet latency rendah",
+      "rapat online patah"
+    ]
   }
 }

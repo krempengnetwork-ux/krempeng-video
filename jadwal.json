@@ -742,5 +742,20 @@
       "remote router aman"
     ],
     "youtube": "b6UUDz1WciQ"
+  },
+  "2026-12-26_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/48.mp4",
+    "title": "Model OSI Singkat: Urutan Ngecek Internet Mati dari Bawah",
+    "description": "Model OSI membagi jaringan jadi tujuh lapis. Waktu internet mati, cek dari bawah: kabel dan sinyal dulu, lanjut IP dan gateway, terakhir aplikasinya. Kalau lapis bawah rusak, lapis atas ikut bermasalah.\n\nDari tujuh lapis OSI, nama mana yang paling susah lo hafal?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ModelOSI #Troubleshooting #InternetMati",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "model osi",
+      "7 layer osi",
+      "cara cek internet mati",
+      "troubleshooting jaringan"
+    ]
   }
 }

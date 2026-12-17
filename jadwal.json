@@ -682,5 +682,20 @@
       "cctv online aman",
       "buka port router"
     ]
+  },
+  "2026-12-26_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/46.mp4",
+    "title": "ARP Itu Apa? Cara Laptop Nemuin Printer di Jaringan",
+    "description": "Di jaringan lokal, data diantar pakai MAC address. ARP bertanya ke semua alat siapa pemilik sebuah IP, lalu jawabannya dicatat sementara. Lihat catatannya lewat perintah arp -a.\n\nKetik arp -a di laptop lo, muncul berapa baris?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ARP #ArpA #PerintahJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "arp adalah",
+      "arp -a",
+      "cara kerja arp",
+      "address resolution protocol"
+    ]
   }
 }

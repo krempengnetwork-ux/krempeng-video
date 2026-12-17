@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **45 video**. Tekan judul untuk menonton.
+Total di jadwal: **46 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -91,3 +91,9 @@ Total di jadwal: **45 video**. Tekan judul untuk menonton.
 | 09.00 | [Punya Dua Internet? Bedanya Failover dan Load Balancing](video/43.mp4) |
 | 09.30 | [CGNAT: Alasan CCTV Nggak Bisa Dibuka dari Luar Rumah](video/44.mp4) |
 | 10.00 | [Sebelum Port Forwarding CCTV, Pahami Dulu Risikonya](video/45.mp4) |
+
+## Sabtu, 26-12-2026
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [ARP Itu Apa? Cara Laptop Nemuin Printer di Jaringan](video/46.mp4) |

@@ -3968,5 +3968,20 @@
       "kuota iphone boros",
       "matikan wifi assist"
     ]
+  },
+  "2027-01-10_14-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/240.mp4",
+    "title": "SSH Muncul Peringatan Post-Quantum? Yang Dibenahi Servernya",
+    "description": "OpenSSH 10.1 ke atas memberi peringatan kalau server belum memakai pertukaran kunci tahan kuantum. Koneksinya masih jalan, tapi data bisa direkam sekarang dan dibuka nanti; solusinya memperbarui OpenSSH di server.\n\nServer lo masih pakai OpenSSH versi berapa? Cek dengan ssh -V.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SSH #PostQuantum #OpenSSH #LinuxServer",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ssh post-quantum warning",
+      "openssh 10.1",
+      "store now decrypt later",
+      "mlkem768x25519"
+    ]
   }
 }

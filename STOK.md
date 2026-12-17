@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **156 video**. Tekan judul untuk menonton.
+Total di jadwal: **157 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -242,3 +242,4 @@ Total di jadwal: **156 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Diminta Share Screen Sama Orang Bank? Tutup Teleponnya](video/156.mp4) |
+| 08.30 | [Cara Cek Email Lo Pernah Ikut Data Bocor atau Belum](video/157.mp4) |

@@ -2581,5 +2581,21 @@
       "otp dicuri",
       "modus whatsapp"
     ]
+  },
+  "2027-01-02_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/157.mp4",
+    "title": "Cara Cek Email Lo Pernah Ikut Data Bocor atau Belum",
+    "description": "Cek email lo di Have I Been Pwned buat melihat pernah ikut kebocoran data di layanan mana. Muncul merah bukan berarti email dibajak. Ganti password di layanan itu, dan di tempat lain yang memakai password sama.\n\nSudah dicek? Email lo ketemu di berapa kebocoran, atau malah bersih?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DataBocor #HaveIBeenPwned #DataPribadi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cek email bocor",
+      "have i been pwned",
+      "data bocor",
+      "cek kebocoran data",
+      "ganti password"
+    ]
   }
 }

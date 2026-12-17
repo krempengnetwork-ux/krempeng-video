@@ -3892,5 +3892,20 @@
       "bridge network",
       "dns docker"
     ]
+  },
+  "2027-01-10_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/236.mp4",
+    "title": "File Download Rusak? Cocokkan SHA-256 Pakai Python",
+    "description": "Situs resmi kadang menampilkan kode SHA-256 sebagai sidik jari file. Hitung kode yang sama di laptop dengan hashlib Python; kalau beda, file rusak atau berubah dan sebaiknya diunduh ulang.\n\nPernah install aplikasi gagal terus gara-gara file rusak? Ukurannya berapa giga?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SHA256 #Checksum #Hashlib #Python",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cek sha256 file",
+      "checksum download",
+      "hashlib file_digest",
+      "file zip rusak"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **236 video**. Tekan judul untuk menonton.
+Total di jadwal: **237 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -362,3 +362,4 @@ Total di jadwal: **236 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Container Docker Nggak Saling Nyambung? Cek Jaringannya](video/401.mp4) |
+| 08.30 | [File Download Rusak? Cocokkan SHA-256 Pakai Python](video/236.mp4) |

@@ -2928,5 +2928,20 @@
       "bind address",
       "http.server python"
     ]
+  },
+  "2027-01-04_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/179.mp4",
+    "title": "Kenapa Jawaban AI Muncul Sedikit-sedikit? Kenalan Sama SSE",
+    "description": "Chat AI biasanya mengirim jawaban sepotong demi sepotong lewat koneksi yang dibiarkan terbuka, jadi lo nggak perlu nunggu semuanya selesai. Salah satu tekniknya Server-Sent Events, alirannya satu arah dari server ke browser.\n\nLo lebih suka jawaban muncul bertahap atau langsung lengkap? Pilih satu.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ServerSentEvents #BelajarWeb #TeknologiAI",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "server sent events",
+      "streaming jawaban ai",
+      "cara kerja chat ai",
+      "sse vs websocket"
+    ]
   }
 }

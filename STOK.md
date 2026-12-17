@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **51 video**. Tekan judul untuk menonton.
+Total di jadwal: **52 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -107,3 +107,4 @@ Total di jadwal: **51 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Server Itu Apa Sih? Laptop Lo Ternyata Juga Bisa](https://www.youtube.com/watch?v=6GNmZGu-HfM) |
+| 08.30 | [Simpan Foto di Cloud atau NAS? Kenali Plus Minusnya](video/52.mp4) |

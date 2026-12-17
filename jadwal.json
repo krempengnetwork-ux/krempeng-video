@@ -806,5 +806,21 @@
       "fungsi server"
     ],
     "youtube": "6GNmZGu-HfM"
+  },
+  "2026-12-27_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/52.mp4",
+    "title": "Simpan Foto di Cloud atau NAS? Kenali Plus Minusnya",
+    "description": "Cloud itu menyewa tempat di komputer perusahaan lain dan bisa dibuka dari mana saja. NAS itu tempat simpan milik sendiri yang nyambung ke router. NAS bukan otomatis backup, jadi simpan foto penting di minimal dua tempat.\n\nFoto-foto lo sekarang disimpan di mana: HP doang, cloud, atau hardisk?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NAS #CloudStorage #BackupFoto",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "nas vs cloud",
+      "nas adalah",
+      "simpan foto",
+      "cloud storage",
+      "backup foto"
+    ]
   }
 }

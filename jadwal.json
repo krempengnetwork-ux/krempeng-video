@@ -839,5 +839,20 @@
       "kabel modem ke router"
     ],
     "youtube": "Y6JrF8i-sHk"
+  },
+  "2026-12-27_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/54.mp4",
+    "title": "Panjang Maksimal Kabel LAN 100 Meter, Lewat Itu Gimana?",
+    "description": "Kabel LAN tembaga dibatasi 100 meter termasuk kabel pendek di kedua ujung. Lebih dari itu sinyal melemah dan koneksi nggak stabil. Pasang switch di tengah jalur atau pakai kabel fiber.\n\nTarikan kabel LAN paling panjang yang pernah lo lihat berapa meter?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PanjangKabelLAN #InstalasiJaringan #KabelUTP",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "panjang maksimal kabel lan",
+      "kabel lan 100 meter",
+      "kabel lan jauh",
+      "instalasi jaringan"
+    ]
   }
 }

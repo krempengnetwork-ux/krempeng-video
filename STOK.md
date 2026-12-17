@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **85 video**. Tekan judul untuk menonton.
+Total di jadwal: **86 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -51,6 +51,7 @@ Total di jadwal: **85 video**. Tekan judul untuk menonton.
 | 09.00 | [Port 443, 80, dan 53 Itu Apa? Nomor Pintu di Server](https://www.youtube.com/watch?v=mxyWYf0RP_Y) |
 | 09.30 | [Printer Bisa, Internet Mati? Cek Default Gateway di Laptop](https://www.youtube.com/watch?v=gsCuR691xCo) |
 | 10.00 | [255.255.255.0 Artinya Apa? Subnet Mask Buat Pemula](https://www.youtube.com/watch?v=vMHqkr6ClAo) |
+| 12.00 | [Router di Samping Akuarium? Ini Alasan Sinyal WiFi Melemah](video/88.mp4) |
 
 ## Senin, 21-12-2026
 

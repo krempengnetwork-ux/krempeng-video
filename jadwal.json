@@ -4217,5 +4217,20 @@
       "aplikasi investasi palsu",
       "cek izin ojk"
     ]
+  },
+  "2027-01-12_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/247.mp4",
+    "title": "TCP Keepalive: Cara Aplikasi Tahu Server Sudah Mati",
+    "description": "Koneksi TCP yang diam tidak otomatis tahu kalau lawannya hilang. Keepalive mengetuk berkala, tapi harus dinyalakan di program, dan bawaan Linux baru mulai setelah dua jam sehingga perlu dipendekkan.\n\nAplikasi lo pernah menggantung tanpa pesan error? Berapa lama lo nunggu sebelum restart?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TCPKeepalive #SocketProgramming #Linux #Backend",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "tcp keepalive linux",
+      "so_keepalive python",
+      "tcp_keepidle",
+      "koneksi menggantung"
+    ]
   }
 }

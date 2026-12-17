@@ -4406,5 +4406,21 @@
       "ip dokumentasi 203.0.113",
       "rfc 5737"
     ]
+  },
+  "2027-01-13_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/412.mp4",
+    "title": "Biaya Egress Cloud: Kenapa Data Keluar Bisa Bikin Tagihan Naik",
+    "description": "Banyak layanan cloud menggratiskan data masuk tapi menghitung data yang keluar ke internet per gigabyte. Cek harga simpan dan harga keluar sebelum memilih, apalagi kalau web lo mengirim banyak video.\n\nSebelum pakai cloud, lo sempat baca harga data keluarnya atau baru tahu sekarang?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#EgressCloud #CloudComputing #BiayaCloud",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "biaya egress",
+      "data transfer out",
+      "tagihan cloud naik",
+      "harga cloud storage",
+      "eu data act"
+    ]
   }
 }

@@ -3938,5 +3938,20 @@
       "ekspor password aman",
       "password manager android ios"
     ]
+  },
+  "2027-01-10_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/238.mp4",
+    "title": "Siapa yang Ubah Setelan Router? Git Bisa Kasih Jawabannya",
+    "description": "Menyimpan setelan router di Git membuat tiap perubahan punya nama, alasan, dan beda baris yang jelas. git diff langsung menunjukkan baris lama dan baris baru, asal password tidak ikut disimpan.\n\nFile setelan lo sekarang bernama apa? Jangan-jangan ada yang \"final_2\" juga.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Git #NetworkAsCode #SetelanRouter #SysAdmin",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "git untuk network engineer",
+      "backup config router git",
+      "git diff config",
+      "version control jaringan"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **239 video**. Tekan judul untuk menonton.
+Total di jadwal: **240 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -365,3 +365,4 @@ Total di jadwal: **239 video**. Tekan judul untuk menonton.
 | 08.30 | [File Download Rusak? Cocokkan SHA-256 Pakai Python](video/236.mp4) |
 | 09.00 | [MTTR dan MTBF: Cara Ngukur Seberapa Parah Internet Kantor](video/406.mp4) |
 | 09.30 | [Pindah Password Manager, Apakah Passkey Ikut Kebawa?](video/237.mp4) |
+| 10.00 | [Siapa yang Ubah Setelan Router? Git Bisa Kasih Jawabannya](video/238.mp4) |

@@ -261,5 +261,20 @@
       "beda ip dan mac"
     ],
     "youtube": "5sHJD8axEik"
+  },
+  "2026-12-20_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/18.mp4",
+    "title": "Port 443, 80, dan 53 Itu Apa? Nomor Pintu di Server",
+    "description": "Nomor port bikin satu alamat IP bisa melayani web, email, dan DNS tanpa ketukar. Port 443 dipakai HTTPS, port 80 dipakai HTTP, dan port 53 dipakai DNS.\n\nNomor port apa lagi yang pernah lo temuin? Kasih tahu fungsinya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NomorPort #Port443 #ServerJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "port jaringan",
+      "port 443",
+      "port 80",
+      "fungsi port"
+    ]
   }
 }

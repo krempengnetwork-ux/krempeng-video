@@ -1933,6 +1933,22 @@
       "komdigi kuota"
     ]
   },
+  "2026-12-29_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/134.mp4",
+    "title": "Virtual Machine vs Container: Rumah Sendiri atau Kamar Kos?",
+    "description": "Virtual machine punya sistem operasi lengkap sendiri, jadi lebih berat tapi pemisahannya kuat. Container berbagi kernel, jadi lebih ringan dan cepat nyala. Pilih VM kalau butuh sistem operasi berbeda, container buat banyak aplikasi kecil.\n\nDi lab lo lebih sering pakai virtual machine atau container? Buat apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#VirtualMachine #Container #ServerRumahan #BelajarIT",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "virtual machine vs container",
+      "apa itu container",
+      "apa itu virtual machine",
+      "docker pemula",
+      "server lab"
+    ]
+  },
   "2026-12-30_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/66.mp4",
     "title": "SNMP Itu Apa? Cara Pantau Puluhan Alat Jaringan Sekaligus",

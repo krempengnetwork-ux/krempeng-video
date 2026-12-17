@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **179 video**. Tekan judul untuk menonton.
+Total di jadwal: **180 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -275,3 +275,4 @@ Total di jadwal: **179 video**. Tekan judul untuk menonton.
 | 08.30 | [Aplikasi Bank Nggak Bisa Dibuka Waktu VPN Nyala? Ini Sebabnya](video/177.mp4) |
 | 09.00 | [Localhost Bisa, dari HP Gagal? Beda 127.0.0.1 dan 0.0.0.0](video/178.mp4) |
 | 09.30 | [Kenapa Jawaban AI Muncul Sedikit-sedikit? Kenalan Sama SSE](video/179.mp4) |
+| 10.00 | [Rekaman CCTV Cloud Bolong-bolong? Hitung Dulu Upload Lo](video/180.mp4) |

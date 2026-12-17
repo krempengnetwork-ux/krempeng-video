@@ -2943,5 +2943,20 @@
       "cara kerja chat ai",
       "sse vs websocket"
     ]
+  },
+  "2027-01-04_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/180.mp4",
+    "title": "Rekaman CCTV Cloud Bolong-bolong? Hitung Dulu Upload Lo",
+    "description": "Satu kamera full HD kira-kira butuh 4 Mbps, jadi empat kamera bisa makan sekitar 16 Mbps upload kalau semuanya dikirim ke cloud. Rekam penuh di rumah, lalu kirim ke cloud cuma waktu ada gerakan.\n\nBerapa kamera yang lo pasang, dan upload internet lo berapa Mbps?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CCTVRumah #KecepatanUpload #IPCamera",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cctv cloud putus putus",
+      "upload cctv berapa mbps",
+      "hitung bandwidth cctv",
+      "rekaman cctv bolong"
+    ]
   }
 }

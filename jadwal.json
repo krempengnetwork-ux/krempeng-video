@@ -2629,5 +2629,21 @@
       "interferensi 2.4 ghz",
       "kabel usb berpelindung"
     ]
+  },
+  "2027-01-02_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/160.mp4",
+    "title": "Kabel LAN CCA vs Tembaga Murni: Kenapa yang Murah Berisiko",
+    "description": "Kabel LAN CCA isinya aluminium berlapis tembaga, jadi hambatannya lebih besar dari tembaga murni. Kurang cocok buat jarak jauh dan CCTV PoE. Cek dengan mengerik ujung kawat, lalu cari tulisan solid copper waktu beli.\n\nKabel LAN di rumah lo tembaga murni atau CCA? Sudah pernah dicek?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KabelCCA #TembagaMurni #InstalasiJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "kabel lan cca",
+      "cca vs tembaga",
+      "kabel lan bagus",
+      "kabel cctv poe",
+      "solid copper cat6"
+    ]
   }
 }

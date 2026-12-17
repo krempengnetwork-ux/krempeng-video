@@ -31,6 +31,8 @@ Suara sekarang cowok kalem. Tulis **ejaan biasa**, jangan ikut gaya fonetis di n
 - Angka selalu ditulis huruf: "lima giga hertz", "port empat empat tiga", "seratus Mbps". Alamat IP: "satu sembilan dua, titik satu enam delapan, titik satu, titik satu".
 - Ditulis cara bacanya: HTTPS "ha te te pe es", TCP "te ce pe", UDP "u de pe", DHCP "de ha ce pe", QoS "kyu o es", WPA3 "we pe a tiga", ipconfig "ai pi konfig", packet loss "peket los", megabyte "mega bait".
 - Teks di layar tetap memakai ejaan asli.
+- YAML ditulis "yamel", CORS ditulis "kors". ECH dan CCNA meleset terus: taruh di layar, jangan diucapkan.
+- File `vNN.js`: huruf beraksen ditulis `\u00e9`, bukan langsung, karena bisa berubah jadi simbol aneh.
 - Singkatan lain: cek di transkrip. Kalau transkripnya jauh meleset, ganti ejaannya atau pakai kata lain.
 
 ## Tata letak (1080x1920)

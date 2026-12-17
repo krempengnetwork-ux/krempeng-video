@@ -3544,5 +3544,20 @@
       "retry-after",
       "cara mengatasi 429"
     ]
+  },
+  "2027-01-08_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/205.mp4",
+    "title": "Siapa yang Bikin Gembok HTTPS? Kenalan Sama Buku Catatannya",
+    "description": "Gembok di browser berasal dari sertifikat yang diterbitkan lembaga khusus. Certificate Transparency mencatat sertifikat di daftar umum supaya yang salah terbit ketahuan, dan Android 17 menyalakannya dari awal.\n\nBaru tahu kalau sertifikat web punya catatan umum? Ada istilah lain yang pengin dibahas?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CertificateTransparency #GembokHTTPS #WebAman",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "certificate transparency",
+      "sertifikat ssl",
+      "gembok https",
+      "android 17 keamanan"
+    ]
   }
 }

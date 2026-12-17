@@ -1259,6 +1259,21 @@
     ],
     "youtube": "JIXHDPv0J58"
   },
+  "2026-12-25_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/111.mp4",
+    "title": "WiFi Sensing: Router Bisa Deteksi Gerakan Tanpa Kamera",
+    "description": "Tubuh manusia mengubah pola gelombang WiFi, dan router yang mendukung bisa membacanya sebagai gerakan. Berguna buat alarm rumah, tapi cek siapa yang bisa melihat datanya.\n\nKalau router lo punya fitur ini, bakal lo nyalain atau matiin?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WiFiSensing #DeteksiGerakan #PrivasiRumah",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "wifi sensing",
+      "wifi deteksi gerakan",
+      "802.11bf",
+      "privasi router"
+    ]
+  },
   "2026-12-26_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/46.mp4",
     "title": "ARP Itu Apa? Cara Laptop Nemuin Printer di Jaringan",

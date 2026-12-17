@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **110 video**. Tekan judul untuk menonton.
+Total di jadwal: **111 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -126,6 +126,7 @@ Total di jadwal: **110 video**. Tekan judul untuk menonton.
 | 09.00 | [Punya Dua Internet? Bedanya Failover dan Load Balancing](https://www.youtube.com/watch?v=dt54y_mFPUg) |
 | 09.30 | [CGNAT: Alasan CCTV Nggak Bisa Dibuka dari Luar Rumah](https://www.youtube.com/watch?v=5Cx4xcRoseQ) |
 | 10.00 | [Sebelum Port Forwarding CCTV, Pahami Dulu Risikonya](https://www.youtube.com/watch?v=JIXHDPv0J58) |
+| 12.00 | [WiFi Sensing: Router Bisa Deteksi Gerakan Tanpa Kamera](video/111.mp4) |
 
 ## Sabtu, 26-12-2026
 

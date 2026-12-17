@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **262 video**. Tekan judul untuk menonton.
+Total di jadwal: **263 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -398,3 +398,4 @@ Total di jadwal: **262 video**. Tekan judul untuk menonton.
 | 10.00 | [pip uninstall Belum Cukup: Sisa Paket Python Jahat Bisa Jalan](video/249.mp4) |
 | 12.00 | [Cara Nanya di Forum IT Biar Dijawab: Tulis 4 Hal Ini](video/416.mp4) |
 | 14.00 | [Cara Baca Error Python: Mulai dari Baris Paling Bawah](video/417.mp4) |
+| 16.00 | [Circuit Breaker: Biar Satu Layanan Mati Nggak Bikin Semua Macet](video/422.mp4) |

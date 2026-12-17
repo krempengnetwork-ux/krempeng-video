@@ -4294,5 +4294,21 @@
       "python pemula",
       "did you mean python"
     ]
+  },
+  "2027-01-12_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/422.mp4",
+    "title": "Circuit Breaker: Biar Satu Layanan Mati Nggak Bikin Semua Macet",
+    "description": "Circuit breaker memutus permintaan ke layanan yang sedang rusak setelah gagal beberapa kali. Setelah jeda, sedikit permintaan dicoba lagi, jadi halaman lain di aplikasi tetap jalan.\n\nAplikasi apa yang pernah lo pakai dan macet total cuma karena satu fitur rusak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CircuitBreaker #Microservices #Backend",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "circuit breaker pattern",
+      "half open",
+      "microservices",
+      "layanan pembayaran gangguan",
+      "aplikasi tahan gangguan"
+    ]
   }
 }

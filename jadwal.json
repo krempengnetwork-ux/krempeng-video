@@ -2093,6 +2093,22 @@
       "wifi 7"
     ]
   },
+  "2026-12-30_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/138.mp4",
+    "title": "Cara Pakai nslookup Buat Cek DNS Bermasalah di Windows",
+    "description": "Ketik nslookup lalu nama web di Command Prompt buat melihat DNS lo menjawab atau tidak. Ulangi dengan menambahkan DNS lain di belakangnya. Kalau hanya yang kedua berhasil, kemungkinan DNS yang biasa dipakai sedang bermasalah.\n\nPerintah Command Prompt apa yang paling sering lo pakai waktu internet error?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#nslookup #CekDNS #CommandPrompt #TeknisiJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "nslookup windows",
+      "cara cek dns",
+      "dns bermasalah",
+      "perintah cmd jaringan",
+      "troubleshoot dns"
+    ]
+  },
   "2026-12-31_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/71.mp4",
     "title": "Topologi Star: Satu Kabel Rusak, yang Lain Tetap Jalan",

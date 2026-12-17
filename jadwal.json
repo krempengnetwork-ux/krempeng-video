@@ -2869,5 +2869,20 @@
       "fwa 5g indonesia",
       "internet rumah murah"
     ]
+  },
+  "2027-01-03_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/175.mp4",
+    "title": "Socket Itu Apa? Bikin Server Mini 6 Baris Pakai Python",
+    "description": "Socket adalah titik sambung yang dipakai aplikasi buat saling kirim data lewat jaringan. Di video ini ada server mini Python enam baris yang membuka port 5000 di laptop sendiri, lalu menerima pesan dari client.\n\nLo pengin lanjut bikin chat sederhana dari kode ini? Tulis di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SocketPython #PemrogramanJaringan #BelajarPython",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "socket python",
+      "apa itu socket",
+      "server client python",
+      "pemrograman jaringan pemula"
+    ]
   }
 }

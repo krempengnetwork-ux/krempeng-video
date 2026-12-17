@@ -2268,5 +2268,21 @@
       "soundbox qris",
       "tips kasir"
     ]
+  },
+  "2026-12-31_18-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/144.mp4",
+    "title": "Zona Cloud Itu Apa? Biar Aplikasi Nggak Mati Sekaligus",
+    "description": "Cloud tetap berupa gedung berisi server yang butuh listrik dan pendingin. Satu wilayah cloud umumnya dibagi jadi beberapa zona, supaya gangguan di satu tempat tidak mematikan semuanya. Tapi aplikasi harus dipasang di lebih dari satu zona.\n\nServer lo ada di berapa zona? Baru sadar numpuk di satu tempat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AvailabilityZone #CloudIndonesia #DataCenter",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "availability zone adalah",
+      "zona cloud",
+      "data center",
+      "server cloud mati",
+      "redundansi cloud"
+    ]
   }
 }

@@ -264,3 +264,13 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - iperf3 -R: kenapa hasil upload dan download WiFi bisa beda
 - Penandatanganan NTLM wajib mulai 2027: alat kantor lama yang perlu didata (cek KB Microsoft, jadwal bisa berubah)
 - Izin relokasi kabel fiber: kenapa internet bisa mati waktu ada galian jalan
+
+## M. Tambahan 18-12-2026 (belum dibuat; ide bagian I dan K di atas sudah dipakai video 401-428)
+- Snapshot bukan backup: kapan dipakai, kapan bahaya (cek dokumentasi pembuat VM)
+- Uji beban di server sendiri sebelum promo: yang dilihat apa
+- Feature flag: mematikan satu fitur tanpa pasang ulang
+- Object storage vs harddisk server: foto pengguna taruh di mana
+- Jadwal perawatan: cara ngabarin orang sebelum internet dimatikan
+- Ganti giliran jaga malam: catatan serah terima yang cukup
+- Baca changelog sebelum update: tiga kata yang dicari
+- Contoh laporan gangguan satu halaman buat bos yang bukan orang IT

@@ -3953,5 +3953,20 @@
       "git diff config",
       "version control jaringan"
     ]
+  },
+  "2027-01-10_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/239.mp4",
+    "title": "WiFi Nyala tapi Kuota iPhone Habis? Cek Connectivity Assist",
+    "description": "Connectivity Assist di iOS 27, pengganti WiFi Assist, memakai data seluler saat WiFi lemah, jadi kuota bisa ikut berkurang. Matikan di Pengaturan, WiFi, paling bawah kalau kuota lo terbatas.\n\nKuota lo pernah jebol padahal di rumah pakai WiFi? Ternyata penyebabnya apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ConnectivityAssist #iOS27 #KuotaInternet #TipsiPhone",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "connectivity assist ios 27",
+      "wifi assist",
+      "kuota iphone boros",
+      "matikan wifi assist"
+    ]
   }
 }

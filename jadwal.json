@@ -487,5 +487,20 @@
       "speedtest yang benar",
       "internet lambat"
     ]
+  },
+  "2026-12-23_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/33.mp4",
+    "title": "TCP vs UDP: Kenapa Video Call Boleh Putus, Download Nggak?",
+    "description": "TCP mengirim ulang data yang hilang, cocok buat unduh file dan email. UDP mengirim terus tanpa menunggu jawaban, biasanya dipakai game online dan telepon suara karena lebih cepat.\n\nMenurut lo, nonton siaran langsung lebih cocok pakai TCP atau UDP?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TCPvsUDP #ProtokolJaringan #DasarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "tcp vs udp",
+      "protokol tcp",
+      "protokol udp",
+      "beda tcp dan udp"
+    ]
   }
 }

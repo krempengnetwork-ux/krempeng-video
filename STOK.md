@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **32 video**. Tekan judul untuk menonton.
+Total di jadwal: **33 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -68,3 +68,4 @@ Total di jadwal: **32 video**. Tekan judul untuk menonton.
 |---|---|
 | 08.00 | [Rapat Online Patah-patah? Cek Upload, Bukan Cuma Download](video/31.mp4) |
 | 08.30 | [Cara Speedtest yang Benar: 3 Langkah Sebelum Komplain](video/32.mp4) |
+| 09.00 | [TCP vs UDP: Kenapa Video Call Boleh Putus, Download Nggak?](video/33.mp4) |

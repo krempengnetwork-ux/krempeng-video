@@ -139,9 +139,9 @@ def main():
         try:
             j[k]["youtube"] = upload(auth, k, j[k])
         except Gagal as e:
-            if "exceeded the number of videos" not in str(e):
+            if "exceeded the number of videos" not in str(e) and "Video Uploads per day" not in str(e):
                 raise
-            print("Batas harian YouTube tercapai, sisanya dicoba lagi di jadwal berikutnya.")
+            print("Batas harian YouTube atau Google tercapai, sisanya dicoba lagi di jadwal berikutnya.")
             break
         j[k]["diunggah"] = hari
         simpan(j)

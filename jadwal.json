@@ -3334,5 +3334,20 @@
       "idempotency key",
       "double payment"
     ]
+  },
+  "2027-01-07_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/207.mp4",
+    "title": "Error CORS Bikin Pusing? Yang Dibetulin Servernya",
+    "description": "Browser menahan web lo membaca data dari web lain kalau nggak ada izin Access-Control-Allow-Origin. Tambahkan izin di server tujuan, jangan mematikan pengaman browser, dan jangan jadikan CORS pengganti login.\n\nLo ketemu error CORS pertama kali waktu bikin proyek apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ErrorCORS #FrontendDeveloper #JavaScriptPemula",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "error cors",
+      "access-control-allow-origin",
+      "blocked by cors policy",
+      "cara mengatasi cors"
+    ]
   }
 }

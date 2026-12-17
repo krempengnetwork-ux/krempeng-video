@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **205 video**. Tekan judul untuk menonton.
+Total di jadwal: **206 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -311,3 +311,9 @@ Total di jadwal: **205 video**. Tekan judul untuk menonton.
 | 16.00 | [Ping ke Amerika Tetap Tinggi? Kecepatan Cahaya Batasnya](video/203.mp4) |
 | 18.00 | [Error JSON Gara-gara Koma di Ujung? Baca Pesan Errornya](video/204.mp4) |
 | 20.00 | [Tombol Bayar Kepencet 2x, Kok Cuma Ketagih Sekali?](video/206.mp4) |
+
+## Kamis, 07-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [Error CORS Bikin Pusing? Yang Dibetulin Servernya](video/207.mp4) |

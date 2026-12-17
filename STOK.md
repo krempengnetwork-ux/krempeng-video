@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **273 video**. Tekan judul untuk menonton.
+Total di jadwal: **274 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -414,3 +414,4 @@ Total di jadwal: **273 video**. Tekan judul untuk menonton.
 | 12.00 | [Serverless Tetap Pakai Server, dan Kenapa Klik Pertama Lama](video/415.mp4) |
 | 14.00 | [Harddisk Server Penuh Gara-gara Log? Batasi Ukurannya](video/423.mp4) |
 | 16.00 | [Jangan Asal Pakai Tag latest di Docker, Ini Risikonya](video/426.mp4) |
+| 18.00 | [Printer Nggak Ketemu di Laptop? Cek Satu Jaringan atau Bukan](video/250.mp4) |

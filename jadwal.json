@@ -4470,5 +4470,20 @@
       "docker error setelah pull",
       "best practice dockerfile"
     ]
+  },
+  "2027-01-13_18-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/250.mp4",
+    "title": "Printer Nggak Ketemu di Laptop? Cek Satu Jaringan atau Bukan",
+    "description": "Laptop dan printer bisa sama-sama nyala tapi berada di jaringan berbeda, misalnya 192.168.1.x dan 192.168.2.x. Modul ipaddress di Python bisa membandingkan jaringannya dalam beberapa baris.\n\nPrinter di tempat lo pernah hilang dari daftar? Ternyata alamatnya berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PrinterJaringan #IPInterface #BelajarPython #Subnet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "printer tidak terdeteksi laptop",
+      "beda jaringan ip",
+      "ip_interface python",
+      "satu subnet atau bukan"
+    ]
   }
 }

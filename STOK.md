@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **81 video**. Tekan judul untuk menonton.
+Total di jadwal: **82 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -37,6 +37,7 @@ Total di jadwal: **81 video**. Tekan judul untuk menonton.
 | 09.30 | [Kabel LAN Cat5e vs Cat6: Mana yang Cukup Buat di Rumah?](https://www.youtube.com/watch?v=6MoKqI57Fb0) |
 | 10.00 | [Salah Colok Satu Kabel, Jaringan Kantor Lumpuh: Loop Switch](https://www.youtube.com/watch?v=nQdLr6sZnxM) |
 | 12.00 | [Jual Router Bekas? Hapus Data Ini Dulu Sebelum Diserahkan](video/81.mp4) |
+| 14.00 | [A Record vs CNAME: Bedanya Waktu Setting Domain Baru](video/83.mp4) |
 
 ## Minggu, 20-12-2026
 

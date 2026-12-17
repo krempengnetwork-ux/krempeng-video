@@ -4454,5 +4454,21 @@
       "max-file",
       "disk full linux"
     ]
+  },
+  "2027-01-13_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/426.mp4",
+    "title": "Jangan Asal Pakai Tag latest di Docker, Ini Risikonya",
+    "description": "Tag latest bisa menunjuk isi yang berbeda kapan saja, jadi aplikasi yang kemarin jalan bisa error setelah dipasang ulang. Tulis nomor versi atau kunci digest, lalu jadwalkan update keamanan.\n\nDi server lo, image Docker mana yang masih pakai latest?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DockerImage #DevOps #Containerisasi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "docker latest tag",
+      "pin versi docker",
+      "image digest sha256",
+      "docker error setelah pull",
+      "best practice dockerfile"
+    ]
   }
 }

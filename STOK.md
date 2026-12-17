@@ -25,7 +25,7 @@ Total di jadwal: **80 video**. Tekan judul untuk menonton.
 | 14.00 | [Halaman Login WiFi Kafe Nggak Muncul? Coba Cara Ini](https://www.youtube.com/watch?v=MtPvIIcL23M) |
 | 16.00 | [Semua Web Dibilang Tidak Aman? Cek Jam di Laptop Lo](https://www.youtube.com/watch?v=T6vnJt9eUiA) |
 | 18.00 | [Wake on LAN: Nyalain Komputer Tanpa Pencet Tombol](https://www.youtube.com/watch?v=I6LvNBUWZtM) |
-| 20.00 | [Internet Putus Sebentar-sebentar? Buktikan Pakai Ping -t](video/80.mp4) |
+| 20.00 | [Internet Putus Sebentar-sebentar? Buktikan Pakai Ping -t](https://www.youtube.com/watch?v=gbqB-FBt5gg) |
 
 ## Sabtu, 19-12-2026
 

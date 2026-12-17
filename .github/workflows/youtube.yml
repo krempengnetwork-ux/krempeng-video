@@ -3,14 +3,14 @@ on:
   workflow_dispatch:
     inputs:
       perintah:
-        description: Cek login saja, atau upload
+        description: Cek login saja, upload, atau jadwal-ulang (pindahkan video terjadwal ke 1 per hari)
         type: choice
-        options: [cek, upload]
+        options: [cek, upload, jadwal-ulang]
         default: cek
       jumlah:
         description: Jumlah video kalau upload (paling banyak 100)
         default: "1"
-  # Paling banyak 100 video per hari, dihitung di konektor/youtube.py. Tidak jalan tiap ada video baru.
+  # Upload Private terjadwal paling banyak 100 per hari; yang TAYANG cuma 1 per hari jam 08.00 WIB (konektor/rapikan.py).
   # Tiap hari jam 10.17, 13.47, 15.17, dan 22.47 WIB, sampai jatah hari itu habis.
   schedule:
     - cron: "47 15 * * *"

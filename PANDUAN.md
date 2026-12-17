@@ -1,14 +1,27 @@
 # Panduan bikin video harian
 
 Channel: Perjalanan Krempeng (YouTube). Topik: jaringan komputer buat pemula, bahasa santai (lo, nggak).
-Video yang sudah dijadwalkan disimpan di GitHub dulu. GitHub Actions (`konektor/youtube.py`) memasukkannya ke YouTube sebagai Private dengan jam tayang, paling banyak 100 video per hari, jam 10.17, 13.47, 15.17, dan 22.47 WIB. Tiap hari 10 video jadi Public otomatis jam 08.00, 08.30, 09.00, 09.30, 10.00, 12.00, 14.00, 16.00, 18.00, 20.00 WIB. Karena masuk otomatis tanpa dicek lagi, video harus sudah benar sebelum di-push. File video dan entri jadwalnya harus ada di commit yang sama. Entri yang punya `youtube` sudah ada di YouTube; jangan diubah. Isi `youtube` dan `diunggah` diurus konektor.
+Video yang sudah dijadwalkan disimpan di GitHub dulu. GitHub Actions (`konektor/youtube.py`) memasukkannya ke YouTube sebagai Private dengan jam tayang, jam 10.17, 13.47, 15.17, dan 22.47 WIB. **Yang tayang cuma 1 video per hari, jam 08.00 WIB** (`konektor/rapikan.py` merapikan jadwal otomatis).
+
+## Kenapa 1 per hari dan kenapa tiap video harus beda (wajib dibaca)
+Aturan spam YouTube menyebut contoh pelanggaran: channel dengan musik latar yang sama persis dan gambar AI berulang di banyak video, tiap video membacakan naskah AI. Aturan monetisasi juga menolak channel yang isinya banyak konten template yang mirip-mirip. Sampai video 429, semua video memakai musik, suara, struktur 5 adegan, dan kalimat penutup yang sama. Itu yang harus berhenti.
+- Satu video bagus lebih berharga dari sepuluh yang mirip. Jangan mengejar jumlah.
+- Musik sekarang otomatis beda per nomor video (`buat.py`). Jangan dikembalikan ke satu musik.
+- Struktur: 3 sampai 7 adegan, panjang 25 sampai 58 detik, sesuai kebutuhan topik. Jangan selalu 5 adegan dan 2 kalimat.
+- Kalimat penutup bebas dan harus nyambung dengan topik. Jangan pakai kalimat penutup yang sama dengan video lain.
+- Variasikan bentuk: demo langkah di layar, perbandingan dua hal, mitos vs fakta, kasus lalu solusi, kuis singkat, peta konsep. Jangan dua video berurutan di jadwal punya bentuk yang sama.
+- Gaya gambar boleh tetap dikenali (logo, warna utama), tapi tata letak dan pembuka tiap video harus berbeda.
+- Tes sebelum jadwal: kalau judul video ini ditukar dengan video lain dan tidak ada yang sadar, video ini belum cukup beda. Ubah atau batalkan.
+
+## Bahan dari pemilik channel
+Kalau folder `dari-pemilik/` berisi catatan, cerita kasus, atau rekaman suara dari pemilik channel, utamakan itu: bikin video dari kasus nyatanya, dan sebut sebagai cerita pemilik channel hanya kalau memang tertulis di catatannya. Jangan mengarang pengalaman pribadi pemilik channel. Karena masuk otomatis tanpa dicek lagi, video harus sudah benar sebelum di-push. File video dan entri jadwalnya harus ada di commit yang sama. Entri yang punya `youtube` sudah ada di YouTube; jangan diubah. Isi `youtube` dan `diunggah` diurus konektor.
 Apa pun yang masuk `jadwal.json` di branch main akan tayang tanpa dicek orang lagi. Lebih baik sedikit daripada salah.
 
 ## Langkah
 1. `bash kode/siapkan.sh`, lalu `python3 kode/jadwalkan.py status`.
 2. Bikin stok ke depan, sebanyak yang bisa dikerjakan dengan baik dalam satu sesi. Stok tidak dibatasi. Berhenti kalau ide yang layak habis, bukan karena jadwal sudah panjang; `jadwalkan.py tambah` otomatis memakai slot kosong paling awal.
 3. Cari dulu perkembangan terbaru di web, lalu pilih topik yang belum ada di daftar judul. Aturannya di "Materi harus mengikuti zaman".
-4. Tambah naskah di akhir `kode/naskah.py` dengan `N.update({'NN':[[kalimat, kalimat], ...]})`: 5 adegan, tiap adegan 2 kalimat pendek. Total 32-50 detik. Adegan terakhir selalu ditutup 'Follow, buat kasus berikutnya.'
+4. Tambah naskah di akhir `kode/naskah.py` dengan `N.update({'NN':[[kalimat, ...], ...]})`: 3-7 adegan, 1-3 kalimat pendek per adegan. Total 25-58 detik. Penutup harus khusus topik itu, bukan kalimat yang sama dengan video lain (lihat bagian "Kenapa 1 per hari").
 5. Bikin `kode/vNN.js` berisi `const V=[[warna,(t,q)=>{...}], ...]`, satu entri per adegan. `t` detik dalam adegan, `q[i]` waktu mulai kalimat ke-i. Contoh: v04.js sampai v09.js. Fungsi gambar ada di core.js.
 6. Baca ulang naskahnya: kalimat pendek, satu ide per kalimat, enak diucapkan.
 7. `python3 kode/buat.py cek NN`, lalu LIHAT gambar `kode/kerja/cekNN.jpg` dan baca transkripnya.

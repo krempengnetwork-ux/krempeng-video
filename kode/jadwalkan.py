@@ -8,8 +8,10 @@ kini dan sumber wajib (lihat "Materi harus mengikuti zaman" di PANDUAN.md), dica
 Judul, intro, ajakan, dan susunan hashtag wajib beda dari semua video lain.
 """
 import sys,json,os,re,difflib,datetime as d
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","konektor"))
+from rapikan import rapikan,kunci_youtube
 os.chdir(os.path.dirname(os.path.abspath(__file__)));P='../jadwal.json';J=json.load(open(P))
-S=["08-00","08-30","09-00","09-30","10-00","12-00","14-00","16-00","18-00","20-00"]
+S=["08-00"]  # 1 video tayang per hari (lihat konektor/rapikan.py)
 U="https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/"
 AI="Animasi dan suara dibuat dengan bantuan AI."
 B=["jaringan","networking","belajar jaringan","perjalanan krempeng"]
@@ -48,7 +50,8 @@ else:
             assert m<batas,f'{nama} terlalu mirip dengan {k} ({m:.0%}): {lama}'
         sama={h.lower() for h in H}&{h.lower() for h in re.findall(r'#\w+',v['description'])}
         assert len(sama)<=2,f'hashtag terlalu sama dengan {k}: {sama}'
-    J[kosong[0]]=dict(video=U+n+'.mp4',title=i['title'],description='\n\n'.join([i['intro'],i['ajakan'],AI,' '.join(H)]),tags=B+i['tags'])
-    json.dump(dict(sorted(J.items())),open(P,'w'),ensure_ascii=False,indent=2);print(n,'->',kosong[0],i['title']);daftar()
+    J['9999-12-31_08-00']=dict(video=U+n+'.mp4',title=i['title'],description='\n\n'.join([i['intro'],i['ajakan'],AI,' '.join(H)]),tags=B+i['tags'])
+    J=rapikan(J,kunci_youtube(J));slot=next(k for k,v in J.items() if v['video']==U+n+'.mp4')
+    json.dump(J,open(P,'w'),ensure_ascii=False,indent=2);print(n,'->',slot,i['title']);daftar()
     open('../SUMBER.md','a').write(f"- **{n}** {i['title']} (dicek {WIB.date()}): {i['kini']} Sumber: {' '.join(i['sumber'])}\n")
     print('Lanjut: bank ide baru ada di IDE.md (buku, pemrograman jaringan, otomasi). Baca aturannya dulu. Ide belum habis.')

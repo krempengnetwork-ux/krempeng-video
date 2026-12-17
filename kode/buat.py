@@ -10,8 +10,16 @@ MUSIK='''def add(t,x,g):
     i=int(t*R);x=x[:max(0,N-i)];o[i:i+len(x)]+=g*x
 def tone(f,d,dec,h=.25):
     t=np.arange(int(d*R))/R;return (np.sin(2*np.pi*f*t)+h*np.sin(4*np.pi*f*t))*np.exp(-t*dec)*np.minimum(1,t*300)
-b=60/104;m=lambda n:440*2**((n-69)/12)
-ch=[(48,[60,64,67,71]),(45,[57,60,64,67]),(41,[57,60,65,69]),(43,[59,62,67,69])]
+# Musik berbeda tiap video (tempo, kunci nada, dan progresi dipilih dari nomor video), supaya channel
+# tidak memakai musik latar yang persis sama di semua video.
+P=[[(48,[60,64,67,71]),(45,[57,60,64,67]),(41,[57,60,65,69]),(43,[59,62,67,69])],
+   [(45,[57,60,64,67]),(41,[57,60,65,69]),(48,[60,64,67,72]),(43,[59,62,67,71])],
+   [(50,[62,65,69,72]),(43,[59,62,67,71]),(48,[60,64,67,72]),(45,[57,60,64,69])],
+   [(41,[57,60,65,69]),(43,[59,62,67,71]),(45,[57,60,64,67]),(40,[55,59,64,67])],
+   [(48,[60,63,67,70]),(44,[56,60,63,68]),(46,[58,62,65,70]),(43,[59,62,67,71])],
+   [(43,[59,62,67,71]),(40,[55,59,64,67]),(48,[60,64,67,72]),(50,[62,66,69,72])]]
+b=60/[88,96,104,112,120,92][VID%6];geser=[0,2,-3,5,-2,3,0,-5][VID%8];m=lambda n:440*2**((n+geser-69)/12)
+ch=P[(VID//6)%len(P)]
 '''
 from naskah import N
 def suara():
@@ -41,7 +49,7 @@ def audio(v):
         tl.append(dict(t0=round(T,3),cues=cs));T+=q+.35
     T+=.9;json.dump(dict(scenes=tl,dur=T),open(W+f'tl{v}.json','w'))
     M=int(T*R);o=np.zeros(M);vo=np.zeros(M);rng=np.random.default_rng(1)
-    g={'np':np,'R':R,'N':M,'o':o,'rng':rng};exec(MUSIK,g);add,tone,ch,m,b=[g[k] for k in('add','tone','ch','m','b')]
+    g={'np':np,'R':R,'N':M,'o':o,'rng':rng,'VID':int(v)};exec(MUSIK,g);add,tone,ch,m,b=[g[k] for k in('add','tone','ch','m','b')]
     k=0
     while k*b<T-1:
         r,c=ch[(k//4)%4]

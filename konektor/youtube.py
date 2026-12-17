@@ -1,9 +1,14 @@
 """Konektor YouTube buatan sendiri untuk Perjalanan Krempeng. Tanpa pustaka tambahan.
   python3 konektor/youtube.py cek          cek login, channel, dan stok yang belum masuk YouTube
-  python3 konektor/youtube.py upload N     jadwalkan N video berikutnya dari jadwal.json
+  python3 konektor/youtube.py upload N     rapikan jadwal (1 video per hari), lalu jadwalkan N video berikutnya
+  python3 konektor/youtube.py jadwal-ulang pindahkan video yang sudah di YouTube tapi belum tayang
+                                           ke jadwal 1 video per hari (butuh izin youtube.force-ssl)
 Kunci dibaca dari YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. Jangan pernah dicetak atau disimpan di repository.
 """
 import datetime as d, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from rapikan import rapikan, kunci_youtube
 
 CHANNEL = "UCd9zVL06SpMQ8pbXorwyQDw"  # Perjalanan Krempeng
 TOKEN = os.environ.get("YT_TOKEN_URL", "https://oauth2.googleapis.com/token")
@@ -87,7 +92,7 @@ def simpan(j):
     os.replace(JADWAL + ".tmp", JADWAL)
 
 
-PER_HARI = 100  # permintaan pemilik channel: paling banyak 100 upload per hari (WIB)
+PER_HARI = 100  # paling banyak 100 upload per hari (WIB). Ini upload Private terjadwal; yang tayang tetap 1 per hari.
 
 
 def upload(auth, kunci, v):
@@ -108,6 +113,65 @@ def upload(auth, kunci, v):
     return json.loads(b)["id"]
 
 
+STATUS_BISA_DIUBAH = ("privacyStatus", "publishAt", "license", "embeddable", "publicStatsViewable",
+                     "selfDeclaredMadeForKids", "containsSyntheticMedia")
+
+
+def pindah_tayang(auth, vid, kunci):
+    """Ubah jam tayang satu video Private terjadwal. Mengembalikan False kalau video sudah tidak Private."""
+    r = ambil(auth, "videos", part="status", id=vid).get("items") or []
+    if not r:
+        raise Gagal(f"video {vid} tidak ditemukan di YouTube")
+    st = r[0]["status"]
+    if st.get("privacyStatus") != "private" or not st.get("publishAt"):
+        return False
+    baru = {f: st[f] for f in STATUS_BISA_DIUBAH if f in st}
+    baru["publishAt"] = waktu(kunci).astimezone(d.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    minta(f"{API}/youtube/v3/videos?part=status", json.dumps({"id": vid, "status": baru}).encode(),
+          {**auth, "Content-Type": "application/json; charset=UTF-8"}, "PUT", coba=3)
+    return True
+
+
+def jadwal_ulang(auth, j):
+    """Video yang tayang lebih dari 2 jam lagi dipindah ke slot 1 video per hari.
+    Berhenti di kegagalan pertama; jadwal.json hanya mencatat yang benar-benar berhasil dipindah."""
+    batas = d.datetime.now(WIB) + d.timedelta(hours=2)
+    tetap = {k for k, v in j.items() if v.get("youtube") and waktu(k) <= batas}
+    rencana = rapikan(j, tetap)
+    tujuan = {id(v): k for k, v in rencana.items()}
+    antre = sorted(((tujuan[id(v)], k, v) for k, v in j.items()
+                    if v.get("youtube") and k not in tetap and tujuan[id(v)] != k))
+    hasil, pindah = {}, 0
+    for i, (kb, kl, v) in enumerate(antre):
+        try:
+            ok = pindah_tayang(auth, v["youtube"], kb)
+        except Gagal as e:
+            print(f"Berhenti di {v['title']}: {e}")
+            if "insufficient" in str(e).lower() or "403" in str(e):
+                print("Kunci YouTube belum punya izin mengubah video. Ikuti konektor/README.md bagian izin youtube.force-ssl.")
+            for _, kl2, v2 in antre[i:]:
+                hasil[id(v2)] = kl2
+            break
+        hasil[id(v)] = kb if ok else kl
+        pindah += ok
+        print(("Dipindah" if ok else "Dilewati (sudah tayang)") + f" {v['title']}: {kl} -> {kb if ok else kl}")
+    # Susun ulang: video YouTube di jam yang berlaku di YouTube, sisanya dirapikan setelahnya.
+    baru = {}
+    for k, v in j.items():
+        if v.get("youtube"):
+            kk = hasil.get(id(v), k)
+            while kk in baru:  # bentrok dengan video yang belum sempat dipindah: geser 1 menit di catatan
+                t = waktu(kk) + d.timedelta(minutes=1)
+                kk = t.strftime("%Y-%m-%d_%H-%M")
+            baru[kk] = v
+    for k, v in j.items():
+        if not v.get("youtube"):
+            baru[k + "_"] = v
+    baru = rapikan(baru, kunci_youtube(baru))
+    print(f"{pindah} video dipindah jam tayangnya.")
+    return baru
+
+
 def main():
     perintah = sys.argv[1] if len(sys.argv) > 1 else "cek"
     auth = masuk()
@@ -126,8 +190,13 @@ def main():
         for k in antre:
             print(" ", k, j[k]["title"])
         return
+    if perintah == "jadwal-ulang":
+        simpan(jadwal_ulang(auth, j))
+        return
     if perintah != "upload":
-        raise Gagal("perintah hanya cek atau upload")
+        raise Gagal("perintah hanya cek, upload, atau jadwal-ulang")
+    j = rapikan(j, kunci_youtube(j))
+    antre = [k for k in sorted(j) if not j[k].get("youtube") and waktu(k) > batas]
     simpan(j)
     sudah = sum(v.get("diunggah") == hari for v in j.values())
     jatah = max(0, min(int(sys.argv[2]), PER_HARI - sudah))

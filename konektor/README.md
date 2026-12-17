@@ -14,7 +14,9 @@ Yang **tidak** dipakai: Authorization code (diawali `4/`) dan Access token (diaw
 
 1. [Google Cloud > Clients](https://console.cloud.google.com/auth/clients): pakai akun Google pemilik Perjalanan Krempeng. Tekan ikon salin, jangan diblok manual.
 2. [OAuth Playground](https://developers.google.com/oauthplayground): ikon gerigi > Use your own OAuth credentials > isi Client ID dan Secret. Scope:
-   `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly`
+   `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube.force-ssl`
+
+   `youtube.force-ssl` dibutuhkan perintah `jadwal-ulang` untuk mengubah jam tayang video yang sudah terjadwal. Tanpa itu, upload tetap jalan, tapi video yang sudah di YouTube tidak bisa dipindah.
 3. Authorize APIs > pilih Perjalanan Krempeng > Exchange authorization code for tokens (sekali saja) > salin Refresh token.
 4. [GitHub > Secrets](https://github.com/krempengnetwork-ux/krempeng-video/settings/secrets/actions): ikon pensil > tempel > Update secret.
 

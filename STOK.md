@@ -136,4 +136,4 @@ Total di jadwal: **66 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [SNMP Itu Apa? Cara Pantau Puluhan Alat Jaringan Sekaligus](video/66.mp4) |
+| 08.00 | [SNMP Itu Apa? Cara Pantau Puluhan Alat Jaringan Sekaligus](https://www.youtube.com/watch?v=4OFQONka8dE) |

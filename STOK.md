@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **117 video**. Tekan judul untuk menonton.
+Total di jadwal: **118 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -143,6 +143,7 @@ Total di jadwal: **117 video**. Tekan judul untuk menonton.
 | 10.00 | [Router Baru di Belakang Router Provider? Awas Double NAT](https://www.youtube.com/watch?v=rsuluL7njPE) |
 | 12.00 | [BGP dan RPKI: Kenapa Web Bisa Hilang Padahal Server Sehat?](video/116.mp4) |
 | 14.00 | [Kabel Laut Putus: Kenapa Internet Sepulau Bisa Lambat?](video/117.mp4) |
+| 16.00 | [Banyak Aplikasi Mati Barengan? Belum Tentu Internet Lo](video/118.mp4) |
 
 ## Minggu, 27-12-2026
 

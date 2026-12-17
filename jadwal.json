@@ -758,5 +758,20 @@
       "troubleshooting jaringan"
     ],
     "youtube": "-Cz_IrE8bC4"
+  },
+  "2026-12-26_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/49.mp4",
+    "title": "Fiber Optik vs Kabel Tembaga: Beda Jarak dan Pantangannya",
+    "description": "Fiber optik mengirim data lewat kedipan cahaya di serat kaca dan bisa menjangkau berkilo-kilometer. Kabel LAN tembaga maksimal 100 meter. Fiber jangan ditekuk tajam dan ujungnya jangan diintip karena bisa merusak mata.\n\nKabel internet yang masuk ke rumah lo sudah fiber atau masih tembaga?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#FiberOptik #KabelFiber #Tembaga",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "fiber optik",
+      "fiber vs tembaga",
+      "kabel fiber",
+      "cara kerja fiber optik"
+    ]
   }
 }

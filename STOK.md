@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **48 video**. Tekan judul untuk menonton.
+Total di jadwal: **49 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -99,3 +99,4 @@ Total di jadwal: **48 video**. Tekan judul untuk menonton.
 | 08.00 | [ARP Itu Apa? Cara Laptop Nemuin Printer di Jaringan](https://www.youtube.com/watch?v=sJvqftougXI) |
 | 08.30 | [SSH vs Telnet: Cara Aman Masuk ke Router dari Jauh](https://www.youtube.com/watch?v=b6UUDz1WciQ) |
 | 09.00 | [Model OSI Singkat: Urutan Ngecek Internet Mati dari Bawah](https://www.youtube.com/watch?v=-Cz_IrE8bC4) |
+| 09.30 | [Fiber Optik vs Kabel Tembaga: Beda Jarak dan Pantangannya](video/49.mp4) |

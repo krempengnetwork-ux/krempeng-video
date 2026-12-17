@@ -106,4 +106,4 @@ Total di jadwal: **51 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Server Itu Apa Sih? Laptop Lo Ternyata Juga Bisa](video/51.mp4) |
+| 08.00 | [Server Itu Apa Sih? Laptop Lo Ternyata Juga Bisa](https://www.youtube.com/watch?v=6GNmZGu-HfM) |

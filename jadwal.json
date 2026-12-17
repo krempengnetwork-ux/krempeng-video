@@ -3199,5 +3199,20 @@
       "python 3.15 utf-8",
       "csv berantakan"
     ]
+  },
+  "2027-01-06_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/197.mp4",
+    "title": "robots.txt Bisa Nahan Bot AI? Ini Batas Kemampuannya",
+    "description": "File robots.txt memberi tahu bot halaman mana yang boleh diambil, termasuk bot AI seperti GPTBot. Tapi sifatnya sukarela, jadi data rahasia tetap harus dilindungi login, bukan cuma file ini.\n\nKalau punya blog, lo izinkan bot AI membacanya atau lo tolak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RobotsTxt #BotAI #PemilikWebsite",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "robots.txt ai",
+      "blokir gptbot",
+      "bot ai website",
+      "cara kerja robots.txt"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **196 video**. Tekan judul untuk menonton.
+Total di jadwal: **197 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -302,3 +302,4 @@ Total di jadwal: **196 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Huruf Berubah Jadi Simbol Aneh? Biang Keroknya Encoding](video/196.mp4) |
+| 08.30 | [robots.txt Bisa Nahan Bot AI? Ini Batas Kemampuannya](video/197.mp4) |

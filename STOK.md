@@ -119,4 +119,4 @@ Total di jadwal: **59 video**. Tekan judul untuk menonton.
 | 08.00 | [Kabel LAN Gigabit Cuma Dapat 100 Mbps? Cek Penyebabnya](https://www.youtube.com/watch?v=5qduMKf_TTk) |
 | 08.30 | [Update Firmware Router: Kenapa Penting dan Pantangannya](https://www.youtube.com/watch?v=7UVcvFJrcpc) |
 | 09.00 | [Sebelum Router Kereset, Backup Dulu Setelannya Begini](https://www.youtube.com/watch?v=JilfPuMAQ_k) |
-| 09.30 | [Lebar Channel WiFi 20, 40, atau 80 MHz: Pilih yang Mana?](video/59.mp4) |
+| 09.30 | [Lebar Channel WiFi 20, 40, atau 80 MHz: Pilih yang Mana?](https://www.youtube.com/watch?v=sf9nECkwy6A) |

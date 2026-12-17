@@ -2661,5 +2661,21 @@
       "matikan dhcp router",
       "wifi lantai 2"
     ]
+  },
+  "2027-01-02_14-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/162.mp4",
+    "title": "WiFi 2,4 dan 5 GHz: Digabung Satu Nama atau Dipisah Aja?",
+    "description": "Kalau nama WiFi digabung, router memilihkan jalur dan lo cukup ingat satu password. Tapi lampu dan colokan pintar yang cuma bisa 2,4 GHz kadang gagal dipasang. Pisahkan dulu waktu memasang, lalu coba gabungkan lagi.\n\nDi rumah lo namanya digabung atau dipisah? Ada alat yang susah nyambung?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SmartConnect #BandSteering #LampuPintar",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "smart connect router",
+      "band steering",
+      "wifi 2.4 dan 5 ghz digabung",
+      "lampu pintar gagal connect",
+      "ssid wifi"
+    ]
   }
 }

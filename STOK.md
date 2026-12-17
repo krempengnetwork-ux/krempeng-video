@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **161 video**. Tekan judul untuk menonton.
+Total di jadwal: **162 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -247,3 +247,4 @@ Total di jadwal: **161 video**. Tekan judul untuk menonton.
 | 09.30 | [WiFi Lemot Waktu Colok Harddisk USB 3? Ini Penyebabnya](video/159.mp4) |
 | 10.00 | [Kabel LAN CCA vs Tembaga Murni: Kenapa yang Murah Berisiko](video/160.mp4) |
 | 12.00 | [Router Bekas Jadi Access Point: Cara Nambah WiFi di Kamar](video/161.mp4) |
+| 14.00 | [WiFi 2,4 dan 5 GHz: Digabung Satu Nama atau Dipisah Aja?](video/162.mp4) |

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **92 video**. Tekan judul untuk menonton.
+Total di jadwal: **93 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -68,6 +68,7 @@ Total di jadwal: **92 video**. Tekan judul untuk menonton.
 | 10.00 | [Cara Bikin Password WiFi Kuat tapi Gampang Diingat](https://www.youtube.com/watch?v=y1PByYJNAt8) |
 | 12.00 | [MLO di WiFi 7: Bisa Pakai Banyak Jalur, Apa Jadi Dobel Cepat?](https://www.youtube.com/watch?v=6fhlXKuNEwA) |
 | 14.00 | [Internet FWA vs Fiber: Mana yang Cocok Buat Rumah Lo?](https://www.youtube.com/watch?v=QSMAxgi0UNo) |
+| 16.00 | [Passkey Itu Apa? Login Tanpa Password yang Susah Dipancing](video/93.mp4) |
 
 ## Selasa, 22-12-2026
 

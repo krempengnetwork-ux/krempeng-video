@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **135 video**. Tekan judul untuk menonton.
+Total di jadwal: **136 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -201,6 +201,7 @@ Total di jadwal: **135 video**. Tekan judul untuk menonton.
 | 09.00 | [Kabel Straight vs Cross: Masih Perlu Dibedain Nggak?](https://www.youtube.com/watch?v=KGTR3xnOLKU) |
 | 09.30 | [Patch Panel Buat Apa? Biar Kabel Kantor Nggak Kusut Lagi](https://www.youtube.com/watch?v=S7lj4snAXZk) |
 | 10.00 | [Web Bisa Dibuka Orang Lain tapi Lo Nggak? Coba Flush DNS](https://www.youtube.com/watch?v=jOodKRXdL08) |
+| 12.00 | [Reverse Proxy Itu Apa? Resepsionis di Depan Server Web](video/137.mp4) |
 
 ## Kamis, 31-12-2026
 

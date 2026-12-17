@@ -2061,6 +2061,22 @@
     ],
     "youtube": "jOodKRXdL08"
   },
+  "2026-12-30_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/137.mp4",
+    "title": "Reverse Proxy Itu Apa? Resepsionis di Depan Server Web",
+    "description": "Reverse proxy berdiri di depan server dan menerima semua permintaan pengunjung lebih dulu. Tugasnya membagi beban, menutupi alamat server asli, dan jadi satu pintu buat banyak aplikasi. Cocok juga dipelajari di server rumahan.\n\nDi server rumahan lo, aplikasi apa yang pertama lo pasang?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ReverseProxy #WebServer #Homelab",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "reverse proxy adalah",
+      "load balancer",
+      "web server pemula",
+      "homelab",
+      "nginx reverse proxy"
+    ]
+  },
   "2026-12-31_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/71.mp4",
     "title": "Topologi Star: Satu Kabel Rusak, yang Lain Tetap Jalan",

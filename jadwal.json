@@ -2899,5 +2899,19 @@
       "dns pribadi",
       "https nama web"
     ]
+  },
+  "2027-01-04_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/177.mp4",
+    "title": "Aplikasi Bank Nggak Bisa Dibuka Waktu VPN Nyala? Ini Sebabnya",
+    "description": "Waktu VPN aktif, bank melihat lo datang dari alamat server VPN yang dipakai banyak orang, dan sebagian bank memblokir alamat seperti itu. Solusinya matikan VPN sebentar, atau keluarkan aplikasi bank lewat split tunneling.\n\nAplikasi apa lagi yang suka ngambek waktu VPN lo nyala? Ceritain di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#VPN #MobileBanking #SplitTunneling",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "aplikasi bank tidak bisa dibuka",
+      "vpn mobile banking",
+      "split tunneling"
+    ]
   }
 }

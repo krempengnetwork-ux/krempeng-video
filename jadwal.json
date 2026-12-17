@@ -1274,6 +1274,22 @@
       "privasi router"
     ]
   },
+  "2026-12-25_14-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/112.mp4",
+    "title": "Folder NAS Nggak Bisa Dibuka di Windows 11? Ini Sebabnya",
+    "description": "Setelah pindah ke Windows 11, folder berbagi di NAS bisa tiba-tiba ditolak. Windows versi baru membatasi akses tamu tanpa sandi, terutama di edisi Pro. Solusi amannya: bikin akun dan sandi di NAS, lalu update sistem NAS-nya.\n\nNAS di tempat lo masih pakai akses tamu atau sudah pakai akun sendiri-sendiri?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NAS #Windows11 #FolderSharing #TipsKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "folder nas tidak bisa dibuka",
+      "windows 11 nas",
+      "smb windows 11",
+      "file sharing windows 11",
+      "akses tamu nas"
+    ]
+  },
   "2026-12-26_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/46.mp4",
     "title": "ARP Itu Apa? Cara Laptop Nemuin Printer di Jaringan",

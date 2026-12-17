@@ -245,5 +245,20 @@
       "modem fiber"
     ],
     "youtube": "8aat1L3nL74"
+  },
+  "2026-12-20_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/17.mp4",
+    "title": "MAC Address di HP: Alamat Kedua yang Jarang Orang Tahu",
+    "description": "MAC address adalah tanda pengenal kartu jaringan yang isinya 12 karakter heksadesimal. Banyak HP keluaran baru menampilkan MAC acak buat tiap WiFi supaya pemiliknya lebih susah dilacak.\n\nDi HP lo tulisannya MAC acak atau MAC perangkat? Intip sebentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#MACAddress #PrivasiWiFi #KartuJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "mac address",
+      "mac address hp",
+      "random mac",
+      "beda ip dan mac"
+    ]
   }
 }

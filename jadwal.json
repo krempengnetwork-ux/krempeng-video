@@ -1015,5 +1015,20 @@
       "streaming 4k"
     ],
     "youtube": "2Yax_r_YK5o"
+  },
+  "2026-12-29_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/65.mp4",
+    "title": "Jangan Tekan Tombol Reset Router Sebelum Tahu PPPoE",
+    "description": "Sebagian provider memakai PPPoE, jadi router harus punya nama pengguna dan sandi dari provider. Reset pabrik ikut menghapus data itu sehingga internet kosong. Restart beda, setelannya tetap aman.\n\nPernah telanjur tekan reset terus internetnya hilang? Beresinnya gimana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PPPoE #ResetRouter #RestartVsReset",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "pppoe",
+      "reset router",
+      "internet mati setelah reset",
+      "beda restart dan reset"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **64 video**. Tekan judul untuk menonton.
+Total di jadwal: **65 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -130,3 +130,4 @@ Total di jadwal: **64 video**. Tekan judul untuk menonton.
 | 08.30 | [Beamforming di Router: Sinyal WiFi Diarahkan ke HP Lo](https://www.youtube.com/watch?v=7QgB9pAlnns) |
 | 09.00 | [UPnP di Router: Praktis, tapi Bisa Buka Port Tanpa Izin](https://www.youtube.com/watch?v=Z3M1gDGB14g) |
 | 09.30 | [Smart TV Buffering: Lebih Bagus Pakai Kabel LAN atau WiFi?](https://www.youtube.com/watch?v=2Yax_r_YK5o) |
+| 10.00 | [Jangan Tekan Tombol Reset Router Sebelum Tahu PPPoE](video/65.mp4) |

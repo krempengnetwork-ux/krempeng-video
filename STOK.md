@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **114 video**. Tekan judul untuk menonton.
+Total di jadwal: **115 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -130,6 +130,7 @@ Total di jadwal: **114 video**. Tekan judul untuk menonton.
 | 14.00 | [Folder NAS Nggak Bisa Dibuka di Windows 11? Ini Sebabnya](video/112.mp4) |
 | 16.00 | [OTP SMS atau Aplikasi Autentikator: Mana yang Lebih Kuat?](video/113.mp4) |
 | 18.00 | [Ekstensi Browser Bisa Berubah Jahat, Cek Izinnya Sekarang](video/114.mp4) |
+| 20.00 | [Aturan Backup 3-2-1: Cara Simpan Foto Biar Nggak Hilang](video/115.mp4) |
 
 ## Sabtu, 26-12-2026
 

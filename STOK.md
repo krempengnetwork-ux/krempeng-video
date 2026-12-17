@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **65 video**. Tekan judul untuk menonton.
+Total di jadwal: **66 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -131,3 +131,9 @@ Total di jadwal: **65 video**. Tekan judul untuk menonton.
 | 09.00 | [UPnP di Router: Praktis, tapi Bisa Buka Port Tanpa Izin](https://www.youtube.com/watch?v=Z3M1gDGB14g) |
 | 09.30 | [Smart TV Buffering: Lebih Bagus Pakai Kabel LAN atau WiFi?](https://www.youtube.com/watch?v=2Yax_r_YK5o) |
 | 10.00 | [Jangan Tekan Tombol Reset Router Sebelum Tahu PPPoE](https://www.youtube.com/watch?v=KptSHrmrBfg) |
+
+## Rabu, 30-12-2026
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [SNMP Itu Apa? Cara Pantau Puluhan Alat Jaringan Sekaligus](video/66.mp4) |

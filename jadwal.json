@@ -1031,5 +1031,20 @@
       "beda restart dan reset"
     ],
     "youtube": "KptSHrmrBfg"
+  },
+  "2026-12-30_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/66.mp4",
+    "title": "SNMP Itu Apa? Cara Pantau Puluhan Alat Jaringan Sekaligus",
+    "description": "SNMP membuat server pemantau bisa menanyakan beban dan status port tiap alat jaringan. Hasilnya jadi grafik dan peringatan, jadi gangguan ketahuan lebih dulu. Pakai SNMPv3 karena datanya bisa diacak.\n\nDi kantor lo, gangguan jaringan ketahuan dari alat pantau atau dari komplain?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SNMP #MonitoringJaringan #AdminJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "snmp adalah",
+      "monitoring jaringan",
+      "snmpv3",
+      "pantau switch"
+    ]
   }
 }

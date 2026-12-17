@@ -1164,6 +1164,21 @@
       "ssl 47 hari"
     ]
   },
+  "2026-12-24_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/110.mp4",
+    "title": "Cara Tahu HP Lo Sudah Dapat IPv6 dari Operator",
+    "description": "Buka detail IP di HP: alamat panjang bertitik dua yang diawali angka 2 menandakan IPv6 sudah aktif. Kalau belum ada, internet tetap jalan karena IPv4 dan IPv6 biasanya dipakai berdampingan.\n\nOperator lo apa, dan alamat IPv6-nya udah muncul belum?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IPv6Indonesia #CekIPv6 #IPAddressHP",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cek ipv6 di hp",
+      "ipv6 indonesia",
+      "operator ipv6",
+      "aktifkan ipv6 router"
+    ]
+  },
   "2026-12-25_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/41.mp4",
     "title": "Mati Lampu tapi Internet Tetap Nyala? Pakai UPS Buat Router",

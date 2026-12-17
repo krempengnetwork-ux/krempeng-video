@@ -3679,5 +3679,20 @@
       "ntlmv1",
       "vpn gagal setelah update"
     ]
+  },
+  "2027-01-09_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/229.mp4",
+    "title": "Lemot karena WiFi atau Provider? Buktikan Pakai iperf3",
+    "description": "Speedtest mengukur semua jalur sekaligus, jadi sumber lemotnya nggak ketahuan. iperf3 mengukur jalur antar laptop di rumah saja, sehingga lo tahu harus membenahi WiFi atau menghubungi provider.\n\nBerapa Mbps hasil iperf3 di rumah lo? Bandingin sama speedtest-nya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#iperf3 #WiFiLemot #TesJaringan #TipsWiFi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "iperf3 cara pakai",
+      "tes kecepatan wifi lokal",
+      "wifi atau provider lemot",
+      "tes lan"
+    ]
   }
 }

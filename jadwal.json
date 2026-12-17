@@ -3064,5 +3064,20 @@
       "retry api",
       "coba ulang koneksi"
     ]
+  },
+  "2027-01-05_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/188.mp4",
+    "title": "MCP Itu Apa? Cara AI Nyambung ke Data Lo dan Batas Amannya",
+    "description": "MCP adalah standar terbuka yang menghubungkan AI dengan file, kalender, dan alat lain lewat satu cara yang sama. Mulai dari izin baca saja, dan minta persetujuan manusia sebelum AI mengubah apa pun.\n\nKalau AI boleh pegang satu alat di kantor lo, lo kasih yang mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ModelContextProtocol #AIAgent #KeamananAI",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "model context protocol",
+      "mcp adalah",
+      "ai agent jaringan",
+      "izin ai"
+    ]
   }
 }

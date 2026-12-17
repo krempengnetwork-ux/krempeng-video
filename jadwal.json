@@ -823,5 +823,20 @@
       "backup foto"
     ],
     "youtube": "OtKXBgHLxGY"
+  },
+  "2026-12-27_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/53.mp4",
+    "title": "Port WAN dan LAN di Router: Salah Colok, Internet Nggak Jalan",
+    "description": "Port WAN dipakai buat kabel dari modem, sedangkan port LAN buat laptop, TV, atau switch. Kalau kabel modem masuk ke LAN, internet biasanya nggak kebagian. Port WAN sering beda warna atau bergambar bola dunia.\n\nPort WAN di router lo warnanya apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PortWAN #PortLAN #PasangRouter",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "port wan dan lan",
+      "beda wan dan lan",
+      "cara pasang router",
+      "kabel modem ke router"
+    ]
   }
 }

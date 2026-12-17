@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **56 video**. Tekan judul untuk menonton.
+Total di jadwal: **57 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -117,3 +117,4 @@ Total di jadwal: **56 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Kabel LAN Gigabit Cuma Dapat 100 Mbps? Cek Penyebabnya](https://www.youtube.com/watch?v=5qduMKf_TTk) |
+| 08.30 | [Update Firmware Router: Kenapa Penting dan Pantangannya](video/57.mp4) |

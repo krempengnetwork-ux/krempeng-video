@@ -108,4 +108,4 @@ Total di jadwal: **53 video**. Tekan judul untuk menonton.
 |---|---|
 | 08.00 | [Server Itu Apa Sih? Laptop Lo Ternyata Juga Bisa](https://www.youtube.com/watch?v=6GNmZGu-HfM) |
 | 08.30 | [Simpan Foto di Cloud atau NAS? Kenali Plus Minusnya](https://www.youtube.com/watch?v=OtKXBgHLxGY) |
-| 09.00 | [Port WAN dan LAN di Router: Salah Colok, Internet Nggak Jalan](video/53.mp4) |
+| 09.00 | [Port WAN dan LAN di Router: Salah Colok, Internet Nggak Jalan](https://www.youtube.com/watch?v=Y6JrF8i-sHk) |

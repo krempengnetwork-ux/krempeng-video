@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **129 video**. Tekan judul untuk menonton.
+Total di jadwal: **130 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -175,6 +175,7 @@ Total di jadwal: **129 video**. Tekan judul untuk menonton.
 | 14.00 | [Browser AI Bisa Ditipu Tulisan di Web? Kenali Prompt Injection](video/127.mp4) |
 | 16.00 | [Nggak Ada Sinyal di Kamar? Telepon Biasa Bisa Lewat WiFi](video/128.mp4) |
 | 18.00 | [Kirim Foto Android ke iPhone Tanpa Aplikasi, Begini Caranya](video/129.mp4) |
+| 20.00 | [Sertifikat Secure Boot Kedaluwarsa, Laptop Lo Masih Aman?](video/130.mp4) |
 
 ## Selasa, 29-12-2026
 

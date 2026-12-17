@@ -1418,6 +1418,22 @@
     ],
     "youtube": "rsuluL7njPE"
   },
+  "2026-12-26_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/116.mp4",
+    "title": "BGP dan RPKI: Kenapa Web Bisa Hilang Padahal Server Sehat?",
+    "description": "Jaringan di internet saling memberi petunjuk jalan lewat BGP. Kalau petunjuknya salah, data bisa nyasar dan web terlihat hilang. RPKI memberi bukti siapa pemilik alamat IP, tapi baru berguna kalau jaringan lain ikut memeriksanya.\n\nBaru dengar BGP di sini, atau sudah pernah konfigurasi sendiri di lab?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#BGP #RPKI #Routing #NetworkEngineer",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "apa itu bgp",
+      "rpki indonesia",
+      "route hijack",
+      "routing internet",
+      "bgp pemula"
+    ]
+  },
   "2026-12-27_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/51.mp4",
     "title": "Server Itu Apa Sih? Laptop Lo Ternyata Juga Bisa",

@@ -2316,5 +2316,21 @@
       "noc",
       "tips sysadmin"
     ]
+  },
+  "2027-01-01_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/147.mp4",
+    "title": "HTTP/3 dan QUIC: Kenapa Pindah WiFi Nggak Bikin Web Putus?",
+    "description": "Cara lama mengenali sambungan dari alamat IP, jadi pindah jaringan harus mulai dari awal. QUIC di HTTP/3 memakai nomor pengenal sendiri, sehingga sambungan bisa lanjut waktu HP pindah dari WiFi ke data seluler.\n\nAplikasi apa yang paling sering putus waktu lo keluar rumah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HTTP3 #QUIC #ProtokolInternet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "http3 adalah",
+      "quic protocol",
+      "pindah wifi ke data seluler",
+      "udp 443",
+      "protokol web"
+    ]
   }
 }

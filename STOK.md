@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **131 video**. Tekan judul untuk menonton.
+Total di jadwal: **132 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -187,6 +187,7 @@ Total di jadwal: **131 video**. Tekan judul untuk menonton.
 | 09.30 | [Smart TV Buffering: Lebih Bagus Pakai Kabel LAN atau WiFi?](https://www.youtube.com/watch?v=2Yax_r_YK5o) |
 | 10.00 | [Jangan Tekan Tombol Reset Router Sebelum Tahu PPPoE](https://www.youtube.com/watch?v=KptSHrmrBfg) |
 | 12.00 | [Aplikasi Minta Izin Jaringan Lokal: Izinkan atau Tolak?](video/131.mp4) |
+| 14.00 | [Sisa Kuota Internet Hangus? Ini Aturan Barunya Buat Lo](video/132.mp4) |
 
 ## Rabu, 30-12-2026
 

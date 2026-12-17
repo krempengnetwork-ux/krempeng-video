@@ -903,5 +903,20 @@
       "upgrade firmware"
     ],
     "youtube": "7UVcvFJrcpc"
+  },
+  "2026-12-28_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/58.mp4",
+    "title": "Sebelum Router Kereset, Backup Dulu Setelannya Begini",
+    "description": "Hampir semua router punya menu backup yang menyimpan semua setelan ke satu file. Simpan file itu di tempat aman karena bisa berisi sandi, dan beri nama pakai tanggal supaya mudah dikembalikan.\n\nPernah ngalamin router kereset dan harus atur ulang semuanya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#BackupRouter #ResetRouter #KonfigurasiRouter",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "backup konfigurasi router",
+      "restore router",
+      "router kereset",
+      "setting ulang router"
+    ]
   }
 }

@@ -146,4 +146,4 @@ Total di jadwal: **71 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Topologi Star: Satu Kabel Rusak, yang Lain Tetap Jalan](video/71.mp4) |
+| 08.00 | [Topologi Star: Satu Kabel Rusak, yang Lain Tetap Jalan](https://www.youtube.com/watch?v=cKCfiMmmp2U) |

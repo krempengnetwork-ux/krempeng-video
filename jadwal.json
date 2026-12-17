@@ -983,5 +983,20 @@
       "sinyal wifi kuat"
     ],
     "youtube": "7QgB9pAlnns"
+  },
+  "2026-12-29_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/63.mp4",
+    "title": "UPnP di Router: Praktis, tapi Bisa Buka Port Tanpa Izin",
+    "description": "UPnP membuat game dan aplikasi bisa minta router membuka port otomatis. Masalahnya, aplikasi jahat di dalam rumah juga bisa ikut minta. Matikan kalau nggak butuh, atau cek daftar portnya sesekali.\n\nUPnP di router lo posisinya nyala atau mati sekarang?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#UPnP #AmanDiRumah #SettinganRouter",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "upnp",
+      "upnp router",
+      "matikan upnp",
+      "port terbuka"
+    ]
   }
 }

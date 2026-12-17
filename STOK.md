@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **19 video**. Tekan judul untuk menonton.
+Total di jadwal: **20 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -40,3 +40,4 @@ Total di jadwal: **19 video**. Tekan judul untuk menonton.
 | 08.30 | [MAC Address di HP: Alamat Kedua yang Jarang Orang Tahu](https://www.youtube.com/watch?v=5sHJD8axEik) |
 | 09.00 | [Port 443, 80, dan 53 Itu Apa? Nomor Pintu di Server](video/18.mp4) |
 | 09.30 | [Printer Bisa, Internet Mati? Cek Default Gateway di Laptop](video/19.mp4) |
+| 10.00 | [255.255.255.0 Artinya Apa? Subnet Mask Buat Pemula](video/20.mp4) |

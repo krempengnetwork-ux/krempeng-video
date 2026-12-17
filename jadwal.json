@@ -291,5 +291,20 @@
       "gateway salah",
       "internet tidak jalan"
     ]
+  },
+  "2026-12-20_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/20.mp4",
+    "title": "255.255.255.0 Artinya Apa? Subnet Mask Buat Pemula",
+    "description": "Subnet mask menandai bagian IP yang jadi nama jaringan dan bagian yang jadi milik perangkat. Dengan 255.255.255.0, tiga angka depan harus sama dan tersedia 254 alamat buat perangkat.\n\nCoba tebak: 192.168.1.5 dan 192.168.2.5 itu satu jaringan atau bukan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SubnetMask #Subnetting #BelajarIP",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "subnet mask",
+      "255.255.255.0",
+      "subnetting pemula",
+      "kelas ip"
+    ]
   }
 }

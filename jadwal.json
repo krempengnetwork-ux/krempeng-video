@@ -2396,5 +2396,21 @@
       "fup internet rumah",
       "pilih paket internet"
     ]
+  },
+  "2027-01-01_14-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/152.mp4",
+    "title": "CAPTCHA Palsu Minta Tekan Win+R? Jangan Diikuti, Itu Jebakan",
+    "description": "Modus ClickFix menyamar sebagai pemeriksaan robot, lalu menyuruh lo menekan Win+R dan menempel perintah yang sudah disalin diam-diam. CAPTCHA asli tidak pernah meminta membuka jendela perintah. Kalau telanjur, putuskan internet lalu scan laptop.\n\nPernah ketemu CAPTCHA yang minta tombol aneh? Di web jenis apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ClickFix #CAPTCHAPalsu #VirusLaptop",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "captcha palsu",
+      "clickfix",
+      "win r captcha",
+      "virus laptop",
+      "penipuan web"
+    ]
   }
 }

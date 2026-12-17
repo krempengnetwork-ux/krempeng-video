@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **151 video**. Tekan judul untuk menonton.
+Total di jadwal: **152 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -232,3 +232,4 @@ Total di jadwal: **151 video**. Tekan judul untuk menonton.
 | 09.30 | [Duplex Mismatch: Kabel Normal tapi Transfer File Lambat](video/149.mp4) |
 | 10.00 | [Lampu LOS Merah di Modem? Ini Artinya dan yang Harus Dicek](video/150.mp4) |
 | 12.00 | [Internet Rumah Lemot di Akhir Bulan? Cek Batas FUP Paket Lo](video/151.mp4) |
+| 14.00 | [CAPTCHA Palsu Minta Tekan Win+R? Jangan Diikuti, Itu Jebakan](video/152.mp4) |

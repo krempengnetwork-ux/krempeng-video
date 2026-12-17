@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **44 video**. Tekan judul untuk menonton.
+Total di jadwal: **45 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -90,3 +90,4 @@ Total di jadwal: **44 video**. Tekan judul untuk menonton.
 | 08.30 | [CDN Itu Apa? Kenapa Video dari Luar Negeri Tetap Cepat](video/42.mp4) |
 | 09.00 | [Punya Dua Internet? Bedanya Failover dan Load Balancing](video/43.mp4) |
 | 09.30 | [CGNAT: Alasan CCTV Nggak Bisa Dibuka dari Luar Rumah](video/44.mp4) |
+| 10.00 | [Sebelum Port Forwarding CCTV, Pahami Dulu Risikonya](video/45.mp4) |

@@ -667,5 +667,20 @@
       "cctv tidak bisa online",
       "ip wan beda"
     ]
+  },
+  "2026-12-25_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/45.mp4",
+    "title": "Sebelum Port Forwarding CCTV, Pahami Dulu Risikonya",
+    "description": "Port forwarding membuat alat di rumah bisa dijangkau dari internet, dan yang bisa mencoba masuk bukan cuma lo. Lebih aman pakai aplikasi resmi kamera atau VPN ke jaringan rumah, dan tutup port yang nggak dipakai.\n\nAda port yang pernah lo buka di router dan lupa ditutup?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PortForwarding #KeamananCCTV #RouterAman",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "port forwarding",
+      "risiko port forwarding",
+      "cctv online aman",
+      "buka port router"
+    ]
   }
 }

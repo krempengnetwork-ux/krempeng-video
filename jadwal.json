@@ -2613,5 +2613,21 @@
       "channel 36",
       "setting channel 5ghz"
     ]
+  },
+  "2027-01-02_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/159.mp4",
+    "title": "WiFi Lemot Waktu Colok Harddisk USB 3? Ini Penyebabnya",
+    "description": "Perangkat USB 3 bisa mengeluarkan gangguan di jalur 2,4 GHz, jadi WiFi dan Bluetooth ikut terganggu. Solusinya pindah ke WiFi 5 GHz, jauhkan harddisk dari laptop, atau pakai kabel yang pelindungnya bagus.\n\nMouse Bluetooth lo pernah loncat-loncat waktu colok harddisk? Cerita dong.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#USB3 #GangguanWiFi #Bluetooth",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "usb 3 ganggu wifi",
+      "mouse bluetooth putus-putus",
+      "harddisk eksternal wifi lemot",
+      "interferensi 2.4 ghz",
+      "kabel usb berpelindung"
+    ]
   }
 }

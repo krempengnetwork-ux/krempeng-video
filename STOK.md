@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **158 video**. Tekan judul untuk menonton.
+Total di jadwal: **159 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -244,3 +244,4 @@ Total di jadwal: **158 video**. Tekan judul untuk menonton.
 | 08.00 | [Diminta Share Screen Sama Orang Bank? Tutup Teleponnya](video/156.mp4) |
 | 08.30 | [Cara Cek Email Lo Pernah Ikut Data Bocor atau Belum](video/157.mp4) |
 | 09.00 | [WiFi 5 GHz Hilang Sendiri? Bisa Jadi Router Lo Dengar Radar](video/158.mp4) |
+| 09.30 | [WiFi Lemot Waktu Colok Harddisk USB 3? Ini Penyebabnya](video/159.mp4) |

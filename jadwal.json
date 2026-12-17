@@ -101,7 +101,8 @@
       "mbps",
       "kecepatan internet",
       "megabit megabyte"
-    ]
+    ],
+    "youtube": "QBPpsKmDrN8"
   },
   "2026-12-18_09-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/09.mp4",
@@ -115,7 +116,8 @@
       "vlan",
       "jaringan kantor",
       "managed switch"
-    ]
+    ],
+    "youtube": "gNlX1eNXDbM"
   },
   "2026-12-18_09-30": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/06.mp4",
@@ -129,7 +131,8 @@
       "dns",
       "ganti dns",
       "web tidak bisa dibuka"
-    ]
+    ],
+    "youtube": "M7C5si9SeYw"
   },
   "2026-12-18_10-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/10.mp4",
@@ -144,7 +147,8 @@
       "ping tinggi",
       "jitter",
       "packet loss"
-    ]
+    ],
+    "youtube": "xz7Kj_hoPic"
   },
   "2026-12-19_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/11.mp4",
@@ -159,7 +163,8 @@
       "apa itu dhcp",
       "lease time",
       "ip otomatis"
-    ]
+    ],
+    "youtube": "owwB1xmR520"
   },
   "2026-12-19_08-30": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/12.mp4",
@@ -174,7 +179,8 @@
       "apa itu nat",
       "ip publik",
       "ip lokal"
-    ]
+    ],
+    "youtube": "Sy8V6Up9Yx8"
   },
   "2026-12-19_09-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/13.mp4",
@@ -189,7 +195,8 @@
       "http vs https",
       "web palsu",
       "keamanan internet"
-    ]
+    ],
+    "youtube": "het5RpvhDD4"
   },
   "2026-12-19_09-30": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/14.mp4",
@@ -204,7 +211,8 @@
       "cat5e vs cat6",
       "kabel cat6",
       "kabel internet"
-    ]
+    ],
+    "youtube": "6MoKqI57Fb0"
   },
   "2026-12-19_10-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/15.mp4",
@@ -219,6 +227,7 @@
       "broadcast storm",
       "stp",
       "jaringan kantor lumpuh"
-    ]
+    ],
+    "youtube": "nQdLr6sZnxM"
   }
 }

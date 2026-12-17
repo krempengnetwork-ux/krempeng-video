@@ -17,17 +17,17 @@ Total di jadwal: **15 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Connected, No Internet? Cek Urut dari Sini](https://www.youtube.com/watch?v=AzdckoBeXIo) |
-| 08.30 | [Paket 100 Mbps, Kok Download Cuma 12 MB/s?](video/08.mp4) |
-| 09.00 | [VLAN Itu Apa? Pisahin WiFi Tamu dan Kantor](video/09.mp4) |
-| 09.30 | [Internet Nyala tapi Web Nggak Kebuka? Cek DNS](video/06.mp4) |
-| 10.00 | [Game Lag Padahal Internet Kencang? Kenali Ping dan Jitter](video/10.mp4) |
+| 08.30 | [Paket 100 Mbps, Kok Download Cuma 12 MB/s?](https://www.youtube.com/watch?v=QBPpsKmDrN8) |
+| 09.00 | [VLAN Itu Apa? Pisahin WiFi Tamu dan Kantor](https://www.youtube.com/watch?v=gNlX1eNXDbM) |
+| 09.30 | [Internet Nyala tapi Web Nggak Kebuka? Cek DNS](https://www.youtube.com/watch?v=M7C5si9SeYw) |
+| 10.00 | [Game Lag Padahal Internet Kencang? Kenali Ping dan Jitter](https://www.youtube.com/watch?v=xz7Kj_hoPic) |
 
 ## Sabtu, 19-12-2026
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [DHCP Itu Apa? Cara Router Ngasih IP Otomatis ke HP](video/11.mp4) |
-| 08.30 | [NAT di Router: Kenapa Serumah Bisa Pakai Satu IP Publik?](video/12.mp4) |
-| 09.00 | [HTTP vs HTTPS: Beda Satu Huruf, Cek Sebelum Isi Password](video/13.mp4) |
-| 09.30 | [Kabel LAN Cat5e vs Cat6: Mana yang Cukup Buat di Rumah?](video/14.mp4) |
-| 10.00 | [Salah Colok Satu Kabel, Jaringan Kantor Lumpuh: Loop Switch](video/15.mp4) |
+| 08.00 | [DHCP Itu Apa? Cara Router Ngasih IP Otomatis ke HP](https://www.youtube.com/watch?v=owwB1xmR520) |
+| 08.30 | [NAT di Router: Kenapa Serumah Bisa Pakai Satu IP Publik?](https://www.youtube.com/watch?v=Sy8V6Up9Yx8) |
+| 09.00 | [HTTP vs HTTPS: Beda Satu Huruf, Cek Sebelum Isi Password](https://www.youtube.com/watch?v=het5RpvhDD4) |
+| 09.30 | [Kabel LAN Cat5e vs Cat6: Mana yang Cukup Buat di Rumah?](https://www.youtube.com/watch?v=6MoKqI57Fb0) |
+| 10.00 | [Salah Colok Satu Kabel, Jaringan Kantor Lumpuh: Loop Switch](https://www.youtube.com/watch?v=nQdLr6sZnxM) |

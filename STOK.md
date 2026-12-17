@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **266 video**. Tekan judul untuk menonton.
+Total di jadwal: **267 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -407,3 +407,4 @@ Total di jadwal: **266 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Ping Berhasil tapi Web Mati? Ini Gunanya Health Check](video/413.mp4) |
+| 08.30 | [Belajar Jaringan Pakai ChatGPT dan AI Lain, Amankah Jawabannya?](video/420.mp4) |

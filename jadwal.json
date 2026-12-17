@@ -4358,5 +4358,21 @@
       "ping berhasil web mati",
       "monitoring web"
     ]
+  },
+  "2027-01-13_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/420.mp4",
+    "title": "Belajar Jaringan Pakai ChatGPT dan AI Lain, Amankah Jawabannya?",
+    "description": "AI bisa membantu belajar jaringan, tapi setelan buatannya bisa kurang lengkap. Coba dulu di lab, minta AI membuat soal untuk lo jawab, lalu cocokkan dengan dokumentasi resmi.\n\nPernah dapat jawaban AI soal jaringan yang ternyata salah? Bagian apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#BelajarPakaiAI #Chatbot #LabJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "belajar jaringan pakai ai",
+      "chatgpt jaringan komputer",
+      "konfigurasi router ai",
+      "latihan soal subnet",
+      "ai salah jawab"
+    ]
   }
 }

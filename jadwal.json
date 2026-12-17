@@ -3514,5 +3514,20 @@
       "belanja online aman",
       "rekening bersama"
     ]
+  },
+  "2027-01-08_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/219.mp4",
+    "title": "Pindah File Antar Laptop Tanpa Flashdisk, Cukup Python",
+    "description": "Perintah python3 -m http.server membuka isi folder lewat browser untuk semua alat di jaringan yang sama. Praktis buat di rumah, tapi tanpa password, jadi matikan dengan Ctrl+C begitu selesai.\n\nSelama ini lo pindahin file besar pakai cara apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HTTPServer #TransferLaptop #TrikPython",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "http.server python",
+      "kirim file antar laptop",
+      "transfer file wifi",
+      "tanpa flashdisk"
+    ]
   }
 }

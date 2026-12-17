@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **217 video**. Tekan judul untuk menonton.
+Total di jadwal: **218 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -333,3 +333,4 @@ Total di jadwal: **217 video**. Tekan judul untuk menonton.
 |---|---|
 | 08.00 | [File Diterima Cuma Sepotong? recv Harus Diulang](video/217.mp4) |
 | 08.30 | [Toko Online Palsu: Tanda yang Kelihatan Sebelum Bayar](video/218.mp4) |
+| 09.00 | [Pindah File Antar Laptop Tanpa Flashdisk, Cukup Python](video/219.mp4) |

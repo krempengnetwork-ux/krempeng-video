@@ -4187,5 +4187,20 @@
       "rilis bertahap",
       "update router cabang"
     ]
+  },
+  "2027-01-12_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/245.mp4",
+    "title": "Mau Hapus Satu, Kehapus Semua? Awas Isian Kosong di Kode",
+    "description": "Di Python, teks kosong dianggap cocok dengan semua teks, jadi filter yang isiannya kosong bisa memilih seluruh data. Cek dulu isiannya dan hentikan program kalau kosong sebelum menghapus apa pun.\n\nPernah salah hapus gara-gara satu baris kode? Ceritain, biar yang lain belajar dari situ.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#BugPython #ValidasiInput #Cloudflare #BelajarKoding",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "string kosong python",
+      "validasi input python",
+      "bug hapus data",
+      "outage cloudflare 2026"
+    ]
   }
 }

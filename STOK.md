@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **283 video**. Tekan judul untuk menonton.
+Total di jadwal: **284 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -429,3 +429,4 @@ Total di jadwal: **283 video**. Tekan judul untuk menonton.
 | 12.00 | [Kirim File Lewat WiFi Pelan tapi Nonton Lancar, Kenapa?](video/255.mp4) |
 | 14.00 | [Data Hilang Setelah Container Dihapus? Pakai Docker Volume](video/424.mp4) |
 | 16.00 | [Lima Layanan 99,9% Digabung, Kok Jadi 99,5%? Ini Hitungannya](video/428.mp4) |
+| 18.00 | [asyncio TaskGroup: Satu Tugas Gagal, yang Lain Ikut Berhenti](video/256.mp4) |

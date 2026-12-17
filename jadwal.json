@@ -427,5 +427,20 @@
       "cctv poe",
       "injektor poe"
     ]
+  },
+  "2026-12-22_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/29.mp4",
+    "title": "Muncul IP Address Conflict? Ini Penyebab dan Cara Beresinnya",
+    "description": "IP conflict terjadi kalau dua alat memakai alamat yang sama, biasanya karena ada yang diisi manual. Sambungkan ulang WiFi supaya dapat alamat baru, atau atur DHCP reservation di router supaya rapi.\n\nPesan IP conflict ini munculnya di laptop, printer, atau alat lain?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IPConflict #DHCPReservation #InternetPutusNyambung",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ip conflict",
+      "ip address conflict",
+      "dhcp reservation",
+      "internet putus nyambung"
+    ]
   }
 }

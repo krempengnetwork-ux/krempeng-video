@@ -4639,5 +4639,20 @@
       "cancel task python",
       "structured concurrency"
     ]
+  },
+  "2027-01-14_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/257.mp4",
+    "title": "Buka Folder Kantor Pakai Nama, Bukan IP: Siap-siap NTLM Mati",
+    "description": "Folder bersama yang dibuka lewat alamat IP sering memakai NTLM, cara login lama yang direncanakan Microsoft nonaktif secara bawaan. Biasakan membuka lewat nama server dan mulai data alat yang masih bergantung pada cara lama.\n\nDi kantor lo folder bersama dibuka pakai nama atau angka IP?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NTLM #Kerberos #FolderSharing #ITSupport",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ntlm dimatikan",
+      "kerberos vs ntlm",
+      "folder sharing pakai ip",
+      "smb nama server"
+    ]
   }
 }

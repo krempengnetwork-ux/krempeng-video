@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **279 video**. Tekan judul untuk menonton.
+Total di jadwal: **280 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -425,3 +425,4 @@ Total di jadwal: **279 video**. Tekan judul untuk menonton.
 | 08.30 | [Paket UDP Datang Acak dan Dobel? Beresin Pakai Nomor Urut](video/253.mp4) |
 | 09.00 | [Jadwal Backup Jalan Jam 7 Pagi? Server Lo Pakai Jam UTC](video/425.mp4) |
 | 09.30 | [Jangan Ubah Setelan Jaringan Jumat Sore, Ini Alasannya](video/427.mp4) |
+| 10.00 | [Scam Detection Google Masuk Indonesia, HP Mana yang Dapat?](video/254.mp4) |

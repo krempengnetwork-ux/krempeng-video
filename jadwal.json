@@ -652,5 +652,20 @@
       "dual wan",
       "dua isp satu router"
     ]
+  },
+  "2026-12-25_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/44.mp4",
+    "title": "CGNAT: Alasan CCTV Nggak Bisa Dibuka dari Luar Rumah",
+    "description": "CGNAT membuat satu IP publik dipakai beberapa pelanggan provider, jadi akses dari luar mentok. Bandingkan IP WAN di router dengan hasil situs cek IP. Kalau beda, tanya provider soal IP publik.\n\nIP WAN di router lo sama nggak dengan hasil situs cek IP?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CGNAT #IPWAN #CCTVOnline",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cgnat",
+      "cek ip publik",
+      "cctv tidak bisa online",
+      "ip wan beda"
+    ]
   }
 }

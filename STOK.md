@@ -116,4 +116,4 @@ Total di jadwal: **56 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Kabel LAN Gigabit Cuma Dapat 100 Mbps? Cek Penyebabnya](video/56.mp4) |
+| 08.00 | [Kabel LAN Gigabit Cuma Dapat 100 Mbps? Cek Penyebabnya](https://www.youtube.com/watch?v=5qduMKf_TTk) |

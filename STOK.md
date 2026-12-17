@@ -54,7 +54,7 @@ Total di jadwal: **89 video**. Tekan judul untuk menonton.
 | 12.00 | [Router di Samping Akuarium? Ini Alasan Sinyal WiFi Melemah](https://www.youtube.com/watch?v=4k9iXu4njAI) |
 | 14.00 | [Cara Cek Siapa yang Pakai WiFi Rumah Lo Lewat Router](https://www.youtube.com/watch?v=eJdPWb95wMg) |
 | 16.00 | [Three-Way Handshake: Salaman 3 Langkah Sebelum Web Kebuka](https://www.youtube.com/watch?v=yd-YjjqCT0w) |
-| 18.00 | [WiFi 8 Mulai Muncul: Perlu Ditunggu atau Beli WiFi 7 Aja?](video/89.mp4) |
+| 18.00 | [WiFi 8 Mulai Muncul: Perlu Ditunggu atau Beli WiFi 7 Aja?](https://www.youtube.com/watch?v=j-pcQtyUhxo) |
 
 ## Senin, 21-12-2026
 

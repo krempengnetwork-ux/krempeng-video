@@ -3574,5 +3574,20 @@
       "ip_network strict false",
       "error python jaringan"
     ]
+  },
+  "2027-01-08_14-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/222.mp4",
+    "title": "Chrome Nanya Dulu Sebelum Buka Web? Itu Peringatan HTTP",
+    "description": "Mulai Chrome 154, browser bertanya dulu saat situs publik masih memakai HTTP tanpa enkripsi. Situsnya masih bisa dibuka, tapi jangan isi password atau data kartu di sana.\n\nWeb apa yang bikin Chrome lo mendadak bertanya dulu? Sebut jenis webnya saja ya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ChromeHTTPS #HTTP #KeamananBrowser #TipsInternet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "chrome http warning",
+      "always use secure connections",
+      "web tidak aman",
+      "https"
+    ]
   }
 }

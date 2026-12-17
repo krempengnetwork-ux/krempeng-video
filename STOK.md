@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **221 video**. Tekan judul untuk menonton.
+Total di jadwal: **222 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -337,3 +337,4 @@ Total di jadwal: **221 video**. Tekan judul untuk menonton.
 | 09.30 | [Muncul 429 Too Many Requests? Jangan Dimuat Ulang Terus](video/220.mp4) |
 | 10.00 | [Siapa yang Bikin Gembok HTTPS? Kenalan Sama Buku Catatannya](video/205.mp4) |
 | 12.00 | [Error "has host bits set" di Python: Salah Tulis Alamat Jaringan](video/221.mp4) |
+| 14.00 | [Chrome Nanya Dulu Sebelum Buka Web? Itu Peringatan HTTP](video/222.mp4) |

@@ -3634,5 +3634,20 @@
       "verifikasi ulang paket",
       "ojk modus penipuan"
     ]
+  },
+  "2027-01-09_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/226.mp4",
+    "title": "NAT Type Strict di PS5 atau Xbox? Cek Router Bertumpuk",
+    "description": "NAT strict membuat konsol susah tersambung ke pemain lain. Penyebab yang sering adalah dua router bertumpuk; ubah router kedua ke mode access point, restart konsol, lalu tes lagi.\n\nTipe NAT di konsol lo sekarang apa? Open, Moderate, atau Strict?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NATType #GameOnline #PS5 #Xbox",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "nat type strict",
+      "cara membuka nat ps5",
+      "nat moderate xbox",
+      "double nat game"
+    ]
   }
 }

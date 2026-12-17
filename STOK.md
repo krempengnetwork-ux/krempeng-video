@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **225 video**. Tekan judul untuk menonton.
+Total di jadwal: **226 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -341,3 +341,9 @@ Total di jadwal: **225 video**. Tekan judul untuk menonton.
 | 16.00 | [Petir Sudah Dekat, Jangan Cabut Kabel Router: Ini Waktunya](video/223.mp4) |
 | 18.00 | [Server Python Lambat Saat Ramai? Satu Baris Ini Bedanya](video/224.mp4) |
 | 20.00 | [Kurir Bilang Paket Diretur Lalu Kirim Link? Awas Penipuan](video/225.mp4) |
+
+## Sabtu, 09-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [NAT Type Strict di PS5 atau Xbox? Cek Router Bertumpuk](video/226.mp4) |

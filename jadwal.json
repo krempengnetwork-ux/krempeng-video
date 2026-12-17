@@ -2332,5 +2332,21 @@
       "udp 443",
       "protokol web"
     ]
+  },
+  "2027-01-01_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/148.mp4",
+    "title": "WPA Enterprise: Karyawan Keluar, Password WiFi Nggak Diganti",
+    "description": "WiFi biasa memakai satu password buat semua orang, jadi satu kebocoran bikin repot semuanya. Di mode enterprise, tiap orang punya akun sendiri yang diperiksa server. Ada yang keluar, cukup matikan akunnya.\n\nWiFi kantor lo pakai satu password bareng atau login masing-masing?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WPAEnterprise #WiFiKantor #RADIUS",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "wpa enterprise",
+      "802.1x",
+      "radius server",
+      "wifi kantor aman",
+      "password wifi kantor"
+    ]
   }
 }

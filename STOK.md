@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **147 video**. Tekan judul untuk menonton.
+Total di jadwal: **148 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -228,3 +228,4 @@ Total di jadwal: **147 video**. Tekan judul untuk menonton.
 |---|---|
 | 08.00 | [Alarm Jaringan Diabaikan Tim IT? Ini Dua Penyebabnya](video/146.mp4) |
 | 08.30 | [HTTP/3 dan QUIC: Kenapa Pindah WiFi Nggak Bikin Web Putus?](video/147.mp4) |
+| 09.00 | [WPA Enterprise: Karyawan Keluar, Password WiFi Nggak Diganti](video/148.mp4) |

@@ -4091,5 +4091,21 @@
       "jadwal backup server",
       "pemulihan bencana"
     ]
+  },
+  "2027-01-11_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/409.mp4",
+    "title": "Laptop Lama Jadi Server Rumah: 4 Langkah Awal yang Aman",
+    "description": "Laptop bekas bisa jadi home server: cek baterainya, pasang Linux tanpa desktop, atur supaya tetap nyala waktu ditutup, lalu kunci alamat IP-nya di router. Kontrolnya lewat SSH dari laptop utama.\n\nKalau punya laptop nganggur, lo mau jadikan server buat apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HomeServer #Debian #LaptopBekas #SSH",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "home server laptop bekas",
+      "debian 13 server",
+      "laptop jadi server",
+      "dhcp reservation",
+      "server rumah murah"
+    ]
   }
 }

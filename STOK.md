@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **60 video**. Tekan judul untuk menonton.
+Total di jadwal: **61 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -121,3 +121,9 @@ Total di jadwal: **60 video**. Tekan judul untuk menonton.
 | 09.00 | [Sebelum Router Kereset, Backup Dulu Setelannya Begini](https://www.youtube.com/watch?v=JilfPuMAQ_k) |
 | 09.30 | [Lebar Channel WiFi 20, 40, atau 80 MHz: Pilih yang Mana?](https://www.youtube.com/watch?v=sf9nECkwy6A) |
 | 10.00 | [Kenapa HP Nempel ke WiFi yang Jauh Padahal Ada yang Dekat?](https://www.youtube.com/watch?v=EEYlp7lIuF4) |
+
+## Selasa, 29-12-2026
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [WiFi 5 vs WiFi 6: Perlu Ganti Router Sekarang?](video/61.mp4) |

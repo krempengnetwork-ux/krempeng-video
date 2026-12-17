@@ -1611,6 +1611,22 @@
       "internet umkm"
     ]
   },
+  "2026-12-27_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/123.mp4",
+    "title": "Password WiFi Kuat Masih Bisa Ditembus? Cek Celah Router Ini",
+    "description": "Ada celah di program chip WiFi sebagian router yang bikin orang di dekat rumah bisa masuk tanpa tahu password. Ganti password nggak menolong, yang menutup celah ini cuma update dari pembuat router. Cek tipe router lo di situs resminya.\n\nRouter lo terakhir dapat update kapan? Coba cek, lalu tulis tahunnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CelahRouter #KeamananWiFi #UpdateRouter",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "celah router",
+      "cve-2026-79062",
+      "wifi dibobol",
+      "update router",
+      "keamanan wifi rumah"
+    ]
+  },
   "2026-12-28_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/56.mp4",
     "title": "Kabel LAN Gigabit Cuma Dapat 100 Mbps? Cek Penyebabnya",

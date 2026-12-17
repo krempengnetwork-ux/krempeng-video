@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **122 video**. Tekan judul untuk menonton.
+Total di jadwal: **123 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -158,6 +158,7 @@ Total di jadwal: **122 video**. Tekan judul untuk menonton.
 | 10.00 | [Switch Managed vs Unmanaged: Mana yang Pas Buat Tempat Lo?](https://www.youtube.com/watch?v=4gBGNQf0o1I) |
 | 12.00 | [Cara Cek Nomor Rekening Penipu Sebelum Transfer, Gratis](video/121.mp4) |
 | 14.00 | [Kasir Toko Sering Putus Waktu Ramai? Pisahkan WiFi-nya](video/122.mp4) |
+| 16.00 | [Password WiFi Kuat Masih Bisa Ditembus? Cek Celah Router Ini](video/123.mp4) |
 
 ## Senin, 28-12-2026
 

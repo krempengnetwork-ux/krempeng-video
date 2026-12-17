@@ -4390,5 +4390,21 @@
       "cooldown autoscaling",
       "cloud server"
     ]
+  },
+  "2027-01-13_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/419.mp4",
+    "title": "Arti Kurung Siku dan Kurawal di Dokumentasi Perintah Router",
+    "description": "Di dokumentasi perintah, kurung siku berarti boleh kosong, kurung kurawal berarti wajib memilih, dan garis tegak berarti atau. Alamat IP contoh seperti 203.0.113.x juga jangan disalin mentah.\n\nBagian mana dari dokumentasi teknis yang paling sering bikin lo menyerah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DokumentasiIT #CommandLine #Cisco",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cara baca dokumentasi cisco",
+      "arti kurung siku command",
+      "syntax perintah",
+      "ip dokumentasi 203.0.113",
+      "rfc 5737"
+    ]
   }
 }

@@ -248,10 +248,19 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Pakai AI buat belajar jaringan tanpa ditipu jawabannya
 
 ## L. Tambahan 17-12-2026 (belum dibuat)
-- ValueError "has host bits set": salah nulis alamat jaringan di Python
 - Minta AI menulis skrip jaringan: tiga hal yang dicek sebelum dijalankan (beda dari video 182 dan 188)
 - NTLM dimatikan di Windows: folder kantor dan printer lama yang bisa kena (cek pengumuman Microsoft)
 - Target kecepatan internet rumah dari Komdigi vs kenyataan di rumah (angka cepat berubah, bahas cara ngukurnya)
 - Deteksi penipuan di aplikasi Telepon dan Pesan Google: sudah ada di Indonesia atau belum (cek halaman bantuan)
-- iperf3 di rumah: yang lemot WiFi atau internetnya
 - JSON vs CSV: kapan pakai yang mana
+
+## M. Tambahan 18-12-2026 (belum dibuat)
+- Scam Detection di aplikasi Telepon Google: sudah ada di sebagian Pixel di Indonesia, apa yang dicek (blog.google, Desember 2026)
+- Jeda 3 jam di Perlindungan Lanjutan Android: kapan dipakai dan risikonya (beda dari video Perlindungan Lanjutan)
+- Genset ada tapi nggak nyala waktu listrik padam: kenapa cadangan daya harus diuji (kejadian pusat data 2026)
+- Python 3.15 memakai UTF-8 dari awal: file lama yang bisa berubah hurufnya (beda dari video encoding)
+- TaskGroup di asyncio: satu tugas gagal, yang lain ikut dihentikan
+- safe_substitute vs substitute: kapan template boleh bolong
+- iperf3 -R: kenapa hasil upload dan download WiFi bisa beda
+- Penandatanganan NTLM wajib mulai 2027: alat kantor lama yang perlu didata (cek KB Microsoft, jadwal bisa berubah)
+- Izin relokasi kabel fiber: kenapa internet bisa mati waktu ada galian jalan

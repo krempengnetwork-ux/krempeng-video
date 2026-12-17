@@ -3349,5 +3349,20 @@
       "blocked by cors policy",
       "cara mengatasi cors"
     ]
+  },
+  "2027-01-07_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/208.mp4",
+    "title": "Auracast: Satu HP Siaran ke Banyak Headset Sekaligus",
+    "description": "Auracast bikin HP menyiarkan suara ke banyak headset, dan pendengar bergabung lewat kode QR atau tempel HP. Di Android 17 suara mikrofon juga bisa disiarkan, cocok buat pemandu wisata, tapi masih percobaan.\n\nKalau punya ini, lo pakai buat acara apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Auracast #BluetoothBaru #FiturAndroid",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "auracast adalah",
+      "satu hp banyak headset",
+      "broadcast audio android",
+      "bluetooth le audio"
+    ]
   }
 }

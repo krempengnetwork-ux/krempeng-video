@@ -457,5 +457,20 @@
       "alamat ip habis",
       "dual stack"
     ]
+  },
+  "2026-12-23_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/31.mp4",
+    "title": "Rapat Online Patah-patah? Cek Upload, Bukan Cuma Download",
+    "description": "Download itu data yang masuk, upload itu data yang keluar. Rapat video memakai keduanya sekaligus, jadi upload yang kecil bikin gambar lo putus-putus di layar orang lain. Tunda kirim file besar dan backup foto.\n\nAngka upload di tempat lo berapa Mbps? Bandingin sama download-nya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Upload #Download #RapatOnline",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "upload vs download",
+      "zoom patah patah",
+      "upload lemot",
+      "rapat online lancar"
+    ]
   }
 }

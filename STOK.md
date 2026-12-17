@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **192 video**. Tekan judul untuk menonton.
+Total di jadwal: **193 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -293,3 +293,4 @@ Total di jadwal: **192 video**. Tekan judul untuk menonton.
 | 10.00 | [Hitung Subnet Pakai Python: Bagi Jaringan /24 Jadi Empat](video/190.mp4) |
 | 12.00 | [HP Langsung ke Satelit Tanpa Parabola: Kapan di Indonesia?](video/191.mp4) |
 | 14.00 | [Ditawari Sewa Rekening Bank? Tolak, Nama Lo yang Kena](video/192.mp4) |
+| 16.00 | [Async Python Dijelasin Pakai Pelayan: 3 Tugas Jadi 1 Detik](video/193.mp4) |

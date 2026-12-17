@@ -3139,5 +3139,20 @@
       "rekening penampung",
       "ojk penipuan"
     ]
+  },
+  "2027-01-05_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/193.mp4",
+    "title": "Async Python Dijelasin Pakai Pelayan: 3 Tugas Jadi 1 Detik",
+    "description": "Async bikin satu program mengerjakan hal lain sambil menunggu jawaban server, mirip satu pelayan yang melayani tiga meja. Tiga tugas yang masing-masing menunggu satu detik selesai dalam satu detik, bukan tiga.\n\nBagian mana dari async yang masih bikin lo bingung?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AsyncPython #Asyncio #ProgrammerPemula",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "async python",
+      "asyncio gather",
+      "await artinya",
+      "event loop"
+    ]
   }
 }

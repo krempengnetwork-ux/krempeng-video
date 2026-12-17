@@ -790,5 +790,20 @@
       "mode access point"
     ],
     "youtube": "rsuluL7njPE"
+  },
+  "2026-12-27_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/51.mp4",
+    "title": "Server Itu Apa Sih? Laptop Lo Ternyata Juga Bisa",
+    "description": "Server itu peran, bukan ukuran komputer. Yang melayani permintaan disebut server, yang meminta disebut client, misalnya browser di HP. Mesin khusus dipakai karena harus nyala terus dan kuat melayani banyak orang.\n\nKalau punya server sendiri di rumah, mau lo pakai buat apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ServerClient #ApaItuServer #BelajarServer",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "server adalah",
+      "client server",
+      "beda server dan client",
+      "fungsi server"
+    ]
   }
 }

@@ -562,5 +562,20 @@
       "beda hotspot dan tethering",
       "internet laptop dari hp"
     ]
+  },
+  "2026-12-24_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/38.mp4",
+    "title": "UTP vs STP: Perlu Nggak Beli Kabel LAN Berpelindung?",
+    "description": "STP punya lapisan logam buat menahan gangguan listrik dan cocok di pabrik atau dekat mesin besar, asal pelindungnya di-ground dengan benar. Buat rumah dan kantor biasa, UTP umumnya sudah cukup.\n\nPernah lihat kabel LAN yang dalamnya ada lapisan aluminium? Di mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#UTP #STP #KabelJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "utp vs stp",
+      "kabel stp",
+      "kabel utp",
+      "kabel lan berpelindung"
+    ]
   }
 }

@@ -3289,5 +3289,20 @@
       "notifikasi pembayaran",
       "webhook secret"
     ]
+  },
+  "2027-01-06_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/203.mp4",
+    "title": "Ping ke Amerika Tetap Tinggi? Kecepatan Cahaya Batasnya",
+    "description": "Cahaya di kabel fiber bergerak sekitar 200 ribu kilometer per detik, jadi server berjarak 15 ribu kilometer butuh minimal 150 milidetik pulang pergi. Menambah Mbps nggak memperpendek jarak, pilih server yang dekat.\n\nPing lo ke server game favorit berapa, dan servernya di mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PingTinggi #FiberOptik #Latency",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ping ke amerika tinggi",
+      "latency kecepatan cahaya",
+      "server game terdekat",
+      "kenapa ping tinggi"
+    ]
   }
 }

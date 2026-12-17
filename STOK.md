@@ -158,7 +158,7 @@ Total di jadwal: **149 video**. Tekan judul untuk menonton.
 | 10.00 | [Switch Managed vs Unmanaged: Mana yang Pas Buat Tempat Lo?](https://www.youtube.com/watch?v=4gBGNQf0o1I) |
 | 12.00 | [Cara Cek Nomor Rekening Penipu Sebelum Transfer, Gratis](video/121.mp4) |
 | 14.00 | [Kasir Toko Sering Putus Waktu Ramai? Pisahkan WiFi-nya](video/122.mp4) |
-| 16.00 | [Password WiFi Kuat Masih Bisa Ditembus? Cek Celah Router Ini](video/123.mp4) |
+| 16.00 | [Password WiFi Kuat Belum Cukup? Cek Celah Chip Router Ini](video/123.mp4) |
 | 18.00 | [Instal APK Ditolak di Android? Aturan Baru di Indonesia](video/124.mp4) |
 | 20.00 | [Sinyal HP Turun ke 2G Lalu Masuk SMS Bank? Awas BTS Palsu](video/125.mp4) |
 

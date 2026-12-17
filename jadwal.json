@@ -351,5 +351,20 @@
       "ganti channel wifi",
       "wifi lemot malam hari"
     ]
+  },
+  "2026-12-21_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/24.mp4",
+    "title": "WPA2 atau WPA3: Setelan Keamanan WiFi Mana yang Dipilih?",
+    "description": "WPA3 lebih baru dan lebih tahan terhadap tebakan kata sandi berulang dibanding WPA2. Kalau masih ada alat lama, pakai mode campuran WPA2/WPA3. Hindari WEP dan WiFi tanpa sandi.\n\nRouter lo sudah ada pilihan WPA3 atau mentok di WPA2?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WPA3 #WPA2 #KeamananWiFi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "wpa2 vs wpa3",
+      "keamanan wifi",
+      "setting keamanan router",
+      "wep"
+    ]
   }
 }

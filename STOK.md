@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **23 video**. Tekan judul untuk menonton.
+Total di jadwal: **24 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -49,3 +49,4 @@ Total di jadwal: **23 video**. Tekan judul untuk menonton.
 | 08.00 | [Firewall Itu Apa? Satpam Router yang Nyaring Data Masuk](video/21.mp4) |
 | 08.30 | [Extender atau Mesh? Solusi WiFi Nggak Sampai Lantai 2](video/22.mp4) |
 | 09.00 | [WiFi Lemot Pas Malam? Ganti Channel ke 1, 6, atau 11](video/23.mp4) |
+| 09.30 | [WPA2 atau WPA3: Setelan Keamanan WiFi Mana yang Dipilih?](video/24.mp4) |

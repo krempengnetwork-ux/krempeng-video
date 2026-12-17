@@ -100,7 +100,7 @@ Total di jadwal: **149 video**. Tekan judul untuk menonton.
 | 14.00 | [WiFi Bandara Aman Nggak? Ini Bahaya yang Masih Tersisa](https://www.youtube.com/watch?v=-ajT0XZa9LU) |
 | 16.00 | [Laptop Masih Windows 10? Ini 3 Pilihan Biar Tetap Aman](https://www.youtube.com/watch?v=PoBXKYSJmBQ) |
 | 18.00 | [AI di HP vs AI di Cloud: Tes Pakai Mode Pesawat](https://www.youtube.com/watch?v=ArY_sryrli4) |
-| 20.00 | [Port 2.5G di Router Baru: Kapan Beneran Kepakai?](video/105.mp4) |
+| 20.00 | [Port 2.5G di Router Baru: Kapan Beneran Kepakai?](https://www.youtube.com/watch?v=QjuMujiaz8M) |
 
 ## Kamis, 24-12-2026
 

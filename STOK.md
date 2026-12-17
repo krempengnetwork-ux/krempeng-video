@@ -149,4 +149,4 @@ Total di jadwal: **74 video**. Tekan judul untuk menonton.
 | 08.00 | [Topologi Star: Satu Kabel Rusak, yang Lain Tetap Jalan](https://www.youtube.com/watch?v=cKCfiMmmp2U) |
 | 08.30 | [IP Statis atau Otomatis? Ini Alat yang Butuh Alamat Tetap](https://www.youtube.com/watch?v=MQIHRonFq9c) |
 | 09.00 | [ISP dan IXP: Kenapa Data Antar Provider Nggak Muter Jauh?](https://www.youtube.com/watch?v=CsBTIPHT7H8) |
-| 09.30 | [VPN Kantor Itu Apa? Cara Aman Buka Data Kantor dari Rumah](video/74.mp4) |
+| 09.30 | [VPN Kantor Itu Apa? Cara Aman Buka Data Kantor dari Rumah](https://www.youtube.com/watch?v=9YVouP-jk18) |

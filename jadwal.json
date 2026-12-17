@@ -4485,5 +4485,20 @@
       "ip_interface python",
       "satu subnet atau bukan"
     ]
+  },
+  "2027-01-13_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/251.mp4",
+    "title": "Genset Ada tapi Server Tetap Mati? Cek Pengatur Otomatisnya",
+    "description": "Cadangan listrik bisa gagal bukan karena gensetnya rusak, tapi karena pengatur otomatis salah setel sehingga tidak pernah menyala. Uji UPS dan genset berkala bersama teknisi, lalu catat berapa lama tahannya.\n\nUPS di rumah atau kantor lo tahan berapa menit? Kapan terakhir dites?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Genset #UPS #PusatData #BackupListrik",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "genset tidak nyala otomatis",
+      "uji ups berkala",
+      "data center outage 2026",
+      "cadangan listrik server"
+    ]
   }
 }

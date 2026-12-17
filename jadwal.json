@@ -1133,6 +1133,21 @@
       "nomor esim hilang"
     ]
   },
+  "2026-12-24_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/108.mp4",
+    "title": "CCTV Rumah Bisa Ikut Nyerang Web Orang? Kenali Botnet",
+    "description": "Router dan CCTV yang sandinya bawaan bisa dibobol lalu dikumpulkan jadi botnet buat membanjiri web. Cegah dengan ganti sandi, pasang update, dan cabut alat yang nggak dipakai.\n\nAlat mana di rumah lo yang sandinya masih bawaan pabrik? Ngaku aja.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Botnet #KeamananCCTV #SeranganDDoS",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "botnet adalah",
+      "ddos",
+      "cctv diretas",
+      "keamanan iot"
+    ]
+  },
   "2026-12-25_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/41.mp4",
     "title": "Mati Lampu tapi Internet Tetap Nyala? Pakai UPS Buat Router",

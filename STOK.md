@@ -37,4 +37,4 @@ Total di jadwal: **17 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Modem vs Router: Beda Tugas, Kenapa Sering Jadi Satu Kotak?](https://www.youtube.com/watch?v=8aat1L3nL74) |
-| 08.30 | [MAC Address di HP: Alamat Kedua yang Jarang Orang Tahu](video/17.mp4) |
+| 08.30 | [MAC Address di HP: Alamat Kedua yang Jarang Orang Tahu](https://www.youtube.com/watch?v=5sHJD8axEik) |

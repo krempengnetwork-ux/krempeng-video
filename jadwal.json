@@ -3304,5 +3304,20 @@
       "server game terdekat",
       "kenapa ping tinggi"
     ]
+  },
+  "2027-01-06_18-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/204.mp4",
+    "title": "Error JSON Gara-gara Koma di Ujung? Baca Pesan Errornya",
+    "description": "Koma sebelum kurung tutup bikin file JSON ditolak program. Python memberi tahu jenis salahnya sekaligus baris dan kolomnya, dan lo bisa mengecek file lebih dulu dengan perintah json.tool.\n\nError JSON paling konyol yang pernah lo temui apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ErrorJSON #BelajarNgoding #PythonPemula",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "json trailing comma",
+      "error json python",
+      "json.tool",
+      "validasi json"
+    ]
   }
 }

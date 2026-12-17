@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **203 video**. Tekan judul untuk menonton.
+Total di jadwal: **204 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -309,3 +309,4 @@ Total di jadwal: **203 video**. Tekan judul untuk menonton.
 | 12.00 | [PIN WhatsApp 6 Angka Kini Bisa Diganti Password Panjang](video/201.mp4) |
 | 14.00 | [Webhook vs Polling: Nanya Terus atau Tunggu Dikabari?](video/202.mp4) |
 | 16.00 | [Ping ke Amerika Tetap Tinggi? Kecepatan Cahaya Batasnya](video/203.mp4) |
+| 18.00 | [Error JSON Gara-gara Koma di Ujung? Baca Pesan Errornya](video/204.mp4) |

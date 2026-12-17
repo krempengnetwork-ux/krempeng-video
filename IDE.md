@@ -246,3 +246,12 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Baca dokumentasi resmi tanpa pusing
 - Bikin runbook: catatan yang bisa dipakai jam 3 pagi
 - Pakai AI buat belajar jaringan tanpa ditipu jawabannya
+
+## L. Tambahan 17-12-2026 (belum dibuat)
+- ValueError "has host bits set": salah nulis alamat jaringan di Python
+- Minta AI menulis skrip jaringan: tiga hal yang dicek sebelum dijalankan (beda dari video 182 dan 188)
+- NTLM dimatikan di Windows: folder kantor dan printer lama yang bisa kena (cek pengumuman Microsoft)
+- Target kecepatan internet rumah dari Komdigi vs kenyataan di rumah (angka cepat berubah, bahas cara ngukurnya)
+- Deteksi penipuan di aplikasi Telepon dan Pesan Google: sudah ada di Indonesia atau belum (cek halaman bantuan)
+- iperf3 di rumah: yang lemot WiFi atau internetnya
+- JSON vs CSV: kapan pakai yang mana

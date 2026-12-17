@@ -3454,5 +3454,20 @@
       "settimeout",
       "timeouterror"
     ]
+  },
+  "2027-01-07_18-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/215.mp4",
+    "title": "Nama Kontak Muncul di Layar, tapi Penelepon Asli Bukan?",
+    "description": "Nomor penelepon bisa dipalsukan supaya terlihat seperti kontak lo. Deteksi panggilan palsu di Android bertanya otomatis ke HP asli kontak itu, tapi dua-duanya harus memakai aplikasi Telepon Google.\n\nPernah ditelepon orang yang ngaku keluarga? Ketahuannya dari mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PanggilanPalsu #TeleponPenipu #AndroidAman",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "panggilan palsu android",
+      "nomor telepon dipalsukan",
+      "fake call detection",
+      "telepon google"
+    ]
   }
 }

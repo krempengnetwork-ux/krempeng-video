@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **77 video**. Tekan judul untuk menonton.
+Total di jadwal: **78 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -23,6 +23,7 @@ Total di jadwal: **77 video**. Tekan judul untuk menonton.
 | 10.00 | [Game Lag Padahal Internet Kencang? Kenali Ping dan Jitter](https://www.youtube.com/watch?v=xz7Kj_hoPic) |
 | 12.00 | [IP 169.254 di Laptop: Kenapa Muncul dan Cara Beresinnya](https://www.youtube.com/watch?v=34HWmr9q1K4) |
 | 14.00 | [Halaman Login WiFi Kafe Nggak Muncul? Coba Cara Ini](https://www.youtube.com/watch?v=MtPvIIcL23M) |
+| 16.00 | [Semua Web Dibilang Tidak Aman? Cek Jam di Laptop Lo](video/78.mp4) |
 
 ## Sabtu, 19-12-2026
 

@@ -1127,5 +1127,20 @@
       "tugas tkj"
     ],
     "youtube": "cKCfiMmmp2U"
+  },
+  "2026-12-31_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/72.mp4",
+    "title": "IP Statis atau Otomatis? Ini Alat yang Butuh Alamat Tetap",
+    "description": "Printer, kamera, dan server dicari orang lewat alamatnya, jadi lebih cocok pakai IP tetap yang diatur dari router. HP dan laptop aman pakai IP otomatis walaupun alamatnya bisa berubah.\n\nPrinter di tempat lo sudah dikasih IP tetap atau masih pindah-pindah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IPStatis #IPDinamis #PrinterJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ip statis",
+      "ip dinamis",
+      "printer tidak terdeteksi",
+      "ip tetap printer"
+    ]
   }
 }

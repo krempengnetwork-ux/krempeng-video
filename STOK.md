@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **71 video**. Tekan judul untuk menonton.
+Total di jadwal: **72 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -147,3 +147,4 @@ Total di jadwal: **71 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Topologi Star: Satu Kabel Rusak, yang Lain Tetap Jalan](https://www.youtube.com/watch?v=cKCfiMmmp2U) |
+| 08.30 | [IP Statis atau Otomatis? Ini Alat yang Butuh Alamat Tetap](video/72.mp4) |

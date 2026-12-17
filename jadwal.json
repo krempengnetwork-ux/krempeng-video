@@ -2913,5 +2913,20 @@
       "vpn mobile banking",
       "split tunneling"
     ]
+  },
+  "2027-01-04_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/178.mp4",
+    "title": "Localhost Bisa, dari HP Gagal? Beda 127.0.0.1 dan 0.0.0.0",
+    "description": "Server yang dinyalakan di 127.0.0.1 cuma bisa dibuka dari laptop itu sendiri. Pakai 0.0.0.0 supaya menerima koneksi dari jaringan, buka lewat IP laptop dari HP, lalu tutup lagi setelah selesai tes.\n\nError apa yang muncul di HP waktu lo coba buka web dari laptop?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Localhost #WebDeveloper #PythonIndonesia",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "localhost tidak bisa dibuka dari hp",
+      "127.0.0.1 vs 0.0.0.0",
+      "bind address",
+      "http.server python"
+    ]
   }
 }

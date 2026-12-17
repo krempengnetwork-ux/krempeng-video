@@ -2597,5 +2597,21 @@
       "cek kebocoran data",
       "ganti password"
     ]
+  },
+  "2027-01-02_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/158.mp4",
+    "title": "WiFi 5 GHz Hilang Sendiri? Bisa Jadi Router Lo Dengar Radar",
+    "description": "Sebagian jalur WiFi 5 GHz dipakai bareng radar. Kalau router mendeteksi radar, dia wajib pindah jalur, jadi WiFi 5 GHz bisa hilang sebentar. Kalau sering terjadi, pilih channel 36 sampai 48 di pengaturan router.\n\nWiFi 5 GHz lo pernah menghilang? Rumahnya dekat bandara atau pelabuhan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DFS #WiFi5GHz #ChannelWiFi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "wifi 5ghz hilang",
+      "dfs channel",
+      "radar wifi",
+      "channel 36",
+      "setting channel 5ghz"
+    ]
   }
 }

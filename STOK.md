@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **220 video**. Tekan judul untuk menonton.
+Total di jadwal: **221 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -336,3 +336,4 @@ Total di jadwal: **220 video**. Tekan judul untuk menonton.
 | 09.00 | [Pindah File Antar Laptop Tanpa Flashdisk, Cukup Python](video/219.mp4) |
 | 09.30 | [Muncul 429 Too Many Requests? Jangan Dimuat Ulang Terus](video/220.mp4) |
 | 10.00 | [Siapa yang Bikin Gembok HTTPS? Kenalan Sama Buku Catatannya](video/205.mp4) |
+| 12.00 | [Error "has host bits set" di Python: Salah Tulis Alamat Jaringan](video/221.mp4) |

@@ -3559,5 +3559,20 @@
       "gembok https",
       "android 17 keamanan"
     ]
+  },
+  "2027-01-08_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/221.mp4",
+    "title": "Error \"has host bits set\" di Python: Salah Tulis Alamat Jaringan",
+    "description": "ValueError has host bits set muncul karena yang ditulis alamat satu alat, bukan alamat jaringannya. Untuk /24 tulis ujungnya .0, atau pakai strict=False supaya modul ipaddress merapikannya.\n\nPernah mentok di pesan error Python yang mana? Tulis pesannya, siapa tahu jadi bahan berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PythonIpaddress #ValueError #Subnetting #BelajarPython",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "python ipaddress",
+      "has host bits set",
+      "ip_network strict false",
+      "error python jaringan"
+    ]
   }
 }

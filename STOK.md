@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **252 video**. Tekan judul untuk menonton.
+Total di jadwal: **253 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -383,3 +383,4 @@ Total di jadwal: **252 video**. Tekan judul untuk menonton.
 | 10.00 | [Laptop Lama Jadi Server Rumah: 4 Langkah Awal yang Aman](video/409.mp4) |
 | 12.00 | [Kubernetes Service Buat Pemula, dan Nasib Ingress NGINX](video/404.mp4) |
 | 14.00 | [Runbook Itu Apa? Panduan Biar Nggak Panik Saat Server Mati](video/411.mp4) |
+| 16.00 | [Edge Computing di Kamera Pintar: Kenapa Upload Jadi Irit](video/405.mp4) |

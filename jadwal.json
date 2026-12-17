@@ -4139,5 +4139,21 @@
       "sop gangguan server",
       "on call"
     ]
+  },
+  "2027-01-11_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/405.mp4",
+    "title": "Edge Computing di Kamera Pintar: Kenapa Upload Jadi Irit",
+    "description": "Edge computing artinya data diolah di dekat sumbernya. Pada kamera pintar, deteksi orang bisa jalan di kameranya sendiri, jadi yang dikirim cukup kejadian penting dan internet rumah lebih hemat.\n\nKamera di rumah lo mendeteksi orang langsung di alatnya atau lewat cloud?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#EdgeComputing #KameraPintar #SmartHome",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "edge computing adalah",
+      "kamera ai",
+      "deteksi orang di kamera",
+      "cctv hemat bandwidth",
+      "edge vs cloud"
+    ]
   }
 }

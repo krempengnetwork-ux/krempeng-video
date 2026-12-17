@@ -22,7 +22,7 @@ Total di jadwal: **77 video**. Tekan judul untuk menonton.
 | 09.30 | [Internet Nyala tapi Web Nggak Kebuka? Cek DNS](https://www.youtube.com/watch?v=M7C5si9SeYw) |
 | 10.00 | [Game Lag Padahal Internet Kencang? Kenali Ping dan Jitter](https://www.youtube.com/watch?v=xz7Kj_hoPic) |
 | 12.00 | [IP 169.254 di Laptop: Kenapa Muncul dan Cara Beresinnya](https://www.youtube.com/watch?v=34HWmr9q1K4) |
-| 14.00 | [Halaman Login WiFi Kafe Nggak Muncul? Coba Cara Ini](video/77.mp4) |
+| 14.00 | [Halaman Login WiFi Kafe Nggak Muncul? Coba Cara Ini](https://www.youtube.com/watch?v=MtPvIIcL23M) |
 
 ## Sabtu, 19-12-2026
 

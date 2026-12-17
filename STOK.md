@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **155 video**. Tekan judul untuk menonton.
+Total di jadwal: **156 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -236,3 +236,9 @@ Total di jadwal: **155 video**. Tekan judul untuk menonton.
 | 16.00 | [Akun Dibajak Padahal OTP Nyala? Kenali Pencurian Sesi Login](video/153.mp4) |
 | 18.00 | [Wajib Ganti Password Tiap 3 Bulan? Aturan Barunya Beda](video/154.mp4) |
 | 20.00 | [VPN Gratis Bisa Menjual Internet Lo? Ini Cara Kerjanya](video/155.mp4) |
+
+## Sabtu, 02-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [Diminta Share Screen Sama Orang Bank? Tutup Teleponnya](video/156.mp4) |

@@ -8,16 +8,18 @@ on:
         options: [cek, upload]
         default: cek
       jumlah:
-        description: Jumlah video kalau upload (paling banyak 15)
+        description: Jumlah video kalau upload (paling banyak 60)
         default: "1"
   # Langsung jalan begitu ada video baru di jadwal.
   push:
     branches: [main]
     paths: [jadwal.json]
-  # Cadangan tiap hari jam 15.17 dan 22.47 WIB, untuk video yang kena batas harian YouTube.
+  # Cadangan tiap hari jam 10.17, 13.47, 15.17, dan 22.47 WIB, untuk video yang kena batas harian YouTube.
   schedule:
     - cron: "47 15 * * *"
     - cron: "17 8 * * *"
+    - cron: "17 3 * * *"
+    - cron: "47 6 * * *"
 permissions:
   contents: write
 concurrency:
@@ -37,7 +39,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           PERINTAH: ${{ inputs.perintah || 'upload' }}
-          JUMLAH: ${{ inputs.jumlah || '15' }}
+          JUMLAH: ${{ inputs.jumlah || '60' }}
         run: python3 konektor/youtube.py "$PERINTAH" "$JUMLAH"
       - name: Simpan catatan jadwal
         if: always() && inputs.perintah != 'cek'

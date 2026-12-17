@@ -124,7 +124,7 @@ def main():
     if perintah != "upload":
         raise Gagal("perintah hanya cek atau upload")
     simpan(j)
-    for k in antre[: max(0, min(int(sys.argv[2]), 15))]:
+    for k in antre[: max(0, min(int(sys.argv[2]), 60))]:
         if not os.path.exists(os.path.join(ROOT, "video", os.path.basename(j[k]["video"]))):
             print(f"Dilewati {k}: file video belum ada")
             continue

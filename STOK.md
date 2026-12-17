@@ -128,4 +128,4 @@ Total di jadwal: **63 video**. Tekan judul untuk menonton.
 |---|---|
 | 08.00 | [WiFi 5 vs WiFi 6: Perlu Ganti Router Sekarang?](https://www.youtube.com/watch?v=gvI2bIt56OU) |
 | 08.30 | [Beamforming di Router: Sinyal WiFi Diarahkan ke HP Lo](https://www.youtube.com/watch?v=7QgB9pAlnns) |
-| 09.00 | [UPnP di Router: Praktis, tapi Bisa Buka Port Tanpa Izin](video/63.mp4) |
+| 09.00 | [UPnP di Router: Praktis, tapi Bisa Buka Port Tanpa Izin](https://www.youtube.com/watch?v=Z3M1gDGB14g) |

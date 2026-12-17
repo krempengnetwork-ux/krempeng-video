@@ -4075,5 +4075,21 @@
       "gns3 pemula",
       "simulator jaringan"
     ]
+  },
+  "2027-01-11_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/403.mp4",
+    "title": "RPO dan RTO: Dua Angka yang Dicek Sebelum Server Rusak",
+    "description": "RPO adalah batas data yang boleh hilang, RTO adalah batas lama layanan boleh berhenti. Dari dua angka ini, lo bisa menentukan seberapa sering backup dan seberapa cepat pemulihan harus selesai.\n\nKalau server toko lo rusak sekarang, backup terakhirnya jam berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RPO #RTO #DisasterRecovery #Backup",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "rpo dan rto",
+      "recovery point objective",
+      "recovery time objective",
+      "jadwal backup server",
+      "pemulihan bencana"
+    ]
   }
 }

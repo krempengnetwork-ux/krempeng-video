@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **248 video**. Tekan judul untuk menonton.
+Total di jadwal: **249 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -379,3 +379,4 @@ Total di jadwal: **248 video**. Tekan judul untuk menonton.
 | 08.00 | [P95 Itu Apa? Rata-rata Web Cepat tapi Banyak yang Ngeluh](video/402.mp4) |
 | 08.30 | [File Hosts di Windows: Kenapa Web Bisa Nyasar ke Halaman Lain](video/244.mp4) |
 | 09.00 | [Lab Jaringan Gratis di Laptop: Packet Tracer, CML, atau GNS3?](video/410.mp4) |
+| 09.30 | [RPO dan RTO: Dua Angka yang Dicek Sebelum Server Rusak](video/403.mp4) |

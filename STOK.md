@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **254 video**. Tekan judul untuk menonton.
+Total di jadwal: **255 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -385,3 +385,4 @@ Total di jadwal: **254 video**. Tekan judul untuk menonton.
 | 14.00 | [Runbook Itu Apa? Panduan Biar Nggak Panik Saat Server Mati](video/411.mp4) |
 | 16.00 | [Edge Computing di Kamera Pintar: Kenapa Upload Jadi Irit](video/405.mp4) |
 | 18.00 | [Blameless Postmortem: Laporan Gangguan Tanpa Cari Kambing Hitam](video/408.mp4) |
+| 20.00 | [Jangan Pasang Update ke Semua Server Sekaligus, Coba 5% Dulu](video/407.mp4) |

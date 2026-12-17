@@ -4171,5 +4171,21 @@
       "incident report",
       "human error"
     ]
+  },
+  "2027-01-11_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/407.mp4",
+    "title": "Jangan Pasang Update ke Semua Server Sekaligus, Coba 5% Dulu",
+    "description": "Pasang update bertahap: mulai dari sedikit pengguna, pantau error, lalu tambah pelan-pelan. Kalau hasilnya aneh, kembalikan ke versi lama dulu dan cari penyebabnya setelah layanan normal.\n\nPernah ada update yang bikin satu kantor berhenti kerja? Ceritanya gimana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CanaryRelease #Rollback #DevOps",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "canary release adalah",
+      "rollback update",
+      "update server aman",
+      "rilis bertahap",
+      "update router cabang"
+    ]
   }
 }

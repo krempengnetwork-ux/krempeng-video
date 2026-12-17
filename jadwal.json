@@ -2109,6 +2109,22 @@
       "troubleshoot dns"
     ]
   },
+  "2026-12-30_18-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/139.mp4",
+    "title": "Printer Kantor Offline Padahal Nyala? Cek Alamat IP-nya",
+    "description": "Printer jaringan sering terbaca offline karena alamat IP-nya berubah, sementara laptop masih mengirim ke alamat lama. Cetak halaman info jaringan, cocokkan dengan port printer di Windows, lalu pesankan alamat tetap di router.\n\nPrinter di kantor lo paling sering ngambek kenapa? Offline, macet, atau tinta?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PrinterOffline #IPPrinter #ITSupport",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "printer offline",
+      "ip printer berubah",
+      "printer jaringan tidak terdeteksi",
+      "setting ip printer",
+      "port printer windows"
+    ]
+  },
   "2026-12-31_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/71.mp4",
     "title": "Topologi Star: Satu Kabel Rusak, yang Lain Tetap Jalan",

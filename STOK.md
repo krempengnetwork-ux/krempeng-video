@@ -85,7 +85,7 @@ Total di jadwal: **103 video**. Tekan judul untuk menonton.
 | 14.00 | [Enkripsi Tahan Kuantum: Kenapa Gembok Internet Mulai Diganti?](https://www.youtube.com/watch?v=hkiwEI6r8Q8) |
 | 16.00 | [DNS Terenkripsi: Apa yang Terlindungi dan Apa yang Tetap Terlihat](https://www.youtube.com/watch?v=VVGDExgtkaE) |
 | 18.00 | [HP Muncul Dobel di Daftar Router? Ini Gara-gara MAC Acak](https://www.youtube.com/watch?v=YRR4UQjigJk) |
-| 20.00 | [QRIS Palsu Ditempel di Toko: Cek Nama Ini Sebelum Bayar](video/100.mp4) |
+| 20.00 | [QRIS Palsu Ditempel di Toko: Cek Nama Ini Sebelum Bayar](https://www.youtube.com/watch?v=Lr2otXoS7b8) |
 
 ## Rabu, 23-12-2026
 
@@ -96,7 +96,7 @@ Total di jadwal: **103 video**. Tekan judul untuk menonton.
 | 09.00 | [TCP vs UDP: Kenapa Video Call Boleh Putus, Download Nggak?](https://www.youtube.com/watch?v=mq8-FGFcDqo) |
 | 09.30 | [Cara Pakai Tracert Buat Nyari di Mana Internet Lo Macet](https://www.youtube.com/watch?v=--gxZDtdewc) |
 | 10.00 | [QoS di Router: Rapat Tetap Lancar Walau Ada yang Download](https://www.youtube.com/watch?v=8pCQ94LwxNU) |
-| 12.00 | [Undangan Nikah Bentuk APK di WhatsApp? Jangan Diklik](video/101.mp4) |
+| 12.00 | [Undangan Nikah Bentuk APK di WhatsApp? Jangan Diklik](https://www.youtube.com/watch?v=WZLXqHvSbXg) |
 | 14.00 | [WiFi Bandara Aman Nggak? Ini Bahaya yang Masih Tersisa](video/102.mp4) |
 | 16.00 | [Laptop Masih Windows 10? Ini 3 Pilihan Biar Tetap Aman](video/103.mp4) |
 

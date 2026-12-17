@@ -577,5 +577,20 @@
       "kabel utp",
       "kabel lan berpelindung"
     ]
+  },
+  "2026-12-24_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/39.mp4",
+    "title": "RJ45 vs RJ11: Mirip, tapi Jangan Sampai Salah Colok",
+    "description": "RJ11 berukuran kecil dan dipakai kabel telepon, sedangkan RJ45 lebih lebar dengan 8 pin buat kabel LAN. Memaksa RJ11 masuk port LAN bisa membengkokkan pin, jadi hitung dulu pin emasnya.\n\nAda nggak kabel telepon lama yang masih nyimpen di laci rumah lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RJ45 #RJ11 #KonektorLAN",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "rj45 vs rj11",
+      "konektor rj45",
+      "kabel telepon",
+      "port lan"
+    ]
   }
 }

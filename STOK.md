@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **173 video**. Tekan judul untuk menonton.
+Total di jadwal: **174 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -264,3 +264,4 @@ Total di jadwal: **173 video**. Tekan judul untuk menonton.
 | 12.00 | [Cloud Gaming Butuh Internet Berapa Mbps? Ping Lebih Penting](video/171.mp4) |
 | 14.00 | [Akun Google Terkunci? Siapkan Kontak Pemulihan dari Sekarang](video/172.mp4) |
 | 16.00 | [Restart Router Bisa Hapus Virus? Ini yang Benar dan yang Nggak](video/173.mp4) |
+| 18.00 | [Internet Rumah 1,4 GHz: Apa Bedanya dan Cocok Buat Siapa?](video/174.mp4) |

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **183 video**. Tekan judul untuk menonton.
+Total di jadwal: **184 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -279,3 +279,4 @@ Total di jadwal: **183 video**. Tekan judul untuk menonton.
 | 12.00 | [Dua Pesan TCP Nempel Jadi Satu? Ini Sebab dan Solusinya](video/181.mp4) |
 | 14.00 | [Paket Karangan AI: Cek Ini Sebelum Ketik pip install](video/182.mp4) |
 | 16.00 | [Headset Bluetooth Putus-putus? Bisa Jadi Rebutan Sama WiFi](video/183.mp4) |
+| 18.00 | [Connection Refused vs Timed Out: Beda Arti, Beda Cara Cek](video/184.mp4) |

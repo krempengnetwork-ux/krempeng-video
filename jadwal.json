@@ -2709,5 +2709,21 @@
       "mendapatkan alamat ip terus",
       "wifi tempat ramai"
     ]
+  },
+  "2027-01-02_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/165.mp4",
+    "title": "Zero Trust Itu Apa? Kenapa Kantor Nggak Asal Percaya Lagi",
+    "description": "Zero trust berarti tidak ada orang atau perangkat yang otomatis dipercaya, termasuk yang sudah di dalam jaringan kantor. Tiap akses diperiksa dan izinnya secukupnya. Mulai dari login dua langkah dan mencabut akses yang tidak dipakai.\n\nDi kantor lo, akun karyawan yang sudah keluar langsung dimatikan nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ZeroTrust #KeamananJaringan #AksesKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "zero trust adalah",
+      "keamanan jaringan kantor",
+      "akses karyawan",
+      "login dua langkah",
+      "least privilege"
+    ]
   }
 }

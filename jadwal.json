@@ -1103,6 +1103,21 @@
     ],
     "youtube": "XoDK7IcCJG8"
   },
+  "2026-12-24_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/106.mp4",
+    "title": "Internet Satelit Orbit Rendah: Kenapa Pingnya Jauh Lebih Kecil?",
+    "description": "Satelit lama berada sekitar 35 ribu km di atas bumi sehingga jeda datanya besar. Satelit orbit rendah cuma ratusan km, jadi pingnya turun ke puluhan milidetik, walau hujan deras tetap bisa mengganggu.\n\nDi tempat lo masih ada daerah yang cuma bisa pakai internet satelit?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#InternetSatelit #OrbitRendah #SatelitLEO",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "internet satelit",
+      "leo vs geo",
+      "ping satelit",
+      "internet daerah terpencil"
+    ]
+  },
   "2026-12-25_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/41.mp4",
     "title": "Mati Lampu tapi Internet Tetap Nyala? Pakai UPS Buat Router",

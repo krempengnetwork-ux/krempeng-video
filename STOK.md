@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **105 video**. Tekan judul untuk menonton.
+Total di jadwal: **106 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -111,6 +111,7 @@ Total di jadwal: **105 video**. Tekan judul untuk menonton.
 | 09.00 | [UTP vs STP: Perlu Nggak Beli Kabel LAN Berpelindung?](https://www.youtube.com/watch?v=Skrh_--y68s) |
 | 09.30 | [RJ45 vs RJ11: Mirip, tapi Jangan Sampai Salah Colok](https://www.youtube.com/watch?v=U9uCao9HX1c) |
 | 10.00 | [Urutan Kabel LAN T568B: 8 Warna dan Letak yang Sering Salah](https://www.youtube.com/watch?v=XoDK7IcCJG8) |
+| 12.00 | [Internet Satelit Orbit Rendah: Kenapa Pingnya Jauh Lebih Kecil?](video/106.mp4) |
 
 ## Jumat, 25-12-2026
 

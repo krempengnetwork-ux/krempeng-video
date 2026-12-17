@@ -306,5 +306,20 @@
       "subnetting pemula",
       "kelas ip"
     ]
+  },
+  "2026-12-21_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/21.mp4",
+    "title": "Firewall Itu Apa? Satpam Router yang Nyaring Data Masuk",
+    "description": "Firewall memeriksa tiap data yang lewat pakai daftar aturan. Balasan yang lo minta boleh masuk, sedangkan data yang datang tanpa diminta biasanya ditolak. Firewall bukan antivirus, jadi asal aplikasi tetap harus dicek.\n\nFirewall di laptop lo sekarang statusnya nyala atau mati?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Firewall #KeamananJaringan #SatpamJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "firewall",
+      "fungsi firewall",
+      "firewall router",
+      "beda firewall dan antivirus"
+    ]
   }
 }

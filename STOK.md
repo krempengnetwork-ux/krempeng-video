@@ -68,33 +68,33 @@ Total di jadwal: **47 video**. Tekan judul untuk menonton.
 |---|---|
 | 08.00 | [Rapat Online Patah-patah? Cek Upload, Bukan Cuma Download](https://www.youtube.com/watch?v=j3CxfhPkaU8) |
 | 08.30 | [Cara Speedtest yang Benar: 3 Langkah Sebelum Komplain](https://www.youtube.com/watch?v=5CBVBVcICII) |
-| 09.00 | [TCP vs UDP: Kenapa Video Call Boleh Putus, Download Nggak?](video/33.mp4) |
-| 09.30 | [Cara Pakai Tracert Buat Nyari di Mana Internet Lo Macet](video/34.mp4) |
-| 10.00 | [QoS di Router: Rapat Tetap Lancar Walau Ada yang Download](video/35.mp4) |
+| 09.00 | [TCP vs UDP: Kenapa Video Call Boleh Putus, Download Nggak?](https://www.youtube.com/watch?v=mq8-FGFcDqo) |
+| 09.30 | [Cara Pakai Tracert Buat Nyari di Mana Internet Lo Macet](https://www.youtube.com/watch?v=--gxZDtdewc) |
+| 10.00 | [QoS di Router: Rapat Tetap Lancar Walau Ada yang Download](https://www.youtube.com/watch?v=8pCQ94LwxNU) |
 
 ## Kamis, 24-12-2026
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Sinyal WiFi Berapa dBm yang Bagus? Cara Baca Angka Minus](video/36.mp4) |
-| 08.30 | [Hotspot HP atau USB Tethering: Mana yang Lebih Stabil?](video/37.mp4) |
-| 09.00 | [UTP vs STP: Perlu Nggak Beli Kabel LAN Berpelindung?](video/38.mp4) |
-| 09.30 | [RJ45 vs RJ11: Mirip, tapi Jangan Sampai Salah Colok](video/39.mp4) |
-| 10.00 | [Urutan Kabel LAN T568B: 8 Warna dan Letak yang Sering Salah](video/40.mp4) |
+| 08.00 | [Sinyal WiFi Berapa dBm yang Bagus? Cara Baca Angka Minus](https://www.youtube.com/watch?v=EWWvgtggjcU) |
+| 08.30 | [Hotspot HP atau USB Tethering: Mana yang Lebih Stabil?](https://www.youtube.com/watch?v=KBLJ_DfUqek) |
+| 09.00 | [UTP vs STP: Perlu Nggak Beli Kabel LAN Berpelindung?](https://www.youtube.com/watch?v=Skrh_--y68s) |
+| 09.30 | [RJ45 vs RJ11: Mirip, tapi Jangan Sampai Salah Colok](https://www.youtube.com/watch?v=U9uCao9HX1c) |
+| 10.00 | [Urutan Kabel LAN T568B: 8 Warna dan Letak yang Sering Salah](https://www.youtube.com/watch?v=XoDK7IcCJG8) |
 
 ## Jumat, 25-12-2026
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Mati Lampu tapi Internet Tetap Nyala? Pakai UPS Buat Router](video/41.mp4) |
-| 08.30 | [CDN Itu Apa? Kenapa Video dari Luar Negeri Tetap Cepat](video/42.mp4) |
-| 09.00 | [Punya Dua Internet? Bedanya Failover dan Load Balancing](video/43.mp4) |
-| 09.30 | [CGNAT: Alasan CCTV Nggak Bisa Dibuka dari Luar Rumah](video/44.mp4) |
-| 10.00 | [Sebelum Port Forwarding CCTV, Pahami Dulu Risikonya](video/45.mp4) |
+| 08.00 | [Mati Lampu tapi Internet Tetap Nyala? Pakai UPS Buat Router](https://www.youtube.com/watch?v=U6Wl7TY0SmY) |
+| 08.30 | [CDN Itu Apa? Kenapa Video dari Luar Negeri Tetap Cepat](https://www.youtube.com/watch?v=s9g0mIy1TN4) |
+| 09.00 | [Punya Dua Internet? Bedanya Failover dan Load Balancing](https://www.youtube.com/watch?v=dt54y_mFPUg) |
+| 09.30 | [CGNAT: Alasan CCTV Nggak Bisa Dibuka dari Luar Rumah](https://www.youtube.com/watch?v=5Cx4xcRoseQ) |
+| 10.00 | [Sebelum Port Forwarding CCTV, Pahami Dulu Risikonya](https://www.youtube.com/watch?v=JIXHDPv0J58) |
 
 ## Sabtu, 26-12-2026
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [ARP Itu Apa? Cara Laptop Nemuin Printer di Jaringan](video/46.mp4) |
-| 08.30 | [SSH vs Telnet: Cara Aman Masuk ke Router dari Jauh](video/47.mp4) |
+| 08.00 | [ARP Itu Apa? Cara Laptop Nemuin Printer di Jaringan](https://www.youtube.com/watch?v=sJvqftougXI) |
+| 08.30 | [SSH vs Telnet: Cara Aman Masuk ke Router dari Jauh](https://www.youtube.com/watch?v=b6UUDz1WciQ) |

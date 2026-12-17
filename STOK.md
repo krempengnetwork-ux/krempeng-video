@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **169 video**. Tekan judul untuk menonton.
+Total di jadwal: **170 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -260,3 +260,4 @@ Total di jadwal: **169 video**. Tekan judul untuk menonton.
 | 08.30 | [netstat -ano: Lihat Program yang Diam-diam Pakai Internet](video/167.mp4) |
 | 09.00 | [Smart TV Bisa Mencatat Tontonan Lo? Begini Cara Matikannya](video/168.mp4) |
 | 09.30 | [Undangan Aneh Muncul di Google Calendar? Matikan Setelan Ini](video/169.mp4) |
+| 10.00 | [Link Aggregation: 2 Kabel LAN ke NAS, Kok Nggak 2x Cepat?](video/170.mp4) |

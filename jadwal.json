@@ -2789,5 +2789,21 @@
       "setelan google calendar",
       "tagihan palsu"
     ]
+  },
+  "2027-01-03_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/170.mp4",
+    "title": "Link Aggregation: 2 Kabel LAN ke NAS, Kok Nggak 2x Cepat?",
+    "description": "Menggabungkan dua kabel LAN tidak otomatis bikin satu laptop lebih cepat menyalin file. Manfaatnya terasa kalau banyak orang membuka NAS bersamaan, dan sebagai cadangan kalau satu kabel putus. Untuk satu laptop, port 2.5G lebih cocok.\n\nNAS lo punya dua port LAN? Yang satu lagi dipakai atau nganggur?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LinkAggregation #NASRumahan #LACP",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "link aggregation",
+      "lacp nas",
+      "dua kabel lan",
+      "bonding lan",
+      "nas lambat"
+    ]
   }
 }

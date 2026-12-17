@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **70 video**. Tekan judul untuk menonton.
+Total di jadwal: **71 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -141,3 +141,9 @@ Total di jadwal: **70 video**. Tekan judul untuk menonton.
 | 09.00 | [Kabel Straight vs Cross: Masih Perlu Dibedain Nggak?](https://www.youtube.com/watch?v=KGTR3xnOLKU) |
 | 09.30 | [Patch Panel Buat Apa? Biar Kabel Kantor Nggak Kusut Lagi](https://www.youtube.com/watch?v=S7lj4snAXZk) |
 | 10.00 | [Web Bisa Dibuka Orang Lain tapi Lo Nggak? Coba Flush DNS](https://www.youtube.com/watch?v=jOodKRXdL08) |
+
+## Kamis, 31-12-2026
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [Topologi Star: Satu Kabel Rusak, yang Lain Tetap Jalan](video/71.mp4) |

@@ -1111,5 +1111,20 @@
       "web tidak bisa dibuka di laptop"
     ],
     "youtube": "jOodKRXdL08"
+  },
+  "2026-12-31_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/71.mp4",
+    "title": "Topologi Star: Satu Kabel Rusak, yang Lain Tetap Jalan",
+    "description": "Di topologi star, tiap alat punya kabel sendiri ke satu pusat, biasanya switch. Satu kabel putus cuma mematikan satu alat, beda dengan topologi bus. Kelemahannya, kalau switch mati semua ikut putus.\n\nCoba gambar jaringan rumah lo, bentuknya bintang bukan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TopologiStar #TopologiBus #TopologiJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "topologi star",
+      "topologi bus",
+      "macam topologi jaringan",
+      "tugas tkj"
+    ]
   }
 }

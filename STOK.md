@@ -111,11 +111,11 @@ Total di jadwal: **230 video**. Tekan judul untuk menonton.
 | 09.00 | [UTP vs STP: Perlu Nggak Beli Kabel LAN Berpelindung?](https://www.youtube.com/watch?v=Skrh_--y68s) |
 | 09.30 | [RJ45 vs RJ11: Mirip, tapi Jangan Sampai Salah Colok](https://www.youtube.com/watch?v=U9uCao9HX1c) |
 | 10.00 | [Urutan Kabel LAN T568B: 8 Warna dan Letak yang Sering Salah](https://www.youtube.com/watch?v=XoDK7IcCJG8) |
-| 12.00 | [Internet Satelit Orbit Rendah: Kenapa Pingnya Jauh Lebih Kecil?](video/106.mp4) |
-| 14.00 | [HP Rusak dan Nomor Lo eSIM? Siapkan Ini dari Sekarang](video/107.mp4) |
-| 16.00 | [CCTV Rumah Bisa Ikut Nyerang Web Orang? Kenali Botnet](video/108.mp4) |
-| 18.00 | [Masa Berlaku Sertifikat SSL Dipotong: Pemilik Web Wajib Cek](video/109.mp4) |
-| 20.00 | [Cara Tahu HP Lo Sudah Dapat IPv6 dari Operator](video/110.mp4) |
+| 12.00 | [Internet Satelit Orbit Rendah: Kenapa Pingnya Jauh Lebih Kecil?](https://www.youtube.com/watch?v=Kc28qBLLYL4) |
+| 14.00 | [HP Rusak dan Nomor Lo eSIM? Siapkan Ini dari Sekarang](https://www.youtube.com/watch?v=8r2dVQZNOK4) |
+| 16.00 | [CCTV Rumah Bisa Ikut Nyerang Web Orang? Kenali Botnet](https://www.youtube.com/watch?v=6yHrkLueJdQ) |
+| 18.00 | [Masa Berlaku Sertifikat SSL Dipotong: Pemilik Web Wajib Cek](https://www.youtube.com/watch?v=v6_MBOJX9z4) |
+| 20.00 | [Cara Tahu HP Lo Sudah Dapat IPv6 dari Operator](https://www.youtube.com/watch?v=ggUIth7m7AA) |
 
 ## Jumat, 25-12-2026
 
@@ -126,11 +126,11 @@ Total di jadwal: **230 video**. Tekan judul untuk menonton.
 | 09.00 | [Punya Dua Internet? Bedanya Failover dan Load Balancing](https://www.youtube.com/watch?v=dt54y_mFPUg) |
 | 09.30 | [CGNAT: Alasan CCTV Nggak Bisa Dibuka dari Luar Rumah](https://www.youtube.com/watch?v=5Cx4xcRoseQ) |
 | 10.00 | [Sebelum Port Forwarding CCTV, Pahami Dulu Risikonya](https://www.youtube.com/watch?v=JIXHDPv0J58) |
-| 12.00 | [WiFi Sensing: Router Bisa Deteksi Gerakan Tanpa Kamera](video/111.mp4) |
-| 14.00 | [Folder NAS Nggak Bisa Dibuka di Windows 11? Ini Sebabnya](video/112.mp4) |
-| 16.00 | [OTP SMS atau Aplikasi Autentikator: Mana yang Lebih Kuat?](video/113.mp4) |
-| 18.00 | [Ekstensi Browser Bisa Berubah Jahat, Cek Izinnya Sekarang](video/114.mp4) |
-| 20.00 | [Aturan Backup 3-2-1: Cara Simpan Foto Biar Nggak Hilang](video/115.mp4) |
+| 12.00 | [WiFi Sensing: Router Bisa Deteksi Gerakan Tanpa Kamera](https://www.youtube.com/watch?v=TvcHOfQZmrg) |
+| 14.00 | [Folder NAS Nggak Bisa Dibuka di Windows 11? Ini Sebabnya](https://www.youtube.com/watch?v=fiNgGAqG9P4) |
+| 16.00 | [OTP SMS atau Aplikasi Autentikator: Mana yang Lebih Kuat?](https://www.youtube.com/watch?v=uOxTvLbZH6Q) |
+| 18.00 | [Ekstensi Browser Bisa Berubah Jahat, Cek Izinnya Sekarang](https://www.youtube.com/watch?v=LqbteFJfW_E) |
+| 20.00 | [Aturan Backup 3-2-1: Cara Simpan Foto Biar Nggak Hilang](https://www.youtube.com/watch?v=cuAt8b_VqbA) |
 
 ## Sabtu, 26-12-2026
 
@@ -141,11 +141,11 @@ Total di jadwal: **230 video**. Tekan judul untuk menonton.
 | 09.00 | [Model OSI Singkat: Urutan Ngecek Internet Mati dari Bawah](https://www.youtube.com/watch?v=-Cz_IrE8bC4) |
 | 09.30 | [Fiber Optik vs Kabel Tembaga: Beda Jarak dan Pantangannya](https://www.youtube.com/watch?v=57LXl7Lx62g) |
 | 10.00 | [Router Baru di Belakang Router Provider? Awas Double NAT](https://www.youtube.com/watch?v=rsuluL7njPE) |
-| 12.00 | [BGP dan RPKI: Kenapa Web Bisa Hilang Padahal Server Sehat?](video/116.mp4) |
-| 14.00 | [Kabel Laut Putus: Kenapa Internet Sepulau Bisa Lambat?](video/117.mp4) |
-| 16.00 | [Banyak Aplikasi Mati Barengan? Belum Tentu Internet Lo](video/118.mp4) |
-| 18.00 | [Logo 5G tapi Rasanya 4G? Kenali Bedanya NSA dan SA](video/119.mp4) |
-| 20.00 | [AI Bisa Setting Router, Masih Perlu Belajar Jaringan?](video/120.mp4) |
+| 12.00 | [BGP dan RPKI: Kenapa Web Bisa Hilang Padahal Server Sehat?](https://www.youtube.com/watch?v=THzGjTHX92w) |
+| 14.00 | [Kabel Laut Putus: Kenapa Internet Sepulau Bisa Lambat?](https://www.youtube.com/watch?v=LjP2ri3tw10) |
+| 16.00 | [Banyak Aplikasi Mati Barengan? Belum Tentu Internet Lo](https://www.youtube.com/watch?v=Hq4R4jXzGSs) |
+| 18.00 | [Logo 5G tapi Rasanya 4G? Kenali Bedanya NSA dan SA](https://www.youtube.com/watch?v=FSNrU6Sjpcw) |
+| 20.00 | [AI Bisa Setting Router, Masih Perlu Belajar Jaringan?](https://www.youtube.com/watch?v=bxbnYi00b4c) |
 
 ## Minggu, 27-12-2026
 
@@ -156,11 +156,11 @@ Total di jadwal: **230 video**. Tekan judul untuk menonton.
 | 09.00 | [Port WAN dan LAN di Router: Salah Colok, Internet Nggak Jalan](https://www.youtube.com/watch?v=Y6JrF8i-sHk) |
 | 09.30 | [Panjang Maksimal Kabel LAN 100 Meter, Lewat Itu Gimana?](https://www.youtube.com/watch?v=EzBblxG3ezA) |
 | 10.00 | [Switch Managed vs Unmanaged: Mana yang Pas Buat Tempat Lo?](https://www.youtube.com/watch?v=4gBGNQf0o1I) |
-| 12.00 | [Cara Cek Nomor Rekening Penipu Sebelum Transfer, Gratis](video/121.mp4) |
-| 14.00 | [Kasir Toko Sering Putus Waktu Ramai? Pisahkan WiFi-nya](video/122.mp4) |
-| 16.00 | [Password WiFi Kuat Belum Cukup? Cek Celah Chip Router Ini](video/123.mp4) |
-| 18.00 | [Instal APK Ditolak di Android? Aturan Baru di Indonesia](video/124.mp4) |
-| 20.00 | [Sinyal HP Turun ke 2G Lalu Masuk SMS Bank? Awas BTS Palsu](video/125.mp4) |
+| 12.00 | [Cara Cek Nomor Rekening Penipu Sebelum Transfer, Gratis](https://www.youtube.com/watch?v=cUDW1QZAmhc) |
+| 14.00 | [Kasir Toko Sering Putus Waktu Ramai? Pisahkan WiFi-nya](https://www.youtube.com/watch?v=YKNLs3XeQqA) |
+| 16.00 | [Password WiFi Kuat Belum Cukup? Cek Celah Chip Router Ini](https://www.youtube.com/watch?v=gF6XjGNk43Q) |
+| 18.00 | [Instal APK Ditolak di Android? Aturan Baru di Indonesia](https://www.youtube.com/watch?v=UZllUyUhc30) |
+| 20.00 | [Sinyal HP Turun ke 2G Lalu Masuk SMS Bank? Awas BTS Palsu](https://www.youtube.com/watch?v=___fxSc_CzE) |
 
 ## Senin, 28-12-2026
 
@@ -171,11 +171,11 @@ Total di jadwal: **230 video**. Tekan judul untuk menonton.
 | 09.00 | [Sebelum Router Kereset, Backup Dulu Setelannya Begini](https://www.youtube.com/watch?v=JilfPuMAQ_k) |
 | 09.30 | [Lebar Channel WiFi 20, 40, atau 80 MHz: Pilih yang Mana?](https://www.youtube.com/watch?v=sf9nECkwy6A) |
 | 10.00 | [Kenapa HP Nempel ke WiFi yang Jauh Padahal Ada yang Dekat?](https://www.youtube.com/watch?v=EEYlp7lIuF4) |
-| 12.00 | [WhatsApp Dibaca Orang Lain? Cek Menu Perangkat Tertaut](video/126.mp4) |
-| 14.00 | [Browser AI Bisa Ditipu Tulisan di Web? Kenali Prompt Injection](video/127.mp4) |
-| 16.00 | [Nggak Ada Sinyal di Kamar? Telepon Biasa Bisa Lewat WiFi](video/128.mp4) |
-| 18.00 | [Kirim Foto Android ke iPhone Tanpa Aplikasi, Begini Caranya](video/129.mp4) |
-| 20.00 | [Sertifikat Secure Boot Kedaluwarsa, Laptop Lo Masih Aman?](video/130.mp4) |
+| 12.00 | [WhatsApp Dibaca Orang Lain? Cek Menu Perangkat Tertaut](https://www.youtube.com/watch?v=K2nwqGwL_Sc) |
+| 14.00 | [Browser AI Bisa Ditipu Tulisan di Web? Kenali Prompt Injection](https://www.youtube.com/watch?v=yVJdO409YE0) |
+| 16.00 | [Nggak Ada Sinyal di Kamar? Telepon Biasa Bisa Lewat WiFi](https://www.youtube.com/watch?v=NUX15S9PbZQ) |
+| 18.00 | [Kirim Foto Android ke iPhone Tanpa Aplikasi, Begini Caranya](https://www.youtube.com/watch?v=Tz4dKpz4ZzI) |
+| 20.00 | [Sertifikat Secure Boot Kedaluwarsa, Laptop Lo Masih Aman?](https://www.youtube.com/watch?v=zal8O9drc00) |
 
 ## Selasa, 29-12-2026
 
@@ -186,11 +186,11 @@ Total di jadwal: **230 video**. Tekan judul untuk menonton.
 | 09.00 | [UPnP di Router: Praktis, tapi Bisa Buka Port Tanpa Izin](https://www.youtube.com/watch?v=Z3M1gDGB14g) |
 | 09.30 | [Smart TV Buffering: Lebih Bagus Pakai Kabel LAN atau WiFi?](https://www.youtube.com/watch?v=2Yax_r_YK5o) |
 | 10.00 | [Jangan Tekan Tombol Reset Router Sebelum Tahu PPPoE](https://www.youtube.com/watch?v=KptSHrmrBfg) |
-| 12.00 | [Aplikasi Minta Izin Jaringan Lokal: Izinkan atau Tolak?](video/131.mp4) |
-| 14.00 | [Sisa Kuota Internet Hangus? Ini Aturan Barunya Buat Lo](video/132.mp4) |
-| 16.00 | [Virtual Machine vs Container: Rumah Sendiri atau Kamar Kos?](video/134.mp4) |
-| 18.00 | [Port Trunk vs Access: Penyebab WiFi Tamu Nggak Jalan](video/133.mp4) |
-| 20.00 | [Uptime 99,9% Artinya Boleh Mati 43 Menit Sebulan](video/135.mp4) |
+| 12.00 | [Aplikasi Minta Izin Jaringan Lokal: Izinkan atau Tolak?](https://www.youtube.com/watch?v=-T4AuuD2Jwo) |
+| 14.00 | [Sisa Kuota Internet Hangus? Ini Aturan Barunya Buat Lo](https://www.youtube.com/watch?v=JO9BJVcvamk) |
+| 16.00 | [Virtual Machine vs Container: Rumah Sendiri atau Kamar Kos?](https://www.youtube.com/watch?v=QhRRpkgRXtY) |
+| 18.00 | [Port Trunk vs Access: Penyebab WiFi Tamu Nggak Jalan](https://www.youtube.com/watch?v=ajCbzJBDgSE) |
+| 20.00 | [Uptime 99,9% Artinya Boleh Mati 43 Menit Sebulan](https://www.youtube.com/watch?v=zy33aciI244) |
 
 ## Rabu, 30-12-2026
 
@@ -201,11 +201,11 @@ Total di jadwal: **230 video**. Tekan judul untuk menonton.
 | 09.00 | [Kabel Straight vs Cross: Masih Perlu Dibedain Nggak?](https://www.youtube.com/watch?v=KGTR3xnOLKU) |
 | 09.30 | [Patch Panel Buat Apa? Biar Kabel Kantor Nggak Kusut Lagi](https://www.youtube.com/watch?v=S7lj4snAXZk) |
 | 10.00 | [Web Bisa Dibuka Orang Lain tapi Lo Nggak? Coba Flush DNS](https://www.youtube.com/watch?v=jOodKRXdL08) |
-| 12.00 | [Reverse Proxy Itu Apa? Resepsionis di Depan Server Web](video/137.mp4) |
-| 14.00 | [OFDMA di WiFi 6: Kenapa Banyak Alat Nggak Lama Antre?](video/136.mp4) |
-| 16.00 | [Cara Pakai nslookup Buat Cek DNS Bermasalah di Windows](video/138.mp4) |
-| 18.00 | [Printer Kantor Offline Padahal Nyala? Cek Alamat IP-nya](video/139.mp4) |
-| 20.00 | [Kenapa HP Nyambung Sendiri ke WiFi Umum dan Risikonya](video/140.mp4) |
+| 12.00 | [Reverse Proxy Itu Apa? Resepsionis di Depan Server Web](https://www.youtube.com/watch?v=YG4X_YL15qw) |
+| 14.00 | [OFDMA di WiFi 6: Kenapa Banyak Alat Nggak Lama Antre?](https://www.youtube.com/watch?v=dTcaiy6kQ30) |
+| 16.00 | [Cara Pakai nslookup Buat Cek DNS Bermasalah di Windows](https://www.youtube.com/watch?v=vFuMqcQzuLg) |
+| 18.00 | [Printer Kantor Offline Padahal Nyala? Cek Alamat IP-nya](https://www.youtube.com/watch?v=b4CD2uQuktc) |
+| 20.00 | [Kenapa HP Nyambung Sendiri ke WiFi Umum dan Risikonya](https://www.youtube.com/watch?v=IMGVu100AKc) |
 
 ## Kamis, 31-12-2026
 
@@ -216,22 +216,22 @@ Total di jadwal: **230 video**. Tekan judul untuk menonton.
 | 09.00 | [ISP dan IXP: Kenapa Data Antar Provider Nggak Muter Jauh?](https://www.youtube.com/watch?v=CsBTIPHT7H8) |
 | 09.30 | [VPN Kantor Itu Apa? Cara Aman Buka Data Kantor dari Rumah](https://www.youtube.com/watch?v=9YVouP-jk18) |
 | 10.00 | [Tombol WPS di Router: Kenapa Sebaiknya Dimatikan?](https://www.youtube.com/watch?v=NXK5iD0rItA) |
-| 12.00 | [Ada Uang Salah Transfer Masuk? Jangan Balikin Sendiri Dulu](video/141.mp4) |
-| 14.00 | [Kerja Like Video Dibayar? Begini Pola Penipuan Tugas Online](video/142.mp4) |
-| 16.00 | [Bukti Transfer Palsu di Toko: Cek Uang Masuk, Bukan Gambar](video/143.mp4) |
-| 18.00 | [Zona Cloud Itu Apa? Biar Aplikasi Nggak Mati Sekaligus](video/144.mp4) |
-| 20.00 | [Serangan DDoS Kini Singkat: Web Tumbang Sebelum Sempat Dicek](video/145.mp4) |
+| 12.00 | [Ada Uang Salah Transfer Masuk? Jangan Balikin Sendiri Dulu](https://www.youtube.com/watch?v=KAEWkFoJcpA) |
+| 14.00 | [Kerja Like Video Dibayar? Begini Pola Penipuan Tugas Online](https://www.youtube.com/watch?v=J1VgQ9xIYLY) |
+| 16.00 | [Bukti Transfer Palsu di Toko: Cek Uang Masuk, Bukan Gambar](https://www.youtube.com/watch?v=Anwe5T5KCGM) |
+| 18.00 | [Zona Cloud Itu Apa? Biar Aplikasi Nggak Mati Sekaligus](https://www.youtube.com/watch?v=cSKa8OExZy4) |
+| 20.00 | [Serangan DDoS Kini Singkat: Web Tumbang Sebelum Sempat Dicek](https://www.youtube.com/watch?v=jQvFiWX2oSE) |
 
 ## Jumat, 01-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Alarm Jaringan Diabaikan Tim IT? Ini Dua Penyebabnya](video/146.mp4) |
-| 08.30 | [HTTP/3 dan QUIC: Kenapa Pindah WiFi Nggak Bikin Web Putus?](video/147.mp4) |
-| 09.00 | [WPA Enterprise: Karyawan Keluar, Password WiFi Nggak Diganti](video/148.mp4) |
-| 09.30 | [Duplex Mismatch: Kabel Normal tapi Transfer File Lambat](video/149.mp4) |
-| 10.00 | [Lampu LOS Merah di Modem? Ini Artinya dan yang Harus Dicek](video/150.mp4) |
-| 12.00 | [Internet Rumah Lemot di Akhir Bulan? Cek Batas FUP Paket Lo](video/151.mp4) |
+| 08.00 | [Alarm Jaringan Diabaikan Tim IT? Ini Dua Penyebabnya](https://www.youtube.com/watch?v=xlMXrpyVGts) |
+| 08.30 | [HTTP/3 dan QUIC: Kenapa Pindah WiFi Nggak Bikin Web Putus?](https://www.youtube.com/watch?v=8mhaPKX2z6o) |
+| 09.00 | [WPA Enterprise: Karyawan Keluar, Password WiFi Nggak Diganti](https://www.youtube.com/watch?v=8nOqXwJJ7Do) |
+| 09.30 | [Duplex Mismatch: Kabel Normal tapi Transfer File Lambat](https://www.youtube.com/watch?v=hA_LioMiouA) |
+| 10.00 | [Lampu LOS Merah di Modem? Ini Artinya dan yang Harus Dicek](https://www.youtube.com/watch?v=xHGyzNgIS3Y) |
+| 12.00 | [Internet Rumah Lemot di Akhir Bulan? Cek Batas FUP Paket Lo](https://www.youtube.com/watch?v=LGZByUXi0DQ) |
 | 14.00 | [CAPTCHA Palsu Minta Tekan Win+R? Jangan Diikuti, Itu Jebakan](video/152.mp4) |
 | 16.00 | [Akun Dibajak Padahal OTP Nyala? Kenali Pencurian Sesi Login](video/153.mp4) |
 | 18.00 | [Wajib Ganti Password Tiap 3 Bulan? Aturan Barunya Beda](video/154.mp4) |

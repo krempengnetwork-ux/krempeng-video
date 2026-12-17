@@ -3664,5 +3664,20 @@
       "bandingkan config switch",
       "otomasi jaringan python"
     ]
+  },
+  "2027-01-09_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/228.mp4",
+    "title": "WiFi Kantor Gagal Login Otomatis Setelah Update Windows 11",
+    "description": "Update Windows 11 sejak Oktober 2026 memblokir login otomatis lama berbasis NTLMv1, jadi sebagian WiFi, jaringan kabel, dan VPN kantor dengan MS-CHAPv2 gagal tersambung sendiri. Isi akun manual dan kabari tim IT.\n\nLaptop kantor lo ikut kena setelah update? Yang gagal WiFi atau VPN-nya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Windows11 #WiFiKantor #MSCHAPv2 #VPNKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "wifi kantor tidak konek windows 11",
+      "ms-chapv2",
+      "ntlmv1",
+      "vpn gagal setelah update"
+    ]
   }
 }

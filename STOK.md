@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **227 video**. Tekan judul untuk menonton.
+Total di jadwal: **228 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -348,3 +348,4 @@ Total di jadwal: **227 video**. Tekan judul untuk menonton.
 |---|---|
 | 08.00 | [NAT Type Strict di PS5 atau Xbox? Cek Router Bertumpuk](video/226.mp4) |
 | 08.30 | [Configuration Drift: Setelan Switch Berubah Diam-diam](video/227.mp4) |
+| 09.00 | [WiFi Kantor Gagal Login Otomatis Setelah Update Windows 11](video/228.mp4) |

@@ -4123,5 +4123,21 @@
       "ip pod berubah",
       "belajar kubernetes"
     ]
+  },
+  "2027-01-11_14-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/411.mp4",
+    "title": "Runbook Itu Apa? Panduan Biar Nggak Panik Saat Server Mati",
+    "description": "Runbook adalah catatan langkah buat menangani gangguan: tandanya, cara mengecek, cara memperbaiki, dan siapa yang dihubungi. Tulis sejelas mungkin sampai teman yang belum pernah pegang pun bisa mengikuti.\n\nLangkah apa yang paling sering lo lupa waktu server bermasalah tengah malam?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Runbook #SysAdmin #OnCall",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "runbook adalah",
+      "playbook it",
+      "server mati malam",
+      "sop gangguan server",
+      "on call"
+    ]
   }
 }

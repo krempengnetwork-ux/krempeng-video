@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **42 video**. Tekan judul untuk menonton.
+Total di jadwal: **43 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -88,3 +88,4 @@ Total di jadwal: **42 video**. Tekan judul untuk menonton.
 |---|---|
 | 08.00 | [Mati Lampu tapi Internet Tetap Nyala? Pakai UPS Buat Router](video/41.mp4) |
 | 08.30 | [CDN Itu Apa? Kenapa Video dari Luar Negeri Tetap Cepat](video/42.mp4) |
+| 09.00 | [Punya Dua Internet? Bedanya Failover dan Load Balancing](video/43.mp4) |

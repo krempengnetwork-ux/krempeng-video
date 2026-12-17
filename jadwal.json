@@ -637,5 +637,20 @@
       "fungsi cdn",
       "server luar negeri"
     ]
+  },
+  "2026-12-25_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/43.mp4",
+    "title": "Punya Dua Internet? Bedanya Failover dan Load Balancing",
+    "description": "Failover menyiapkan satu internet sebagai cadangan yang aktif saat jalur utama putus. Load balancing memakai dua jalur bareng buat banyak pengguna, tapi satu unduhan biasanya tetap lewat satu jalur.\n\nKalau punya toko, lo pilih failover atau load balancing? Kenapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Failover #LoadBalancing #InternetToko",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "failover",
+      "load balancing",
+      "dual wan",
+      "dua isp satu router"
+    ]
   }
 }

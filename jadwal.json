@@ -2645,5 +2645,21 @@
       "kabel cctv poe",
       "solid copper cat6"
     ]
+  },
+  "2027-01-02_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/161.mp4",
+    "title": "Router Bekas Jadi Access Point: Cara Nambah WiFi di Kamar",
+    "description": "Router lama bisa dipakai jadi access point buat menambah WiFi di ruangan lain. Pilih mode Access Point, lalu sambungkan kabel LAN dari router utama. Kalau mode itu tidak ada, matikan DHCP, ganti IP-nya, dan colok ke port LAN.\n\nRouter lama lo masih disimpan? Tipe apa, dan mau dipasang di mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RouterBekas #AccessPoint #WiFiKamar",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "router bekas jadi access point",
+      "mode access point",
+      "nambah wifi rumah",
+      "matikan dhcp router",
+      "wifi lantai 2"
+    ]
   }
 }

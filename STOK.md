@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **29 video**. Tekan judul untuk menonton.
+Total di jadwal: **30 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -60,3 +60,4 @@ Total di jadwal: **29 video**. Tekan judul untuk menonton.
 | 08.30 | [Password Admin Router Itu Bukan Password WiFi, Ganti Juga](video/27.mp4) |
 | 09.00 | [PoE Itu Apa? CCTV Nyala Cuma Pakai Satu Kabel LAN](video/28.mp4) |
 | 09.30 | [Muncul IP Address Conflict? Ini Penyebab dan Cara Beresinnya](video/29.mp4) |
+| 10.00 | [IPv4 vs IPv6: Kenapa Alamat Internet Bisa Kehabisan?](video/30.mp4) |

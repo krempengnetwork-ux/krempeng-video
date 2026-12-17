@@ -442,5 +442,20 @@
       "dhcp reservation",
       "internet putus nyambung"
     ]
+  },
+  "2026-12-22_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/30.mp4",
+    "title": "IPv4 vs IPv6: Kenapa Alamat Internet Bisa Kehabisan?",
+    "description": "IPv4 cuma punya sekitar 4,3 miliar alamat dan stok pusatnya sudah habis dibagikan. IPv6 memakai 128 bit, jadi jumlahnya jauh lebih banyak. Sekarang keduanya dipakai barengan lewat dual stack.\n\nCoba cek detail jaringan di HP lo, sudah ada alamat IPv6 belum?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IPv6 #IPv4 #DualStack",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ipv4 vs ipv6",
+      "ipv6 adalah",
+      "alamat ip habis",
+      "dual stack"
+    ]
   }
 }

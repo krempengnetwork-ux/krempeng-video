@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **134 video**. Tekan judul untuk menonton.
+Total di jadwal: **135 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -190,6 +190,7 @@ Total di jadwal: **134 video**. Tekan judul untuk menonton.
 | 14.00 | [Sisa Kuota Internet Hangus? Ini Aturan Barunya Buat Lo](video/132.mp4) |
 | 16.00 | [Virtual Machine vs Container: Rumah Sendiri atau Kamar Kos?](video/134.mp4) |
 | 18.00 | [Port Trunk vs Access: Penyebab WiFi Tamu Nggak Jalan](video/133.mp4) |
+| 20.00 | [Uptime 99,9% Artinya Boleh Mati 43 Menit Sebulan](video/135.mp4) |
 
 ## Rabu, 30-12-2026
 

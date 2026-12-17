@@ -1965,6 +1965,22 @@
       "setting vlan switch"
     ]
   },
+  "2026-12-29_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/135.mp4",
+    "title": "Uptime 99,9% Artinya Boleh Mati 43 Menit Sebulan",
+    "description": "SLA 99,9% terdengar sempurna, padahal masih mengizinkan sekitar 43 menit mati dalam sebulan. Kalau janjinya cuma 99%, bisa lebih dari tujuh jam. Gantinya biasanya potongan tagihan, dan sering harus lo klaim sendiri.\n\nLayanan yang lo pakai buat kerja menjanjikan uptime berapa persen?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SLA #Uptime #CloudServer",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "apa itu sla",
+      "uptime 99.9",
+      "downtime per bulan",
+      "sla cloud",
+      "hosting uptime"
+    ]
+  },
   "2026-12-30_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/66.mp4",
     "title": "SNMP Itu Apa? Cara Pantau Puluhan Alat Jaringan Sekaligus",

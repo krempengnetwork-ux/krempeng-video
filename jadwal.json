@@ -2741,5 +2741,21 @@
       "wifi tamu",
       "scan qr wifi iphone"
     ]
+  },
+  "2027-01-03_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/167.mp4",
+    "title": "netstat -ano: Lihat Program yang Diam-diam Pakai Internet",
+    "description": "Ketik netstat -ano di Command Prompt buat melihat semua sambungan di laptop Windows. Cari yang statusnya ESTABLISHED, lalu cocokkan angka PID di Task Manager untuk tahu programnya. Jangan asal hapus sebelum tahu namanya.\n\nCoba di laptop lo, program apa yang ternyata paling rajin tersambung?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#netstat #TaskManager #PerintahCMD",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "netstat ano",
+      "cek program pakai internet",
+      "pid task manager",
+      "perintah netstat windows",
+      "internet kepakai sendiri"
+    ]
   }
 }

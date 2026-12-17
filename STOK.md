@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **166 video**. Tekan judul untuk menonton.
+Total di jadwal: **167 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -257,3 +257,4 @@ Total di jadwal: **166 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Cara Bagikan Password WiFi Pakai Kode QR dari HP Android](video/166.mp4) |
+| 08.30 | [netstat -ano: Lihat Program yang Diam-diam Pakai Internet](video/167.mp4) |

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **120 video**. Tekan judul untuk menonton.
+Total di jadwal: **121 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -156,6 +156,7 @@ Total di jadwal: **120 video**. Tekan judul untuk menonton.
 | 09.00 | [Port WAN dan LAN di Router: Salah Colok, Internet Nggak Jalan](https://www.youtube.com/watch?v=Y6JrF8i-sHk) |
 | 09.30 | [Panjang Maksimal Kabel LAN 100 Meter, Lewat Itu Gimana?](https://www.youtube.com/watch?v=EzBblxG3ezA) |
 | 10.00 | [Switch Managed vs Unmanaged: Mana yang Pas Buat Tempat Lo?](https://www.youtube.com/watch?v=4gBGNQf0o1I) |
+| 12.00 | [Cara Cek Nomor Rekening Penipu Sebelum Transfer, Gratis](video/121.mp4) |
 
 ## Senin, 28-12-2026
 

@@ -339,6 +339,20 @@
       "dns record"
     ]
   },
+  "2026-12-19_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/84.mp4",
+    "title": "MTU 1500 Itu Apa? Kenapa Sebagian Web Bisa Nyangkut",
+    "description": "MTU adalah batas ukuran paket di jaringan, umumnya 1500 byte, dan 1492 kalau lewat PPPoE. Setelan yang kebesaran bisa bikin sebagian halaman web nggak selesai dimuat.\n\nPernah ada satu web yang nyangkut terus padahal web lain lancar? Web jenis apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#MTU #UkuranPaket #BelajarNetworking",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "mtu 1500",
+      "mtu pppoe 1492",
+      "web tidak terbuka sebagian"
+    ]
+  },
   "2026-12-20_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/16.mp4",
     "title": "Modem vs Router: Beda Tugas, Kenapa Sering Jadi Satu Kotak?",

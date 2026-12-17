@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **82 video**. Tekan judul untuk menonton.
+Total di jadwal: **83 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -38,6 +38,7 @@ Total di jadwal: **82 video**. Tekan judul untuk menonton.
 | 10.00 | [Salah Colok Satu Kabel, Jaringan Kantor Lumpuh: Loop Switch](https://www.youtube.com/watch?v=nQdLr6sZnxM) |
 | 12.00 | [Jual Router Bekas? Hapus Data Ini Dulu Sebelum Diserahkan](video/81.mp4) |
 | 14.00 | [A Record vs CNAME: Bedanya Waktu Setting Domain Baru](video/83.mp4) |
+| 16.00 | [MTU 1500 Itu Apa? Kenapa Sebagian Web Bisa Nyangkut](video/84.mp4) |
 
 ## Minggu, 20-12-2026
 

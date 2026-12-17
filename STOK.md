@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **265 video**. Tekan judul untuk menonton.
+Total di jadwal: **266 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -401,3 +401,9 @@ Total di jadwal: **265 video**. Tekan judul untuk menonton.
 | 16.00 | [Circuit Breaker: Biar Satu Layanan Mati Nggak Bikin Semua Macet](video/422.mp4) |
 | 18.00 | [Portofolio Jaringan Buat Pemula: Satu Project, Taruh di GitHub](video/421.mp4) |
 | 20.00 | [NOC, SOC, dan SRE: Beda Tugas Tiga Kerjaan di Dunia Jaringan](video/418.mp4) |
+
+## Rabu, 13-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [Ping Berhasil tapi Web Mati? Ini Gunanya Health Check](video/413.mp4) |

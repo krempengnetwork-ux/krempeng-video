@@ -4342,5 +4342,21 @@
       "kerja di bidang jaringan",
       "karier it pemula"
     ]
+  },
+  "2027-01-13_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/413.mp4",
+    "title": "Ping Berhasil tapi Web Mati? Ini Gunanya Health Check",
+    "description": "Server yang membalas ping belum tentu aplikasinya jalan. Health check menanyakan langsung ke aplikasi apakah masih hidup dan siap menerima pengunjung, seperti liveness dan readiness di Kubernetes.\n\nWeb atau aplikasi lo dipantau pakai apa, ping biasa atau halaman cek khusus?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HealthCheck #Uptime #Kubernetes",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "health check server",
+      "liveness probe",
+      "readiness probe",
+      "ping berhasil web mati",
+      "monitoring web"
+    ]
   }
 }

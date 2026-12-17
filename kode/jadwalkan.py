@@ -29,6 +29,7 @@ if sys.argv[1]=='status':
     print(f'stok {stok} video belum tayang, tanpa batas')
     print('slot mulai',besok,'| slot kosong besok:',[k for k in kosong if k.startswith(str(besok))])
     print('nomor berikutnya: %02d'%(max(int(v['video'][-6:-4]) if v['video'][-7]=='/' else int(v['video'].split('/')[-1][:-4]) for v in J.values())+1))
+    print('ide berikutnya: baca ../IDE.md')
     print('judul yang sudah ada:');[print(' ',k,v['title']) for k,v in sorted(J.items())]
 else:
     n,i=sys.argv[2],json.load(open(sys.argv[3]))
@@ -50,3 +51,4 @@ else:
     J[kosong[0]]=dict(video=U+n+'.mp4',title=i['title'],description='\n\n'.join([i['intro'],i['ajakan'],AI,' '.join(H)]),tags=B+i['tags'])
     json.dump(dict(sorted(J.items())),open(P,'w'),ensure_ascii=False,indent=2);print(n,'->',kosong[0],i['title']);daftar()
     open('../SUMBER.md','a').write(f"- **{n}** {i['title']} (dicek {WIB.date()}): {i['kini']} Sumber: {' '.join(i['sumber'])}\n")
+    print('Lanjut: bank ide baru ada di IDE.md (buku, pemrograman jaringan, otomasi). Baca aturannya dulu. Ide belum habis.')

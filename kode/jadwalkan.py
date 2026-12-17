@@ -7,15 +7,14 @@ Judul, intro, ajakan, dan susunan hashtag wajib beda dari semua video lain.
 """
 import sys,json,os,re,difflib,datetime as d
 os.chdir(os.path.dirname(os.path.abspath(__file__)));P='../jadwal.json';J=json.load(open(P))
-S=["08-00","08-30","09-00","09-30","10-00"]
+S=["08-00","08-30","09-00","09-30","10-00","12-00","14-00","16-00","18-00","20-00"]
 U="https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/"
 AI="Animasi dan suara dibuat dengan bantuan AI."
 B=["jaringan","networking","belajar jaringan","perjalanan krempeng"]
 WIB=d.datetime.now(d.timezone.utc)+d.timedelta(hours=7)
 besok=WIB.date()+d.timedelta(days=1)
-BATAS=70  # stok paling banyak, sekitar 14 hari
 stok=sum(k[:10]>=str(besok) for k in J)
-kosong=[k for i in range(30) for s in S if (k:=f"{besok+d.timedelta(days=i)}_{s}") not in J]
+kosong=[k for i in range(365) for s in S if (k:=f"{besok+d.timedelta(days=i)}_{s}") not in J]
 def daftar():
     HR=['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu'];o=['# Stok video Perjalanan Krempeng','',f'Total di jadwal: **{len(J)} video**. Tekan judul untuk menonton.'];t=''
     for k,v in sorted(J.items()):
@@ -25,13 +24,12 @@ def daftar():
     open('../STOK.md','w').write('\n'.join(o)+'\n')
 if sys.argv[1]=='status':
     daftar()
-    print(f'stok {stok} dari {BATAS}, masih boleh tambah {max(0,BATAS-stok)}')
+    print(f'stok {stok} video belum tayang, tanpa batas')
     print('slot mulai',besok,'| slot kosong besok:',[k for k in kosong if k.startswith(str(besok))])
     print('nomor berikutnya: %02d'%(max(int(v['video'][-6:-4]) if v['video'][-7]=='/' else int(v['video'].split('/')[-1][:-4]) for v in J.values())+1))
     print('judul yang sudah ada:');[print(' ',k,v['title']) for k,v in sorted(J.items())]
 else:
     n,i=sys.argv[2],json.load(open(sys.argv[3]))
-    assert stok<BATAS,'stok sudah penuh'
     assert os.path.getsize(f'../video/{n}.mp4')>500000,'video belum ada'
     assert 0<len(i['title'])<=90 and '<' not in i['title'],'judul tidak sesuai'
     assert not any(v['title']==i['title'] or v['video']==U+n+'.mp4' for v in J.values()),'sudah ada di jadwal'

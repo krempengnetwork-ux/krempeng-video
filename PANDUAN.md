@@ -1,22 +1,27 @@
 # Panduan bikin video harian
 
 Channel: Perjalanan Krempeng (YouTube). Topik: jaringan komputer buat pemula, bahasa santai (lo, nggak).
-Begitu `jadwal.json` di-push ke main, GitHub Actions (`konektor/youtube.py`) langsung memasukkan semua video baru ke YouTube sebagai Private dengan jam tayang. Tiap hari 5 video jadi Public otomatis jam 08.00, 08.30, 09.00, 09.30, 10.00 WIB. Karena langsung masuk, video harus sudah benar sebelum di-push. File video dan entri jadwalnya harus ada di commit yang sama. Entri yang punya `youtube` sudah ada di YouTube; jangan diubah.
+Begitu `jadwal.json` di-push ke main, GitHub Actions (`konektor/youtube.py`) langsung memasukkan semua video baru ke YouTube sebagai Private dengan jam tayang. Tiap hari 10 video jadi Public otomatis jam 08.00, 08.30, 09.00, 09.30, 10.00, 12.00, 14.00, 16.00, 18.00, 20.00 WIB. Karena langsung masuk, video harus sudah benar sebelum di-push. File video dan entri jadwalnya harus ada di commit yang sama. Entri yang punya `youtube` sudah ada di YouTube; jangan diubah.
 Apa pun yang masuk `jadwal.json` di branch main akan tayang tanpa dicek orang lagi. Lebih baik sedikit daripada salah.
 
 ## Langkah
 1. `bash kode/siapkan.sh`, lalu `python3 kode/jadwalkan.py status`.
-2. Bikin stok ke depan, sebanyak yang bisa dikerjakan dengan baik dalam satu sesi, sampai stok 70 video (lihat `status`). Jangan berhenti hanya karena besok sudah penuh; `jadwalkan.py tambah` otomatis memakai slot kosong paling awal.
+2. Bikin stok ke depan, sebanyak yang bisa dikerjakan dengan baik dalam satu sesi. Stok tidak dibatasi. Berhenti kalau ide yang layak habis, bukan karena jadwal sudah panjang; `jadwalkan.py tambah` otomatis memakai slot kosong paling awal.
 3. Pilih topik yang belum ada di daftar judul. Ide di bawah.
 4. Tambah naskah di akhir `kode/naskah.py` dengan `N.update({'NN':[[kalimat, kalimat], ...]})`: 5 adegan, tiap adegan 2 kalimat pendek. Total 32-50 detik. Adegan terakhir selalu ditutup 'Follow, buat kasus berikutnya.'
 5. Bikin `kode/vNN.js` berisi `const V=[[warna,(t,q)=>{...}], ...]`, satu entri per adegan. `t` detik dalam adegan, `q[i]` waktu mulai kalimat ke-i. Contoh: v04.js sampai v09.js. Fungsi gambar ada di core.js.
-6. `python3 kode/buat.py fonem NN`. Huruf e: ə seperti "benar", ɛ seperti "bebek". Kalau salah, tambah pasangan di daftar F dalam buat.py.
+6. Baca ulang naskahnya: kalimat pendek, satu ide per kalimat, enak diucapkan.
 7. `python3 kode/buat.py cek NN`, lalu LIHAT gambar `kode/kerja/cekNN.jpg` dan baca transkripnya.
 8. `python3 kode/buat.py render NN`, lalu `python3 kode/jadwalkan.py tambah NN info.json`.
 9. Commit dan push ke main. Cek semua link video di jadwal.json bisa dibuka (HTTP 200).
 
 ## Ejaan narasi
-waifai, i-pe ditulis "ai pi", HP "ha pe", DNS "de en es", TV "ti fi", CCTV "si si ti fi", switch "swic", access point "akses poin", provider "provaider", gigahertz "giga hers", VLAN "vilan", byte "bait", download "daunlod". Angka ditulis huruf.
+Suara sekarang cowok kalem. Tulis **ejaan biasa**, jangan ikut gaya fonetis di naskah 01-75 (bukan "waifai" atau "ha pe").
+- Aman ditulis apa adanya: WiFi, HP, IP, IP address, DNS, CCTV, TV, router, switch, access point, provider, download, upload, game, server, Command Prompt, RJ45, UTP, Mbps.
+- Angka selalu ditulis huruf: "lima giga hertz", "port empat empat tiga", "seratus Mbps". Alamat IP: "satu sembilan dua, titik satu enam delapan, titik satu, titik satu".
+- Ditulis cara bacanya: HTTPS "ha te te pe es", TCP "te ce pe", UDP "u de pe", DHCP "de ha ce pe", QoS "kyu o es", WPA3 "we pe a tiga", ipconfig "ai pi konfig", packet loss "peket los", megabyte "mega bait".
+- Teks di layar tetap memakai ejaan asli.
+- Singkatan lain: cek di transkrip. Kalau transkripnya jauh meleset, ganti ejaannya atau pakai kata lain.
 
 ## Tata letak (1080x1920)
 - Teks mulai x=80, jangan lewat x=1000. Judul 2 baris: ukuran 92 muat sekitar 17 huruf per baris, 108 sekitar 15.
@@ -40,3 +45,11 @@ waifai, i-pe ditulis "ai pi", HP "ha pe", DNS "de en es", TV "ti fi", CCTV "si s
 
 ## Ide topik
 DHCP; subnet mask; gateway; ping dan latency; jitter dan packet loss buat game; channel WiFi; kabel Cat5e vs Cat6; kabel straight dan cross; PoE; MAC address; NAT; port; firewall; bedanya modem dan router; mesh vs extender; WiFi 5 vs WiFi 6; SSID; WPA2 vs WPA3; ganti password WiFi yang kuat; jaringan tamu; QoS; traceroute; ipconfig; flush DNS; IP conflict; IPv4 vs IPv6; topologi star; LAN, MAN, WAN; bandwidth vs throughput; upload vs download; speedtest yang benar; server dan client; HTTP vs HTTPS; cloud; update firmware router; ganti password admin router; nama WiFi yang aman; patch panel; crimping RJ45 urutan T568B; switch managed vs unmanaged; loop di switch; CCTV IP; NAS; fiber vs tembaga; ONT; bridge mode; IP statis vs dinamis. Tambahan: apa itu hotspot; tethering; WiFi Direct; beda 2.4 GHz channel 1, 6, 11; lebar channel 20/40/80 MHz; beamforming; MU-MIMO; roaming WiFi; dBm dan kekuatan sinyal; UTP vs STP; panjang maksimal kabel LAN; RJ45 vs RJ11; UPS buat router; apa itu ISP; IXP; CDN; proxy buat cache; load balancing dua internet; failover; PPPoE; CGNAT; port forwarding dan risikonya; UPnP; DMZ; ARP; TCP vs UDP; model OSI singkat; SSH vs Telnet; SNMP; syslog; backup konfigurasi router; dokumentasi jaringan; label kabel; topologi warnet, kos, dan toko; smart TV pakai kabel atau WiFi; game online pakai kabel.
+
+Kalau ide di atas habis, lanjut dari sini, satu video satu masalah nyata:
+- Kasus rumah dan kos: WiFi putus tiap beberapa menit; satu kamar tanpa sinyal; HP ingat WiFi tapi gagal tersambung; jam laptop salah bikin web error; TV sering buffering; WiFi terhubung tapi lambat di satu HP saja; kapan router perlu diganti; batas jumlah perangkat; memindahkan modem dengan aman lewat provider; kabel LAN di bawah karpet; sinyal dan akuarium atau cermin.
+- Kasus kantor dan toko: kasir putus saat ramai; printer jaringan hilang; IP printer berubah; memisah jaringan kasir dan tamu; folder berbagi tidak kebuka; telepon IP suara putus; denah titik access point; inventaris alat; jadwal perawatan; daftar cek sebelum panggil teknisi.
+- Alat dan perintah: ipconfig /all; ping terus-menerus; nslookup; netstat; pathping; Wireshark buat belajar di jaringan sendiri; cable tester; tang crimping; tone tracer; label maker; adaptor USB LAN; aplikasi analisa WiFi.
+- Konsep: broadcast, unicast, multicast; half dan full duplex; collision; MTU; TTL; three-way handshake; DNS cache; TTL DNS; record A dan CNAME; IP privat; APIPA 169.254; routing statis; OSPF dan BGP buat pemula; trunk dan access port; STP; link aggregation; Wake-on-LAN; captive portal; WPS dan kenapa dimatikan; 802.1X; zero trust; SLA dan uptime; redundansi; virtualisasi; container; load balancer web; reverse proxy; API.
+- Keamanan buat pengguna: ciri web palsu; WiFi publik; VPN buat kerja; update otomatis; verifikasi dua langkah; perangkat pintar di jaringan terpisah; cek siapa yang tersambung ke WiFi sendiri; reset router sebelum dijual.
+- Belajar dan karier: lab gratis pakai simulator; beda teknisi, network engineer, dan sysadmin; topik dasar sebelum sertifikasi; cara baca topologi; cara nulis laporan gangguan; kebiasaan backup sebelum ubah setelan.

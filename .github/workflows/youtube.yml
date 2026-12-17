@@ -14,9 +14,10 @@ on:
   push:
     branches: [main]
     paths: [jadwal.json]
-  # Cadangan tiap hari jam 22.47 WIB, untuk video yang kena batas harian YouTube.
+  # Cadangan tiap hari jam 15.17 dan 22.47 WIB, untuk video yang kena batas harian YouTube.
   schedule:
     - cron: "47 15 * * *"
+    - cron: "17 8 * * *"
 permissions:
   contents: write
 concurrency:

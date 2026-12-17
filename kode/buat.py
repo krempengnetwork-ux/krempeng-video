@@ -1,5 +1,4 @@
 """Bikin video dari naskah.py dan vNN.js.
-  python3 buat.py fonem NN    cetak fonem narasi, buat cek pelafalan
   python3 buat.py cek NN      bikin audio, gambar cek kerja/cekNN.jpg, dan transkrip suara
   python3 buat.py render NN   bikin ../video/NN.mp4
 """
@@ -7,8 +6,6 @@ import sys,os,json,base64,subprocess,wave,unicodedata,warnings;warnings.filterwa
 import numpy as np
 D=os.path.dirname(os.path.abspath(__file__))+'/';W=D+'kerja/';os.makedirs(W,exist_ok=True);os.chdir(D)
 R=44100
-# (fonem salah, fonem benar): tambahkan di sini kalau espeak salah melafalkan huruf e
-F=[('lˈɛmah','ləmˈah'),('rˌoutˈɛrɲa','roˈutərɲa'),('tˈɛŋah','təŋˈah'),('tˈɛbal','təbˈal'),('pˈɛrlu','pərlˈu'),('bˈɛli ','bəlˈi '),('disˈɛbar','disˈəbar'),('mənˌɛrdʒ','mənərdʒ'),('bˈɛsar','bəsˈar'),('kˈɛtʃil','kətʃˈil'),('bˈɛlas','bəlˈas'),('tˈɛnaŋ','tənˈaŋ'),('sərvˈɛrɲa','sˈərvərɲa'),('kətˈɛmu','kətˈəmu'),('ˈadrəs','ˈadrɛs'),('dˈɛtik','dətˈik'),('ˈɛmpat','əmpˈat'),('mənˈɛmbus','mənˈəmbus'),('pˈɛndək','pˈɛndɛk'),('dˈɛkat','dəkˈat'),('sˈɛriŋ','sˈəriŋ'),('disˈɛbut','disˈəbut'),('ˈaksəs','ˈaksɛs'),('intˈɛrnət','intˈɛrnɛt'),('hˈɛrs','hˈɛrts'),('pˈɛnuh','pˈənuh'),('bˈɛlum','bəlˈum'),('tˈɛntu','təntˈu'),('kˈɛtik','kətˈik'),('dʒˈɛlək','dʒəlˈɛk'),('dˈɛŋan','dəŋˈan'),('lˈɛbih','ləbˈih'),('bənwˈit','bˈɛnwit'),('kˈomən prˈom','kəmˈɛn prˈom'),('bandˈiŋkan','bandˈiŋkan'),('ŋˈɛ lˈɛɡ','ŋəlˈɛɡ'),('tʃˈɛpat','tʃəpˈat'),('ˈɛnam','ənˈam'),('tˈɛtap','tətˈap'),('karˈɛna','kˈarəna'),('tˈɛrus','tərˈus'),('əfˈɛkɲa','ɛfˈɛkɲa'),('kabˈɛlɲa','kˈabəlɲa'),('kˈɛdip','kədˈip'),('pəntʃˈɛɡah','pəntʃəɡˈah'),('mˈatʃət','mˈatʃɛt'),('mˈɛntok','məntˈok'),('rˌɛsəpsi','rˌɛsɛpsi'),('rəspˈon','rɛspˈon'),('hˈotəl','hotˈɛl'),('ɡˈɛduŋ','ɡˈəduŋ'),('pəŋˈɛnal','pəŋənˈal'),('ˈiməl','ˈimɛl'),('mˈodəm','mˈodɛm'),('ɡˈɛrbaŋ','ɡərbˈaŋ'),('dˈitʃək','ditʃˈɛk'),('kˈɛrdʒa','kərdʒˈa'),('kətʃˌɛpat','kətʃəpat'),('sˈɛpi','səpˈi'),('lˈɛɡa','ləɡˈa'),('ditˈɛbak','ditəbˈak'),('pˈɛntiŋ','pəntˈiŋ'),('hˈan','hˈan'),('bˈɛli,','bəlˈi,'),('pˈɛsan','pəsˈan'),('tˈɛbak','təbˈak'),('sumbˈɛrɲa','sˈumbərɲa'),('pˈakət','pˈakɛt'),('sˈistəm','sistˈɛm'),('mˈɛsin','məsˈin'),('bəŋkˈok','bˈɛŋkok'),('ŋˈɛbut','ŋəbˈut'),('tərsˈɛndat','tərsˈəndat'),('mərˈɛdam','mərədˈam'),('ˌantrəˈan','ˌantrɛˈan'),('ɔrˈaɲə','ɔrˈaɲɛ'),('bˈɛban','bˈəban'),('vˌidəˈoɲa','vˌidɛˈoɲa'),('barˈɛŋan','barˈəŋan'),('nəɡˈɛri','nəɡərˈi'),('məŋˈɛtuk','məŋətˈuk'),('rˈɛsmi','rəsmˈi'),('adrˈɛsɲa','ˈadrɛsɲa'),('printˈɛrɲa','prˈintərɲa'),('təlnˈɛt','tˈɛlnɛt'),('sˈɛrat','sərˈat'),('dipˈɛɡaŋ','dipəɡˈaŋ'),(' pˈɛɡaŋ',' pəɡˈaŋ'),('pˈɛran','pərˈan'),('klˈaɪən','klˈaɪɛn'),('dʒˈɛnis','dʒənˈis'),('məntʃˈɛɡah','məntʃəɡˈah'),('mˈodəl','mˈodɛl'),('prˈosəs','prˈosɛs'),('nˈɛmpəl','nˈɛmpɛl'),('sˈɛmpit','səmpˈit'),('tˈɛkan','təkˈan'),('dˈɛpan','dəpˈan'),('bərhˈɛnti','bərhəntˈi'),('tərsˈɛntuh','tərsˈəntuh'),('mˈɛnit','mənˈit'),('rˈibət','rˈibɛt'),('məɲˌɛsuaɪkan','məɲəsuaˈikan'),('ˈanəh','ˈanɛh'),('pˈanəl','pˈanɛl'),('tˈɛman','təmˈan'),('bərtˈɛmu','bərtəmˈu'),('bˈɛrkat','bərkˈat'),('kəlˌɛmah','kələmˈah')]
 MUSIK='''def add(t,x,g):
     i=int(t*R);x=x[:max(0,N-i)];o[i:i+len(x)]+=g*x
 def tone(f,d,dec,h=.25):
@@ -18,31 +15,24 @@ ch=[(48,[60,64,67,71]),(45,[57,60,64,67]),(41,[57,60,65,69]),(43,[59,62,67,69])]
 '''
 from naskah import N
 def suara():
-    global V,C
-    from piper import PiperVoice,SynthesisConfig
-    m=D+'suara/vits-piper-id_ID-news_tts-medium/id_ID-news_tts-medium.onnx'
-    V=PiperVoice.load(m,m+'.json');C=SynthesisConfig(length_scale=1.0,noise_scale=.6,noise_w_scale=.7)
-def fonem(t):
-    o=[]
-    for p in V.phonemize(t):
-        q=unicodedata.normalize('NFC',''.join(p))
-        for a,b in F:q=q.replace(a,b)
-        o.append(q)
-    return o
+    """Suara cowok kalem (Supertonic 3, karakter nomor 9). Video 01-75 memakai suara lama."""
+    global T,C
+    import sherpa_onnx as s
+    m=D+'suara/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/'
+    T=s.OfflineTts(s.OfflineTtsConfig(model=s.OfflineTtsModelConfig(num_threads=2,supertonic=s.OfflineTtsSupertonicModelConfig(duration_predictor=m+'duration_predictor.int8.onnx',text_encoder=m+'text_encoder.int8.onnx',vector_estimator=m+'vector_estimator.int8.onnx',vocoder=m+'vocoder.int8.onnx',tts_json=m+'tts.json',unicode_indexer=m+'unicode_indexer.bin',voice_style=m+'voice.bin'))))
+    assert T.sample_rate==R
+    C=s.GenerationConfig();C.sid=9;C.speed=.93;C.num_steps=12;C.extra={'lang':'id'}
 def say(t):
-    o=[]
-    for p in V.phonemize(t):
-        q=unicodedata.normalize('NFC',''.join(p))
-        for a,b in F:q=q.replace(a,b)
-        r=V.phoneme_ids_to_audio(V.phonemes_to_ids(list(q)),C)
-        o+=[np.asarray(r[0] if isinstance(r,tuple) else r).ravel(),np.zeros(int(.16*V.config.sample_rate),'f4')]
-    return np.concatenate(o[:-1])
+    import scipy.signal as g
+    x=np.array(T.generate(t,C).samples)
+    x=g.sosfilt(g.butter(2,65,'highpass',fs=R,output='sos'),x)
+    nz=np.where(abs(x)>.012)[0];return x[max(0,nz[0]-900):nz[-1]+3000]
 def audio(v):
     T=0;tl=[];clips=[]
     for s in N[v]:
         q=.4;cs=[]
         for t in s:
-            x=say(t);nz=np.where(abs(x)>.01)[0];x=x[max(0,nz[0]-400):nz[-1]+1500];x=np.interp(np.arange(len(x)*2)/2,np.arange(len(x)),x)
+            x=say(t)
             cs.append(round(q,2));clips.append((T+q,x*.11/np.sqrt((x**2).mean())));q+=len(x)/R+.45
         tl.append(dict(t0=round(T,3),cues=cs));T+=q+.35
     T+=.9;json.dump(dict(scenes=tl,dur=T),open(W+f'tl{v}.json','w'))
@@ -61,7 +51,7 @@ def audio(v):
     o*=np.minimum(1,(M-np.arange(M))/(1.5*R));o*=.5/abs(o).max()
     for t,x in clips:i=int(t*R);x=x[:M-i];vo[i:i+len(x)]+=x
     w=int(.25*R);e=np.clip(np.convolve((abs(vo)>.01).astype(float),np.ones(w)/w,'same')*2.5,0,1)
-    o=np.tanh((vo+o*(1-.72*e)*.8)*1.15);o*=.85/abs(o).max()
+    o=np.tanh((vo+o*(1-.78*e)*.5)*1.15);o*=.85/abs(o).max()
     f=wave.open(W+f'a{v}.wav','wb');f.setnchannels(1);f.setsampwidth(2);f.setframerate(R);f.writeframes((o*32767).astype('<i2').tobytes());print('audio',v,round(T,1),'detik')
 def halaman(p,v):
     tl=json.load(open(W+f'tl{v}.json'))
@@ -98,10 +88,7 @@ def render(v):
     subprocess.run(f'ffprobe -v error -show_entries format=duration,size -of compact {o}',shell=True)
 if __name__=='__main__':
     c,v=sys.argv[1:3]
-    if c=='fonem':
-        suara()
-        for s in N[v]:
-            for t in s:print(t,'|',' '.join(fonem(t)))
-    elif c=='cek':suara();audio(v);cek(v)
+    if c in('cek','render') and int(v)<=75:sys.exit('Video 01-75 memakai suara lama dan sudah di YouTube, jangan dibuat ulang.')
+    if c=='cek':suara();audio(v);cek(v)
     elif c=='render':render(v)
     elif c=='_b':bagian(v,int(sys.argv[3]))

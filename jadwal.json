@@ -3169,5 +3169,20 @@
       "keamanan hp android",
       "android 17"
     ]
+  },
+  "2027-01-05_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/195.mp4",
+    "title": "Upload Berapa Mbps Buat Live Streaming YouTube Biar Lancar?",
+    "description": "Siaran langsung memakai upload, bukan download. YouTube menyarankan sekitar 8 Mbps untuk 720p dan 14 Mbps untuk 1080p di 30 fps, jadi sisakan ruang dan turunkan kualitas kalau upload lo pas-pasan.\n\nLo live streaming pakai HP atau laptop? Upload-nya dapat berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LiveStreaming #BitrateYouTube #UploadSpeed",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "live streaming patah patah",
+      "bitrate live youtube",
+      "upload untuk live streaming",
+      "1080p bitrate"
+    ]
   }
 }

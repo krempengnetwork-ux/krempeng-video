@@ -4577,5 +4577,20 @@
       "pixel indonesia",
       "peringatan penipuan hp"
     ]
+  },
+  "2027-01-14_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/255.mp4",
+    "title": "Kirim File Lewat WiFi Pelan tapi Nonton Lancar, Kenapa?",
+    "description": "Kecepatan WiFi dua arah bisa beda karena pemancar di laptop biasanya lebih kecil daripada di router. Tes dua arah dengan iperf3 biasa dan opsi -R, lalu dekatkan laptop atau pakai kabel untuk file besar.\n\nArah mana yang lebih pelan di rumah lo, kirim atau terima?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#UploadWiFi #TransferFile #WiFiRumah",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "kirim file wifi lambat",
+      "iperf3 -R",
+      "upload wifi pelan",
+      "transfer file antar laptop"
+    ]
   }
 }

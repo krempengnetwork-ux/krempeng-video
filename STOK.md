@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **286 video**. Tekan judul untuk menonton.
+Total di jadwal: **287 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -437,3 +437,4 @@ Total di jadwal: **286 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Angka 1000 Dikirim Jadi 59395? Urutan Byte Big-Endian di Python](video/429.mp4) |
+| 08.30 | [Target Internet 100 Mbps di 2028: Apa Artinya Buat Rumah Lo?](video/430.mp4) |

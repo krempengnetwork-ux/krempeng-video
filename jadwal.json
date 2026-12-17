@@ -2884,5 +2884,20 @@
       "server client python",
       "pemrograman jaringan pemula"
     ]
+  },
+  "2027-01-04_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/176.mp4",
+    "title": "ECH di Android 17: Nama Web yang Lo Buka Ikut Dikunci",
+    "description": "HTTPS mengunci isi halaman, tapi nama web yang dituju biasanya masih kebaca di jalan. Encrypted Client Hello atau ECH menutup bagian itu, asal HP, aplikasi, dan webnya sama-sama mendukung.\n\nDNS pribadi di HP lo sudah nyala atau masih mati? Kasih tahu di bawah.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#EncryptedClientHello #Android17 #PrivasiInternet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "encrypted client hello",
+      "ech android 17",
+      "dns pribadi",
+      "https nama web"
+    ]
   }
 }

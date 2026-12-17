@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **175 video**. Tekan judul untuk menonton.
+Total di jadwal: **176 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -266,3 +266,9 @@ Total di jadwal: **175 video**. Tekan judul untuk menonton.
 | 16.00 | [Restart Router Bisa Hapus Virus? Ini yang Benar dan yang Nggak](video/173.mp4) |
 | 18.00 | [Internet Rumah 1,4 GHz: Apa Bedanya dan Cocok Buat Siapa?](video/174.mp4) |
 | 20.00 | [Socket Itu Apa? Bikin Server Mini 6 Baris Pakai Python](video/175.mp4) |
+
+## Senin, 04-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [ECH di Android 17: Nama Web yang Lo Buka Ikut Dikunci](video/176.mp4) |

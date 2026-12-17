@@ -4310,5 +4310,21 @@
       "layanan pembayaran gangguan",
       "aplikasi tahan gangguan"
     ]
+  },
+  "2027-01-12_18-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/421.mp4",
+    "title": "Portofolio Jaringan Buat Pemula: Satu Project, Taruh di GitHub",
+    "description": "Belum ada pengalaman kerja pun lo bisa punya portofolio. Kerjakan satu jaringan kecil di simulator, simpan topologi, setelan, dan hasil tes di GitHub, lalu pastikan tidak ada password yang ikut.\n\nProject jaringan apa yang mau lo kerjakan duluan buat portofolio?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PortofolioIT #GitHub #FreshGraduate",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "portofolio network engineer",
+      "project jaringan pemula",
+      "github portfolio",
+      "readme project",
+      "kerja it tanpa pengalaman"
+    ]
   }
 }

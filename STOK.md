@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **224 video**. Tekan judul untuk menonton.
+Total di jadwal: **225 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -340,3 +340,4 @@ Total di jadwal: **224 video**. Tekan judul untuk menonton.
 | 14.00 | [Chrome Nanya Dulu Sebelum Buka Web? Itu Peringatan HTTP](video/222.mp4) |
 | 16.00 | [Petir Sudah Dekat, Jangan Cabut Kabel Router: Ini Waktunya](video/223.mp4) |
 | 18.00 | [Server Python Lambat Saat Ramai? Satu Baris Ini Bedanya](video/224.mp4) |
+| 20.00 | [Kurir Bilang Paket Diretur Lalu Kirim Link? Awas Penipuan](video/225.mp4) |

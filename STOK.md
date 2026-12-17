@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **124 video**. Tekan judul untuk menonton.
+Total di jadwal: **125 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -160,6 +160,7 @@ Total di jadwal: **124 video**. Tekan judul untuk menonton.
 | 14.00 | [Kasir Toko Sering Putus Waktu Ramai? Pisahkan WiFi-nya](video/122.mp4) |
 | 16.00 | [Password WiFi Kuat Masih Bisa Ditembus? Cek Celah Router Ini](video/123.mp4) |
 | 18.00 | [Instal APK Ditolak di Android? Aturan Baru di Indonesia](video/124.mp4) |
+| 20.00 | [Sinyal HP Turun ke 2G Lalu Masuk SMS Bank? Awas BTS Palsu](video/125.mp4) |
 
 ## Senin, 28-12-2026
 

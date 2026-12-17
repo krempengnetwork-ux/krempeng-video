@@ -4247,5 +4247,20 @@
       "hemat kuota internet",
       "fixed broadband"
     ]
+  },
+  "2027-01-12_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/249.mp4",
+    "title": "pip uninstall Belum Cukup: Sisa Paket Python Jahat Bisa Jalan",
+    "description": "Paket Python berbahaya bisa meninggalkan file yang tetap jalan setiap Python dibuka, walau paketnya sudah dihapus. Lebih aman membuang virtual environment itu, bikin baru, lalu mengganti password dan kunci akses.\n\nLo pakai satu venv per proyek, atau semua paket numpuk di satu tempat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#VirtualEnvironment #PyPI #MalwarePython #DevSecOps",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "pip uninstall malware",
+      "venv python",
+      "file pth python",
+      "paket pypi jahat"
+    ]
   }
 }

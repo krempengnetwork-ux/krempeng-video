@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **259 video**. Tekan judul untuk menonton.
+Total di jadwal: **260 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -395,3 +395,4 @@ Total di jadwal: **259 video**. Tekan judul untuk menonton.
 | 08.30 | [Investasi Cair di Awal, Macet Saat Tarik Besar? Itu Polanya](video/246.mp4) |
 | 09.00 | [TCP Keepalive: Cara Aplikasi Tahu Server Sudah Mati](video/247.mp4) |
 | 09.30 | [Cukup Kuota HP atau Perlu Pasang Internet Rumah? Hitung Ini](video/248.mp4) |
+| 10.00 | [pip uninstall Belum Cukup: Sisa Paket Python Jahat Bisa Jalan](video/249.mp4) |

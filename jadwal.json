@@ -774,5 +774,20 @@
       "cara kerja fiber optik"
     ],
     "youtube": "57LXl7Lx62g"
+  },
+  "2026-12-26_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/50.mp4",
+    "title": "Router Baru di Belakang Router Provider? Awas Double NAT",
+    "description": "Dua router yang sama-sama mengatur jaringan bikin double NAT, dan game online kadang jadi rewel. Solusinya bridge mode di alat provider, atau jadikan router baru sebagai access point yang lebih gampang.\n\nLo pakai router bawaan provider aja atau nambah router sendiri?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DoubleNAT #BridgeMode #RouterTambahan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "double nat",
+      "bridge mode",
+      "router tambahan",
+      "mode access point"
+    ]
   }
 }

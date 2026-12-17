@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **49 video**. Tekan judul untuk menonton.
+Total di jadwal: **50 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -100,3 +100,4 @@ Total di jadwal: **49 video**. Tekan judul untuk menonton.
 | 08.30 | [SSH vs Telnet: Cara Aman Masuk ke Router dari Jauh](https://www.youtube.com/watch?v=b6UUDz1WciQ) |
 | 09.00 | [Model OSI Singkat: Urutan Ngecek Internet Mati dari Bawah](https://www.youtube.com/watch?v=-Cz_IrE8bC4) |
 | 09.30 | [Fiber Optik vs Kabel Tembaga: Beda Jarak dan Pantangannya](https://www.youtube.com/watch?v=57LXl7Lx62g) |
+| 10.00 | [Router Baru di Belakang Router Provider? Awas Double NAT](video/50.mp4) |

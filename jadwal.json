@@ -3094,5 +3094,20 @@
       "ping naik saat upload",
       "game lag wifi"
     ]
+  },
+  "2027-01-05_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/190.mp4",
+    "title": "Hitung Subnet Pakai Python: Bagi Jaringan /24 Jadi Empat",
+    "description": "Modul ipaddress bawaan Python bisa membagi 192.168.1.0/24 jadi empat subnet /26 dan mengecek sebuah alamat masuk bagian mana. Cocok buat teknisi yang pengin mulai otomasi tanpa pasang paket tambahan.\n\nLo tim hitung subnet manual atau tim pakai skrip? Kasih alasannya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SubnettingPython #OtomasiJaringan #IPAddress",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "subnetting python",
+      "modul ipaddress",
+      "bagi subnet /26",
+      "kalkulator subnet"
+    ]
   }
 }

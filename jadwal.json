@@ -4107,5 +4107,21 @@
       "dhcp reservation",
       "server rumah murah"
     ]
+  },
+  "2027-01-11_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/404.mp4",
+    "title": "Kubernetes Service Buat Pemula, dan Nasib Ingress NGINX",
+    "description": "Alamat IP pod di Kubernetes bisa berganti tiap dibuat ulang, jadi dipasang Service sebagai alamat tetap. Ingress NGINX sudah pensiun sejak Maret 2026, jadi pemakainya perlu merencanakan pindah.\n\nCluster lo masih pakai Ingress NGINX, atau sudah mulai pindah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Kubernetes #IngressNGINX #GatewayAPI",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "kubernetes service adalah",
+      "ingress nginx retired",
+      "gateway api",
+      "ip pod berubah",
+      "belajar kubernetes"
+    ]
   }
 }

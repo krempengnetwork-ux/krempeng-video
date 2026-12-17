@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **100 video**. Tekan judul untuk menonton.
+Total di jadwal: **101 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -96,6 +96,7 @@ Total di jadwal: **100 video**. Tekan judul untuk menonton.
 | 09.00 | [TCP vs UDP: Kenapa Video Call Boleh Putus, Download Nggak?](https://www.youtube.com/watch?v=mq8-FGFcDqo) |
 | 09.30 | [Cara Pakai Tracert Buat Nyari di Mana Internet Lo Macet](https://www.youtube.com/watch?v=--gxZDtdewc) |
 | 10.00 | [QoS di Router: Rapat Tetap Lancar Walau Ada yang Download](https://www.youtube.com/watch?v=8pCQ94LwxNU) |
+| 12.00 | [Undangan Nikah Bentuk APK di WhatsApp? Jangan Diklik](video/101.mp4) |
 
 ## Kamis, 24-12-2026
 

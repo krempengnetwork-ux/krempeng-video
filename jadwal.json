@@ -3319,5 +3319,20 @@
       "json.tool",
       "validasi json"
     ]
+  },
+  "2027-01-06_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/206.mp4",
+    "title": "Tombol Bayar Kepencet 2x, Kok Cuma Ketagih Sekali?",
+    "description": "Sistem pembayaran yang rapi memberi kode unik di tiap transaksi, jadi permintaan kedua dengan kode sama dikenali dan dilewati. Istilahnya idempotent: diulang berapa kali pun, hasilnya tetap satu.\n\nPernah ketagih dua kali gara-gara kepencet? Akhirnya gimana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Idempotent #SistemPembayaran #LogikaKode",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "idempotent adalah",
+      "bayar dua kali",
+      "idempotency key",
+      "double payment"
+    ]
   }
 }

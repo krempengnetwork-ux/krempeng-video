@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **276 video**. Tekan judul untuk menonton.
+Total di jadwal: **277 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -422,3 +422,4 @@ Total di jadwal: **276 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Stop Kontak Anti Petir Cukup Buat Router? Ini Batasnya](video/252.mp4) |
+| 08.30 | [Paket UDP Datang Acak dan Dobel? Beresin Pakai Nomor Urut](video/253.mp4) |

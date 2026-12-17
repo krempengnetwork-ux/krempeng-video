@@ -4515,5 +4515,20 @@
       "router rusak kena petir",
       "pelindung lonjakan"
     ]
+  },
+  "2027-01-14_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/253.mp4",
+    "title": "Paket UDP Datang Acak dan Dobel? Beresin Pakai Nomor Urut",
+    "description": "Paket UDP bisa tiba tertukar atau dobel. Kasih nomor di tiap pesan, lalu di penerima buang yang dobel dan urutkan; nomor yang bolong menandakan ada pesan yang hilang dan perlu diminta ulang.\n\nMenurut lo game online lebih butuh data lengkap atau data terbaru?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PaketUDP #NomorUrut #NetworkProgramming",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "udp out of order",
+      "paket dobel udp",
+      "sequence number python",
+      "belajar protokol jaringan"
+    ]
   }
 }

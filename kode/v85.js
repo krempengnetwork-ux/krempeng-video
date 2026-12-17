@@ -1,0 +1,7 @@
+const P6=[[540,620],[830,760],[830,990],[540,1110],[250,990],[250,760]];
+function ring(t,on,col){P6.forEach(([x,y],i)=>{if(!i)return;if(on.includes(i)){const k=(t*.6)%1;line(540,700,x,y,col,9);}});P6.forEach(([x,y],i)=>{disc(x,y,62,i?(on.includes(i)?col:GRY):YEL,11);if(i)tx(String(i),x,y+20,56,on.includes(i)?W:INK,'center');else wifi(x,y+18,.45,INK)});on.forEach(i=>{const k=(t*.55)%1,[x,y]=P6[i];pkt(lerp(540,x,io(k)),lerp(690,y,io(k)),W,0,k<.9?1:0)})}
+const V=[[INK,(t,q)=>{head(t,-.5,['3 cara kirim','pesan di jaringan'],330,100,W);[['Ke satu orang',TEAL,q[1]-.2],['Ke semua',RED,q[1]+.9],['Ke anggota grup',ORG,q[1]+1.7]].forEach(([s,k,z],i)=>kotak(t,z,540,650+i*210,920,180,k,()=>{const n=[1,5,3][i];tx(s,-415,18,54,W);for(let j=0;j<n;j++)disc(400-j*62,0,24,W,8)}))}],
+[SKY,(t,q)=>{head(t,.2,['Unicast:','satu ke satu'],300,120);ring(t,[2],TEAL);verdict(t,q[1],['Buka web, kirim email.'],TEAL,1230)}],
+[ORG,(t,q)=>{head(t,.2,['Broadcast:','teriak ke semua'],300,108);ring(t,[1,2,3,4,5],RED);verdict(t,q[1],['Siapa yang bagi IP di sini?'],RED,1230)}],
+[CRM,(t,q)=>{head(t,.2,['Multicast:','khusus anggota'],300,110);ring(t,[1,3,5],TEAL);verdict(t,q[1],['Cocok buat siaran TV.'],INK,1230)}],
+[YEL,(t,q)=>{head(t,.2,['Kebanyakan','teriak? Dipisah'],330,108);[[TEAL,'VLAN 10',300],[RED,'VLAN 20',780]].forEach(([k,s,x],i)=>kotak(t,q[0]+1.6+i*.6,x,770,430,380,W,()=>{[[-110,-70],[0,-70],[110,-70],[-55,25],[55,25]].forEach(([a,b])=>disc(a,b,38,k,9));tx(s,0,145,52,k,'center')}));pop(t,.7,()=>logo(0,0,240),540,1125);tutup(t,q)}]];

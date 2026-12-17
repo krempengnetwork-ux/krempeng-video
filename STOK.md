@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **201 video**. Tekan judul untuk menonton.
+Total di jadwal: **202 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -307,3 +307,4 @@ Total di jadwal: **201 video**. Tekan judul untuk menonton.
 | 09.30 | [Registrasi Kartu SIM Baru Wajib Pindai Wajah, Nomor Lama?](video/199.mp4) |
 | 10.00 | [Cari IP Gagal Login di Log Pakai Python dan Regex](video/200.mp4) |
 | 12.00 | [PIN WhatsApp 6 Angka Kini Bisa Diganti Password Panjang](video/201.mp4) |
+| 14.00 | [Webhook vs Polling: Nanya Terus atau Tunggu Dikabari?](video/202.mp4) |

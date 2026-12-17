@@ -3274,5 +3274,20 @@
       "passkey whatsapp",
       "scam alert whatsapp"
     ]
+  },
+  "2027-01-06_14-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/202.mp4",
+    "title": "Webhook vs Polling: Nanya Terus atau Tunggu Dikabari?",
+    "description": "Polling artinya aplikasi bertanya berulang kali, sedangkan webhook menunggu kabar dikirim begitu ada kejadian. Webhook lebih hemat, tapi wajib pakai kunci rahasia dan harus dijawab cepat.\n\nAplikasi buatan lo masih polling atau sudah webhook?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Webhook #IntegrasiAPI #BelajarBackend",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "webhook adalah",
+      "polling vs webhook",
+      "notifikasi pembayaran",
+      "webhook secret"
+    ]
   }
 }

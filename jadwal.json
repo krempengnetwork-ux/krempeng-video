@@ -4326,5 +4326,21 @@
       "readme project",
       "kerja it tanpa pengalaman"
     ]
+  },
+  "2027-01-12_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/418.mp4",
+    "title": "NOC, SOC, dan SRE: Beda Tugas Tiga Kerjaan di Dunia Jaringan",
+    "description": "NOC menjaga jaringan tetap nyala, SOC memantau dan menangani serangan, sedangkan SRE menjaga layanan tetap andal memakai kode. Kenali bedanya sebelum memilih jalur belajar.\n\nDari tiga kerjaan ini, mana yang paling pengen lo coba dan kenapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NOC #SOC #SRE #KarierIT",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "noc adalah",
+      "soc adalah",
+      "sre adalah",
+      "kerja di bidang jaringan",
+      "karier it pemula"
+    ]
   }
 }

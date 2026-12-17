@@ -3034,5 +3034,20 @@
       "ccna ai",
       "belajar ccna pemula"
     ]
+  },
+  "2027-01-05_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/186.mp4",
+    "title": "Error 502, 503, 504: Salah Siapa, dan Lo Harus Ngapain?",
+    "description": "Kode yang diawali angka 5 berarti masalah ada di sisi server, biasanya bukan internet lo. 502 artinya jawaban server kacau, 503 server belum siap, dan 504 perantara kelamaan menunggu.\n\nWeb apa yang terakhir kali nampilin error begini di layar lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Error502 #KodeHTTP #WebsiteError",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "error 502 bad gateway",
+      "503 service unavailable",
+      "504 gateway timeout",
+      "arti kode http"
+    ]
   }
 }

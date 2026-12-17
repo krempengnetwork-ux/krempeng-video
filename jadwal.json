@@ -2348,5 +2348,21 @@
       "wifi kantor aman",
       "password wifi kantor"
     ]
+  },
+  "2027-01-01_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/149.mp4",
+    "title": "Duplex Mismatch: Kabel Normal tapi Transfer File Lambat",
+    "description": "Kalau satu ujung kabel disetel full duplex manual dan ujung lain otomatis, keduanya bisa tidak cocok. Akibatnya data rusak dan diulang, jadi transfer terasa lambat. Solusinya, setel dua-duanya ke otomatis lalu tes ulang.\n\nPernah ketemu kasus kabel lambat yang ternyata cuma salah setelan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DuplexMismatch #KabelLAN #TroubleshootJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "duplex mismatch",
+      "full duplex half duplex",
+      "lan lambat",
+      "auto negotiation",
+      "transfer file lambat"
+    ]
   }
 }

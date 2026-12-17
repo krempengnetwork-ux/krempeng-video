@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **234 video**. Tekan judul untuk menonton.
+Total di jadwal: **235 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -355,3 +355,4 @@ Total di jadwal: **234 video**. Tekan judul untuk menonton.
 | 14.00 | [Lampu Pintar Nggak Mau Konek ke Router WiFi 7? Coba Ini](video/232.mp4) |
 | 16.00 | [Setelan 50 Cabang Cukup Satu Pola: Template di Python](video/233.mp4) |
 | 18.00 | [Username WhatsApp: Nomor HP Nggak Disebar, tapi Cek Ini Dulu](video/234.mp4) |
+| 20.00 | [30 Laptop Ujian Online Macet? Hitung HP di Kantong Juga](video/235.mp4) |

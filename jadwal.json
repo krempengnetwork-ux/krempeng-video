@@ -4422,5 +4422,21 @@
       "harga cloud storage",
       "eu data act"
     ]
+  },
+  "2027-01-13_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/415.mp4",
+    "title": "Serverless Tetap Pakai Server, dan Kenapa Klik Pertama Lama",
+    "description": "Di layanan serverless, lo cukup mengirim kode dan penyedia mengurus mesinnya. Saat sepi mesin bisa turun sampai nol, jadi pengunjung pertama setelahnya menunggu lebih lama, yang disebut cold start.\n\nMenurut lo, fungsi apa yang paling pas dijalankan secara serverless?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Serverless #ColdStart #CloudFunction",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "serverless adalah",
+      "cold start",
+      "azure functions",
+      "fungsi cloud",
+      "scale to zero"
+    ]
   }
 }

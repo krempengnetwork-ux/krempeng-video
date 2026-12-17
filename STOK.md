@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **270 video**. Tekan judul untuk menonton.
+Total di jadwal: **271 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -411,3 +411,4 @@ Total di jadwal: **270 video**. Tekan judul untuk menonton.
 | 09.00 | [Autoscaling Nggak Instan: Cara Siapkan Server Sebelum Promo](video/414.mp4) |
 | 09.30 | [Arti Kurung Siku dan Kurawal di Dokumentasi Perintah Router](video/419.mp4) |
 | 10.00 | [Biaya Egress Cloud: Kenapa Data Keluar Bisa Bikin Tagihan Naik](video/412.mp4) |
+| 12.00 | [Serverless Tetap Pakai Server, dan Kenapa Klik Pertama Lama](video/415.mp4) |

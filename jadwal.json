@@ -4059,5 +4059,21 @@
       "web nyasar",
       "drivers etc hosts"
     ]
+  },
+  "2027-01-11_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/410.mp4",
+    "title": "Lab Jaringan Gratis di Laptop: Packet Tracer, CML, atau GNS3?",
+    "description": "Pemula bisa mulai dari Cisco Packet Tracer yang gratis setelah daftar kelas. Cisco Modeling Labs versi gratis dibatasi lima alat, sedangkan GNS3 gratis tapi butuh sistem operasi router yang berizin.\n\nLo sudah pernah bikin topologi apa di simulator? Tulis alat yang dipakai.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PacketTracer #GNS3 #CiscoModelingLabs",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "lab jaringan gratis",
+      "packet tracer gratis",
+      "cml free",
+      "gns3 pemula",
+      "simulator jaringan"
+    ]
   }
 }

@@ -396,5 +396,20 @@
       "hide ssid",
       "ganti nama wifi"
     ]
+  },
+  "2026-12-22_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/27.mp4",
+    "title": "Password Admin Router Itu Bukan Password WiFi, Ganti Juga",
+    "description": "Sandi WiFi dipakai buat masuk jaringan, sedangkan sandi admin dipakai buat mengubah isi router. Sandi admin bawaan pabrik gampang dicari, jadi ganti lewat menu Sistem atau Admin di alamat router.\n\nKapan terakhir kali lo buka halaman pengaturan router sendiri?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AdminRouter #LoginRouter #GantiPassword",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "password admin router",
+      "login router",
+      "192.168.1.1",
+      "ganti sandi router"
+    ]
   }
 }

@@ -1290,6 +1290,22 @@
       "akses tamu nas"
     ]
   },
+  "2026-12-25_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/113.mp4",
+    "title": "OTP SMS atau Aplikasi Autentikator: Mana yang Lebih Kuat?",
+    "description": "Kode OTP lewat SMS bisa ikut berpindah kalau nomor HP lo dibajak lewat ganti kartu. Aplikasi autentikator membuat kode langsung di HP, dan passkey lebih tahan terhadap web palsu. Tapi kalau cuma ada SMS, tetap nyalakan.\n\nAkun email lo sekarang dijaga pakai SMS, autentikator, atau passkey?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#OTP #Autentikator #KeamananAkun #SIMSwap",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "otp sms aman",
+      "aplikasi autentikator",
+      "sim swap",
+      "verifikasi dua langkah",
+      "google authenticator"
+    ]
+  },
   "2026-12-26_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/46.mp4",
     "title": "ARP Itu Apa? Cara Laptop Nemuin Printer di Jaringan",

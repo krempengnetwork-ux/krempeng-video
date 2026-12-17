@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **112 video**. Tekan judul untuk menonton.
+Total di jadwal: **113 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -128,6 +128,7 @@ Total di jadwal: **112 video**. Tekan judul untuk menonton.
 | 10.00 | [Sebelum Port Forwarding CCTV, Pahami Dulu Risikonya](https://www.youtube.com/watch?v=JIXHDPv0J58) |
 | 12.00 | [WiFi Sensing: Router Bisa Deteksi Gerakan Tanpa Kamera](video/111.mp4) |
 | 14.00 | [Folder NAS Nggak Bisa Dibuka di Windows 11? Ini Sebabnya](video/112.mp4) |
+| 16.00 | [OTP SMS atau Aplikasi Autentikator: Mana yang Lebih Kuat?](video/113.mp4) |
 
 ## Sabtu, 26-12-2026
 

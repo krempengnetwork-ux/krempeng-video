@@ -147,4 +147,4 @@ Total di jadwal: **72 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Topologi Star: Satu Kabel Rusak, yang Lain Tetap Jalan](https://www.youtube.com/watch?v=cKCfiMmmp2U) |
-| 08.30 | [IP Statis atau Otomatis? Ini Alat yang Butuh Alamat Tetap](video/72.mp4) |
+| 08.30 | [IP Statis atau Otomatis? Ini Alat yang Butuh Alamat Tetap](https://www.youtube.com/watch?v=MQIHRonFq9c) |

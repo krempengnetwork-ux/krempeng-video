@@ -2533,5 +2533,21 @@
       "infostealer",
       "keluar semua perangkat"
     ]
+  },
+  "2027-01-01_18-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/154.mp4",
+    "title": "Wajib Ganti Password Tiap 3 Bulan? Aturan Barunya Beda",
+    "description": "Panduan NIST terbaru tidak lagi menyarankan ganti password secara berkala. Yang lebih penting panjangnya, minimal 15 karakter kalau cuma mengandalkan password. Ganti kalau ada tanda bocor, dan pakai pengelola password.\n\nKantor lo masih mewajibkan ganti password berkala? Tiap berapa bulan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PasswordKuat #PasswordManager #KeamananKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ganti password berkala",
+      "nist password",
+      "password manager",
+      "password 15 karakter",
+      "kebijakan password kantor"
+    ]
   }
 }

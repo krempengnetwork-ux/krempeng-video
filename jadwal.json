@@ -276,5 +276,20 @@
       "port 80",
       "fungsi port"
     ]
+  },
+  "2026-12-20_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/19.mp4",
+    "title": "Printer Bisa, Internet Mati? Cek Default Gateway di Laptop",
+    "description": "Default gateway adalah pintu keluar dari jaringan lokal ke internet, dan di rumah biasanya sama dengan alamat router. Ketik ipconfig di Command Prompt buat memastikan isinya benar.\n\nDefault gateway di laptop lo angkanya berapa setelah ketik ipconfig?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DefaultGateway #Ipconfig #TroubleshootingJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "default gateway",
+      "ipconfig",
+      "gateway salah",
+      "internet tidak jalan"
+    ]
   }
 }

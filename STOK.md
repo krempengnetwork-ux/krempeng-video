@@ -66,7 +66,7 @@ Total di jadwal: **91 video**. Tekan judul untuk menonton.
 | 09.00 | [WiFi Lemot Pas Malam? Ganti Channel ke 1, 6, atau 11](https://www.youtube.com/watch?v=fd8EachVnGw) |
 | 09.30 | [WPA2 atau WPA3: Setelan Keamanan WiFi Mana yang Dipilih?](https://www.youtube.com/watch?v=pM-I-8raIKM) |
 | 10.00 | [Cara Bikin Password WiFi Kuat tapi Gampang Diingat](https://www.youtube.com/watch?v=y1PByYJNAt8) |
-| 12.00 | [MLO di WiFi 7: Bisa Pakai Banyak Jalur, Apa Jadi Dobel Cepat?](video/91.mp4) |
+| 12.00 | [MLO di WiFi 7: Bisa Pakai Banyak Jalur, Apa Jadi Dobel Cepat?](https://www.youtube.com/watch?v=6fhlXKuNEwA) |
 
 ## Selasa, 22-12-2026
 

@@ -3364,5 +3364,20 @@
       "broadcast audio android",
       "bluetooth le audio"
     ]
+  },
+  "2027-01-07_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/209.mp4",
+    "title": "File YAML Gagal Padahal Benar? Hitung Lagi Spasinya",
+    "description": "Di YAML, baris yang menjorok berarti anggota baris di atasnya, jadi beda dua spasi bisa mengubah hasil. Teks seperti NO juga bisa dibaca sebagai false, makanya kasih tanda kutip dan jangan pakai tab.\n\nLo lebih suka nulis setelan di YAML atau JSON? Kenapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#BelajarYAML #KonfigurasiServer #OtomasiIT",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "yaml spasi",
+      "error yaml",
+      "yaml indentation",
+      "yaml no false"
+    ]
   }
 }

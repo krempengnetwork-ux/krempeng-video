@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **207 video**. Tekan judul untuk menonton.
+Total di jadwal: **208 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -318,3 +318,4 @@ Total di jadwal: **207 video**. Tekan judul untuk menonton.
 |---|---|
 | 08.00 | [Error CORS Bikin Pusing? Yang Dibetulin Servernya](video/207.mp4) |
 | 08.30 | [Auracast: Satu HP Siaran ke Banyak Headset Sekaligus](video/208.mp4) |
+| 09.00 | [File YAML Gagal Padahal Benar? Hitung Lagi Spasinya](video/209.mp4) |

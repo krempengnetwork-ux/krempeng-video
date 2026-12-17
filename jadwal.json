@@ -3529,5 +3529,20 @@
       "transfer file wifi",
       "tanpa flashdisk"
     ]
+  },
+  "2027-01-08_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/220.mp4",
+    "title": "Muncul 429 Too Many Requests? Jangan Dimuat Ulang Terus",
+    "description": "Kode 429 artinya server membatasi jumlah permintaan dari satu alamat, dan satu rumah bisa terhitung satu alamat. Tunggu sebentar; buat pembuat aplikasi, baca header Retry-After untuk tahu berapa lama.\n\nWeb mana yang pernah bikin lo kena batas begini?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TooManyRequests #RateLimit #Error429",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "429 too many requests",
+      "rate limit adalah",
+      "retry-after",
+      "cara mengatasi 429"
+    ]
   }
 }

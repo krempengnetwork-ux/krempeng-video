@@ -166,6 +166,21 @@
     ],
     "youtube": "34HWmr9q1K4"
   },
+  "2026-12-18_14-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/77.mp4",
+    "title": "Halaman Login WiFi Kafe Nggak Muncul? Coba Cara Ini",
+    "description": "Halaman login WiFi kafe atau hotel disebut captive portal. Kalau nggak muncul, matikan VPN sebentar, lupakan jaringannya, sambungkan lagi, lalu buka halaman http biasa di browser buat memancingnya.\n\nDi kafe atau hotel mana halaman login WiFi paling sering bikin lo kesal? Ceritain kejadiannya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CaptivePortal #WiFiKafe #LoginWiFi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "captive portal",
+      "login wifi tidak muncul",
+      "wifi hotel",
+      "wifi kafe"
+    ]
+  },
   "2026-12-19_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/11.mp4",
     "title": "DHCP Itu Apa? Cara Router Ngasih IP Otomatis ke HP",

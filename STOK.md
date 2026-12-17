@@ -98,8 +98,8 @@ Total di jadwal: **124 video**. Tekan judul untuk menonton.
 | 10.00 | [QoS di Router: Rapat Tetap Lancar Walau Ada yang Download](https://www.youtube.com/watch?v=8pCQ94LwxNU) |
 | 12.00 | [Undangan Nikah Bentuk APK di WhatsApp? Jangan Diklik](https://www.youtube.com/watch?v=WZLXqHvSbXg) |
 | 14.00 | [WiFi Bandara Aman Nggak? Ini Bahaya yang Masih Tersisa](https://www.youtube.com/watch?v=-ajT0XZa9LU) |
-| 16.00 | [Laptop Masih Windows 10? Ini 3 Pilihan Biar Tetap Aman](video/103.mp4) |
-| 18.00 | [AI di HP vs AI di Cloud: Tes Pakai Mode Pesawat](video/104.mp4) |
+| 16.00 | [Laptop Masih Windows 10? Ini 3 Pilihan Biar Tetap Aman](https://www.youtube.com/watch?v=PoBXKYSJmBQ) |
+| 18.00 | [AI di HP vs AI di Cloud: Tes Pakai Mode Pesawat](https://www.youtube.com/watch?v=ArY_sryrli4) |
 | 20.00 | [Port 2.5G di Router Baru: Kapan Beneran Kepakai?](video/105.mp4) |
 
 ## Kamis, 24-12-2026

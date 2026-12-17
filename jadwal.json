@@ -3907,5 +3907,21 @@
       "hashlib file_digest",
       "file zip rusak"
     ]
+  },
+  "2027-01-10_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/406.mp4",
+    "title": "MTTR dan MTBF: Cara Ngukur Seberapa Parah Internet Kantor",
+    "description": "MTTR adalah rata-rata waktu sampai pulih, MTBF adalah rata-rata jarak antar gangguan. Dengan mencatat jam mati, jam nyala, dan sebabnya, lo tahu mana yang harus dibenahi duluan.\n\nTempat kerja lo lebih cocok yang mana: sering mati sebentar, atau jarang tapi lama?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#MTTR #MTBF #ITSupport",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "mttr adalah",
+      "mtbf adalah",
+      "menghitung downtime",
+      "laporan gangguan jaringan",
+      "internet kantor sering mati"
+    ]
   }
 }

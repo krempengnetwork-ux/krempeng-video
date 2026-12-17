@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **40 video**. Tekan judul untuk menonton.
+Total di jadwal: **41 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -81,3 +81,9 @@ Total di jadwal: **40 video**. Tekan judul untuk menonton.
 | 09.00 | [UTP vs STP: Perlu Nggak Beli Kabel LAN Berpelindung?](video/38.mp4) |
 | 09.30 | [RJ45 vs RJ11: Mirip, tapi Jangan Sampai Salah Colok](video/39.mp4) |
 | 10.00 | [Urutan Kabel LAN T568B: 8 Warna dan Letak yang Sering Salah](video/40.mp4) |
+
+## Jumat, 25-12-2026
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [Mati Lampu tapi Internet Tetap Nyala? Pakai UPS Buat Router](video/41.mp4) |

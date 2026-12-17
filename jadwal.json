@@ -607,5 +607,20 @@
       "cara crimping rj45",
       "warna kabel lan"
     ]
+  },
+  "2026-12-25_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/41.mp4",
+    "title": "Mati Lampu tapi Internet Tetap Nyala? Pakai UPS Buat Router",
+    "description": "Saat listrik padam, yang mati biasanya modem dan router di rumah. UPS atau mini UPS menyambungkan baterai secara otomatis. Pastikan modem dan router dua-duanya ikut, dan tegangan serta colokannya cocok.\n\nDi daerah lo, kalau mati lampu internetnya ikut hilang atau tetap jalan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#MiniUPS #UPSRouter #MatiLampu",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ups router",
+      "mini ups",
+      "internet saat mati lampu",
+      "ups modem"
+    ]
   }
 }

@@ -4028,5 +4028,21 @@
       "kapasitas server cadangan",
       "high availability"
     ]
+  },
+  "2027-01-11_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/402.mp4",
+    "title": "P95 Itu Apa? Rata-rata Web Cepat tapi Banyak yang Ngeluh",
+    "description": "Rata-rata waktu respons bisa kelihatan bagus walau sebagian pengunjung menunggu lama. P95 menunjukkan batas waktu yang dialami 95 persen klik, dan bisa dihitung sendiri pakai Python.\n\nDi aplikasi lo, yang dipantau rata-rata atau sudah pakai persentil?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#P95 #Latency #Python #Monitoring",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "p95 adalah",
+      "persentil latency",
+      "rata-rata response time",
+      "statistics python",
+      "performa web"
+    ]
   }
 }

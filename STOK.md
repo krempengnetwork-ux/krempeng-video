@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **245 video**. Tekan judul untuk menonton.
+Total di jadwal: **246 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -371,3 +371,9 @@ Total di jadwal: **245 video**. Tekan judul untuk menonton.
 | 16.00 | [UDP Bilang Terkirim Padahal Nggak Ada yang Terima, Kok Bisa?](video/241.mp4) |
 | 18.00 | [Ping Bisa tapi Aplikasi Gagal? Tes Port di Windows Begini](video/242.mp4) |
 | 20.00 | [Server Cadangan Ikut Tumbang? Salah Hitung Kapasitas Failover](video/243.mp4) |
+
+## Senin, 11-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [P95 Itu Apa? Rata-rata Web Cepat tapi Banyak yang Ngeluh](video/402.mp4) |

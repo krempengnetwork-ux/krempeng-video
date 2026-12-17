@@ -2958,5 +2958,20 @@
       "hitung bandwidth cctv",
       "rekaman cctv bolong"
     ]
+  },
+  "2027-01-04_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/181.mp4",
+    "title": "Dua Pesan TCP Nempel Jadi Satu? Ini Sebab dan Solusinya",
+    "description": "TCP menjaga urutan data, tapi nggak menyimpan batas antar pesan, jadi dua kiriman bisa terbaca sebagai satu. Solusinya kasih tanda ganti baris di akhir pesan, atau tulis panjang pesan di depan.\n\nLo pernah ketemu bug ini waktu bikin aplikasi chat? Share ceritanya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TCPSocket #DebugPython #PemrogramanJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "tcp message framing",
+      "pesan tcp nempel",
+      "recv python",
+      "delimiter socket"
+    ]
   }
 }

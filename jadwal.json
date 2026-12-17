@@ -697,5 +697,20 @@
       "cara kerja arp",
       "address resolution protocol"
     ]
+  },
+  "2026-12-26_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/47.mp4",
+    "title": "SSH vs Telnet: Cara Aman Masuk ke Router dari Jauh",
+    "description": "Telnet mengirim nama pengguna dan sandi apa adanya, sedangkan SSH mengacaknya dulu. Nyalakan SSH, matikan Telnet, dan batasi siapa yang boleh masuk. Alat yang cuma punya Telnet jangan dibuka ke internet.\n\nAlat jaringan lo masih ada yang pakai Telnet nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SSH #Telnet #AksesRemote",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ssh vs telnet",
+      "port 22",
+      "port 23",
+      "remote router aman"
+    ]
   }
 }

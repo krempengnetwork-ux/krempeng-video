@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **46 video**. Tekan judul untuk menonton.
+Total di jadwal: **47 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -97,3 +97,4 @@ Total di jadwal: **46 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [ARP Itu Apa? Cara Laptop Nemuin Printer di Jaringan](video/46.mp4) |
+| 08.30 | [SSH vs Telnet: Cara Aman Masuk ke Router dari Jauh](video/47.mp4) |

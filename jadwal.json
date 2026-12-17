@@ -3816,5 +3816,20 @@
       "developer options blocked during call",
       "play protect"
     ]
+  },
+  "2027-01-09_14-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/232.mp4",
+    "title": "Lampu Pintar Nggak Mau Konek ke Router WiFi 7? Coba Ini",
+    "description": "Sebagian alat rumah pintar lama belum cocok dengan pengaman WPA3 dan cuma memakai jalur 2,4 GHz. Bikin jaringan IoT terpisah dengan WPA2, lalu biarkan HP dan laptop di WiFi utama.\n\nAlat pintar apa di rumah lo yang paling rewel waktu ganti router?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SmartHome #WiFi7 #WPA2 #JaringanIoT",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "lampu pintar tidak konek",
+      "wifi 7 iot",
+      "wpa3 alat lama",
+      "jaringan iot router"
+    ]
   }
 }

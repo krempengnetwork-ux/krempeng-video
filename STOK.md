@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **99 video**. Tekan judul untuk menonton.
+Total di jadwal: **100 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -85,6 +85,7 @@ Total di jadwal: **99 video**. Tekan judul untuk menonton.
 | 14.00 | [Enkripsi Tahan Kuantum: Kenapa Gembok Internet Mulai Diganti?](https://www.youtube.com/watch?v=hkiwEI6r8Q8) |
 | 16.00 | [DNS Terenkripsi: Apa yang Terlindungi dan Apa yang Tetap Terlihat](https://www.youtube.com/watch?v=VVGDExgtkaE) |
 | 18.00 | [HP Muncul Dobel di Daftar Router? Ini Gara-gara MAC Acak](https://www.youtube.com/watch?v=YRR4UQjigJk) |
+| 20.00 | [QRIS Palsu Ditempel di Toko: Cek Nama Ini Sebelum Bayar](video/100.mp4) |
 
 ## Rabu, 23-12-2026
 

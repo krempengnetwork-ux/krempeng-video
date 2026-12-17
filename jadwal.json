@@ -4374,5 +4374,21 @@
       "latihan soal subnet",
       "ai salah jawab"
     ]
+  },
+  "2027-01-13_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/414.mp4",
+    "title": "Autoscaling Nggak Instan: Cara Siapkan Server Sebelum Promo",
+    "description": "Autoscaling menambah server saat ramai dan menguranginya saat sepi, tapi server baru butuh waktu. Tambah lebih awal untuk promo, beri jarak antar batas, dan pasang jumlah maksimal.\n\nPernah web lo tumbang waktu promo? Pengunjungnya naik berapa kali lipat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Autoscaling #CloudServer #TokoOnline",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "autoscaling adalah",
+      "server tumbang saat promo",
+      "scale out scale in",
+      "cooldown autoscaling",
+      "cloud server"
+    ]
   }
 }

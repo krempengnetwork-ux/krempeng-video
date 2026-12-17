@@ -36,4 +36,4 @@ Total di jadwal: **16 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Modem vs Router: Beda Tugas, Kenapa Sering Jadi Satu Kotak?](video/16.mp4) |
+| 08.00 | [Modem vs Router: Beda Tugas, Kenapa Sering Jadi Satu Kotak?](https://www.youtube.com/watch?v=8aat1L3nL74) |

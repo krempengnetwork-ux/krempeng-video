@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **190 video**. Tekan judul untuk menonton.
+Total di jadwal: **191 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -291,3 +291,4 @@ Total di jadwal: **190 video**. Tekan judul untuk menonton.
 | 09.00 | [MCP Itu Apa? Cara AI Nyambung ke Data Lo dan Batas Amannya](video/188.mp4) |
 | 09.30 | [Game Lag Tiap Ada yang Upload? Kenali Bufferbloat dan SQM](video/189.mp4) |
 | 10.00 | [Hitung Subnet Pakai Python: Bagi Jaringan /24 Jadi Empat](video/190.mp4) |
+| 12.00 | [HP Langsung ke Satelit Tanpa Parabola: Kapan di Indonesia?](video/191.mp4) |

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **142 video**. Tekan judul untuk menonton.
+Total di jadwal: **143 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -218,3 +218,4 @@ Total di jadwal: **142 video**. Tekan judul untuk menonton.
 | 10.00 | [Tombol WPS di Router: Kenapa Sebaiknya Dimatikan?](https://www.youtube.com/watch?v=NXK5iD0rItA) |
 | 12.00 | [Ada Uang Salah Transfer Masuk? Jangan Balikin Sendiri Dulu](video/141.mp4) |
 | 14.00 | [Kerja Like Video Dibayar? Begini Pola Penipuan Tugas Online](video/142.mp4) |
+| 16.00 | [Bukti Transfer Palsu di Toko: Cek Uang Masuk, Bukan Gambar](video/143.mp4) |

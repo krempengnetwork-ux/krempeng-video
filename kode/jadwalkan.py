@@ -2,7 +2,9 @@
   python3 jadwalkan.py status                       stok dan slot kosong sampai besok malam
   python3 jadwalkan.py tambah NN info.json          pasang video NN di slot kosong paling awal (mulai besok)
 info.json: {"title": "...", "intro": "2-3 kalimat isi video", "ajakan": "pertanyaan atau ajakan khusus topik ini",
-            "hashtags": ["#TopikUtama", "..."], "tags": ["kata kunci pencarian", "..."]}
+            "hashtags": ["#TopikUtama", "..."], "tags": ["kata kunci pencarian", "..."],
+            "kini": "hal terbaru soal topik ini yang dipakai di video", "sumber": ["https://... yang dibuka hari ini"]}
+kini dan sumber wajib (lihat "Materi harus mengikuti zaman" di PANDUAN.md), dicatat di ../SUMBER.md, tidak masuk deskripsi.
 Judul, intro, ajakan, dan susunan hashtag wajib beda dari semua video lain.
 """
 import sys,json,os,re,difflib,datetime as d
@@ -35,6 +37,7 @@ else:
     assert not any(v['title']==i['title'] or v['video']==U+n+'.mp4' for v in J.values()),'sudah ada di jadwal'
     for f in('intro','ajakan','hashtags','tags'):assert i.get(f),f'isi {f} di info.json'
     assert len(i['intro'])>=80 and len(i['ajakan'])>=20,'intro minimal 80 huruf, ajakan minimal 20 huruf'
+    assert len(i.get('kini',''))>=40 and i.get('sumber') and all(re.match(r'https?://\S+\.\S+',u) for u in i['sumber']),'ATURAN BARU: materi harus mengikuti zaman. Baca lagi bagian "Materi harus mengikuti zaman" di PANDUAN.md, cek kondisi terbaru topik ini di web, perbaiki naskah kalau perlu, lalu isi "kini" dan "sumber"'
     H=i['hashtags'];assert 3<=len(H)<=5 and len({h.lower() for h in H})==len(H) and all(re.fullmatch(r'#\w+',h) for h in H),'pakai 3-5 hashtag tanpa spasi'
     bersih=lambda x:re.sub(r'[^a-z0-9 ]','',x.lower())
     for k,v in J.items():
@@ -46,3 +49,4 @@ else:
         assert len(sama)<=2,f'hashtag terlalu sama dengan {k}: {sama}'
     J[kosong[0]]=dict(video=U+n+'.mp4',title=i['title'],description='\n\n'.join([i['intro'],i['ajakan'],AI,' '.join(H)]),tags=B+i['tags'])
     json.dump(dict(sorted(J.items())),open(P,'w'),ensure_ascii=False,indent=2);print(n,'->',kosong[0],i['title']);daftar()
+    open('../SUMBER.md','a').write(f"- **{n}** {i['title']} (dicek {WIB.date()}): {i['kini']} Sumber: {' '.join(i['sumber'])}\n")

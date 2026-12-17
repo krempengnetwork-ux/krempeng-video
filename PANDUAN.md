@@ -7,13 +7,23 @@ Apa pun yang masuk `jadwal.json` di branch main akan tayang tanpa dicek orang la
 ## Langkah
 1. `bash kode/siapkan.sh`, lalu `python3 kode/jadwalkan.py status`.
 2. Bikin stok ke depan, sebanyak yang bisa dikerjakan dengan baik dalam satu sesi. Stok tidak dibatasi. Berhenti kalau ide yang layak habis, bukan karena jadwal sudah panjang; `jadwalkan.py tambah` otomatis memakai slot kosong paling awal.
-3. Pilih topik yang belum ada di daftar judul. Ide di bawah.
+3. Cari dulu perkembangan terbaru di web, lalu pilih topik yang belum ada di daftar judul. Aturannya di "Materi harus mengikuti zaman".
 4. Tambah naskah di akhir `kode/naskah.py` dengan `N.update({'NN':[[kalimat, kalimat], ...]})`: 5 adegan, tiap adegan 2 kalimat pendek. Total 32-50 detik. Adegan terakhir selalu ditutup 'Follow, buat kasus berikutnya.'
 5. Bikin `kode/vNN.js` berisi `const V=[[warna,(t,q)=>{...}], ...]`, satu entri per adegan. `t` detik dalam adegan, `q[i]` waktu mulai kalimat ke-i. Contoh: v04.js sampai v09.js. Fungsi gambar ada di core.js.
 6. Baca ulang naskahnya: kalimat pendek, satu ide per kalimat, enak diucapkan.
 7. `python3 kode/buat.py cek NN`, lalu LIHAT gambar `kode/kerja/cekNN.jpg` dan baca transkripnya.
 8. `python3 kode/buat.py render NN`, lalu `python3 kode/jadwalkan.py tambah NN info.json`.
 9. Commit dan push ke main. Cek semua link video di jadwal.json bisa dibuka (HTTP 200).
+
+## Materi harus mengikuti zaman
+Permintaan pemilik channel: gaya gambar, suara, dan format TETAP seperti sekarang; yang harus selalu baru adalah materinya.
+- Di awal sesi, cari di web 3-5 kali dengan bulan dan tahun berjalan: WiFi dan router, internet rumah di Indonesia, keamanan dan penipuan online, sistem operasi HP dan laptop, serta teknologi kantor dan cloud. Utamakan badan standar, regulator, pembuat sistem operasi, dan media teknologi dari 6 bulan terakhir.
+- Minimal separuh video baru membahas hal yang sedang berubah atau ramai sekarang. Sisanya boleh konsep dasar, asal contohnya, alatnya, dan sarannya sesuai kondisi sekarang (misalnya menu HP versi baru, WPA3, WiFi 7, bukan alat yang sudah ditinggalkan).
+- Sebelum menulis naskah tiap video, cek apakah jawabannya masih berlaku hari ini. Isi "kini" (apa yang terbaru) dan "sumber" (link yang benar-benar dibuka) di info.json; tanpa itu video ditolak.
+- Video bisa tayang berminggu-minggu setelah dibuat. Jelaskan arti perubahannya buat penonton, jangan cuma kabar. Hindari "hari ini", "minggu ini", "baru saja", jadwal rilis yang belum pasti, dan angka yang cepat berubah. Kalau masih rencana atau draf, bilang masih rencana.
+- Jangan menyebut teknologi sudah tersedia di Indonesia kalau sumbernya cuma dari luar negeri.
+- Satu perkembangan cukup satu video, kecuali sudutnya benar-benar beda. Jangan bikin topik lama dengan judul baru.
+- Arah yang layak dicek (status bisa sudah berubah, cari lagi): WiFi 8 fokusnya kestabilan, perlu nunggu atau tidak; WiFi 7 dan MLO; WiFi 6E dan izin pita 6 GHz di Indonesia; internet rumah 5G tanpa kabel (FWA) vs fiber; port 2.5G di rumah; passkey pengganti password; DNS terenkripsi; Matter dan Thread buat alat rumah pintar; eSIM; internet satelit; penipuan pakai suara atau gambar AI; AI di HP vs di cloud; enkripsi tahan komputer kuantum; router lama yang tidak dapat update keamanan; otomasi dan AI buat teknisi jaringan; IPv6 di provider; 5G SA; WiFi calling.
 
 ## Ejaan narasi
 Suara sekarang cowok kalem. Tulis **ejaan biasa**, jangan ikut gaya fonetis di naskah 01-75 (bukan "waifai" atau "ha pe").
@@ -38,7 +48,7 @@ Suara sekarang cowok kalem. Tulis **ejaan biasa**, jangan ikut gaya fonetis di n
 ## Syarat masuk jadwal
 - Fakta teknis benar. Kalau ragu, cari sumber resmi atau ganti topik. Pakai "biasanya" atau "bisa jadi" kalau tidak selalu berlaku.
 - Tidak ada topik menembus, menyadap, atau memakai jaringan orang lain, tidak ada cara melewati blokir, tidak ada pekerjaan listrik.
-- Tidak ada merek yang dijelekkan, harga, berita, orang sungguhan, atau klaim pengalaman pribadi pemilik channel.
+- Tidak ada merek yang dijelekkan, harga, orang sungguhan, politik, kabar yang belum dikonfirmasi, atau klaim pengalaman pribadi pemilik channel.
 - IP contoh: 192.168.1.x untuk lokal, 203.0.113.x untuk publik.
 - Topik dan susunan gambar tidak mengulang video sebelumnya. Variasikan pembuka dan bentuk adegan.
 - Kalau satu video gagal dicek, jangan dijadwalkan.

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **214 video**. Tekan judul untuk menonton.
+Total di jadwal: **215 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -325,3 +325,4 @@ Total di jadwal: **214 video**. Tekan judul untuk menonton.
 | 14.00 | [Telanjur Transfer ke Penipu? Lakukan 3 Langkah Ini Sekarang](video/213.mp4) |
 | 16.00 | [Program Python Diam Menunggu Terus? Pasang Timeout](video/214.mp4) |
 | 18.00 | [Nama Kontak Muncul di Layar, tapi Penelepon Asli Bukan?](video/215.mp4) |
+| 20.00 | [Beda 404, 403, dan 401: Arti Angka Waktu Web Nggak Kebuka](video/216.mp4) |

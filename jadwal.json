@@ -3469,5 +3469,20 @@
       "fake call detection",
       "telepon google"
     ]
+  },
+  "2027-01-07_20-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/216.mp4",
+    "title": "Beda 404, 403, dan 401: Arti Angka Waktu Web Nggak Kebuka",
+    "description": "404 berarti halaman nggak ditemukan, 403 berarti lo dikenal tapi nggak punya izin, dan 401 berarti belum login. Kalau angka itu muncul, internet lo sebenarnya jalan, jadi jangan buru-buru restart router.\n\nHalaman 404 paling lucu yang pernah lo lihat punya siapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Error404 #Forbidden403 #ArtiKodeWeb",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "404 not found artinya",
+      "403 forbidden",
+      "401 unauthorized",
+      "beda 404 dan 403"
+    ]
   }
 }

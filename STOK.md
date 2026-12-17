@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **35 video**. Tekan judul untuk menonton.
+Total di jadwal: **36 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -71,3 +71,9 @@ Total di jadwal: **35 video**. Tekan judul untuk menonton.
 | 09.00 | [TCP vs UDP: Kenapa Video Call Boleh Putus, Download Nggak?](video/33.mp4) |
 | 09.30 | [Cara Pakai Tracert Buat Nyari di Mana Internet Lo Macet](video/34.mp4) |
 | 10.00 | [QoS di Router: Rapat Tetap Lancar Walau Ada yang Download](video/35.mp4) |
+
+## Kamis, 24-12-2026
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [Sinyal WiFi Berapa dBm yang Bagus? Cara Baca Angka Minus](video/36.mp4) |

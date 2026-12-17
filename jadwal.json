@@ -532,5 +532,20 @@
       "prioritas internet",
       "rapat online"
     ]
+  },
+  "2026-12-24_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/36.mp4",
+    "title": "Sinyal WiFi Berapa dBm yang Bagus? Cara Baca Angka Minus",
+    "description": "Kekuatan WiFi diukur dalam dBm dan angkanya minus: makin dekat ke nol makin kuat. Minus 50 kuat banget, minus 67 masih enak buat rapat video, dan minus 80 biasanya sering putus.\n\nDi kamar lo sinyalnya minus berapa? Cek pakai aplikasi pemindai WiFi.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#dBm #KekuatanSinyal #CekSinyal",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "dbm wifi",
+      "sinyal wifi bagus berapa dbm",
+      "cek sinyal wifi",
+      "wifi analyzer"
+    ]
   }
 }

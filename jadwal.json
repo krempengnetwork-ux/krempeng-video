@@ -1143,5 +1143,20 @@
       "ip tetap printer"
     ],
     "youtube": "MQIHRonFq9c"
+  },
+  "2026-12-31_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/73.mp4",
+    "title": "ISP dan IXP: Kenapa Data Antar Provider Nggak Muter Jauh?",
+    "description": "ISP adalah perusahaan yang menjual akses internet. IXP adalah titik tukar tempat jaringan para ISP bertemu, jadi data antar provider bisa lewat jalan pintas di dalam negeri dan ping biasanya lebih kecil.\n\nProvider internet lo apa, dan ping ke teman beda provider berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IXP #ISP #InfrastrukturInternet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "isp adalah",
+      "ixp",
+      "internet exchange",
+      "cara kerja internet"
+    ]
   }
 }

@@ -2412,5 +2412,21 @@
       "virus laptop",
       "penipuan web"
     ]
+  },
+  "2027-01-01_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/153.mp4",
+    "title": "Akun Dibajak Padahal OTP Nyala? Kenali Pencurian Sesi Login",
+    "description": "Setelah login, browser menyimpan tanda masuk. Kalau laptop kena virus, tanda itu bisa disalin sehingga pencuri masuk tanpa password dan OTP. Kalau curiga, pilih keluar dari semua perangkat, baru ganti password.\n\nCoba cek akun utama lo, ada berapa perangkat yang masih login?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SesiLogin #CookieBrowser #AkunDibajak",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "akun dibajak otp aktif",
+      "session hijacking",
+      "cookie dicuri",
+      "infostealer",
+      "keluar semua perangkat"
+    ]
   }
 }

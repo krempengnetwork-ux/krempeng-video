@@ -2380,5 +2380,21 @@
       "internet fiber mati",
       "kabel fiber bengkok"
     ]
+  },
+  "2027-01-01_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/151.mp4",
+    "title": "Internet Rumah Lemot di Akhir Bulan? Cek Batas FUP Paket Lo",
+    "description": "FUP adalah batas pemakaian wajar. Kalau pemakaian lewat batas, internet rumah tetap nyala tapi kecepatannya diturunkan sampai periode berikutnya. Batasnya beda di tiap paket, jadi cek di aplikasi provider sebelum komplain.\n\nPaket internet rumah lo ada FUP-nya nggak? Sebulan habis berapa GB?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#FUP #InternetRumah #PaketInternet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "fup adalah",
+      "internet lemot akhir bulan",
+      "batas pemakaian wajar",
+      "fup internet rumah",
+      "pilih paket internet"
+    ]
   }
 }

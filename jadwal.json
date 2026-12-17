@@ -3876,5 +3876,21 @@
       "ujian online macet",
       "wifi kelas"
     ]
+  },
+  "2027-01-10_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/401.mp4",
+    "title": "Container Docker Nggak Saling Nyambung? Cek Jaringannya",
+    "description": "Di jaringan bridge bawaan Docker, container cuma bisa saling panggil lewat alamat IP. Buat jaringan sendiri atau pakai Docker Compose supaya web dan database bisa saling panggil pakai nama.\n\nError apa yang muncul waktu container web lo gagal nyambung ke database?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Docker #DockerCompose #Container",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "docker network",
+      "container tidak bisa connect database",
+      "docker compose",
+      "bridge network",
+      "dns docker"
+    ]
   }
 }

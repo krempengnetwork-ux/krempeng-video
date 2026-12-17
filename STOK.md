@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **235 video**. Tekan judul untuk menonton.
+Total di jadwal: **236 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -356,3 +356,9 @@ Total di jadwal: **235 video**. Tekan judul untuk menonton.
 | 16.00 | [Setelan 50 Cabang Cukup Satu Pola: Template di Python](video/233.mp4) |
 | 18.00 | [Username WhatsApp: Nomor HP Nggak Disebar, tapi Cek Ini Dulu](video/234.mp4) |
 | 20.00 | [30 Laptop Ujian Online Macet? Hitung HP di Kantong Juga](video/235.mp4) |
+
+## Minggu, 10-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [Container Docker Nggak Saling Nyambung? Cek Jaringannya](video/401.mp4) |

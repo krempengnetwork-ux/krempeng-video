@@ -819,6 +819,21 @@
     ],
     "youtube": "hkiwEI6r8Q8"
   },
+  "2026-12-22_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/98.mp4",
+    "title": "DNS Terenkripsi: Apa yang Terlindungi dan Apa yang Tetap Terlihat",
+    "description": "Permintaan DNS biasa dikirim tanpa dikunci, jadi nama web bisa diintip di jalan. DNS terenkripsi menguncinya, tapi penyedia DNS tetap tahu web apa yang lo tanyakan.\n\nPrivate DNS di HP lo sekarang posisinya mati, otomatis, atau diisi sendiri?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PrivateDNS #DNSTerenkripsi #DoH",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "private dns android",
+      "dns over https",
+      "dns terenkripsi",
+      "windows 11 dns"
+    ]
+  },
   "2026-12-23_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/31.mp4",
     "title": "Rapat Online Patah-patah? Cek Upload, Bukan Cuma Download",

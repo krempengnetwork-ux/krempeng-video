@@ -1148,6 +1148,21 @@
       "keamanan iot"
     ]
   },
+  "2026-12-24_18-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/109.mp4",
+    "title": "Masa Berlaku Sertifikat SSL Dipotong: Pemilik Web Wajib Cek",
+    "description": "Masa berlaku sertifikat SSL turun dari 398 hari jadi maksimal 200 hari, dan akan dipendekkan lagi bertahap. Perpanjangan manual makin berisiko kelupaan, jadi pakai yang otomatis.\n\nWeb lo perpanjang SSL-nya otomatis atau masih diingetin kalender?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SertifikatSSL #PemilikWebsite #WebHosting",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "masa berlaku ssl",
+      "sertifikat ssl 200 hari",
+      "perpanjang ssl otomatis",
+      "ssl 47 hari"
+    ]
+  },
   "2026-12-25_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/41.mp4",
     "title": "Mati Lampu tapi Internet Tetap Nyala? Pakai UPS Buat Router",

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **108 video**. Tekan judul untuk menonton.
+Total di jadwal: **109 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -114,6 +114,7 @@ Total di jadwal: **108 video**. Tekan judul untuk menonton.
 | 12.00 | [Internet Satelit Orbit Rendah: Kenapa Pingnya Jauh Lebih Kecil?](video/106.mp4) |
 | 14.00 | [HP Rusak dan Nomor Lo eSIM? Siapkan Ini dari Sekarang](video/107.mp4) |
 | 16.00 | [CCTV Rumah Bisa Ikut Nyerang Web Orang? Kenali Botnet](video/108.mp4) |
+| 18.00 | [Masa Berlaku Sertifikat SSL Dipotong: Pemilik Web Wajib Cek](video/109.mp4) |
 
 ## Jumat, 25-12-2026
 

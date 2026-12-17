@@ -1095,5 +1095,20 @@
       "rak server"
     ],
     "youtube": "S7lj4snAXZk"
+  },
+  "2026-12-30_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/70.mp4",
+    "title": "Web Bisa Dibuka Orang Lain tapi Lo Nggak? Coba Flush DNS",
+    "description": "Laptop menyimpan catatan alamat web. Kalau alamatnya sudah pindah, catatan lama bikin lo nyasar. Hapus lewat Command Prompt dengan ipconfig /flushdns, lalu buka lagi webnya.\n\nHabis flush DNS, web yang tadinya gagal jadi kebuka nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#FlushDNS #CacheDNS #CMDWindows",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "flush dns",
+      "ipconfig flushdns",
+      "cache dns",
+      "web tidak bisa dibuka di laptop"
+    ]
   }
 }

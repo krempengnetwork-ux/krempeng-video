@@ -2300,5 +2300,21 @@
       "rate limit",
       "cdn keamanan"
     ]
+  },
+  "2027-01-01_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/146.mp4",
+    "title": "Alarm Jaringan Diabaikan Tim IT? Ini Dua Penyebabnya",
+    "description": "Alarm jaringan sering diabaikan karena jumlahnya terlalu banyak, atau karena tidak jelas tugas siapa. Sisakan alarm yang memang butuh tindakan, lalu tulis satu nama penanggung jawab buat tiap alarm.\n\nDi tim lo, siapa yang pertama bangun kalau alarm bunyi tengah malam?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#MonitoringJaringan #TimIT #SysAdmin",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "monitoring jaringan",
+      "alarm jaringan",
+      "alert fatigue",
+      "noc",
+      "tips sysadmin"
+    ]
   }
 }

@@ -3649,5 +3649,20 @@
       "nat moderate xbox",
       "double nat game"
     ]
+  },
+  "2027-01-09_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/227.mp4",
+    "title": "Configuration Drift: Setelan Switch Berubah Diam-diam",
+    "description": "Setelan alat jaringan sering melenceng dari catatan karena perubahan darurat yang lupa ditulis. Modul difflib bawaan Python bisa membandingkan catatan dengan setelan sekarang dan menandai baris yang berubah.\n\nDi tempat lo, perubahan setelan dicatat di mana? Excel, buku, atau cuma di ingatan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ConfigurationDrift #OtomasiJaringan #Difflib",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "configuration drift",
+      "difflib python",
+      "bandingkan config switch",
+      "otomasi jaringan python"
+    ]
   }
 }

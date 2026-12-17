@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **285 video**. Tekan judul untuk menonton.
+Total di jadwal: **286 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -431,3 +431,9 @@ Total di jadwal: **285 video**. Tekan judul untuk menonton.
 | 16.00 | [Lima Layanan 99,9% Digabung, Kok Jadi 99,5%? Ini Hitungannya](video/428.mp4) |
 | 18.00 | [asyncio TaskGroup: Satu Tugas Gagal, yang Lain Ikut Berhenti](video/256.mp4) |
 | 20.00 | [Buka Folder Kantor Pakai Nama, Bukan IP: Siap-siap NTLM Mati](video/257.mp4) |
+
+## Jumat, 15-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [Angka 1000 Dikirim Jadi 59395? Urutan Byte Big-Endian di Python](video/429.mp4) |

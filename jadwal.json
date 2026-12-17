@@ -4654,5 +4654,21 @@
       "folder sharing pakai ip",
       "smb nama server"
     ]
+  },
+  "2027-01-15_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/429.mp4",
+    "title": "Angka 1000 Dikirim Jadi 59395? Urutan Byte Big-Endian di Python",
+    "description": "Angka yang dikirim lewat jaringan dipecah jadi beberapa byte, dan urutannya bisa big-endian atau little-endian. Kalau pengirim dan penerima beda urutan, angkanya berubah. Di modul struct Python, pakai tanda seru supaya selalu memakai urutan jaringan.\n\nPernah nemu angka aneh waktu baca data dari alat atau sensor? Ceritain di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#BigEndian #ByteOrder #PythonStruct #PemrogramanJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "big endian little endian",
+      "network byte order",
+      "struct pack python",
+      "urutan byte jaringan",
+      "python socket angka"
+    ]
   }
 }

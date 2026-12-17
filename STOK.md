@@ -36,11 +36,11 @@ Total di jadwal: **86 video**. Tekan judul untuk menonton.
 | 09.00 | [HTTP vs HTTPS: Beda Satu Huruf, Cek Sebelum Isi Password](https://www.youtube.com/watch?v=het5RpvhDD4) |
 | 09.30 | [Kabel LAN Cat5e vs Cat6: Mana yang Cukup Buat di Rumah?](https://www.youtube.com/watch?v=6MoKqI57Fb0) |
 | 10.00 | [Salah Colok Satu Kabel, Jaringan Kantor Lumpuh: Loop Switch](https://www.youtube.com/watch?v=nQdLr6sZnxM) |
-| 12.00 | [Jual Router Bekas? Hapus Data Ini Dulu Sebelum Diserahkan](video/81.mp4) |
-| 14.00 | [A Record vs CNAME: Bedanya Waktu Setting Domain Baru](video/83.mp4) |
-| 16.00 | [MTU 1500 Itu Apa? Kenapa Sebagian Web Bisa Nyangkut](video/84.mp4) |
-| 18.00 | [Unicast, Broadcast, Multicast: 3 Cara Alat Berkirim Pesan](video/85.mp4) |
-| 20.00 | [Cara Baca Lampu Cable Tester: Kabel LAN Putus atau Tertukar?](video/87.mp4) |
+| 12.00 | [Jual Router Bekas? Hapus Data Ini Dulu Sebelum Diserahkan](https://www.youtube.com/watch?v=3HrEefr4bpU) |
+| 14.00 | [A Record vs CNAME: Bedanya Waktu Setting Domain Baru](https://www.youtube.com/watch?v=Dk5TgLw2DnE) |
+| 16.00 | [MTU 1500 Itu Apa? Kenapa Sebagian Web Bisa Nyangkut](https://www.youtube.com/watch?v=yB0hKR1EQsg) |
+| 18.00 | [Unicast, Broadcast, Multicast: 3 Cara Alat Berkirim Pesan](https://www.youtube.com/watch?v=JzWFdezit1s) |
+| 20.00 | [Cara Baca Lampu Cable Tester: Kabel LAN Putus atau Tertukar?](https://www.youtube.com/watch?v=RQJ8jjsQGJE) |
 
 ## Minggu, 20-12-2026
 

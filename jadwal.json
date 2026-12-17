@@ -4044,5 +4044,20 @@
       "statistics python",
       "performa web"
     ]
+  },
+  "2027-01-11_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/244.mp4",
+    "title": "File Hosts di Windows: Kenapa Web Bisa Nyasar ke Halaman Lain",
+    "description": "Sebelum bertanya ke DNS, laptop biasanya membaca file hosts. Satu baris di sana bisa mengarahkan alamat web ke tempat lain; berguna buat tes, tapi bisa disalahgunakan program jahat.\n\nSudah pernah mengintip isi file hosts di laptop lo? Ada baris aneh nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#FileHosts #WindowsTips #DNS #WebNyasar",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "file hosts windows",
+      "hosts windows 11",
+      "web nyasar",
+      "drivers etc hosts"
+    ]
   }
 }

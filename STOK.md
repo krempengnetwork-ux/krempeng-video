@@ -67,7 +67,7 @@ Total di jadwal: **92 video**. Tekan judul untuk menonton.
 | 09.30 | [WPA2 atau WPA3: Setelan Keamanan WiFi Mana yang Dipilih?](https://www.youtube.com/watch?v=pM-I-8raIKM) |
 | 10.00 | [Cara Bikin Password WiFi Kuat tapi Gampang Diingat](https://www.youtube.com/watch?v=y1PByYJNAt8) |
 | 12.00 | [MLO di WiFi 7: Bisa Pakai Banyak Jalur, Apa Jadi Dobel Cepat?](https://www.youtube.com/watch?v=6fhlXKuNEwA) |
-| 14.00 | [Internet FWA vs Fiber: Mana yang Cocok Buat Rumah Lo?](video/92.mp4) |
+| 14.00 | [Internet FWA vs Fiber: Mana yang Cocok Buat Rumah Lo?](https://www.youtube.com/watch?v=QSMAxgi0UNo) |
 
 ## Selasa, 22-12-2026
 

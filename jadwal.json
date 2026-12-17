@@ -967,5 +967,20 @@
       "router wifi 6"
     ],
     "youtube": "gvI2bIt56OU"
+  },
+  "2026-12-29_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/62.mp4",
+    "title": "Beamforming di Router: Sinyal WiFi Diarahkan ke HP Lo",
+    "description": "Beamforming mengatur waktu pancar beberapa antena supaya sinyal lebih kuat di posisi alat lo. Tembok tebal tetap jadi penghalang, dan efeknya paling terasa kalau alat lo juga mendukung.\n\nRouter di rumah lo antenanya ada berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Beamforming #AntenaRouter #TeknologiWiFi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "beamforming",
+      "antena router",
+      "fungsi beamforming",
+      "sinyal wifi kuat"
+    ]
   }
 }

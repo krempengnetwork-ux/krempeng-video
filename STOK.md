@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **61 video**. Tekan judul untuk menonton.
+Total di jadwal: **62 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -127,3 +127,4 @@ Total di jadwal: **61 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [WiFi 5 vs WiFi 6: Perlu Ganti Router Sekarang?](https://www.youtube.com/watch?v=gvI2bIt56OU) |
+| 08.30 | [Beamforming di Router: Sinyal WiFi Diarahkan ke HP Lo](video/62.mp4) |

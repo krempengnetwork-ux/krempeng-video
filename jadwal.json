@@ -4155,5 +4155,21 @@
       "cctv hemat bandwidth",
       "edge vs cloud"
     ]
+  },
+  "2027-01-11_18-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/408.mp4",
+    "title": "Blameless Postmortem: Laporan Gangguan Tanpa Cari Kambing Hitam",
+    "description": "Setelah jaringan mati, tulis kapan mulai, dampak, sebab, dan perbaikannya, lengkap dengan penanggung jawab dan tanggal. Fokus ke sistemnya supaya orang berani cerita dan kejadian yang sama nggak terulang.\n\nDi tempat lo, setelah gangguan biasanya ada laporan atau malah saling tunjuk?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Postmortem #SRE #TimIT",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "blameless postmortem",
+      "laporan insiden it",
+      "contoh laporan gangguan jaringan",
+      "incident report",
+      "human error"
+    ]
   }
 }

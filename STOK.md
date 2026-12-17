@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **163 video**. Tekan judul untuk menonton.
+Total di jadwal: **164 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -249,3 +249,4 @@ Total di jadwal: **163 video**. Tekan judul untuk menonton.
 | 12.00 | [Router Bekas Jadi Access Point: Cara Nambah WiFi di Kamar](video/161.mp4) |
 | 14.00 | [WiFi 2,4 dan 5 GHz: Digabung Satu Nama atau Dipisah Aja?](video/162.mp4) |
 | 16.00 | [Internet Kantor Nyala di Sebagian Laptop? Awas DHCP Liar](video/163.mp4) |
+| 18.00 | [WiFi Kafe Sinyal Penuh tapi Gagal Masuk? Alamat IP-nya Habis](video/164.mp4) |

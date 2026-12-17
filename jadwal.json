@@ -336,5 +336,20 @@
       "beda extender dan mesh",
       "wifi lantai 2"
     ]
+  },
+  "2026-12-21_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/23.mp4",
+    "title": "WiFi Lemot Pas Malam? Ganti Channel ke 1, 6, atau 11",
+    "description": "WiFi 2.4 GHz gampang rebutan jalur sama tetangga. Cuma channel 1, 6, dan 11 yang nggak saling tumpang tindih, jadi cari yang paling sepi pakai aplikasi pemindai lalu ganti di pengaturan router.\n\nAda berapa nama WiFi tetangga yang kebaca dari kamar lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ChannelWiFi #GantiChannel #WiFiLemot",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "channel wifi",
+      "channel 1 6 11",
+      "ganti channel wifi",
+      "wifi lemot malam hari"
+    ]
   }
 }

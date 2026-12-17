@@ -3983,5 +3983,20 @@
       "store now decrypt later",
       "mlkem768x25519"
     ]
+  },
+  "2027-01-10_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/241.mp4",
+    "title": "UDP Bilang Terkirim Padahal Nggak Ada yang Terima, Kok Bisa?",
+    "description": "Mengirim lewat UDP cuma berarti data sudah dilepas, bukan sudah diterima. Karena itu aplikasi yang butuh kepastian harus minta balasan dan mengirim ulang, sedangkan suara dan game lebih butuh cepat.\n\nAplikasi apa yang menurut lo mending putus sebentar daripada telat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#UDP #SocketPython #PemrogramanJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "udp python sendto",
+      "udp tidak reliable",
+      "socket sock_dgram",
+      "belajar socket udp"
+    ]
   }
 }

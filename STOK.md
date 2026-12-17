@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **242 video**. Tekan judul untuk menonton.
+Total di jadwal: **243 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -368,3 +368,4 @@ Total di jadwal: **242 video**. Tekan judul untuk menonton.
 | 10.00 | [Siapa yang Ubah Setelan Router? Git Bisa Kasih Jawabannya](video/238.mp4) |
 | 12.00 | [WiFi Nyala tapi Kuota iPhone Habis? Cek Connectivity Assist](video/239.mp4) |
 | 14.00 | [SSH Muncul Peringatan Post-Quantum? Yang Dibenahi Servernya](video/240.mp4) |
+| 16.00 | [UDP Bilang Terkirim Padahal Nggak Ada yang Terima, Kok Bisa?](video/241.mp4) |

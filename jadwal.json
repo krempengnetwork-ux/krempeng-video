@@ -1175,5 +1175,20 @@
       "remote kantor"
     ],
     "youtube": "9YVouP-jk18"
+  },
+  "2026-12-31_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/75.mp4",
+    "title": "Tombol WPS di Router: Kenapa Sebaiknya Dimatikan?",
+    "description": "WPS bikin HP nyambung tanpa ketik sandi, tapi PIN 8 angkanya gampang ditebak sehingga sandi panjang jadi percuma. Matikan WPS atau minimal bagian PIN-nya, lalu berbagi WiFi pakai kode QR.\n\nSelama ini lo pernah pakai tombol WPS nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WPS #TombolWPS #BagiWiFiQR",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "wps router",
+      "matikan wps",
+      "fungsi wps",
+      "kode qr wifi"
+    ]
   }
 }

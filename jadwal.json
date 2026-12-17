@@ -4278,5 +4278,21 @@
       "minimal reproducible example",
       "grup it"
     ]
+  },
+  "2027-01-12_14-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/417.mp4",
+    "title": "Cara Baca Error Python: Mulai dari Baris Paling Bawah",
+    "description": "Traceback Python paling enak dibaca dari bawah ke atas. Baris terakhir berisi nama error dan penjelasannya, sedangkan baris di atasnya menunjukkan file dan nomor baris yang bermasalah.\n\nError Python apa yang paling sering muncul waktu lo belajar? Tulis namanya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Traceback #BelajarPython #ErrorPython",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cara baca error python",
+      "traceback most recent call last",
+      "attributeerror",
+      "python pemula",
+      "did you mean python"
+    ]
   }
 }

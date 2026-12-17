@@ -517,5 +517,20 @@
       "cara baca tracert",
       "internet lambat"
     ]
+  },
+  "2026-12-23_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/35.mp4",
+    "title": "QoS di Router: Rapat Tetap Lancar Walau Ada yang Download",
+    "description": "QoS mengatur data mana yang didahulukan di router, jadi laptop kerja bisa dapat prioritas di atas unduhan besar. Fitur ini nggak menambah kecepatan paket, cuma merapikan antreannya.\n\nSiapa yang paling sering bikin internet di rumah lo tersendat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#QoS #BandwidthControl #SettingRouter",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "qos router",
+      "bandwidth control",
+      "prioritas internet",
+      "rapat online"
+    ]
   }
 }

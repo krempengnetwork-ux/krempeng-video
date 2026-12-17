@@ -38,36 +38,36 @@ Total di jadwal: **47 video**. Tekan judul untuk menonton.
 |---|---|
 | 08.00 | [Modem vs Router: Beda Tugas, Kenapa Sering Jadi Satu Kotak?](https://www.youtube.com/watch?v=8aat1L3nL74) |
 | 08.30 | [MAC Address di HP: Alamat Kedua yang Jarang Orang Tahu](https://www.youtube.com/watch?v=5sHJD8axEik) |
-| 09.00 | [Port 443, 80, dan 53 Itu Apa? Nomor Pintu di Server](video/18.mp4) |
-| 09.30 | [Printer Bisa, Internet Mati? Cek Default Gateway di Laptop](video/19.mp4) |
-| 10.00 | [255.255.255.0 Artinya Apa? Subnet Mask Buat Pemula](video/20.mp4) |
+| 09.00 | [Port 443, 80, dan 53 Itu Apa? Nomor Pintu di Server](https://www.youtube.com/watch?v=mxyWYf0RP_Y) |
+| 09.30 | [Printer Bisa, Internet Mati? Cek Default Gateway di Laptop](https://www.youtube.com/watch?v=gsCuR691xCo) |
+| 10.00 | [255.255.255.0 Artinya Apa? Subnet Mask Buat Pemula](https://www.youtube.com/watch?v=vMHqkr6ClAo) |
 
 ## Senin, 21-12-2026
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Firewall Itu Apa? Satpam Router yang Nyaring Data Masuk](video/21.mp4) |
-| 08.30 | [Extender atau Mesh? Solusi WiFi Nggak Sampai Lantai 2](video/22.mp4) |
-| 09.00 | [WiFi Lemot Pas Malam? Ganti Channel ke 1, 6, atau 11](video/23.mp4) |
-| 09.30 | [WPA2 atau WPA3: Setelan Keamanan WiFi Mana yang Dipilih?](video/24.mp4) |
-| 10.00 | [Cara Bikin Password WiFi Kuat tapi Gampang Diingat](video/25.mp4) |
+| 08.00 | [Firewall Itu Apa? Satpam Router yang Nyaring Data Masuk](https://www.youtube.com/watch?v=j0kFx8Q8Ixs) |
+| 08.30 | [Extender atau Mesh? Solusi WiFi Nggak Sampai Lantai 2](https://www.youtube.com/watch?v=rr6xoV7cI-A) |
+| 09.00 | [WiFi Lemot Pas Malam? Ganti Channel ke 1, 6, atau 11](https://www.youtube.com/watch?v=fd8EachVnGw) |
+| 09.30 | [WPA2 atau WPA3: Setelan Keamanan WiFi Mana yang Dipilih?](https://www.youtube.com/watch?v=pM-I-8raIKM) |
+| 10.00 | [Cara Bikin Password WiFi Kuat tapi Gampang Diingat](https://www.youtube.com/watch?v=y1PByYJNAt8) |
 
 ## Selasa, 22-12-2026
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Nama WiFi Pakai Nama Keluarga? Ini Risikonya dan Gantinya](video/26.mp4) |
-| 08.30 | [Password Admin Router Itu Bukan Password WiFi, Ganti Juga](video/27.mp4) |
-| 09.00 | [PoE Itu Apa? CCTV Nyala Cuma Pakai Satu Kabel LAN](video/28.mp4) |
-| 09.30 | [Muncul IP Address Conflict? Ini Penyebab dan Cara Beresinnya](video/29.mp4) |
-| 10.00 | [IPv4 vs IPv6: Kenapa Alamat Internet Bisa Kehabisan?](video/30.mp4) |
+| 08.00 | [Nama WiFi Pakai Nama Keluarga? Ini Risikonya dan Gantinya](https://www.youtube.com/watch?v=thA9EecwGmY) |
+| 08.30 | [Password Admin Router Itu Bukan Password WiFi, Ganti Juga](https://www.youtube.com/watch?v=ODMIksgplpE) |
+| 09.00 | [PoE Itu Apa? CCTV Nyala Cuma Pakai Satu Kabel LAN](https://www.youtube.com/watch?v=e4uTk5IvfVQ) |
+| 09.30 | [Muncul IP Address Conflict? Ini Penyebab dan Cara Beresinnya](https://www.youtube.com/watch?v=q_ZfSyvpv20) |
+| 10.00 | [IPv4 vs IPv6: Kenapa Alamat Internet Bisa Kehabisan?](https://www.youtube.com/watch?v=VBFym0ZzZ80) |
 
 ## Rabu, 23-12-2026
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Rapat Online Patah-patah? Cek Upload, Bukan Cuma Download](video/31.mp4) |
-| 08.30 | [Cara Speedtest yang Benar: 3 Langkah Sebelum Komplain](video/32.mp4) |
+| 08.00 | [Rapat Online Patah-patah? Cek Upload, Bukan Cuma Download](https://www.youtube.com/watch?v=j3CxfhPkaU8) |
+| 08.30 | [Cara Speedtest yang Benar: 3 Langkah Sebelum Komplain](https://www.youtube.com/watch?v=5CBVBVcICII) |
 | 09.00 | [TCP vs UDP: Kenapa Video Call Boleh Putus, Download Nggak?](video/33.mp4) |
 | 09.30 | [Cara Pakai Tracert Buat Nyari di Mana Internet Lo Macet](video/34.mp4) |
 | 10.00 | [QoS di Router: Rapat Tetap Lancar Walau Ada yang Download](video/35.mp4) |

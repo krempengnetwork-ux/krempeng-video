@@ -935,5 +935,20 @@
       "setting wifi 5 ghz"
     ],
     "youtube": "sf9nECkwy6A"
+  },
+  "2026-12-28_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/60.mp4",
+    "title": "Kenapa HP Nempel ke WiFi yang Jauh Padahal Ada yang Dekat?",
+    "description": "Yang menentukan pindah access point itu HP, bukan router. Samakan nama dan sandi di semua access point, jangan pasang daya pancar paling kuat, dan pilih alat yang mendukung fitur roaming.\n\nHP lo suka telat pindah WiFi waktu naik ke lantai atas nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RoamingWiFi #AccessPointRumah #DayaPancar",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "roaming wifi",
+      "wifi tidak pindah otomatis",
+      "802.11r",
+      "sticky client"
+    ]
   }
 }

@@ -3484,5 +3484,20 @@
       "401 unauthorized",
       "beda 404 dan 403"
     ]
+  },
+  "2027-01-08_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/217.mp4",
+    "title": "File Diterima Cuma Sepotong? recv Harus Diulang",
+    "description": "Fungsi recv cuma mengambil data yang sudah sampai, jadi file satu juta byte bisa terbaca 65 ribu saja di panggilan pertama. Ulangi sampai kosong, dan cocokkan ukurannya supaya hasilnya lengkap.\n\nLo pernah dapat file korup gara-gara kode sendiri?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RecvPython #TransferFile #KodePython",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "recv python tidak lengkap",
+      "kirim file socket",
+      "file korup python",
+      "while recv"
+    ]
   }
 }

@@ -2077,6 +2077,22 @@
       "nginx reverse proxy"
     ]
   },
+  "2026-12-30_14-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/136.mp4",
+    "title": "OFDMA di WiFi 6: Kenapa Banyak Alat Nggak Lama Antre?",
+    "description": "Di WiFi lama, satu giliran kirim umumnya cuma buat satu alat walau datanya sedikit. Mulai WiFi 6, OFDMA membagi satu giliran buat beberapa alat sekaligus. Manfaatnya baru terasa kalau router dan alatnya sama-sama mendukung.\n\nHitung deh, ada berapa alat yang nempel di WiFi rumah lo sekarang?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#OFDMA #WiFi6 #RumahPintar",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ofdma adalah",
+      "wifi 6 banyak perangkat",
+      "wifi lemot banyak alat",
+      "teknologi wifi 6",
+      "wifi 7"
+    ]
+  },
   "2026-12-31_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/71.mp4",
     "title": "Topologi Star: Satu Kabel Rusak, yang Lain Tetap Jalan",

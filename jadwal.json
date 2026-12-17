@@ -4530,5 +4530,21 @@
       "sequence number python",
       "belajar protokol jaringan"
     ]
+  },
+  "2027-01-14_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/425.mp4",
+    "title": "Jadwal Backup Jalan Jam 7 Pagi? Server Lo Pakai Jam UTC",
+    "description": "Banyak server memakai UTC, sedangkan WIB lebih cepat tujuh jam, jadi jadwal tengah malam bisa jalan jam 7 pagi. Geser jam jadwalnya atau atur zona waktu Asia/Jakarta kalau alatnya mendukung.\n\nJadwal otomatis apa di tempat lo yang pernah jalan di jam yang salah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CronJob #ZonaWaktu #UTC #Python",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "utc ke wib",
+      "cron jam salah",
+      "zona waktu server",
+      "zoneinfo python",
+      "jadwal backup otomatis"
+    ]
   }
 }

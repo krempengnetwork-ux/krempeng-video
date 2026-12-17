@@ -2805,5 +2805,21 @@
       "bonding lan",
       "nas lambat"
     ]
+  },
+  "2027-01-03_12-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/171.mp4",
+    "title": "Cloud Gaming Butuh Internet Berapa Mbps? Ping Lebih Penting",
+    "description": "Di cloud gaming, game berjalan di server dan yang dikirim ke layar cuma videonya. Salah satu layanan meminta sekitar 25 Mbps buat full HD dan jeda di bawah 80 milidetik. Pakai kabel LAN atau WiFi 5 GHz, dan cek lokasi servernya.\n\nPing lo ke server game biasanya berapa? Masih enak dipakai main?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CloudGaming #PingGame #InternetGaming",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cloud gaming butuh berapa mbps",
+      "geforce now internet",
+      "ping cloud gaming",
+      "main game tanpa pc gaming",
+      "latency game"
+    ]
   }
 }

@@ -592,5 +592,20 @@
       "kabel telepon",
       "port lan"
     ]
+  },
+  "2026-12-24_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/40.mp4",
+    "title": "Urutan Kabel LAN T568B: 8 Warna dan Letak yang Sering Salah",
+    "description": "Urutan T568B dari kiri: putih oranye, oranye, putih hijau, biru, putih biru, hijau, putih coklat, coklat. Pasangan hijau ada di nomor 3 dan 6, diapit pasangan biru di tengah. Pakai urutan yang sama di dua ujung lalu tes.\n\nPernah crimping kabel sendiri? Berapa kali percobaan sampai nyala semua?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#T568B #CrimpingRJ45 #UrutanKabelLAN",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "urutan kabel lan",
+      "t568b",
+      "cara crimping rj45",
+      "warna kabel lan"
+    ]
   }
 }

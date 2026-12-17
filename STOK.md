@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **39 video**. Tekan judul untuk menonton.
+Total di jadwal: **40 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -80,3 +80,4 @@ Total di jadwal: **39 video**. Tekan judul untuk menonton.
 | 08.30 | [Hotspot HP atau USB Tethering: Mana yang Lebih Stabil?](video/37.mp4) |
 | 09.00 | [UTP vs STP: Perlu Nggak Beli Kabel LAN Berpelindung?](video/38.mp4) |
 | 09.30 | [RJ45 vs RJ11: Mirip, tapi Jangan Sampai Salah Colok](video/39.mp4) |
+| 10.00 | [Urutan Kabel LAN T568B: 8 Warna dan Letak yang Sering Salah](video/40.mp4) |

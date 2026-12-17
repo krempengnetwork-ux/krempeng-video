@@ -1079,5 +1079,20 @@
       "auto mdi-x"
     ],
     "youtube": "KGTR3xnOLKU"
+  },
+  "2026-12-30_09-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/69.mp4",
+    "title": "Patch Panel Buat Apa? Biar Kabel Kantor Nggak Kusut Lagi",
+    "description": "Patch panel adalah papan berisi lubang LAN tanpa listrik tempat kabel dari tiap meja berhenti. Dari depan cukup disambung kabel pendek ke switch, jadi pindah meja tinggal pindah colokan. Jangan lupa label.\n\nKondisi kabel jaringan di kantor lo rapi atau kayak mi goreng?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PatchPanel #RapikanKabel #RakJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "patch panel",
+      "fungsi patch panel",
+      "kabel lan rapi",
+      "rak server"
+    ]
   }
 }

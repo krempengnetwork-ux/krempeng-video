@@ -3694,5 +3694,20 @@
       "wifi atau provider lemot",
       "tes lan"
     ]
+  },
+  "2027-01-09_10-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/230.mp4",
+    "title": "pip install Paket yang Baru Terbit? Kasih Jeda 7 Hari Dulu",
+    "description": "Paket Python yang disusupi bisa baru ketahuan setelah beberapa hari. Opsi --uploaded-prior-to=P7D di pip 26.1 ke atas melewati versi yang umurnya belum seminggu, jadi risikonya berkurang.\n\nLo biasanya langsung update library begitu ada versi baru, atau nunggu dulu?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SupplyChain #PipInstall #KeamananKode #Python",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "pip uploaded-prior-to",
+      "dependency cooldown",
+      "paket pypi berbahaya",
+      "supply chain attack python"
+    ]
   }
 }

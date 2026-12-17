@@ -1063,5 +1063,20 @@
       "penyebab internet mati"
     ],
     "youtube": "ghKZU2_PsBU"
+  },
+  "2026-12-30_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/68.mp4",
+    "title": "Kabel Straight vs Cross: Masih Perlu Dibedain Nggak?",
+    "description": "Kabel straight punya urutan warna yang sama di dua ujung, sedangkan cross menukar pasangan di satu ujung. Alat sekarang umumnya punya Auto MDI-X, jadi kabel straight biasanya cukup.\n\nWaktu belajar crimping, lo diajarin bikin kabel cross juga nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KabelStraight #KabelCross #AutoMDIX",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "kabel straight",
+      "kabel cross",
+      "beda straight dan cross",
+      "auto mdi-x"
+    ]
   }
 }

@@ -2677,5 +2677,21 @@
       "lampu pintar gagal connect",
       "ssid wifi"
     ]
+  },
+  "2027-01-02_16-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/163.mp4",
+    "title": "Internet Kantor Nyala di Sebagian Laptop? Awas DHCP Liar",
+    "description": "Kalau ada router lain yang dicolok ke jaringan kantor, dia bisa ikut membagi alamat IP yang salah. Bandingkan gateway laptop normal dan yang bermasalah, cari router itu, lalu cabut. Nyalakan DHCP snooping supaya tidak terulang.\n\nPernah nemu router nyasar di bawah meja kantor? Punya siapa tuh?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DHCPSnooping #RogueDHCP #JaringanKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "dhcp liar",
+      "rogue dhcp server",
+      "internet sebagian laptop mati",
+      "dhcp snooping",
+      "gateway salah"
+    ]
   }
 }

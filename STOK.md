@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **119 video**. Tekan judul untuk menonton.
+Total di jadwal: **120 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -145,6 +145,7 @@ Total di jadwal: **119 video**. Tekan judul untuk menonton.
 | 14.00 | [Kabel Laut Putus: Kenapa Internet Sepulau Bisa Lambat?](video/117.mp4) |
 | 16.00 | [Banyak Aplikasi Mati Barengan? Belum Tentu Internet Lo](video/118.mp4) |
 | 18.00 | [Logo 5G tapi Rasanya 4G? Kenali Bedanya NSA dan SA](video/119.mp4) |
+| 20.00 | [AI Bisa Setting Router, Masih Perlu Belajar Jaringan?](video/120.mp4) |
 
 ## Minggu, 27-12-2026
 

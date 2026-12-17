@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **96 video**. Tekan judul untuk menonton.
+Total di jadwal: **97 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -82,6 +82,7 @@ Total di jadwal: **96 video**. Tekan judul untuk menonton.
 | 09.30 | [Muncul IP Address Conflict? Ini Penyebab dan Cara Beresinnya](https://www.youtube.com/watch?v=q_ZfSyvpv20) |
 | 10.00 | [IPv4 vs IPv6: Kenapa Alamat Internet Bisa Kehabisan?](https://www.youtube.com/watch?v=VBFym0ZzZ80) |
 | 12.00 | [Matter dan Thread: Arti Tulisan di Kotak Lampu Pintar](https://www.youtube.com/watch?v=cgXPkqX2vow) |
+| 14.00 | [Enkripsi Tahan Kuantum: Kenapa Gembok Internet Mulai Diganti?](video/97.mp4) |
 
 ## Rabu, 23-12-2026
 

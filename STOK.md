@@ -55,7 +55,7 @@ Total di jadwal: **90 video**. Tekan judul untuk menonton.
 | 14.00 | [Cara Cek Siapa yang Pakai WiFi Rumah Lo Lewat Router](https://www.youtube.com/watch?v=eJdPWb95wMg) |
 | 16.00 | [Three-Way Handshake: Salaman 3 Langkah Sebelum Web Kebuka](https://www.youtube.com/watch?v=yd-YjjqCT0w) |
 | 18.00 | [WiFi 8 Mulai Muncul: Perlu Ditunggu atau Beli WiFi 7 Aja?](https://www.youtube.com/watch?v=j-pcQtyUhxo) |
-| 20.00 | [WiFi 6 GHz Sudah Resmi di Indonesia, Apa Untungnya Buat Lo?](video/90.mp4) |
+| 20.00 | [WiFi 6 GHz Sudah Resmi di Indonesia, Apa Untungnya Buat Lo?](https://www.youtube.com/watch?v=Ue6BjH0rUP8) |
 
 ## Senin, 21-12-2026
 

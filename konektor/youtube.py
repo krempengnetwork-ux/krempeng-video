@@ -87,6 +87,9 @@ def simpan(j):
     os.replace(JADWAL + ".tmp", JADWAL)
 
 
+PER_HARI = 100  # permintaan pemilik channel: paling banyak 100 upload per hari (WIB)
+
+
 def upload(auth, kunci, v):
     berkas = os.path.join(ROOT, "video", os.path.basename(v["video"]))
     with open(berkas, "rb") as f:
@@ -110,10 +113,12 @@ def main():
     auth = masuk()
     ada = judul_di_youtube(auth, cek_channel(auth))
     j = json.load(open(JADWAL))
+    hari = d.datetime.now(WIB).strftime("%Y-%m-%d")
     # Video yang sudah dimasukkan Zapier atau sesi lain cukup dicatat, tidak di-upload lagi.
     for v in j.values():
         if not v.get("youtube") and v["title"].strip().lower() in ada:
             v["youtube"] = ada[v["title"].strip().lower()]
+            v["diunggah"] = hari
     batas = d.datetime.now(WIB) + d.timedelta(minutes=30)
     antre = [k for k in sorted(j) if not j[k].get("youtube") and waktu(k) > batas]
     print(f"Login berhasil: Perjalanan Krempeng. {len(antre)} video belum masuk YouTube.")
@@ -124,11 +129,21 @@ def main():
     if perintah != "upload":
         raise Gagal("perintah hanya cek atau upload")
     simpan(j)
-    for k in antre[: max(0, min(int(sys.argv[2]), 60))]:
+    sudah = sum(v.get("diunggah") == hari for v in j.values())
+    jatah = max(0, min(int(sys.argv[2]), PER_HARI - sudah))
+    print(f"Hari ini sudah {sudah} dari {PER_HARI} video, jatah sekarang {jatah}.")
+    for k in antre[:jatah]:
         if not os.path.exists(os.path.join(ROOT, "video", os.path.basename(j[k]["video"]))):
             print(f"Dilewati {k}: file video belum ada")
             continue
-        j[k]["youtube"] = upload(auth, k, j[k])
+        try:
+            j[k]["youtube"] = upload(auth, k, j[k])
+        except Gagal as e:
+            if "exceeded the number of videos" not in str(e):
+                raise
+            print("Batas harian YouTube tercapai, sisanya dicoba lagi di jadwal berikutnya.")
+            break
+        j[k]["diunggah"] = hari
         simpan(j)
         print(f"Terjadwal {k}: {j[k]['title']} https://www.youtube.com/watch?v={j[k]['youtube']}")
 

@@ -8,13 +8,10 @@ on:
         options: [cek, upload]
         default: cek
       jumlah:
-        description: Jumlah video kalau upload (paling banyak 60)
+        description: Jumlah video kalau upload (paling banyak 100)
         default: "1"
-  # Langsung jalan begitu ada video baru di jadwal.
-  push:
-    branches: [main]
-    paths: [jadwal.json]
-  # Cadangan tiap hari jam 10.17, 13.47, 15.17, dan 22.47 WIB, untuk video yang kena batas harian YouTube.
+  # Paling banyak 100 video per hari, dihitung di konektor/youtube.py. Tidak jalan tiap ada video baru.
+  # Tiap hari jam 10.17, 13.47, 15.17, dan 22.47 WIB, sampai jatah hari itu habis.
   schedule:
     - cron: "47 15 * * *"
     - cron: "17 8 * * *"
@@ -28,7 +25,7 @@ concurrency:
 jobs:
   youtube:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,16 +36,22 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           PERINTAH: ${{ inputs.perintah || 'upload' }}
-          JUMLAH: ${{ inputs.jumlah || '60' }}
+          JUMLAH: ${{ inputs.jumlah || '100' }}
         run: python3 konektor/youtube.py "$PERINTAH" "$JUMLAH"
       - name: Simpan catatan jadwal
         if: always() && inputs.perintah != 'cek'
         run: |
-          python3 kode/jadwalkan.py status > /dev/null
           git config user.name "konektor-youtube"
           git config user.email "konektor-youtube@users.noreply.github.com"
-          git add jadwal.json STOK.md
-          git diff --cached --quiet && exit 0
-          git commit -m "Catat video yang sudah masuk YouTube"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          cp jadwal.json /tmp/catatan.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 konektor/gabung.py /tmp/catatan.json
+            python3 kode/jadwalkan.py status > /dev/null
+            git add jadwal.json STOK.md
+            git diff --cached --quiet && exit 0
+            git commit -qm "Catat video yang sudah masuk YouTube"
+            git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

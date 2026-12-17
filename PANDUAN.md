@@ -1,7 +1,7 @@
 # Panduan bikin video harian
 
 Channel: Perjalanan Krempeng (YouTube). Topik: jaringan komputer buat pemula, bahasa santai (lo, nggak).
-Begitu `jadwal.json` di-push ke main, GitHub Actions (`konektor/youtube.py`) langsung memasukkan semua video baru ke YouTube sebagai Private dengan jam tayang. Tiap hari 10 video jadi Public otomatis jam 08.00, 08.30, 09.00, 09.30, 10.00, 12.00, 14.00, 16.00, 18.00, 20.00 WIB. Karena langsung masuk, video harus sudah benar sebelum di-push. File video dan entri jadwalnya harus ada di commit yang sama. Entri yang punya `youtube` sudah ada di YouTube; jangan diubah.
+Video yang sudah dijadwalkan disimpan di GitHub dulu. GitHub Actions (`konektor/youtube.py`) memasukkannya ke YouTube sebagai Private dengan jam tayang, paling banyak 100 video per hari, jam 10.17, 13.47, 15.17, dan 22.47 WIB. Tiap hari 10 video jadi Public otomatis jam 08.00, 08.30, 09.00, 09.30, 10.00, 12.00, 14.00, 16.00, 18.00, 20.00 WIB. Karena masuk otomatis tanpa dicek lagi, video harus sudah benar sebelum di-push. File video dan entri jadwalnya harus ada di commit yang sama. Entri yang punya `youtube` sudah ada di YouTube; jangan diubah. Isi `youtube` dan `diunggah` diurus konektor.
 Apa pun yang masuk `jadwal.json` di branch main akan tayang tanpa dicek orang lagi. Lebih baik sedikit daripada salah.
 
 ## Langkah

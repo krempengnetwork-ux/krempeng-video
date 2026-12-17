@@ -3184,5 +3184,20 @@
       "upload untuk live streaming",
       "1080p bitrate"
     ]
+  },
+  "2027-01-06_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/196.mp4",
+    "title": "Huruf Berubah Jadi Simbol Aneh? Biang Keroknya Encoding",
+    "description": "Teks yang ditulis pakai UTF-8 lalu dibaca pakai latin-1 bakal muncul jadi simbol aneh, padahal datanya masih utuh. Python 3.15 sekarang memakai UTF-8 otomatis, tapi tetap aman kalau encoding ditulis jelas.\n\nSimbol aneh kayak apa yang pernah muncul di file Excel atau CSV lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#EncodingUTF8 #Python315 #BelajarData",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "encoding utf-8",
+      "huruf jadi simbol aneh",
+      "python 3.15 utf-8",
+      "csv berantakan"
+    ]
   }
 }

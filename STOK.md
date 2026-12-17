@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **195 video**. Tekan judul untuk menonton.
+Total di jadwal: **196 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -296,3 +296,9 @@ Total di jadwal: **195 video**. Tekan judul untuk menonton.
 | 16.00 | [Async Python Dijelasin Pakai Pelayan: 3 Tugas Jadi 1 Detik](video/193.mp4) |
 | 18.00 | [Perlindungan Lanjutan Android: Satu Tombol, Banyak Pengaman](video/194.mp4) |
 | 20.00 | [Upload Berapa Mbps Buat Live Streaming YouTube Biar Lancar?](video/195.mp4) |
+
+## Rabu, 06-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [Huruf Berubah Jadi Simbol Aneh? Biang Keroknya Encoding](video/196.mp4) |

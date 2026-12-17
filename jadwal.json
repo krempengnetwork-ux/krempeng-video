@@ -547,5 +547,20 @@
       "cek sinyal wifi",
       "wifi analyzer"
     ]
+  },
+  "2026-12-24_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/37.mp4",
+    "title": "Hotspot HP atau USB Tethering: Mana yang Lebih Stabil?",
+    "description": "Hotspot dan USB tethering sama-sama memakai kuota HP. Hotspot bisa dipakai beberapa alat, tapi baterai cepat habis. Kabel USB cuma buat satu laptop, biasanya lebih stabil dan HP sekalian diisi daya.\n\nPas WiFi rumah mati, lo biasanya pakai hotspot atau kabel USB?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Tethering #HotspotHP #KuotaInternet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "usb tethering",
+      "hotspot hp",
+      "beda hotspot dan tethering",
+      "internet laptop dari hp"
+    ]
   }
 }

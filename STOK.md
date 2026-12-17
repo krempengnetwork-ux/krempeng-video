@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **36 video**. Tekan judul untuk menonton.
+Total di jadwal: **37 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -77,3 +77,4 @@ Total di jadwal: **36 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Sinyal WiFi Berapa dBm yang Bagus? Cara Baca Angka Minus](video/36.mp4) |
+| 08.30 | [Hotspot HP atau USB Tethering: Mana yang Lebih Stabil?](video/37.mp4) |

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **15 video**. Tekan judul untuk menonton.
+Total di jadwal: **16 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -31,3 +31,9 @@ Total di jadwal: **15 video**. Tekan judul untuk menonton.
 | 09.00 | [HTTP vs HTTPS: Beda Satu Huruf, Cek Sebelum Isi Password](https://www.youtube.com/watch?v=het5RpvhDD4) |
 | 09.30 | [Kabel LAN Cat5e vs Cat6: Mana yang Cukup Buat di Rumah?](https://www.youtube.com/watch?v=6MoKqI57Fb0) |
 | 10.00 | [Salah Colok Satu Kabel, Jaringan Kantor Lumpuh: Loop Switch](https://www.youtube.com/watch?v=nQdLr6sZnxM) |
+
+## Minggu, 20-12-2026
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [Modem vs Router: Beda Tugas, Kenapa Sering Jadi Satu Kotak?](video/16.mp4) |

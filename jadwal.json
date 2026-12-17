@@ -1047,5 +1047,20 @@
       "pantau switch"
     ],
     "youtube": "4OFQONka8dE"
+  },
+  "2026-12-30_08-30": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/67.mp4",
+    "title": "Internet Mati Jam 3 Pagi? Syslog Bisa Kasih Tahu Penyebabnya",
+    "description": "Router dan switch mencatat kejadian lewat syslog, misalnya port mati atau WAN putus. Kirim catatannya ke satu server supaya nggak hilang waktu restart, dan samakan jam semua alat pakai NTP.\n\nPernah buka halaman log di router? Isinya apa aja?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Syslog #LogRouter #NTP",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "syslog",
+      "log router",
+      "ntp",
+      "penyebab internet mati"
+    ]
   }
 }

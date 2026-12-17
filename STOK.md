@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **66 video**. Tekan judul untuk menonton.
+Total di jadwal: **67 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -137,3 +137,4 @@ Total di jadwal: **66 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [SNMP Itu Apa? Cara Pantau Puluhan Alat Jaringan Sekaligus](https://www.youtube.com/watch?v=4OFQONka8dE) |
+| 08.30 | [Internet Mati Jam 3 Pagi? Syslog Bisa Kasih Tahu Penyebabnya](video/67.mp4) |

@@ -3214,5 +3214,20 @@
       "bot ai website",
       "cara kerja robots.txt"
     ]
+  },
+  "2027-01-06_09-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/198.mp4",
+    "title": "Dry Run Ansible: Cek Perubahan Server Sebelum Beneran Jalan",
+    "description": "Opsi check dan diff di Ansible memperlihatkan apa yang bakal berubah tanpa menyentuh server. Setelah cocok baru dijalankan, dan menjalankan ulang dengan hasil nol perubahan berarti setelannya sudah sesuai.\n\nPernah salah setting gara-gara langsung jalan tanpa tes? Share pelajarannya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Ansible #DryRun #DevOpsPemula",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ansible check mode",
+      "ansible diff",
+      "dry run",
+      "otomasi server"
+    ]
   }
 }

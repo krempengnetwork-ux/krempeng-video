@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **126 video**. Tekan judul untuk menonton.
+Total di jadwal: **127 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -172,6 +172,7 @@ Total di jadwal: **126 video**. Tekan judul untuk menonton.
 | 09.30 | [Lebar Channel WiFi 20, 40, atau 80 MHz: Pilih yang Mana?](https://www.youtube.com/watch?v=sf9nECkwy6A) |
 | 10.00 | [Kenapa HP Nempel ke WiFi yang Jauh Padahal Ada yang Dekat?](https://www.youtube.com/watch?v=EEYlp7lIuF4) |
 | 12.00 | [WhatsApp Dibaca Orang Lain? Cek Menu Perangkat Tertaut](video/126.mp4) |
+| 14.00 | [Browser AI Bisa Ditipu Tulisan di Web? Kenali Prompt Injection](video/127.mp4) |
 
 ## Selasa, 29-12-2026
 

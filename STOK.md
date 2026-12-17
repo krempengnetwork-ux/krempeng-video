@@ -24,7 +24,7 @@ Total di jadwal: **79 video**. Tekan judul untuk menonton.
 | 12.00 | [IP 169.254 di Laptop: Kenapa Muncul dan Cara Beresinnya](https://www.youtube.com/watch?v=34HWmr9q1K4) |
 | 14.00 | [Halaman Login WiFi Kafe Nggak Muncul? Coba Cara Ini](https://www.youtube.com/watch?v=MtPvIIcL23M) |
 | 16.00 | [Semua Web Dibilang Tidak Aman? Cek Jam di Laptop Lo](https://www.youtube.com/watch?v=T6vnJt9eUiA) |
-| 18.00 | [Wake on LAN: Nyalain Komputer Tanpa Pencet Tombol](video/79.mp4) |
+| 18.00 | [Wake on LAN: Nyalain Komputer Tanpa Pencet Tombol](https://www.youtube.com/watch?v=I6LvNBUWZtM) |
 
 ## Sabtu, 19-12-2026
 

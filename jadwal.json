@@ -4702,5 +4702,21 @@
       "cctv tidak konek setelah ganti router",
       "smart tv tidak nyambung wifi baru"
     ]
+  },
+  "2027-05-19_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/432.mp4",
+    "title": "Python 3.15 Pakai UTF-8 Bawaan: Kenapa File Lama Windows Jadi Error",
+    "description": "Mulai Python 3.15, open() tanpa encoding selalu memakai UTF-8, bukan lagi encoding bawaan Windows. File teks lama yang disimpan pakai cp1252 bisa memunculkan UnicodeDecodeError. Solusinya, tulis encoding secara jelas waktu membuka file.\n\nScript lo masih banyak open() tanpa encoding? Coba hitung ada berapa, tulis di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Python315 #UTF8 #UnicodeDecodeError #BelajarPython",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "python 3.15 utf-8",
+      "unicodedecodeerror python",
+      "open encoding cp1252",
+      "pep 686",
+      "python file windows error"
+    ]
   }
 }

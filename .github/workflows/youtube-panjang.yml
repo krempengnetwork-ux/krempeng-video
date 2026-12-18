@@ -1,5 +1,9 @@
 name: Upload video panjang ke YouTube
 on:
+  # Push file data baru di panjang/ langsung diupload (yang sudah punya "youtube" dilewati).
+  push:
+    branches: [main]
+    paths: ['panjang/*.json']
   workflow_dispatch:
     inputs:
       berkas:
@@ -23,17 +27,22 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python3 konektor/panjang.py "${{ inputs.berkas }}"
+        run: |
+          if [ -n "${{ inputs.berkas }}" ]; then echo "${{ inputs.berkas }}" > /tmp/daftar
+          else grep -L '"youtube"' panjang/*.json > /tmp/daftar || true; fi
+          cat /tmp/daftar
+          while read f; do [ -n "$f" ] && python3 konektor/panjang.py "$f"; done < /tmp/daftar
       - name: Simpan hasil
         if: always()
         run: |
           git config user.name "konektor-youtube"
           git config user.email "konektor-youtube@users.noreply.github.com"
-          cp "${{ inputs.berkas }}" /tmp/hasil.json
+          [ -s /tmp/daftar ] || exit 0
+          mkdir -p /tmp/hasil && while read f; do [ -n "$f" ] && cp "$f" "/tmp/hasil/$(basename "$f")"; done < /tmp/daftar
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
-            cp /tmp/hasil.json "${{ inputs.berkas }}"
-            git add "${{ inputs.berkas }}"
+            cp /tmp/hasil/*.json panjang/
+            git add panjang/*.json
             git diff --cached --quiet && exit 0
             git commit -qm "Catat upload video panjang"
             git push origin HEAD:main && exit 0

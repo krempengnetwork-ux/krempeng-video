@@ -4734,5 +4734,21 @@
       "jadwal internet anak router",
       "private wifi address"
     ]
+  },
+  "2027-05-21_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/434.mp4",
+    "title": "Kuis IP Privat: 192.168, 169.254, atau 100.64? Python Kasih Jawaban",
+    "description": "Modul ipaddress Python bisa mengecek apakah alamat IP privat atau global. 192.168.x dan 169.254.x dianggap privat, tapi 100.64.x adalah ruang bersama untuk CGNAT di provider, sehingga is_private dan is_global sama-sama False. Untuk cek alamat yang bisa dijangkau dari internet, pakai is_global.\n\nJawaban lo tadi benar berapa dari tiga? Tulis skornya di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IPPrivat #PythonIpaddress #CGNAT #PemrogramanJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ip privat atau publik",
+      "python ipaddress is_private",
+      "100.64.0.0/10 cgnat",
+      "169.254 link local",
+      "is_global python"
+    ]
   }
 }

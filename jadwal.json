@@ -262,6 +262,513 @@
     "youtube": "owwB1xmR520",
     "diunggah": "2026-12-17"
   },
+  "2026-12-19_08-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/161.mp4",
+    "title": "Router Bekas Jadi Access Point: Cara Nambah WiFi di Kamar",
+    "description": "Router lama bisa dipakai jadi access point buat menambah WiFi di ruangan lain. Pilih mode Access Point, lalu sambungkan kabel LAN dari router utama. Kalau mode itu tidak ada, matikan DHCP, ganti IP-nya, dan colok ke port LAN.\n\nRouter lama lo masih disimpan? Tipe apa, dan mau dipasang di mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RouterBekas #AccessPoint #WiFiKamar",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "router bekas jadi access point",
+      "mode access point",
+      "nambah wifi rumah",
+      "matikan dhcp router",
+      "wifi lantai 2"
+    ],
+    "youtube": "1hK4pQBYcC0",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/162.mp4",
+    "title": "WiFi 2,4 dan 5 GHz: Digabung Satu Nama atau Dipisah Aja?",
+    "description": "Kalau nama WiFi digabung, router memilihkan jalur dan lo cukup ingat satu password. Tapi lampu dan colokan pintar yang cuma bisa 2,4 GHz kadang gagal dipasang. Pisahkan dulu waktu memasang, lalu coba gabungkan lagi.\n\nDi rumah lo namanya digabung atau dipisah? Ada alat yang susah nyambung?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SmartConnect #BandSteering #LampuPintar",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "smart connect router",
+      "band steering",
+      "wifi 2.4 dan 5 ghz digabung",
+      "lampu pintar gagal connect",
+      "ssid wifi"
+    ],
+    "youtube": "-t6rnwT7JDY",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/163.mp4",
+    "title": "Internet Kantor Nyala di Sebagian Laptop? Awas DHCP Liar",
+    "description": "Kalau ada router lain yang dicolok ke jaringan kantor, dia bisa ikut membagi alamat IP yang salah. Bandingkan gateway laptop normal dan yang bermasalah, cari router itu, lalu cabut. Nyalakan DHCP snooping supaya tidak terulang.\n\nPernah nemu router nyasar di bawah meja kantor? Punya siapa tuh?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DHCPSnooping #RogueDHCP #JaringanKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "dhcp liar",
+      "rogue dhcp server",
+      "internet sebagian laptop mati",
+      "dhcp snooping",
+      "gateway salah"
+    ],
+    "youtube": "bvbEt2dRcYA",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/164.mp4",
+    "title": "WiFi Kafe Sinyal Penuh tapi Gagal Masuk? Alamat IP-nya Habis",
+    "description": "Router kecil umumnya menyiapkan sekitar 200 alamat IP, dan satu HP memakai satu alamat. Kalau waktu pinjamnya seharian, alamat tamu yang sudah pulang tetap terpakai. Pendekkan waktu pinjam WiFi tamu jadi satu atau dua jam.\n\nPunya kafe atau tempat ramai? Sehari ada berapa HP yang masuk WiFi?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WiFiKafe #DHCPLease #AlamatIP",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "wifi kafe tidak bisa connect",
+      "dhcp pool habis",
+      "waktu pinjam dhcp",
+      "mendapatkan alamat ip terus",
+      "wifi tempat ramai"
+    ],
+    "youtube": "vmqykOMLqBw",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-05": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/165.mp4",
+    "title": "Zero Trust Itu Apa? Kenapa Kantor Nggak Asal Percaya Lagi",
+    "description": "Zero trust berarti tidak ada orang atau perangkat yang otomatis dipercaya, termasuk yang sudah di dalam jaringan kantor. Tiap akses diperiksa dan izinnya secukupnya. Mulai dari login dua langkah dan mencabut akses yang tidak dipakai.\n\nDi kantor lo, akun karyawan yang sudah keluar langsung dimatikan nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ZeroTrust #KeamananJaringan #AksesKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "zero trust adalah",
+      "keamanan jaringan kantor",
+      "akses karyawan",
+      "login dua langkah",
+      "least privilege"
+    ],
+    "youtube": "muDLohbB3kU",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-06": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/166.mp4",
+    "title": "Cara Bagikan Password WiFi Pakai Kode QR dari HP Android",
+    "description": "Password WiFi nggak perlu didikte. Di HP Android, buka setelan WiFi, tekan nama jaringan, lalu pilih bagikan atau kode QR. Kode itu berisi password, jadi lebih aman dibuat untuk WiFi tamu dan jangan diunggah.\n\nPassword WiFi lo tipe yang gampang dieja atau yang bikin tamu nyerah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KodeQR #BagiWiFi #TipsAndroid",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cara bagikan password wifi",
+      "kode qr wifi",
+      "share wifi android",
+      "wifi tamu",
+      "scan qr wifi iphone"
+    ],
+    "youtube": "SQrsg2Eoa1A",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-07": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/167.mp4",
+    "title": "netstat -ano: Lihat Program yang Diam-diam Pakai Internet",
+    "description": "Ketik netstat -ano di Command Prompt buat melihat semua sambungan di laptop Windows. Cari yang statusnya ESTABLISHED, lalu cocokkan angka PID di Task Manager untuk tahu programnya. Jangan asal hapus sebelum tahu namanya.\n\nCoba di laptop lo, program apa yang ternyata paling rajin tersambung?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#netstat #TaskManager #PerintahCMD",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "netstat ano",
+      "cek program pakai internet",
+      "pid task manager",
+      "perintah netstat windows",
+      "internet kepakai sendiri"
+    ],
+    "youtube": "XLRC9T4MV1I",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-08": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/168.mp4",
+    "title": "Smart TV Bisa Mencatat Tontonan Lo? Begini Cara Matikannya",
+    "description": "Banyak smart TV punya fitur ACR yang mengambil potongan gambar layar untuk mengenali tontonan dan keperluan iklan. Laptop yang dicolok pun bisa ikut terbaca. Matikan lewat pengaturan privasi TV, lalu cek lagi setelah update.\n\nMerek TV lo apa, dan menunya ketemu dengan nama apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SmartTV #PrivasiTV #ACR",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "smart tv mata-mata",
+      "acr smart tv",
+      "matikan iklan tv",
+      "privasi smart tv",
+      "viewing information services"
+    ],
+    "youtube": "0if7s_UVUJ4",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-09": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/169.mp4",
+    "title": "Undangan Aneh Muncul di Google Calendar? Matikan Setelan Ini",
+    "description": "Penipu bisa mengirim undangan yang otomatis tampil di kalender lo, lengkap dengan tautan dan ancaman palsu. Di Google Calendar, ubah setelan undangan jadi hanya dari pengirim yang dikenal, lalu laporkan undangannya sebagai spam.\n\nPernah ada jadwal misterius di kalender lo? Judulnya apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#GoogleCalendar #Phishing #UndanganPalsu",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "spam google calendar",
+      "undangan kalender palsu",
+      "phishing kalender",
+      "setelan google calendar",
+      "tagihan palsu"
+    ],
+    "youtube": "KarKm6aBJlA",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-10": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/170.mp4",
+    "title": "Link Aggregation: 2 Kabel LAN ke NAS, Kok Nggak 2x Cepat?",
+    "description": "Menggabungkan dua kabel LAN tidak otomatis bikin satu laptop lebih cepat menyalin file. Manfaatnya terasa kalau banyak orang membuka NAS bersamaan, dan sebagai cadangan kalau satu kabel putus. Untuk satu laptop, port 2.5G lebih cocok.\n\nNAS lo punya dua port LAN? Yang satu lagi dipakai atau nganggur?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LinkAggregation #NASRumahan #LACP",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "link aggregation",
+      "lacp nas",
+      "dua kabel lan",
+      "bonding lan",
+      "nas lambat"
+    ],
+    "youtube": "eZYqIdjdDpc",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-11": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/171.mp4",
+    "title": "Cloud Gaming Butuh Internet Berapa Mbps? Ping Lebih Penting",
+    "description": "Di cloud gaming, game berjalan di server dan yang dikirim ke layar cuma videonya. Salah satu layanan meminta sekitar 25 Mbps buat full HD dan jeda di bawah 80 milidetik. Pakai kabel LAN atau WiFi 5 GHz, dan cek lokasi servernya.\n\nPing lo ke server game biasanya berapa? Masih enak dipakai main?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CloudGaming #PingGame #InternetGaming",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cloud gaming butuh berapa mbps",
+      "geforce now internet",
+      "ping cloud gaming",
+      "main game tanpa pc gaming",
+      "latency game"
+    ],
+    "youtube": "lx2a81Sysuk",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-12": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/172.mp4",
+    "title": "Akun Google Terkunci? Siapkan Kontak Pemulihan dari Sekarang",
+    "description": "Google punya fitur kontak pemulihan: orang yang lo percaya membantu membuktikan identitas dengan memilih angka yang sama. Angkanya berlaku 15 menit dan fitur baru aktif setelah masa tunggu, jadi atur sebelum akun terkunci.\n\nSiapa orang yang bakal lo pilih jadi kontak pemulihan, dan kenapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AkunGoogle #PemulihanAkun #Gmail",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "akun google terkunci",
+      "kontak pemulihan google",
+      "recovery contacts",
+      "lupa password gmail",
+      "pemulihan akun google"
+    ],
+    "youtube": "YbwgDrU21oo",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-13": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/173.mp4",
+    "title": "Restart Router Bisa Hapus Virus? Ini yang Benar dan yang Nggak",
+    "description": "Restart bisa menghilangkan program jahat yang cuma menumpang di memori router, tapi lubang keamanannya tetap ada. Cabut listrik sekitar satu menit, colok lagi, lalu update router dan ganti password bawaannya.\n\nRouter lo terakhir dimatikan kapan? Jujur, mati lampu nggak dihitung.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RestartRouter #RouterAman #TipsRouter",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "restart router",
+      "virus router",
+      "reboot router berapa kali",
+      "cabut listrik router",
+      "keamanan router"
+    ],
+    "youtube": "-uNl2XhXsdk",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-14": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/174.mp4",
+    "title": "Internet Rumah 1,4 GHz: Apa Bedanya dan Cocok Buat Siapa?",
+    "description": "Internet rumah 1,4 GHz memakai sinyal dari menara, jadi tidak perlu tarik kabel. Frekuensi rendah biasanya menjangkau lebih jauh, tapi kecepatan bisa turun di jam ramai atau kalau jauh dari menara. Cek dulu alamat lo sudah terjangkau belum.\n\nDi daerah lo sudah ada internet 1,4 GHz? Kecepatannya stabil nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Internet14GHz #InternetTanpaKabel #InternetMurah",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "internet 1.4 ghz",
+      "internet rakyat",
+      "internet rumah tanpa kabel",
+      "fwa 5g indonesia",
+      "internet rumah murah"
+    ],
+    "youtube": "tPFQORywqWI",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-15": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/175.mp4",
+    "title": "Socket Itu Apa? Bikin Server Mini 6 Baris Pakai Python",
+    "description": "Socket adalah titik sambung yang dipakai aplikasi buat saling kirim data lewat jaringan. Di video ini ada server mini Python enam baris yang membuka port 5000 di laptop sendiri, lalu menerima pesan dari client.\n\nLo pengin lanjut bikin chat sederhana dari kode ini? Tulis di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SocketPython #PemrogramanJaringan #BelajarPython",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "socket python",
+      "apa itu socket",
+      "server client python",
+      "pemrograman jaringan pemula"
+    ],
+    "youtube": "9y0n1aTK3qs",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-16": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/176.mp4",
+    "title": "ECH di Android 17: Nama Web yang Lo Buka Ikut Dikunci",
+    "description": "HTTPS mengunci isi halaman, tapi nama web yang dituju biasanya masih kebaca di jalan. Encrypted Client Hello atau ECH menutup bagian itu, asal HP, aplikasi, dan webnya sama-sama mendukung.\n\nDNS pribadi di HP lo sudah nyala atau masih mati? Kasih tahu di bawah.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#EncryptedClientHello #Android17 #PrivasiInternet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "encrypted client hello",
+      "ech android 17",
+      "dns pribadi",
+      "https nama web"
+    ],
+    "youtube": "x6OEk7rZLqg",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-17": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/177.mp4",
+    "title": "Aplikasi Bank Nggak Bisa Dibuka Waktu VPN Nyala? Ini Sebabnya",
+    "description": "Waktu VPN aktif, bank melihat lo datang dari alamat server VPN yang dipakai banyak orang, dan sebagian bank memblokir alamat seperti itu. Solusinya matikan VPN sebentar, atau keluarkan aplikasi bank lewat split tunneling.\n\nAplikasi apa lagi yang suka ngambek waktu VPN lo nyala? Ceritain di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#VPN #MobileBanking #SplitTunneling",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "aplikasi bank tidak bisa dibuka",
+      "vpn mobile banking",
+      "split tunneling"
+    ],
+    "youtube": "Naj9By6-GqA",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-18": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/178.mp4",
+    "title": "Localhost Bisa, dari HP Gagal? Beda 127.0.0.1 dan 0.0.0.0",
+    "description": "Server yang dinyalakan di 127.0.0.1 cuma bisa dibuka dari laptop itu sendiri. Pakai 0.0.0.0 supaya menerima koneksi dari jaringan, buka lewat IP laptop dari HP, lalu tutup lagi setelah selesai tes.\n\nError apa yang muncul di HP waktu lo coba buka web dari laptop?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Localhost #WebDeveloper #PythonIndonesia",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "localhost tidak bisa dibuka dari hp",
+      "127.0.0.1 vs 0.0.0.0",
+      "bind address",
+      "http.server python"
+    ],
+    "youtube": "OAEQpvZaM8E",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-19": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/179.mp4",
+    "title": "Kenapa Jawaban AI Muncul Sedikit-sedikit? Kenalan Sama SSE",
+    "description": "Chat AI biasanya mengirim jawaban sepotong demi sepotong lewat koneksi yang dibiarkan terbuka, jadi lo nggak perlu nunggu semuanya selesai. Salah satu tekniknya Server-Sent Events, alirannya satu arah dari server ke browser.\n\nLo lebih suka jawaban muncul bertahap atau langsung lengkap? Pilih satu.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ServerSentEvents #BelajarWeb #TeknologiAI",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "server sent events",
+      "streaming jawaban ai",
+      "cara kerja chat ai",
+      "sse vs websocket"
+    ],
+    "youtube": "5EOwYfa_Y1M",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-20": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/180.mp4",
+    "title": "Rekaman CCTV Cloud Bolong-bolong? Hitung Dulu Upload Lo",
+    "description": "Satu kamera full HD kira-kira butuh 4 Mbps, jadi empat kamera bisa makan sekitar 16 Mbps upload kalau semuanya dikirim ke cloud. Rekam penuh di rumah, lalu kirim ke cloud cuma waktu ada gerakan.\n\nBerapa kamera yang lo pasang, dan upload internet lo berapa Mbps?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CCTVRumah #KecepatanUpload #IPCamera",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cctv cloud putus putus",
+      "upload cctv berapa mbps",
+      "hitung bandwidth cctv",
+      "rekaman cctv bolong"
+    ],
+    "youtube": "yOyDQxy-Yqk",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-21": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/181.mp4",
+    "title": "Dua Pesan TCP Nempel Jadi Satu? Ini Sebab dan Solusinya",
+    "description": "TCP menjaga urutan data, tapi nggak menyimpan batas antar pesan, jadi dua kiriman bisa terbaca sebagai satu. Solusinya kasih tanda ganti baris di akhir pesan, atau tulis panjang pesan di depan.\n\nLo pernah ketemu bug ini waktu bikin aplikasi chat? Share ceritanya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TCPSocket #DebugPython #PemrogramanJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "tcp message framing",
+      "pesan tcp nempel",
+      "recv python",
+      "delimiter socket"
+    ],
+    "youtube": "8vqaYd8cGAY",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-22": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/182.mp4",
+    "title": "Paket Karangan AI: Cek Ini Sebelum Ketik pip install",
+    "description": "AI bisa menyebut nama paket yang nggak pernah ada, lalu orang jahat mendaftarkan nama itu dan mengisinya dengan program berbahaya. Cek pembuat, umur, dan dokumentasi resminya sebelum memasang paket apa pun.\n\nLo biasanya langsung salin perintah dari AI atau dicek dulu? Jujur ya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Slopsquatting #KeamananKode #CodingPakaiAI",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "slopsquatting",
+      "paket palsu pip",
+      "ai halusinasi paket",
+      "keamanan python"
+    ],
+    "youtube": "VwmmRTv8Eu0",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-23": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/183.mp4",
+    "title": "Headset Bluetooth Putus-putus? Bisa Jadi Rebutan Sama WiFi",
+    "description": "Bluetooth dan WiFi 2,4 GHz lewat frekuensi yang sama, jadi headset bisa putus waktu jalurnya penuh. Pindahkan HP dan laptop ke WiFi 5 GHz, dekatkan headset, dan jauhkan dari microwave.\n\nHeadset lo paling sering putus waktu lagi ngapain? Tulis di bawah.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#BluetoothPutus #WiFi5GHz #TipsHeadset",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "headset bluetooth putus putus",
+      "bluetooth ganggu wifi",
+      "interferensi 2.4 ghz",
+      "adaptive frequency hopping"
+    ],
+    "youtube": "5O_ylLWWu-E",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-24": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/184.mp4",
+    "title": "Connection Refused vs Timed Out: Beda Arti, Beda Cara Cek",
+    "description": "Connection refused biasanya berarti alatnya hidup tapi program di port itu belum jalan. Timed out berarti nggak ada jawaban sama sekali, bisa karena alat mati, alamat salah, atau paketnya ditahan firewall.\n\nDari dua error ini, mana yang paling sering bikin lo pusing?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ConnectionRefused #Troubleshooting #AdminJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "connection refused artinya",
+      "connection timed out",
+      "cek port server",
+      "error koneksi"
+    ],
+    "youtube": "aG36AGWfw7M",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-25": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/185.mp4",
+    "title": "CCNA v2.0 Mulai Februari 2027: Ada AI, Dasarnya Tetap Utama",
+    "description": "Ujian CCNA v2.0 menyertakan AI dan operasional jaringan dengan bobot 10 persen. Sebagian besar soal tetap soal infrastruktur, switch, routing, layanan, dan keamanan, jadi pemula sebaiknya menguatkan dasar dulu.\n\nLo lagi siap-siap CCNA versi lama atau nunggu versi baru?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CCNA2027 #KarierJaringan #SertifikasiIT",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ccna v2.0",
+      "ccna 2027",
+      "materi ccna baru",
+      "ccna ai",
+      "belajar ccna pemula"
+    ],
+    "youtube": "V00UTg02Ur0",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-26": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/186.mp4",
+    "title": "Error 502, 503, 504: Salah Siapa, dan Lo Harus Ngapain?",
+    "description": "Kode yang diawali angka 5 berarti masalah ada di sisi server, biasanya bukan internet lo. 502 artinya jawaban server kacau, 503 server belum siap, dan 504 perantara kelamaan menunggu.\n\nWeb apa yang terakhir kali nampilin error begini di layar lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Error502 #KodeHTTP #WebsiteError",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "error 502 bad gateway",
+      "503 service unavailable",
+      "504 gateway timeout",
+      "arti kode http"
+    ],
+    "youtube": "8Jfh2cIPGG4",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-27": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/187.mp4",
+    "title": "Cara Aplikasi Coba Ulang yang Benar: Backoff dan Jitter",
+    "description": "Kalau semua aplikasi mencoba lagi di detik yang sama, server yang baru bangun bisa tumbang lagi. Exponential backoff bikin jedanya makin lama, dan jitter menambah angka acak supaya nggak datang barengan.\n\nMenurut lo, berapa kali aplikasi boleh mencoba lagi sebelum menyerah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ExponentialBackoff #BackendDeveloper #BelajarCoding",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "exponential backoff",
+      "jitter python",
+      "retry api",
+      "coba ulang koneksi"
+    ],
+    "youtube": "VMjYq59gvr4",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-28": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/188.mp4",
+    "title": "MCP Itu Apa? Cara AI Nyambung ke Data Lo dan Batas Amannya",
+    "description": "MCP adalah standar terbuka yang menghubungkan AI dengan file, kalender, dan alat lain lewat satu cara yang sama. Mulai dari izin baca saja, dan minta persetujuan manusia sebelum AI mengubah apa pun.\n\nKalau AI boleh pegang satu alat di kantor lo, lo kasih yang mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ModelContextProtocol #AIAgent #KeamananAI",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "model context protocol",
+      "mcp adalah",
+      "ai agent jaringan",
+      "izin ai"
+    ],
+    "youtube": "wET0IKFfzYc",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-29": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/189.mp4",
+    "title": "Game Lag Tiap Ada yang Upload? Kenali Bufferbloat dan SQM",
+    "description": "Bufferbloat terjadi waktu data menumpuk di antrean router, jadi ping melonjak setiap ada yang upload file besar. Nyalakan SQM di router dengan batas sekitar 90 persen kecepatan asli, atau batasi upload di aplikasinya.\n\nPing lo naik jadi berapa waktu ada yang upload? Coba tes, terus tulis hasilnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Bufferbloat #SQMRouter #PingGame",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "bufferbloat",
+      "sqm router",
+      "ping naik saat upload",
+      "game lag wifi"
+    ],
+    "youtube": "ay16oyVc_lc",
+    "diunggah": "2026-12-18"
+  },
   "2026-12-19_08-30": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/12.mp4",
     "title": "NAT di Router: Kenapa Serumah Bisa Pakai Satu IP Publik?",
@@ -278,6 +785,227 @@
     ],
     "youtube": "Sy8V6Up9Yx8",
     "diunggah": "2026-12-17"
+  },
+  "2026-12-19_08-31": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/190.mp4",
+    "title": "Hitung Subnet Pakai Python: Bagi Jaringan /24 Jadi Empat",
+    "description": "Modul ipaddress bawaan Python bisa membagi 192.168.1.0/24 jadi empat subnet /26 dan mengecek sebuah alamat masuk bagian mana. Cocok buat teknisi yang pengin mulai otomasi tanpa pasang paket tambahan.\n\nLo tim hitung subnet manual atau tim pakai skrip? Kasih alasannya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SubnettingPython #OtomasiJaringan #IPAddress",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "subnetting python",
+      "modul ipaddress",
+      "bagi subnet /26",
+      "kalkulator subnet"
+    ],
+    "youtube": "JIz6kI44wc0",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-32": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/191.mp4",
+    "title": "HP Langsung ke Satelit Tanpa Parabola: Kapan di Indonesia?",
+    "description": "Layanan satelit langsung ke HP sudah jalan di Filipina dan beberapa negara lain, fokusnya pesan, peta, cuaca, dan darurat. Di Indonesia, sampai Oktober 2026 belum ada izin resminya, jadi waspada kalau ada yang jualan paketnya.\n\nDi daerah mana lo paling butuh sinyal satelit? Cerita di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DirectToCell #SatelitHP #SinyalPelosok",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "satelit langsung ke hp",
+      "direct to cell indonesia",
+      "hp satelit",
+      "sinyal tanpa bts"
+    ],
+    "youtube": "G52R0PVDlX8",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-33": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/192.mp4",
+    "title": "Ditawari Sewa Rekening Bank? Tolak, Nama Lo yang Kena",
+    "description": "Rekening yang disewa atau dijual sering dipakai menampung uang hasil penipuan. OJK menegaskan praktik ini ilegal, dan pemilik rekening tetap bertanggung jawab secara hukum atas semua transaksinya.\n\nPernah dapat tawaran sewa rekening lewat chat? Bunyinya gimana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#JualBeliRekening #WaspadaPenipuan #AmanBertransaksi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "sewa rekening",
+      "jual beli rekening ilegal",
+      "rekening penampung",
+      "ojk penipuan"
+    ],
+    "youtube": "Qk0O9VVnJuI",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-34": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/193.mp4",
+    "title": "Async Python Dijelasin Pakai Pelayan: 3 Tugas Jadi 1 Detik",
+    "description": "Async bikin satu program mengerjakan hal lain sambil menunggu jawaban server, mirip satu pelayan yang melayani tiga meja. Tiga tugas yang masing-masing menunggu satu detik selesai dalam satu detik, bukan tiga.\n\nBagian mana dari async yang masih bikin lo bingung?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AsyncPython #Asyncio #ProgrammerPemula",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "async python",
+      "asyncio gather",
+      "await artinya",
+      "event loop"
+    ],
+    "youtube": "EwYhK8F6rUU",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-35": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/194.mp4",
+    "title": "Perlindungan Lanjutan Android: Satu Tombol, Banyak Pengaman",
+    "description": "Mode Perlindungan Lanjutan memblokir aplikasi dari luar toko resmi, menutup jaringan 2G, dan memaksa web lewat HTTPS. Di Android 17 terbaru fitur ini bisa dijeda tiga jam lalu menyala lagi sendiri.\n\nMau lo nyalakan di HP sendiri atau di HP orang tua dulu?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PerlindunganLanjutan #KeamananAndroid #HPOrangTua",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "advanced protection android",
+      "perlindungan lanjutan",
+      "keamanan hp android",
+      "android 17"
+    ],
+    "youtube": "0WP2JJlQrY0",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-36": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/195.mp4",
+    "title": "Upload Berapa Mbps Buat Live Streaming YouTube Biar Lancar?",
+    "description": "Siaran langsung memakai upload, bukan download. YouTube menyarankan sekitar 8 Mbps untuk 720p dan 14 Mbps untuk 1080p di 30 fps, jadi sisakan ruang dan turunkan kualitas kalau upload lo pas-pasan.\n\nLo live streaming pakai HP atau laptop? Upload-nya dapat berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LiveStreaming #BitrateYouTube #UploadSpeed",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "live streaming patah patah",
+      "bitrate live youtube",
+      "upload untuk live streaming",
+      "1080p bitrate"
+    ],
+    "youtube": "FsUY-1RoHQs",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-37": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/196.mp4",
+    "title": "Huruf Berubah Jadi Simbol Aneh? Biang Keroknya Encoding",
+    "description": "Teks yang ditulis pakai UTF-8 lalu dibaca pakai latin-1 bakal muncul jadi simbol aneh, padahal datanya masih utuh. Python 3.15 sekarang memakai UTF-8 otomatis, tapi tetap aman kalau encoding ditulis jelas.\n\nSimbol aneh kayak apa yang pernah muncul di file Excel atau CSV lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#EncodingUTF8 #Python315 #BelajarData",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "encoding utf-8",
+      "huruf jadi simbol aneh",
+      "python 3.15 utf-8",
+      "csv berantakan"
+    ],
+    "youtube": "amb_Uzff11o",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-38": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/197.mp4",
+    "title": "robots.txt Bisa Nahan Bot AI? Ini Batas Kemampuannya",
+    "description": "File robots.txt memberi tahu bot halaman mana yang boleh diambil, termasuk bot AI seperti GPTBot. Tapi sifatnya sukarela, jadi data rahasia tetap harus dilindungi login, bukan cuma file ini.\n\nKalau punya blog, lo izinkan bot AI membacanya atau lo tolak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RobotsTxt #BotAI #PemilikWebsite",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "robots.txt ai",
+      "blokir gptbot",
+      "bot ai website",
+      "cara kerja robots.txt"
+    ],
+    "youtube": "hOphjIgN0tE",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-39": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/198.mp4",
+    "title": "Dry Run Ansible: Cek Perubahan Server Sebelum Beneran Jalan",
+    "description": "Opsi check dan diff di Ansible memperlihatkan apa yang bakal berubah tanpa menyentuh server. Setelah cocok baru dijalankan, dan menjalankan ulang dengan hasil nol perubahan berarti setelannya sudah sesuai.\n\nPernah salah setting gara-gara langsung jalan tanpa tes? Share pelajarannya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Ansible #DryRun #DevOpsPemula",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ansible check mode",
+      "ansible diff",
+      "dry run",
+      "otomasi server"
+    ],
+    "youtube": "TwpIXgcivaU",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-40": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/199.mp4",
+    "title": "Registrasi Kartu SIM Baru Wajib Pindai Wajah, Nomor Lama?",
+    "description": "Sejak 1 Juli 2026 nomor HP baru wajib diverifikasi wajah dan dicocokkan dengan data Dukcapil lewat gerai, aplikasi, atau web resmi operator. Nomor lama nggak wajib daftar ulang, tapi dianjurkan biar NIK lo terpantau.\n\nNomor lama lo sudah didaftarkan ulang pakai wajah belum?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RegistrasiSIM #KartuPerdana #LindungiNIK",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "registrasi sim biometrik",
+      "kartu perdana scan wajah",
+      "daftar ulang nomor lama",
+      "cek nik dipakai nomor"
+    ],
+    "youtube": "ZN4W_H6dYxI",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-41": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/200.mp4",
+    "title": "Cari IP Gagal Login di Log Pakai Python dan Regex",
+    "description": "Daripada membaca log ribuan baris satu per satu, minta Python mengambil alamat IP dari baris yang gagal login lalu menghitung yang paling sering. Cukup re.findall dan Counter bawaan.\n\nLog apa yang paling sering lo baca di tempat kerja?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AnalisaLog #RegexPython #TeknisiJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "analisa log python",
+      "regex ip address",
+      "counter most_common",
+      "log gagal login"
+    ],
+    "youtube": "eQr71RsOAzA",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-42": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/201.mp4",
+    "title": "PIN WhatsApp 6 Angka Kini Bisa Diganti Password Panjang",
+    "description": "WhatsApp sekarang mendukung password campuran huruf dan simbol untuk verifikasi dua langkah, plus passkey lewat sidik jari atau wajah. Ada juga peringatan penipuan di perangkat, walau belum untuk bahasa Indonesia.\n\nVerifikasi dua langkah WhatsApp lo sudah nyala belum?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WhatsAppAman #VerifikasiDuaLangkah #Passkey",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "password whatsapp",
+      "verifikasi dua langkah whatsapp",
+      "passkey whatsapp",
+      "scam alert whatsapp"
+    ],
+    "youtube": "72WqhsrrcHM",
+    "diunggah": "2026-12-18"
+  },
+  "2026-12-19_08-43": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/202.mp4",
+    "title": "Webhook vs Polling: Nanya Terus atau Tunggu Dikabari?",
+    "description": "Polling artinya aplikasi bertanya berulang kali, sedangkan webhook menunggu kabar dikirim begitu ada kejadian. Webhook lebih hemat, tapi wajib pakai kunci rahasia dan harus dijawab cepat.\n\nAplikasi buatan lo masih polling atau sudah webhook?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Webhook #IntegrasiAPI #BelajarBackend",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "webhook adalah",
+      "polling vs webhook",
+      "notifikasi pembayaran",
+      "webhook secret"
+    ],
+    "youtube": "o2LQzeiNigU",
+    "diunggah": "2026-12-18"
   },
   "2026-12-19_09-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/13.mp4",
@@ -2757,650 +3485,6 @@
     "diunggah": "2026-12-18"
   },
   "2027-01-11_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/161.mp4",
-    "title": "Router Bekas Jadi Access Point: Cara Nambah WiFi di Kamar",
-    "description": "Router lama bisa dipakai jadi access point buat menambah WiFi di ruangan lain. Pilih mode Access Point, lalu sambungkan kabel LAN dari router utama. Kalau mode itu tidak ada, matikan DHCP, ganti IP-nya, dan colok ke port LAN.\n\nRouter lama lo masih disimpan? Tipe apa, dan mau dipasang di mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RouterBekas #AccessPoint #WiFiKamar",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "router bekas jadi access point",
-      "mode access point",
-      "nambah wifi rumah",
-      "matikan dhcp router",
-      "wifi lantai 2"
-    ]
-  },
-  "2027-01-12_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/162.mp4",
-    "title": "WiFi 2,4 dan 5 GHz: Digabung Satu Nama atau Dipisah Aja?",
-    "description": "Kalau nama WiFi digabung, router memilihkan jalur dan lo cukup ingat satu password. Tapi lampu dan colokan pintar yang cuma bisa 2,4 GHz kadang gagal dipasang. Pisahkan dulu waktu memasang, lalu coba gabungkan lagi.\n\nDi rumah lo namanya digabung atau dipisah? Ada alat yang susah nyambung?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SmartConnect #BandSteering #LampuPintar",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "smart connect router",
-      "band steering",
-      "wifi 2.4 dan 5 ghz digabung",
-      "lampu pintar gagal connect",
-      "ssid wifi"
-    ]
-  },
-  "2027-01-13_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/163.mp4",
-    "title": "Internet Kantor Nyala di Sebagian Laptop? Awas DHCP Liar",
-    "description": "Kalau ada router lain yang dicolok ke jaringan kantor, dia bisa ikut membagi alamat IP yang salah. Bandingkan gateway laptop normal dan yang bermasalah, cari router itu, lalu cabut. Nyalakan DHCP snooping supaya tidak terulang.\n\nPernah nemu router nyasar di bawah meja kantor? Punya siapa tuh?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DHCPSnooping #RogueDHCP #JaringanKantor",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "dhcp liar",
-      "rogue dhcp server",
-      "internet sebagian laptop mati",
-      "dhcp snooping",
-      "gateway salah"
-    ]
-  },
-  "2027-01-14_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/164.mp4",
-    "title": "WiFi Kafe Sinyal Penuh tapi Gagal Masuk? Alamat IP-nya Habis",
-    "description": "Router kecil umumnya menyiapkan sekitar 200 alamat IP, dan satu HP memakai satu alamat. Kalau waktu pinjamnya seharian, alamat tamu yang sudah pulang tetap terpakai. Pendekkan waktu pinjam WiFi tamu jadi satu atau dua jam.\n\nPunya kafe atau tempat ramai? Sehari ada berapa HP yang masuk WiFi?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WiFiKafe #DHCPLease #AlamatIP",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "wifi kafe tidak bisa connect",
-      "dhcp pool habis",
-      "waktu pinjam dhcp",
-      "mendapatkan alamat ip terus",
-      "wifi tempat ramai"
-    ]
-  },
-  "2027-01-15_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/165.mp4",
-    "title": "Zero Trust Itu Apa? Kenapa Kantor Nggak Asal Percaya Lagi",
-    "description": "Zero trust berarti tidak ada orang atau perangkat yang otomatis dipercaya, termasuk yang sudah di dalam jaringan kantor. Tiap akses diperiksa dan izinnya secukupnya. Mulai dari login dua langkah dan mencabut akses yang tidak dipakai.\n\nDi kantor lo, akun karyawan yang sudah keluar langsung dimatikan nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ZeroTrust #KeamananJaringan #AksesKantor",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "zero trust adalah",
-      "keamanan jaringan kantor",
-      "akses karyawan",
-      "login dua langkah",
-      "least privilege"
-    ]
-  },
-  "2027-01-16_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/166.mp4",
-    "title": "Cara Bagikan Password WiFi Pakai Kode QR dari HP Android",
-    "description": "Password WiFi nggak perlu didikte. Di HP Android, buka setelan WiFi, tekan nama jaringan, lalu pilih bagikan atau kode QR. Kode itu berisi password, jadi lebih aman dibuat untuk WiFi tamu dan jangan diunggah.\n\nPassword WiFi lo tipe yang gampang dieja atau yang bikin tamu nyerah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KodeQR #BagiWiFi #TipsAndroid",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "cara bagikan password wifi",
-      "kode qr wifi",
-      "share wifi android",
-      "wifi tamu",
-      "scan qr wifi iphone"
-    ]
-  },
-  "2027-01-17_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/167.mp4",
-    "title": "netstat -ano: Lihat Program yang Diam-diam Pakai Internet",
-    "description": "Ketik netstat -ano di Command Prompt buat melihat semua sambungan di laptop Windows. Cari yang statusnya ESTABLISHED, lalu cocokkan angka PID di Task Manager untuk tahu programnya. Jangan asal hapus sebelum tahu namanya.\n\nCoba di laptop lo, program apa yang ternyata paling rajin tersambung?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#netstat #TaskManager #PerintahCMD",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "netstat ano",
-      "cek program pakai internet",
-      "pid task manager",
-      "perintah netstat windows",
-      "internet kepakai sendiri"
-    ]
-  },
-  "2027-01-18_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/168.mp4",
-    "title": "Smart TV Bisa Mencatat Tontonan Lo? Begini Cara Matikannya",
-    "description": "Banyak smart TV punya fitur ACR yang mengambil potongan gambar layar untuk mengenali tontonan dan keperluan iklan. Laptop yang dicolok pun bisa ikut terbaca. Matikan lewat pengaturan privasi TV, lalu cek lagi setelah update.\n\nMerek TV lo apa, dan menunya ketemu dengan nama apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SmartTV #PrivasiTV #ACR",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "smart tv mata-mata",
-      "acr smart tv",
-      "matikan iklan tv",
-      "privasi smart tv",
-      "viewing information services"
-    ]
-  },
-  "2027-01-19_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/169.mp4",
-    "title": "Undangan Aneh Muncul di Google Calendar? Matikan Setelan Ini",
-    "description": "Penipu bisa mengirim undangan yang otomatis tampil di kalender lo, lengkap dengan tautan dan ancaman palsu. Di Google Calendar, ubah setelan undangan jadi hanya dari pengirim yang dikenal, lalu laporkan undangannya sebagai spam.\n\nPernah ada jadwal misterius di kalender lo? Judulnya apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#GoogleCalendar #Phishing #UndanganPalsu",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "spam google calendar",
-      "undangan kalender palsu",
-      "phishing kalender",
-      "setelan google calendar",
-      "tagihan palsu"
-    ]
-  },
-  "2027-01-20_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/170.mp4",
-    "title": "Link Aggregation: 2 Kabel LAN ke NAS, Kok Nggak 2x Cepat?",
-    "description": "Menggabungkan dua kabel LAN tidak otomatis bikin satu laptop lebih cepat menyalin file. Manfaatnya terasa kalau banyak orang membuka NAS bersamaan, dan sebagai cadangan kalau satu kabel putus. Untuk satu laptop, port 2.5G lebih cocok.\n\nNAS lo punya dua port LAN? Yang satu lagi dipakai atau nganggur?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LinkAggregation #NASRumahan #LACP",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "link aggregation",
-      "lacp nas",
-      "dua kabel lan",
-      "bonding lan",
-      "nas lambat"
-    ]
-  },
-  "2027-01-21_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/171.mp4",
-    "title": "Cloud Gaming Butuh Internet Berapa Mbps? Ping Lebih Penting",
-    "description": "Di cloud gaming, game berjalan di server dan yang dikirim ke layar cuma videonya. Salah satu layanan meminta sekitar 25 Mbps buat full HD dan jeda di bawah 80 milidetik. Pakai kabel LAN atau WiFi 5 GHz, dan cek lokasi servernya.\n\nPing lo ke server game biasanya berapa? Masih enak dipakai main?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CloudGaming #PingGame #InternetGaming",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "cloud gaming butuh berapa mbps",
-      "geforce now internet",
-      "ping cloud gaming",
-      "main game tanpa pc gaming",
-      "latency game"
-    ]
-  },
-  "2027-01-22_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/172.mp4",
-    "title": "Akun Google Terkunci? Siapkan Kontak Pemulihan dari Sekarang",
-    "description": "Google punya fitur kontak pemulihan: orang yang lo percaya membantu membuktikan identitas dengan memilih angka yang sama. Angkanya berlaku 15 menit dan fitur baru aktif setelah masa tunggu, jadi atur sebelum akun terkunci.\n\nSiapa orang yang bakal lo pilih jadi kontak pemulihan, dan kenapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AkunGoogle #PemulihanAkun #Gmail",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "akun google terkunci",
-      "kontak pemulihan google",
-      "recovery contacts",
-      "lupa password gmail",
-      "pemulihan akun google"
-    ]
-  },
-  "2027-01-23_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/173.mp4",
-    "title": "Restart Router Bisa Hapus Virus? Ini yang Benar dan yang Nggak",
-    "description": "Restart bisa menghilangkan program jahat yang cuma menumpang di memori router, tapi lubang keamanannya tetap ada. Cabut listrik sekitar satu menit, colok lagi, lalu update router dan ganti password bawaannya.\n\nRouter lo terakhir dimatikan kapan? Jujur, mati lampu nggak dihitung.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RestartRouter #RouterAman #TipsRouter",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "restart router",
-      "virus router",
-      "reboot router berapa kali",
-      "cabut listrik router",
-      "keamanan router"
-    ]
-  },
-  "2027-01-24_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/174.mp4",
-    "title": "Internet Rumah 1,4 GHz: Apa Bedanya dan Cocok Buat Siapa?",
-    "description": "Internet rumah 1,4 GHz memakai sinyal dari menara, jadi tidak perlu tarik kabel. Frekuensi rendah biasanya menjangkau lebih jauh, tapi kecepatan bisa turun di jam ramai atau kalau jauh dari menara. Cek dulu alamat lo sudah terjangkau belum.\n\nDi daerah lo sudah ada internet 1,4 GHz? Kecepatannya stabil nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Internet14GHz #InternetTanpaKabel #InternetMurah",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "internet 1.4 ghz",
-      "internet rakyat",
-      "internet rumah tanpa kabel",
-      "fwa 5g indonesia",
-      "internet rumah murah"
-    ]
-  },
-  "2027-01-25_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/175.mp4",
-    "title": "Socket Itu Apa? Bikin Server Mini 6 Baris Pakai Python",
-    "description": "Socket adalah titik sambung yang dipakai aplikasi buat saling kirim data lewat jaringan. Di video ini ada server mini Python enam baris yang membuka port 5000 di laptop sendiri, lalu menerima pesan dari client.\n\nLo pengin lanjut bikin chat sederhana dari kode ini? Tulis di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SocketPython #PemrogramanJaringan #BelajarPython",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "socket python",
-      "apa itu socket",
-      "server client python",
-      "pemrograman jaringan pemula"
-    ]
-  },
-  "2027-01-26_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/176.mp4",
-    "title": "ECH di Android 17: Nama Web yang Lo Buka Ikut Dikunci",
-    "description": "HTTPS mengunci isi halaman, tapi nama web yang dituju biasanya masih kebaca di jalan. Encrypted Client Hello atau ECH menutup bagian itu, asal HP, aplikasi, dan webnya sama-sama mendukung.\n\nDNS pribadi di HP lo sudah nyala atau masih mati? Kasih tahu di bawah.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#EncryptedClientHello #Android17 #PrivasiInternet",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "encrypted client hello",
-      "ech android 17",
-      "dns pribadi",
-      "https nama web"
-    ]
-  },
-  "2027-01-27_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/177.mp4",
-    "title": "Aplikasi Bank Nggak Bisa Dibuka Waktu VPN Nyala? Ini Sebabnya",
-    "description": "Waktu VPN aktif, bank melihat lo datang dari alamat server VPN yang dipakai banyak orang, dan sebagian bank memblokir alamat seperti itu. Solusinya matikan VPN sebentar, atau keluarkan aplikasi bank lewat split tunneling.\n\nAplikasi apa lagi yang suka ngambek waktu VPN lo nyala? Ceritain di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#VPN #MobileBanking #SplitTunneling",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "aplikasi bank tidak bisa dibuka",
-      "vpn mobile banking",
-      "split tunneling"
-    ]
-  },
-  "2027-01-28_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/178.mp4",
-    "title": "Localhost Bisa, dari HP Gagal? Beda 127.0.0.1 dan 0.0.0.0",
-    "description": "Server yang dinyalakan di 127.0.0.1 cuma bisa dibuka dari laptop itu sendiri. Pakai 0.0.0.0 supaya menerima koneksi dari jaringan, buka lewat IP laptop dari HP, lalu tutup lagi setelah selesai tes.\n\nError apa yang muncul di HP waktu lo coba buka web dari laptop?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Localhost #WebDeveloper #PythonIndonesia",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "localhost tidak bisa dibuka dari hp",
-      "127.0.0.1 vs 0.0.0.0",
-      "bind address",
-      "http.server python"
-    ]
-  },
-  "2027-01-29_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/179.mp4",
-    "title": "Kenapa Jawaban AI Muncul Sedikit-sedikit? Kenalan Sama SSE",
-    "description": "Chat AI biasanya mengirim jawaban sepotong demi sepotong lewat koneksi yang dibiarkan terbuka, jadi lo nggak perlu nunggu semuanya selesai. Salah satu tekniknya Server-Sent Events, alirannya satu arah dari server ke browser.\n\nLo lebih suka jawaban muncul bertahap atau langsung lengkap? Pilih satu.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ServerSentEvents #BelajarWeb #TeknologiAI",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "server sent events",
-      "streaming jawaban ai",
-      "cara kerja chat ai",
-      "sse vs websocket"
-    ]
-  },
-  "2027-01-30_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/180.mp4",
-    "title": "Rekaman CCTV Cloud Bolong-bolong? Hitung Dulu Upload Lo",
-    "description": "Satu kamera full HD kira-kira butuh 4 Mbps, jadi empat kamera bisa makan sekitar 16 Mbps upload kalau semuanya dikirim ke cloud. Rekam penuh di rumah, lalu kirim ke cloud cuma waktu ada gerakan.\n\nBerapa kamera yang lo pasang, dan upload internet lo berapa Mbps?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CCTVRumah #KecepatanUpload #IPCamera",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "cctv cloud putus putus",
-      "upload cctv berapa mbps",
-      "hitung bandwidth cctv",
-      "rekaman cctv bolong"
-    ]
-  },
-  "2027-01-31_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/181.mp4",
-    "title": "Dua Pesan TCP Nempel Jadi Satu? Ini Sebab dan Solusinya",
-    "description": "TCP menjaga urutan data, tapi nggak menyimpan batas antar pesan, jadi dua kiriman bisa terbaca sebagai satu. Solusinya kasih tanda ganti baris di akhir pesan, atau tulis panjang pesan di depan.\n\nLo pernah ketemu bug ini waktu bikin aplikasi chat? Share ceritanya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TCPSocket #DebugPython #PemrogramanJaringan",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "tcp message framing",
-      "pesan tcp nempel",
-      "recv python",
-      "delimiter socket"
-    ]
-  },
-  "2027-02-01_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/182.mp4",
-    "title": "Paket Karangan AI: Cek Ini Sebelum Ketik pip install",
-    "description": "AI bisa menyebut nama paket yang nggak pernah ada, lalu orang jahat mendaftarkan nama itu dan mengisinya dengan program berbahaya. Cek pembuat, umur, dan dokumentasi resminya sebelum memasang paket apa pun.\n\nLo biasanya langsung salin perintah dari AI atau dicek dulu? Jujur ya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Slopsquatting #KeamananKode #CodingPakaiAI",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "slopsquatting",
-      "paket palsu pip",
-      "ai halusinasi paket",
-      "keamanan python"
-    ]
-  },
-  "2027-02-02_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/183.mp4",
-    "title": "Headset Bluetooth Putus-putus? Bisa Jadi Rebutan Sama WiFi",
-    "description": "Bluetooth dan WiFi 2,4 GHz lewat frekuensi yang sama, jadi headset bisa putus waktu jalurnya penuh. Pindahkan HP dan laptop ke WiFi 5 GHz, dekatkan headset, dan jauhkan dari microwave.\n\nHeadset lo paling sering putus waktu lagi ngapain? Tulis di bawah.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#BluetoothPutus #WiFi5GHz #TipsHeadset",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "headset bluetooth putus putus",
-      "bluetooth ganggu wifi",
-      "interferensi 2.4 ghz",
-      "adaptive frequency hopping"
-    ]
-  },
-  "2027-02-03_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/184.mp4",
-    "title": "Connection Refused vs Timed Out: Beda Arti, Beda Cara Cek",
-    "description": "Connection refused biasanya berarti alatnya hidup tapi program di port itu belum jalan. Timed out berarti nggak ada jawaban sama sekali, bisa karena alat mati, alamat salah, atau paketnya ditahan firewall.\n\nDari dua error ini, mana yang paling sering bikin lo pusing?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ConnectionRefused #Troubleshooting #AdminJaringan",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "connection refused artinya",
-      "connection timed out",
-      "cek port server",
-      "error koneksi"
-    ]
-  },
-  "2027-02-04_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/185.mp4",
-    "title": "CCNA v2.0 Mulai Februari 2027: Ada AI, Dasarnya Tetap Utama",
-    "description": "Ujian CCNA v2.0 menyertakan AI dan operasional jaringan dengan bobot 10 persen. Sebagian besar soal tetap soal infrastruktur, switch, routing, layanan, dan keamanan, jadi pemula sebaiknya menguatkan dasar dulu.\n\nLo lagi siap-siap CCNA versi lama atau nunggu versi baru?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CCNA2027 #KarierJaringan #SertifikasiIT",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "ccna v2.0",
-      "ccna 2027",
-      "materi ccna baru",
-      "ccna ai",
-      "belajar ccna pemula"
-    ]
-  },
-  "2027-02-05_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/186.mp4",
-    "title": "Error 502, 503, 504: Salah Siapa, dan Lo Harus Ngapain?",
-    "description": "Kode yang diawali angka 5 berarti masalah ada di sisi server, biasanya bukan internet lo. 502 artinya jawaban server kacau, 503 server belum siap, dan 504 perantara kelamaan menunggu.\n\nWeb apa yang terakhir kali nampilin error begini di layar lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Error502 #KodeHTTP #WebsiteError",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "error 502 bad gateway",
-      "503 service unavailable",
-      "504 gateway timeout",
-      "arti kode http"
-    ]
-  },
-  "2027-02-06_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/187.mp4",
-    "title": "Cara Aplikasi Coba Ulang yang Benar: Backoff dan Jitter",
-    "description": "Kalau semua aplikasi mencoba lagi di detik yang sama, server yang baru bangun bisa tumbang lagi. Exponential backoff bikin jedanya makin lama, dan jitter menambah angka acak supaya nggak datang barengan.\n\nMenurut lo, berapa kali aplikasi boleh mencoba lagi sebelum menyerah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ExponentialBackoff #BackendDeveloper #BelajarCoding",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "exponential backoff",
-      "jitter python",
-      "retry api",
-      "coba ulang koneksi"
-    ]
-  },
-  "2027-02-07_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/188.mp4",
-    "title": "MCP Itu Apa? Cara AI Nyambung ke Data Lo dan Batas Amannya",
-    "description": "MCP adalah standar terbuka yang menghubungkan AI dengan file, kalender, dan alat lain lewat satu cara yang sama. Mulai dari izin baca saja, dan minta persetujuan manusia sebelum AI mengubah apa pun.\n\nKalau AI boleh pegang satu alat di kantor lo, lo kasih yang mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ModelContextProtocol #AIAgent #KeamananAI",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "model context protocol",
-      "mcp adalah",
-      "ai agent jaringan",
-      "izin ai"
-    ]
-  },
-  "2027-02-08_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/189.mp4",
-    "title": "Game Lag Tiap Ada yang Upload? Kenali Bufferbloat dan SQM",
-    "description": "Bufferbloat terjadi waktu data menumpuk di antrean router, jadi ping melonjak setiap ada yang upload file besar. Nyalakan SQM di router dengan batas sekitar 90 persen kecepatan asli, atau batasi upload di aplikasinya.\n\nPing lo naik jadi berapa waktu ada yang upload? Coba tes, terus tulis hasilnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Bufferbloat #SQMRouter #PingGame",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "bufferbloat",
-      "sqm router",
-      "ping naik saat upload",
-      "game lag wifi"
-    ]
-  },
-  "2027-02-09_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/190.mp4",
-    "title": "Hitung Subnet Pakai Python: Bagi Jaringan /24 Jadi Empat",
-    "description": "Modul ipaddress bawaan Python bisa membagi 192.168.1.0/24 jadi empat subnet /26 dan mengecek sebuah alamat masuk bagian mana. Cocok buat teknisi yang pengin mulai otomasi tanpa pasang paket tambahan.\n\nLo tim hitung subnet manual atau tim pakai skrip? Kasih alasannya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SubnettingPython #OtomasiJaringan #IPAddress",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "subnetting python",
-      "modul ipaddress",
-      "bagi subnet /26",
-      "kalkulator subnet"
-    ]
-  },
-  "2027-02-10_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/191.mp4",
-    "title": "HP Langsung ke Satelit Tanpa Parabola: Kapan di Indonesia?",
-    "description": "Layanan satelit langsung ke HP sudah jalan di Filipina dan beberapa negara lain, fokusnya pesan, peta, cuaca, dan darurat. Di Indonesia, sampai Oktober 2026 belum ada izin resminya, jadi waspada kalau ada yang jualan paketnya.\n\nDi daerah mana lo paling butuh sinyal satelit? Cerita di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DirectToCell #SatelitHP #SinyalPelosok",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "satelit langsung ke hp",
-      "direct to cell indonesia",
-      "hp satelit",
-      "sinyal tanpa bts"
-    ]
-  },
-  "2027-02-11_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/192.mp4",
-    "title": "Ditawari Sewa Rekening Bank? Tolak, Nama Lo yang Kena",
-    "description": "Rekening yang disewa atau dijual sering dipakai menampung uang hasil penipuan. OJK menegaskan praktik ini ilegal, dan pemilik rekening tetap bertanggung jawab secara hukum atas semua transaksinya.\n\nPernah dapat tawaran sewa rekening lewat chat? Bunyinya gimana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#JualBeliRekening #WaspadaPenipuan #AmanBertransaksi",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "sewa rekening",
-      "jual beli rekening ilegal",
-      "rekening penampung",
-      "ojk penipuan"
-    ]
-  },
-  "2027-02-12_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/193.mp4",
-    "title": "Async Python Dijelasin Pakai Pelayan: 3 Tugas Jadi 1 Detik",
-    "description": "Async bikin satu program mengerjakan hal lain sambil menunggu jawaban server, mirip satu pelayan yang melayani tiga meja. Tiga tugas yang masing-masing menunggu satu detik selesai dalam satu detik, bukan tiga.\n\nBagian mana dari async yang masih bikin lo bingung?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AsyncPython #Asyncio #ProgrammerPemula",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "async python",
-      "asyncio gather",
-      "await artinya",
-      "event loop"
-    ]
-  },
-  "2027-02-13_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/194.mp4",
-    "title": "Perlindungan Lanjutan Android: Satu Tombol, Banyak Pengaman",
-    "description": "Mode Perlindungan Lanjutan memblokir aplikasi dari luar toko resmi, menutup jaringan 2G, dan memaksa web lewat HTTPS. Di Android 17 terbaru fitur ini bisa dijeda tiga jam lalu menyala lagi sendiri.\n\nMau lo nyalakan di HP sendiri atau di HP orang tua dulu?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PerlindunganLanjutan #KeamananAndroid #HPOrangTua",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "advanced protection android",
-      "perlindungan lanjutan",
-      "keamanan hp android",
-      "android 17"
-    ]
-  },
-  "2027-02-14_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/195.mp4",
-    "title": "Upload Berapa Mbps Buat Live Streaming YouTube Biar Lancar?",
-    "description": "Siaran langsung memakai upload, bukan download. YouTube menyarankan sekitar 8 Mbps untuk 720p dan 14 Mbps untuk 1080p di 30 fps, jadi sisakan ruang dan turunkan kualitas kalau upload lo pas-pasan.\n\nLo live streaming pakai HP atau laptop? Upload-nya dapat berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LiveStreaming #BitrateYouTube #UploadSpeed",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "live streaming patah patah",
-      "bitrate live youtube",
-      "upload untuk live streaming",
-      "1080p bitrate"
-    ]
-  },
-  "2027-02-15_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/196.mp4",
-    "title": "Huruf Berubah Jadi Simbol Aneh? Biang Keroknya Encoding",
-    "description": "Teks yang ditulis pakai UTF-8 lalu dibaca pakai latin-1 bakal muncul jadi simbol aneh, padahal datanya masih utuh. Python 3.15 sekarang memakai UTF-8 otomatis, tapi tetap aman kalau encoding ditulis jelas.\n\nSimbol aneh kayak apa yang pernah muncul di file Excel atau CSV lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#EncodingUTF8 #Python315 #BelajarData",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "encoding utf-8",
-      "huruf jadi simbol aneh",
-      "python 3.15 utf-8",
-      "csv berantakan"
-    ]
-  },
-  "2027-02-16_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/197.mp4",
-    "title": "robots.txt Bisa Nahan Bot AI? Ini Batas Kemampuannya",
-    "description": "File robots.txt memberi tahu bot halaman mana yang boleh diambil, termasuk bot AI seperti GPTBot. Tapi sifatnya sukarela, jadi data rahasia tetap harus dilindungi login, bukan cuma file ini.\n\nKalau punya blog, lo izinkan bot AI membacanya atau lo tolak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RobotsTxt #BotAI #PemilikWebsite",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "robots.txt ai",
-      "blokir gptbot",
-      "bot ai website",
-      "cara kerja robots.txt"
-    ]
-  },
-  "2027-02-17_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/198.mp4",
-    "title": "Dry Run Ansible: Cek Perubahan Server Sebelum Beneran Jalan",
-    "description": "Opsi check dan diff di Ansible memperlihatkan apa yang bakal berubah tanpa menyentuh server. Setelah cocok baru dijalankan, dan menjalankan ulang dengan hasil nol perubahan berarti setelannya sudah sesuai.\n\nPernah salah setting gara-gara langsung jalan tanpa tes? Share pelajarannya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Ansible #DryRun #DevOpsPemula",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "ansible check mode",
-      "ansible diff",
-      "dry run",
-      "otomasi server"
-    ]
-  },
-  "2027-02-18_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/199.mp4",
-    "title": "Registrasi Kartu SIM Baru Wajib Pindai Wajah, Nomor Lama?",
-    "description": "Sejak 1 Juli 2026 nomor HP baru wajib diverifikasi wajah dan dicocokkan dengan data Dukcapil lewat gerai, aplikasi, atau web resmi operator. Nomor lama nggak wajib daftar ulang, tapi dianjurkan biar NIK lo terpantau.\n\nNomor lama lo sudah didaftarkan ulang pakai wajah belum?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RegistrasiSIM #KartuPerdana #LindungiNIK",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "registrasi sim biometrik",
-      "kartu perdana scan wajah",
-      "daftar ulang nomor lama",
-      "cek nik dipakai nomor"
-    ]
-  },
-  "2027-02-19_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/200.mp4",
-    "title": "Cari IP Gagal Login di Log Pakai Python dan Regex",
-    "description": "Daripada membaca log ribuan baris satu per satu, minta Python mengambil alamat IP dari baris yang gagal login lalu menghitung yang paling sering. Cukup re.findall dan Counter bawaan.\n\nLog apa yang paling sering lo baca di tempat kerja?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AnalisaLog #RegexPython #TeknisiJaringan",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "analisa log python",
-      "regex ip address",
-      "counter most_common",
-      "log gagal login"
-    ]
-  },
-  "2027-02-20_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/201.mp4",
-    "title": "PIN WhatsApp 6 Angka Kini Bisa Diganti Password Panjang",
-    "description": "WhatsApp sekarang mendukung password campuran huruf dan simbol untuk verifikasi dua langkah, plus passkey lewat sidik jari atau wajah. Ada juga peringatan penipuan di perangkat, walau belum untuk bahasa Indonesia.\n\nVerifikasi dua langkah WhatsApp lo sudah nyala belum?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WhatsAppAman #VerifikasiDuaLangkah #Passkey",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "password whatsapp",
-      "verifikasi dua langkah whatsapp",
-      "passkey whatsapp",
-      "scam alert whatsapp"
-    ]
-  },
-  "2027-02-21_08-00": {
-    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/202.mp4",
-    "title": "Webhook vs Polling: Nanya Terus atau Tunggu Dikabari?",
-    "description": "Polling artinya aplikasi bertanya berulang kali, sedangkan webhook menunggu kabar dikirim begitu ada kejadian. Webhook lebih hemat, tapi wajib pakai kunci rahasia dan harus dijawab cepat.\n\nAplikasi buatan lo masih polling atau sudah webhook?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Webhook #IntegrasiAPI #BelajarBackend",
-    "tags": [
-      "jaringan",
-      "networking",
-      "belajar jaringan",
-      "perjalanan krempeng",
-      "webhook adalah",
-      "polling vs webhook",
-      "notifikasi pembayaran",
-      "webhook secret"
-    ]
-  },
-  "2027-02-22_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/203.mp4",
     "title": "Ping ke Amerika Tetap Tinggi? Kecepatan Cahaya Batasnya",
     "description": "Cahaya di kabel fiber bergerak sekitar 200 ribu kilometer per detik, jadi server berjarak 15 ribu kilometer butuh minimal 150 milidetik pulang pergi. Menambah Mbps nggak memperpendek jarak, pilih server yang dekat.\n\nPing lo ke server game favorit berapa, dan servernya di mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PingTinggi #FiberOptik #Latency",
@@ -3415,7 +3499,7 @@
       "kenapa ping tinggi"
     ]
   },
-  "2027-02-23_08-00": {
+  "2027-01-12_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/204.mp4",
     "title": "Error JSON Gara-gara Koma di Ujung? Baca Pesan Errornya",
     "description": "Koma sebelum kurung tutup bikin file JSON ditolak program. Python memberi tahu jenis salahnya sekaligus baris dan kolomnya, dan lo bisa mengecek file lebih dulu dengan perintah json.tool.\n\nError JSON paling konyol yang pernah lo temui apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ErrorJSON #BelajarNgoding #PythonPemula",
@@ -3430,7 +3514,7 @@
       "validasi json"
     ]
   },
-  "2027-02-24_08-00": {
+  "2027-01-13_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/206.mp4",
     "title": "Tombol Bayar Kepencet 2x, Kok Cuma Ketagih Sekali?",
     "description": "Sistem pembayaran yang rapi memberi kode unik di tiap transaksi, jadi permintaan kedua dengan kode sama dikenali dan dilewati. Istilahnya idempotent: diulang berapa kali pun, hasilnya tetap satu.\n\nPernah ketagih dua kali gara-gara kepencet? Akhirnya gimana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Idempotent #SistemPembayaran #LogikaKode",
@@ -3445,7 +3529,7 @@
       "double payment"
     ]
   },
-  "2027-02-25_08-00": {
+  "2027-01-14_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/207.mp4",
     "title": "Error CORS Bikin Pusing? Yang Dibetulin Servernya",
     "description": "Browser menahan web lo membaca data dari web lain kalau nggak ada izin Access-Control-Allow-Origin. Tambahkan izin di server tujuan, jangan mematikan pengaman browser, dan jangan jadikan CORS pengganti login.\n\nLo ketemu error CORS pertama kali waktu bikin proyek apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ErrorCORS #FrontendDeveloper #JavaScriptPemula",
@@ -3460,7 +3544,7 @@
       "cara mengatasi cors"
     ]
   },
-  "2027-02-26_08-00": {
+  "2027-01-15_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/208.mp4",
     "title": "Auracast: Satu HP Siaran ke Banyak Headset Sekaligus",
     "description": "Auracast bikin HP menyiarkan suara ke banyak headset, dan pendengar bergabung lewat kode QR atau tempel HP. Di Android 17 suara mikrofon juga bisa disiarkan, cocok buat pemandu wisata, tapi masih percobaan.\n\nKalau punya ini, lo pakai buat acara apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Auracast #BluetoothBaru #FiturAndroid",
@@ -3475,7 +3559,7 @@
       "bluetooth le audio"
     ]
   },
-  "2027-02-27_08-00": {
+  "2027-01-16_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/209.mp4",
     "title": "File YAML Gagal Padahal Benar? Hitung Lagi Spasinya",
     "description": "Di YAML, baris yang menjorok berarti anggota baris di atasnya, jadi beda dua spasi bisa mengubah hasil. Teks seperti NO juga bisa dibaca sebagai false, makanya kasih tanda kutip dan jangan pakai tab.\n\nLo lebih suka nulis setelan di YAML atau JSON? Kenapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#BelajarYAML #KonfigurasiServer #OtomasiIT",
@@ -3490,7 +3574,7 @@
       "yaml no false"
     ]
   },
-  "2027-02-28_08-00": {
+  "2027-01-17_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/210.mp4",
     "title": "Limit Paylater Dicairkan Orang Asing? Kenali Modusnya",
     "description": "Penipu menawarkan bantuan mencairkan limit paylater atau mengaku petugas lalu meminta OTP. Begitu kode diberikan, limit lo dipakai belanja dan tagihannya datang ke nama lo, jadi simpan OTP dan PIN sendiri.\n\nPernah ditawari jasa gesek atau cairkan limit? Kasih peringatan di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PenipuanPaylater #JagaOTP #LiterasiKeuangan",
@@ -3505,7 +3589,7 @@
       "lapor iasc ojk"
     ]
   },
-  "2027-03-01_08-00": {
+  "2027-01-18_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/211.mp4",
     "title": "Address Already in Use: Kenapa Server Nggak Mau Nyala Lagi?",
     "description": "Error ini muncul karena port masih dipegang program lama, atau sistem masih menahannya sebentar dalam status TIME_WAIT. Cek dulu pemakai portnya, lalu tunggu, jangan terus-terusan ganti nomor port.\n\nPort berapa yang paling sering bentrok di laptop lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AddressInUse #LocalServer #TipsProgrammer",
@@ -3520,7 +3604,7 @@
       "time_wait"
     ]
   },
-  "2027-03-02_08-00": {
+  "2027-01-19_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/212.mp4",
     "title": "L4S Itu Apa? Standar Baru Biar Rapat Online Nggak Patah",
     "description": "L4S memberi tanda sebelum jaringan macet supaya aplikasi mengurangi kiriman lebih awal dan antrean tetap pendek. Semua bagian harus mendukung, dari aplikasi sampai provider, jadi belum terasa di semua tempat.\n\nRapat online lo lebih sering patah di suara atau di gambar?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#L4S #InternetStabil #RapatOnline",
@@ -3535,7 +3619,7 @@
       "rapat online patah"
     ]
   },
-  "2027-03-03_08-00": {
+  "2027-01-20_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/213.mp4",
     "title": "Telanjur Transfer ke Penipu? Lakukan 3 Langkah Ini Sekarang",
     "description": "Hubungi bank secepatnya dan minta rekening tujuan diblokir, lapor ke IASC OJK di iasc.ojk.go.id, lalu simpan bukti dan buat laporan polisi. Uang belum tentu kembali, tapi laporan yang cepat memperbesar peluangnya.\n\nSimpan video ini, terus kirim ke keluarga yang sering belanja online. Siapa yang pertama lo kirimi?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LaporPenipuan #IASC #KorbanPenipuan",
@@ -3550,7 +3634,7 @@
       "uang ketipu bisa kembali"
     ]
   },
-  "2027-03-04_08-00": {
+  "2027-01-21_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/214.mp4",
     "title": "Program Python Diam Menunggu Terus? Pasang Timeout",
     "description": "Socket secara bawaan menunggu tanpa batas, jadi program bisa kelihatan nyangkut kalau server nggak pernah menjawab. Pasang settimeout, tangkap TimeoutError, lalu beri pesan yang jelas ke pengguna.\n\nMenurut lo, berapa detik batas sabar orang nunggu aplikasi?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TimeoutPython #BugProgram #NgodingSantai",
@@ -3565,7 +3649,7 @@
       "timeouterror"
     ]
   },
-  "2027-03-05_08-00": {
+  "2027-01-22_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/215.mp4",
     "title": "Nama Kontak Muncul di Layar, tapi Penelepon Asli Bukan?",
     "description": "Nomor penelepon bisa dipalsukan supaya terlihat seperti kontak lo. Deteksi panggilan palsu di Android bertanya otomatis ke HP asli kontak itu, tapi dua-duanya harus memakai aplikasi Telepon Google.\n\nPernah ditelepon orang yang ngaku keluarga? Ketahuannya dari mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PanggilanPalsu #TeleponPenipu #AndroidAman",
@@ -3580,7 +3664,7 @@
       "telepon google"
     ]
   },
-  "2027-03-06_08-00": {
+  "2027-01-23_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/216.mp4",
     "title": "Beda 404, 403, dan 401: Arti Angka Waktu Web Nggak Kebuka",
     "description": "404 berarti halaman nggak ditemukan, 403 berarti lo dikenal tapi nggak punya izin, dan 401 berarti belum login. Kalau angka itu muncul, internet lo sebenarnya jalan, jadi jangan buru-buru restart router.\n\nHalaman 404 paling lucu yang pernah lo lihat punya siapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Error404 #Forbidden403 #ArtiKodeWeb",
@@ -3595,7 +3679,7 @@
       "beda 404 dan 403"
     ]
   },
-  "2027-03-07_08-00": {
+  "2027-01-24_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/217.mp4",
     "title": "File Diterima Cuma Sepotong? recv Harus Diulang",
     "description": "Fungsi recv cuma mengambil data yang sudah sampai, jadi file satu juta byte bisa terbaca 65 ribu saja di panggilan pertama. Ulangi sampai kosong, dan cocokkan ukurannya supaya hasilnya lengkap.\n\nLo pernah dapat file korup gara-gara kode sendiri?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RecvPython #TransferFile #KodePython",
@@ -3610,7 +3694,7 @@
       "while recv"
     ]
   },
-  "2027-03-08_08-00": {
+  "2027-01-25_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/218.mp4",
     "title": "Toko Online Palsu: Tanda yang Kelihatan Sebelum Bayar",
     "description": "Toko palsu memancing pakai diskon besar, lalu mengajak bertransaksi di luar aplikasi ke rekening pribadi. Bayar lewat sistem resmi supaya uang ditahan dulu, dan cek umur toko serta ulasan yang ada fotonya.\n\nDiskon paling nggak masuk akal yang pernah lo lihat berapa persen?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TokoOnlinePalsu #BelanjaAman #AwasDiskon",
@@ -3625,7 +3709,7 @@
       "rekening bersama"
     ]
   },
-  "2027-03-09_08-00": {
+  "2027-01-26_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/219.mp4",
     "title": "Pindah File Antar Laptop Tanpa Flashdisk, Cukup Python",
     "description": "Perintah python3 -m http.server membuka isi folder lewat browser untuk semua alat di jaringan yang sama. Praktis buat di rumah, tapi tanpa password, jadi matikan dengan Ctrl+C begitu selesai.\n\nSelama ini lo pindahin file besar pakai cara apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HTTPServer #TransferLaptop #TrikPython",
@@ -3640,7 +3724,7 @@
       "tanpa flashdisk"
     ]
   },
-  "2027-03-10_08-00": {
+  "2027-01-27_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/220.mp4",
     "title": "Muncul 429 Too Many Requests? Jangan Dimuat Ulang Terus",
     "description": "Kode 429 artinya server membatasi jumlah permintaan dari satu alamat, dan satu rumah bisa terhitung satu alamat. Tunggu sebentar; buat pembuat aplikasi, baca header Retry-After untuk tahu berapa lama.\n\nWeb mana yang pernah bikin lo kena batas begini?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TooManyRequests #RateLimit #Error429",
@@ -3655,7 +3739,7 @@
       "cara mengatasi 429"
     ]
   },
-  "2027-03-11_08-00": {
+  "2027-01-28_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/205.mp4",
     "title": "Siapa yang Bikin Gembok HTTPS? Kenalan Sama Buku Catatannya",
     "description": "Gembok di browser berasal dari sertifikat yang diterbitkan lembaga khusus. Certificate Transparency mencatat sertifikat di daftar umum supaya yang salah terbit ketahuan, dan Android 17 menyalakannya dari awal.\n\nBaru tahu kalau sertifikat web punya catatan umum? Ada istilah lain yang pengin dibahas?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CertificateTransparency #GembokHTTPS #WebAman",
@@ -3670,7 +3754,7 @@
       "android 17 keamanan"
     ]
   },
-  "2027-03-12_08-00": {
+  "2027-01-29_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/221.mp4",
     "title": "Error \"has host bits set\" di Python: Salah Tulis Alamat Jaringan",
     "description": "ValueError has host bits set muncul karena yang ditulis alamat satu alat, bukan alamat jaringannya. Untuk /24 tulis ujungnya .0, atau pakai strict=False supaya modul ipaddress merapikannya.\n\nPernah mentok di pesan error Python yang mana? Tulis pesannya, siapa tahu jadi bahan berikutnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PythonIpaddress #ValueError #Subnetting #BelajarPython",
@@ -3685,7 +3769,7 @@
       "error python jaringan"
     ]
   },
-  "2027-03-13_08-00": {
+  "2027-01-30_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/222.mp4",
     "title": "Chrome Nanya Dulu Sebelum Buka Web? Itu Peringatan HTTP",
     "description": "Mulai Chrome 154, browser bertanya dulu saat situs publik masih memakai HTTP tanpa enkripsi. Situsnya masih bisa dibuka, tapi jangan isi password atau data kartu di sana.\n\nWeb apa yang bikin Chrome lo mendadak bertanya dulu? Sebut jenis webnya saja ya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ChromeHTTPS #HTTP #KeamananBrowser #TipsInternet",
@@ -3700,7 +3784,7 @@
       "https"
     ]
   },
-  "2027-03-14_08-00": {
+  "2027-01-31_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/223.mp4",
     "title": "Petir Sudah Dekat, Jangan Cabut Kabel Router: Ini Waktunya",
     "description": "Mencabut kabel router saat petir sudah dekat justru berbahaya buat tubuh. Cabut colokan listrik dan kabel LAN dari luar rumah sebelum badai datang, lalu pasang lagi setelah reda.\n\nDi daerah lo sering petir? Biasanya router dicabut atau dibiarkan menyala?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PetirDanRouter #KabelLAN #TipsRumah",
@@ -3715,7 +3799,7 @@
       "cctv kena petir"
     ]
   },
-  "2027-03-15_08-00": {
+  "2027-02-01_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/224.mp4",
     "title": "Server Python Lambat Saat Ramai? Satu Baris Ini Bedanya",
     "description": "TCPServer bawaan Python melayani tamu satu per satu, jadi tamu ketiga menunggu 6 detik. Dengan ThreadingTCPServer, tiga tamu dilayani barengan dan semuanya selesai di detik kedua.\n\nAplikasi lo pernah lemot begitu dipakai rame-rame? Ceritain pakai bahasa apa.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ThreadingPython #SocketServer #BelajarPython #Backend",
@@ -3730,7 +3814,7 @@
       "thread python"
     ]
   },
-  "2027-03-16_08-00": {
+  "2027-02-02_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/225.mp4",
     "title": "Kurir Bilang Paket Diretur Lalu Kirim Link? Awas Penipuan",
     "description": "Penipu mengaku kurir, bilang paket tertahan atau diretur, lalu mengirim link verifikasi ulang untuk mengambil data dompet digital. Cek status paket langsung dari aplikasi belanja, jangan dari link di chat.\n\nPernah dapat chat dari kurir yang mencurigakan? Ceritain kalimat pembukanya biar yang lain waspada.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PenipuanKurir #ReturPaket #WaspadaPenipuan #DompetDigital",
@@ -3745,7 +3829,7 @@
       "ojk modus penipuan"
     ]
   },
-  "2027-03-17_08-00": {
+  "2027-02-03_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/226.mp4",
     "title": "NAT Type Strict di PS5 atau Xbox? Cek Router Bertumpuk",
     "description": "NAT strict membuat konsol susah tersambung ke pemain lain. Penyebab yang sering adalah dua router bertumpuk; ubah router kedua ke mode access point, restart konsol, lalu tes lagi.\n\nTipe NAT di konsol lo sekarang apa? Open, Moderate, atau Strict?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NATType #GameOnline #PS5 #Xbox",
@@ -3760,7 +3844,7 @@
       "double nat game"
     ]
   },
-  "2027-03-18_08-00": {
+  "2027-02-04_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/227.mp4",
     "title": "Configuration Drift: Setelan Switch Berubah Diam-diam",
     "description": "Setelan alat jaringan sering melenceng dari catatan karena perubahan darurat yang lupa ditulis. Modul difflib bawaan Python bisa membandingkan catatan dengan setelan sekarang dan menandai baris yang berubah.\n\nDi tempat lo, perubahan setelan dicatat di mana? Excel, buku, atau cuma di ingatan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ConfigurationDrift #OtomasiJaringan #Difflib",
@@ -3775,7 +3859,7 @@
       "otomasi jaringan python"
     ]
   },
-  "2027-03-19_08-00": {
+  "2027-02-05_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/228.mp4",
     "title": "WiFi Kantor Gagal Login Otomatis Setelah Update Windows 11",
     "description": "Update Windows 11 sejak Oktober 2026 memblokir login otomatis lama berbasis NTLMv1, jadi sebagian WiFi, jaringan kabel, dan VPN kantor dengan MS-CHAPv2 gagal tersambung sendiri. Isi akun manual dan kabari tim IT.\n\nLaptop kantor lo ikut kena setelah update? Yang gagal WiFi atau VPN-nya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Windows11 #WiFiKantor #MSCHAPv2 #VPNKantor",
@@ -3790,7 +3874,7 @@
       "vpn gagal setelah update"
     ]
   },
-  "2027-03-20_08-00": {
+  "2027-02-06_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/229.mp4",
     "title": "Lemot karena WiFi atau Provider? Buktikan Pakai iperf3",
     "description": "Speedtest mengukur semua jalur sekaligus, jadi sumber lemotnya nggak ketahuan. iperf3 mengukur jalur antar laptop di rumah saja, sehingga lo tahu harus membenahi WiFi atau menghubungi provider.\n\nBerapa Mbps hasil iperf3 di rumah lo? Bandingin sama speedtest-nya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#iperf3 #WiFiLemot #TesJaringan #TipsWiFi",
@@ -3805,7 +3889,7 @@
       "tes lan"
     ]
   },
-  "2027-03-21_08-00": {
+  "2027-02-07_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/230.mp4",
     "title": "pip install Paket yang Baru Terbit? Kasih Jeda 7 Hari Dulu",
     "description": "Paket Python yang disusupi bisa baru ketahuan setelah beberapa hari. Opsi --uploaded-prior-to=P7D di pip 26.1 ke atas melewati versi yang umurnya belum seminggu, jadi risikonya berkurang.\n\nLo biasanya langsung update library begitu ada versi baru, atau nunggu dulu?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SupplyChain #PipInstall #KeamananKode #Python",
@@ -3820,7 +3904,7 @@
       "supply chain attack python"
     ]
   },
-  "2027-03-22_08-00": {
+  "2027-02-08_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/231.mp4",
     "title": "Disuruh Buka Opsi Pengembang Saat Telepon? Itu Modus Penipu",
     "description": "Penipu sering menyuruh korban mengubah setelan HP sambil ditelepon. Google menambah perlindungan yang menutup Opsi Pengembang Android selama menelepon dengan nomor asing; kalau belum ada di HP lo, tutup saja teleponnya.\n\nPernah ada penelepon yang menyuruh lo utak-atik setelan HP? Dia mengaku dari mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#OpsiPengembang #Android #PenipuanTelepon #KeamananHP",
@@ -3835,7 +3919,7 @@
       "play protect"
     ]
   },
-  "2027-03-23_08-00": {
+  "2027-02-09_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/232.mp4",
     "title": "Lampu Pintar Nggak Mau Konek ke Router WiFi 7? Coba Ini",
     "description": "Sebagian alat rumah pintar lama belum cocok dengan pengaman WPA3 dan cuma memakai jalur 2,4 GHz. Bikin jaringan IoT terpisah dengan WPA2, lalu biarkan HP dan laptop di WiFi utama.\n\nAlat pintar apa di rumah lo yang paling rewel waktu ganti router?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SmartHome #WiFi7 #WPA2 #JaringanIoT",
@@ -3850,7 +3934,7 @@
       "jaringan iot router"
     ]
   },
-  "2027-03-24_08-00": {
+  "2027-02-10_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/233.mp4",
     "title": "Setelan 50 Cabang Cukup Satu Pola: Template di Python",
     "description": "Kalau setelan tiap cabang cuma beda nama dan nomor jaringan, cukup bikin satu pola dengan string.Template. Python mengisi bagian yang beda dan memberi KeyError kalau ada yang lupa diisi.\n\nKerjaan berulang apa di kantor lo yang paling pengin dibikin otomatis?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TemplatePython #NetworkAutomation #OtomasiJaringan #BelajarPython",
@@ -3865,7 +3949,7 @@
       "python network engineer"
     ]
   },
-  "2027-03-25_08-00": {
+  "2027-02-11_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/234.mp4",
     "title": "Username WhatsApp: Nomor HP Nggak Disebar, tapi Cek Ini Dulu",
     "description": "Username WhatsApp membuat orang bisa menghubungi lo tanpa melihat nomor HP. Ada kunci username untuk menyaring orang baru, dan lo tetap harus waspada pada nama yang dibuat mirip. Fiturnya datang bertahap.\n\nKalau sudah kebagian, lo bakal pakai username atau tetap bagi nomor?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#UsernameWhatsApp #PrivasiWhatsApp #WhatsApp #TipsHP",
@@ -3880,7 +3964,7 @@
       "privasi whatsapp"
     ]
   },
-  "2027-03-26_08-00": {
+  "2027-02-12_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/235.mp4",
     "title": "30 Laptop Ujian Online Macet? Hitung HP di Kantong Juga",
     "description": "Satu access point dipakai bergantian, jadi makin banyak alat makin lama antrenya. Patokan ruang padat sekitar 25 alat per radio; HP siswa yang ikut tersambung juga dihitung, jadi tambah titik dan matikan WiFi di HP saat ujian.\n\nDi sekolah atau kantor lo, satu ruangan ada berapa alat yang nyambung ke WiFi?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WiFiSekolah #AccessPoint #UjianOnline",
@@ -3895,7 +3979,7 @@
       "wifi kelas"
     ]
   },
-  "2027-03-27_08-00": {
+  "2027-02-13_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/401.mp4",
     "title": "Container Docker Nggak Saling Nyambung? Cek Jaringannya",
     "description": "Di jaringan bridge bawaan Docker, container cuma bisa saling panggil lewat alamat IP. Buat jaringan sendiri atau pakai Docker Compose supaya web dan database bisa saling panggil pakai nama.\n\nError apa yang muncul waktu container web lo gagal nyambung ke database?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Docker #DockerCompose #Container",
@@ -3911,7 +3995,7 @@
       "dns docker"
     ]
   },
-  "2027-03-28_08-00": {
+  "2027-02-14_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/236.mp4",
     "title": "File Download Rusak? Cocokkan SHA-256 Pakai Python",
     "description": "Situs resmi kadang menampilkan kode SHA-256 sebagai sidik jari file. Hitung kode yang sama di laptop dengan hashlib Python; kalau beda, file rusak atau berubah dan sebaiknya diunduh ulang.\n\nPernah install aplikasi gagal terus gara-gara file rusak? Ukurannya berapa giga?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SHA256 #Checksum #Hashlib #Python",
@@ -3926,7 +4010,7 @@
       "file zip rusak"
     ]
   },
-  "2027-03-29_08-00": {
+  "2027-02-15_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/406.mp4",
     "title": "MTTR dan MTBF: Cara Ngukur Seberapa Parah Internet Kantor",
     "description": "MTTR adalah rata-rata waktu sampai pulih, MTBF adalah rata-rata jarak antar gangguan. Dengan mencatat jam mati, jam nyala, dan sebabnya, lo tahu mana yang harus dibenahi duluan.\n\nTempat kerja lo lebih cocok yang mana: sering mati sebentar, atau jarang tapi lama?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#MTTR #MTBF #ITSupport",
@@ -3942,7 +4026,7 @@
       "internet kantor sering mati"
     ]
   },
-  "2027-03-30_08-00": {
+  "2027-02-16_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/237.mp4",
     "title": "Pindah Password Manager, Apakah Passkey Ikut Kebawa?",
     "description": "Passkey sekarang bisa dipindah langsung antar aplikasi password lewat standar Credential Exchange di iOS 26 dan Android 14 ke atas, asal dua aplikasinya mendukung. Hindari ekspor ke file biasa yang isinya terbuka.\n\nLo simpan password di mana sekarang? Browser, aplikasi khusus, atau masih di buku?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Passkey #PasswordManager #CredentialExchange #AkunAman",
@@ -3957,7 +4041,7 @@
       "password manager android ios"
     ]
   },
-  "2027-03-31_08-00": {
+  "2027-02-17_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/238.mp4",
     "title": "Siapa yang Ubah Setelan Router? Git Bisa Kasih Jawabannya",
     "description": "Menyimpan setelan router di Git membuat tiap perubahan punya nama, alasan, dan beda baris yang jelas. git diff langsung menunjukkan baris lama dan baris baru, asal password tidak ikut disimpan.\n\nFile setelan lo sekarang bernama apa? Jangan-jangan ada yang \"final_2\" juga.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Git #NetworkAsCode #SetelanRouter #SysAdmin",
@@ -3972,7 +4056,7 @@
       "version control jaringan"
     ]
   },
-  "2027-04-01_08-00": {
+  "2027-02-18_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/239.mp4",
     "title": "WiFi Nyala tapi Kuota iPhone Habis? Cek Connectivity Assist",
     "description": "Connectivity Assist di iOS 27, pengganti WiFi Assist, memakai data seluler saat WiFi lemah, jadi kuota bisa ikut berkurang. Matikan di Pengaturan, WiFi, paling bawah kalau kuota lo terbatas.\n\nKuota lo pernah jebol padahal di rumah pakai WiFi? Ternyata penyebabnya apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ConnectivityAssist #iOS27 #KuotaInternet #TipsiPhone",
@@ -3987,7 +4071,7 @@
       "matikan wifi assist"
     ]
   },
-  "2027-04-02_08-00": {
+  "2027-02-19_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/240.mp4",
     "title": "SSH Muncul Peringatan Post-Quantum? Yang Dibenahi Servernya",
     "description": "OpenSSH 10.1 ke atas memberi peringatan kalau server belum memakai pertukaran kunci tahan kuantum. Koneksinya masih jalan, tapi data bisa direkam sekarang dan dibuka nanti; solusinya memperbarui OpenSSH di server.\n\nServer lo masih pakai OpenSSH versi berapa? Cek dengan ssh -V.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SSH #PostQuantum #OpenSSH #LinuxServer",
@@ -4002,7 +4086,7 @@
       "mlkem768x25519"
     ]
   },
-  "2027-04-03_08-00": {
+  "2027-02-20_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/241.mp4",
     "title": "UDP Bilang Terkirim Padahal Nggak Ada yang Terima, Kok Bisa?",
     "description": "Mengirim lewat UDP cuma berarti data sudah dilepas, bukan sudah diterima. Karena itu aplikasi yang butuh kepastian harus minta balasan dan mengirim ulang, sedangkan suara dan game lebih butuh cepat.\n\nAplikasi apa yang menurut lo mending putus sebentar daripada telat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#UDP #SocketPython #PemrogramanJaringan",
@@ -4017,7 +4101,7 @@
       "belajar socket udp"
     ]
   },
-  "2027-04-04_08-00": {
+  "2027-02-21_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/242.mp4",
     "title": "Ping Bisa tapi Aplikasi Gagal? Tes Port di Windows Begini",
     "description": "Ping hanya memastikan alat menjawab, sedangkan aplikasi butuh port yang terbuka. Test-NetConnection di PowerShell mengecek satu port tanpa instal aplikasi tambahan: True berarti terbuka, False berarti tertutup atau tertahan.\n\nPort berapa yang paling sering bikin lo pusing di kantor?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PowerShell #TestNetConnection #CekPort #Windows",
@@ -4032,7 +4116,7 @@
       "ping bisa aplikasi tidak"
     ]
   },
-  "2027-04-05_08-00": {
+  "2027-02-22_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/243.mp4",
     "title": "Server Cadangan Ikut Tumbang? Salah Hitung Kapasitas Failover",
     "description": "Waktu satu server mati, bebannya pindah ke yang lain. Kalau tiga server sudah bekerja 70 persen, dua sisanya harus menanggung 105 persen dan ikut tumbang, jadi sisakan kapasitas dan uji dengan rencana.\n\nDi tempat lo, server cadangan pernah beneran diuji atau cuma dipajang?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Failover #HighAvailability #ServerDown #SRE",
@@ -4047,7 +4131,7 @@
       "high availability"
     ]
   },
-  "2027-04-06_08-00": {
+  "2027-02-23_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/402.mp4",
     "title": "P95 Itu Apa? Rata-rata Web Cepat tapi Banyak yang Ngeluh",
     "description": "Rata-rata waktu respons bisa kelihatan bagus walau sebagian pengunjung menunggu lama. P95 menunjukkan batas waktu yang dialami 95 persen klik, dan bisa dihitung sendiri pakai Python.\n\nDi aplikasi lo, yang dipantau rata-rata atau sudah pakai persentil?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#P95 #Latency #Python #Monitoring",
@@ -4063,7 +4147,7 @@
       "performa web"
     ]
   },
-  "2027-04-07_08-00": {
+  "2027-02-24_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/244.mp4",
     "title": "File Hosts di Windows: Kenapa Web Bisa Nyasar ke Halaman Lain",
     "description": "Sebelum bertanya ke DNS, laptop biasanya membaca file hosts. Satu baris di sana bisa mengarahkan alamat web ke tempat lain; berguna buat tes, tapi bisa disalahgunakan program jahat.\n\nSudah pernah mengintip isi file hosts di laptop lo? Ada baris aneh nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#FileHosts #WindowsTips #DNS #WebNyasar",
@@ -4078,7 +4162,7 @@
       "drivers etc hosts"
     ]
   },
-  "2027-04-08_08-00": {
+  "2027-02-25_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/410.mp4",
     "title": "Lab Jaringan Gratis di Laptop: Packet Tracer, CML, atau GNS3?",
     "description": "Pemula bisa mulai dari Cisco Packet Tracer yang gratis setelah daftar kelas. Cisco Modeling Labs versi gratis dibatasi lima alat, sedangkan GNS3 gratis tapi butuh sistem operasi router yang berizin.\n\nLo sudah pernah bikin topologi apa di simulator? Tulis alat yang dipakai.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PacketTracer #GNS3 #CiscoModelingLabs",
@@ -4094,7 +4178,7 @@
       "simulator jaringan"
     ]
   },
-  "2027-04-09_08-00": {
+  "2027-02-26_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/403.mp4",
     "title": "RPO dan RTO: Dua Angka yang Dicek Sebelum Server Rusak",
     "description": "RPO adalah batas data yang boleh hilang, RTO adalah batas lama layanan boleh berhenti. Dari dua angka ini, lo bisa menentukan seberapa sering backup dan seberapa cepat pemulihan harus selesai.\n\nKalau server toko lo rusak sekarang, backup terakhirnya jam berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RPO #RTO #DisasterRecovery #Backup",
@@ -4110,7 +4194,7 @@
       "pemulihan bencana"
     ]
   },
-  "2027-04-10_08-00": {
+  "2027-02-27_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/409.mp4",
     "title": "Laptop Lama Jadi Server Rumah: 4 Langkah Awal yang Aman",
     "description": "Laptop bekas bisa jadi home server: cek baterainya, pasang Linux tanpa desktop, atur supaya tetap nyala waktu ditutup, lalu kunci alamat IP-nya di router. Kontrolnya lewat SSH dari laptop utama.\n\nKalau punya laptop nganggur, lo mau jadikan server buat apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HomeServer #Debian #LaptopBekas #SSH",
@@ -4126,7 +4210,7 @@
       "server rumah murah"
     ]
   },
-  "2027-04-11_08-00": {
+  "2027-02-28_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/404.mp4",
     "title": "Kubernetes Service Buat Pemula, dan Nasib Ingress NGINX",
     "description": "Alamat IP pod di Kubernetes bisa berganti tiap dibuat ulang, jadi dipasang Service sebagai alamat tetap. Ingress NGINX sudah pensiun sejak Maret 2026, jadi pemakainya perlu merencanakan pindah.\n\nCluster lo masih pakai Ingress NGINX, atau sudah mulai pindah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Kubernetes #IngressNGINX #GatewayAPI",
@@ -4142,7 +4226,7 @@
       "belajar kubernetes"
     ]
   },
-  "2027-04-12_08-00": {
+  "2027-03-01_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/411.mp4",
     "title": "Runbook Itu Apa? Panduan Biar Nggak Panik Saat Server Mati",
     "description": "Runbook adalah catatan langkah buat menangani gangguan: tandanya, cara mengecek, cara memperbaiki, dan siapa yang dihubungi. Tulis sejelas mungkin sampai teman yang belum pernah pegang pun bisa mengikuti.\n\nLangkah apa yang paling sering lo lupa waktu server bermasalah tengah malam?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Runbook #SysAdmin #OnCall",
@@ -4158,7 +4242,7 @@
       "on call"
     ]
   },
-  "2027-04-13_08-00": {
+  "2027-03-02_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/405.mp4",
     "title": "Edge Computing di Kamera Pintar: Kenapa Upload Jadi Irit",
     "description": "Edge computing artinya data diolah di dekat sumbernya. Pada kamera pintar, deteksi orang bisa jalan di kameranya sendiri, jadi yang dikirim cukup kejadian penting dan internet rumah lebih hemat.\n\nKamera di rumah lo mendeteksi orang langsung di alatnya atau lewat cloud?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#EdgeComputing #KameraPintar #SmartHome",
@@ -4174,7 +4258,7 @@
       "edge vs cloud"
     ]
   },
-  "2027-04-14_08-00": {
+  "2027-03-03_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/408.mp4",
     "title": "Blameless Postmortem: Laporan Gangguan Tanpa Cari Kambing Hitam",
     "description": "Setelah jaringan mati, tulis kapan mulai, dampak, sebab, dan perbaikannya, lengkap dengan penanggung jawab dan tanggal. Fokus ke sistemnya supaya orang berani cerita dan kejadian yang sama nggak terulang.\n\nDi tempat lo, setelah gangguan biasanya ada laporan atau malah saling tunjuk?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Postmortem #SRE #TimIT",
@@ -4190,7 +4274,7 @@
       "human error"
     ]
   },
-  "2027-04-15_08-00": {
+  "2027-03-04_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/407.mp4",
     "title": "Jangan Pasang Update ke Semua Server Sekaligus, Coba 5% Dulu",
     "description": "Pasang update bertahap: mulai dari sedikit pengguna, pantau error, lalu tambah pelan-pelan. Kalau hasilnya aneh, kembalikan ke versi lama dulu dan cari penyebabnya setelah layanan normal.\n\nPernah ada update yang bikin satu kantor berhenti kerja? Ceritanya gimana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CanaryRelease #Rollback #DevOps",
@@ -4206,7 +4290,7 @@
       "update router cabang"
     ]
   },
-  "2027-04-16_08-00": {
+  "2027-03-05_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/245.mp4",
     "title": "Mau Hapus Satu, Kehapus Semua? Awas Isian Kosong di Kode",
     "description": "Di Python, teks kosong dianggap cocok dengan semua teks, jadi filter yang isiannya kosong bisa memilih seluruh data. Cek dulu isiannya dan hentikan program kalau kosong sebelum menghapus apa pun.\n\nPernah salah hapus gara-gara satu baris kode? Ceritain, biar yang lain belajar dari situ.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#BugPython #ValidasiInput #Cloudflare #BelajarKoding",
@@ -4221,7 +4305,7 @@
       "outage cloudflare 2026"
     ]
   },
-  "2027-04-17_08-00": {
+  "2027-03-06_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/246.mp4",
     "title": "Investasi Cair di Awal, Macet Saat Tarik Besar? Itu Polanya",
     "description": "Penipuan investasi sering membiarkan penarikan kecil cair supaya korban percaya, lalu mengajak pindah ke aplikasi tidak resmi dan meminta setoran tambahan saat penarikan besar. Berhenti setor, hubungi bank, dan lapor.\n\nPernah diajak masuk grup investasi di chat? Janjinya untung berapa persen?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#InvestasiBodong #GrupInvestasi #CekOJK #Waspada",
@@ -4236,7 +4320,7 @@
       "cek izin ojk"
     ]
   },
-  "2027-04-18_08-00": {
+  "2027-03-07_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/247.mp4",
     "title": "TCP Keepalive: Cara Aplikasi Tahu Server Sudah Mati",
     "description": "Koneksi TCP yang diam tidak otomatis tahu kalau lawannya hilang. Keepalive mengetuk berkala, tapi harus dinyalakan di program, dan bawaan Linux baru mulai setelah dua jam sehingga perlu dipendekkan.\n\nAplikasi lo pernah menggantung tanpa pesan error? Berapa lama lo nunggu sebelum restart?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TCPKeepalive #SocketProgramming #Linux #Backend",
@@ -4251,7 +4335,7 @@
       "koneksi menggantung"
     ]
   },
-  "2027-04-19_08-00": {
+  "2027-03-08_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/248.mp4",
     "title": "Cukup Kuota HP atau Perlu Pasang Internet Rumah? Hitung Ini",
     "description": "Buat chat dan media sosial sendirian, kuota HP sering cukup. Kalau serumah ikut memakai TV, laptop, dan CCTV, catat uang kuota sebulan lalu bandingkan dengan biaya langganan internet rumah.\n\nSerumah lo habis kuota berapa giga sebulan? Coba dihitung bareng.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#InternetRumah #KuotaHP #TipsHemat",
@@ -4266,7 +4350,7 @@
       "fixed broadband"
     ]
   },
-  "2027-04-20_08-00": {
+  "2027-03-09_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/249.mp4",
     "title": "pip uninstall Belum Cukup: Sisa Paket Python Jahat Bisa Jalan",
     "description": "Paket Python berbahaya bisa meninggalkan file yang tetap jalan setiap Python dibuka, walau paketnya sudah dihapus. Lebih aman membuang virtual environment itu, bikin baru, lalu mengganti password dan kunci akses.\n\nLo pakai satu venv per proyek, atau semua paket numpuk di satu tempat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#VirtualEnvironment #PyPI #MalwarePython #DevSecOps",
@@ -4281,7 +4365,7 @@
       "paket pypi jahat"
     ]
   },
-  "2027-04-21_08-00": {
+  "2027-03-10_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/416.mp4",
     "title": "Cara Nanya di Forum IT Biar Dijawab: Tulis 4 Hal Ini",
     "description": "Pertanyaan yang jelas lebih gampang dijawab: tulis tujuan, kejadian, pesan error, dan hal yang sudah dicoba. Kirim error sebagai teks dan hapus data rahasia sebelum dikirim.\n\nPertanyaan paling membingungkan yang pernah lo baca di grup IT kayak apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ForumIT #BelajarIT #Troubleshooting",
@@ -4297,7 +4381,7 @@
       "grup it"
     ]
   },
-  "2027-04-22_08-00": {
+  "2027-03-11_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/417.mp4",
     "title": "Cara Baca Error Python: Mulai dari Baris Paling Bawah",
     "description": "Traceback Python paling enak dibaca dari bawah ke atas. Baris terakhir berisi nama error dan penjelasannya, sedangkan baris di atasnya menunjukkan file dan nomor baris yang bermasalah.\n\nError Python apa yang paling sering muncul waktu lo belajar? Tulis namanya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Traceback #BelajarPython #ErrorPython",
@@ -4313,7 +4397,7 @@
       "did you mean python"
     ]
   },
-  "2027-04-23_08-00": {
+  "2027-03-12_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/422.mp4",
     "title": "Circuit Breaker: Biar Satu Layanan Mati Nggak Bikin Semua Macet",
     "description": "Circuit breaker memutus permintaan ke layanan yang sedang rusak setelah gagal beberapa kali. Setelah jeda, sedikit permintaan dicoba lagi, jadi halaman lain di aplikasi tetap jalan.\n\nAplikasi apa yang pernah lo pakai dan macet total cuma karena satu fitur rusak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CircuitBreaker #Microservices #Backend",
@@ -4329,7 +4413,7 @@
       "aplikasi tahan gangguan"
     ]
   },
-  "2027-04-24_08-00": {
+  "2027-03-13_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/421.mp4",
     "title": "Portofolio Jaringan Buat Pemula: Satu Project, Taruh di GitHub",
     "description": "Belum ada pengalaman kerja pun lo bisa punya portofolio. Kerjakan satu jaringan kecil di simulator, simpan topologi, setelan, dan hasil tes di GitHub, lalu pastikan tidak ada password yang ikut.\n\nProject jaringan apa yang mau lo kerjakan duluan buat portofolio?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PortofolioIT #GitHub #FreshGraduate",
@@ -4345,7 +4429,7 @@
       "kerja it tanpa pengalaman"
     ]
   },
-  "2027-04-25_08-00": {
+  "2027-03-14_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/418.mp4",
     "title": "NOC, SOC, dan SRE: Beda Tugas Tiga Kerjaan di Dunia Jaringan",
     "description": "NOC menjaga jaringan tetap nyala, SOC memantau dan menangani serangan, sedangkan SRE menjaga layanan tetap andal memakai kode. Kenali bedanya sebelum memilih jalur belajar.\n\nDari tiga kerjaan ini, mana yang paling pengen lo coba dan kenapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NOC #SOC #SRE #KarierIT",
@@ -4361,7 +4445,7 @@
       "karier it pemula"
     ]
   },
-  "2027-04-26_08-00": {
+  "2027-03-15_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/413.mp4",
     "title": "Ping Berhasil tapi Web Mati? Ini Gunanya Health Check",
     "description": "Server yang membalas ping belum tentu aplikasinya jalan. Health check menanyakan langsung ke aplikasi apakah masih hidup dan siap menerima pengunjung, seperti liveness dan readiness di Kubernetes.\n\nWeb atau aplikasi lo dipantau pakai apa, ping biasa atau halaman cek khusus?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HealthCheck #Uptime #Kubernetes",
@@ -4377,7 +4461,7 @@
       "monitoring web"
     ]
   },
-  "2027-04-27_08-00": {
+  "2027-03-16_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/420.mp4",
     "title": "Belajar Jaringan Pakai ChatGPT dan AI Lain, Amankah Jawabannya?",
     "description": "AI bisa membantu belajar jaringan, tapi setelan buatannya bisa kurang lengkap. Coba dulu di lab, minta AI membuat soal untuk lo jawab, lalu cocokkan dengan dokumentasi resmi.\n\nPernah dapat jawaban AI soal jaringan yang ternyata salah? Bagian apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#BelajarPakaiAI #Chatbot #LabJaringan",
@@ -4393,7 +4477,7 @@
       "ai salah jawab"
     ]
   },
-  "2027-04-28_08-00": {
+  "2027-03-17_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/414.mp4",
     "title": "Autoscaling Nggak Instan: Cara Siapkan Server Sebelum Promo",
     "description": "Autoscaling menambah server saat ramai dan menguranginya saat sepi, tapi server baru butuh waktu. Tambah lebih awal untuk promo, beri jarak antar batas, dan pasang jumlah maksimal.\n\nPernah web lo tumbang waktu promo? Pengunjungnya naik berapa kali lipat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Autoscaling #CloudServer #TokoOnline",
@@ -4409,7 +4493,7 @@
       "cloud server"
     ]
   },
-  "2027-04-29_08-00": {
+  "2027-03-18_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/419.mp4",
     "title": "Arti Kurung Siku dan Kurawal di Dokumentasi Perintah Router",
     "description": "Di dokumentasi perintah, kurung siku berarti boleh kosong, kurung kurawal berarti wajib memilih, dan garis tegak berarti atau. Alamat IP contoh seperti 203.0.113.x juga jangan disalin mentah.\n\nBagian mana dari dokumentasi teknis yang paling sering bikin lo menyerah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DokumentasiIT #CommandLine #Cisco",
@@ -4425,7 +4509,7 @@
       "rfc 5737"
     ]
   },
-  "2027-04-30_08-00": {
+  "2027-03-19_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/412.mp4",
     "title": "Biaya Egress Cloud: Kenapa Data Keluar Bisa Bikin Tagihan Naik",
     "description": "Banyak layanan cloud menggratiskan data masuk tapi menghitung data yang keluar ke internet per gigabyte. Cek harga simpan dan harga keluar sebelum memilih, apalagi kalau web lo mengirim banyak video.\n\nSebelum pakai cloud, lo sempat baca harga data keluarnya atau baru tahu sekarang?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#EgressCloud #CloudComputing #BiayaCloud",
@@ -4441,7 +4525,7 @@
       "eu data act"
     ]
   },
-  "2027-05-01_08-00": {
+  "2027-03-20_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/415.mp4",
     "title": "Serverless Tetap Pakai Server, dan Kenapa Klik Pertama Lama",
     "description": "Di layanan serverless, lo cukup mengirim kode dan penyedia mengurus mesinnya. Saat sepi mesin bisa turun sampai nol, jadi pengunjung pertama setelahnya menunggu lebih lama, yang disebut cold start.\n\nMenurut lo, fungsi apa yang paling pas dijalankan secara serverless?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Serverless #ColdStart #CloudFunction",
@@ -4457,7 +4541,7 @@
       "scale to zero"
     ]
   },
-  "2027-05-02_08-00": {
+  "2027-03-21_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/423.mp4",
     "title": "Harddisk Server Penuh Gara-gara Log? Batasi Ukurannya",
     "description": "Log aplikasi yang nggak pernah dipotong bisa memenuhi harddisk sampai server berhenti. Di Docker, atur ukuran maksimal dan jumlah file log, lalu pasang peringatan sebelum penuh.\n\nPernah nemu file log raksasa di server? Ukurannya sampai berapa GB?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LogRotation #Docker #LinuxServer",
@@ -4473,7 +4557,7 @@
       "disk full linux"
     ]
   },
-  "2027-05-03_08-00": {
+  "2027-03-22_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/426.mp4",
     "title": "Jangan Asal Pakai Tag latest di Docker, Ini Risikonya",
     "description": "Tag latest bisa menunjuk isi yang berbeda kapan saja, jadi aplikasi yang kemarin jalan bisa error setelah dipasang ulang. Tulis nomor versi atau kunci digest, lalu jadwalkan update keamanan.\n\nDi server lo, image Docker mana yang masih pakai latest?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DockerImage #DevOps #Containerisasi",
@@ -4489,7 +4573,7 @@
       "best practice dockerfile"
     ]
   },
-  "2027-05-04_08-00": {
+  "2027-03-23_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/250.mp4",
     "title": "Printer Nggak Ketemu di Laptop? Cek Satu Jaringan atau Bukan",
     "description": "Laptop dan printer bisa sama-sama nyala tapi berada di jaringan berbeda, misalnya 192.168.1.x dan 192.168.2.x. Modul ipaddress di Python bisa membandingkan jaringannya dalam beberapa baris.\n\nPrinter di tempat lo pernah hilang dari daftar? Ternyata alamatnya berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PrinterJaringan #IPInterface #BelajarPython #Subnet",
@@ -4504,7 +4588,7 @@
       "satu subnet atau bukan"
     ]
   },
-  "2027-05-05_08-00": {
+  "2027-03-24_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/251.mp4",
     "title": "Genset Ada tapi Server Tetap Mati? Cek Pengatur Otomatisnya",
     "description": "Cadangan listrik bisa gagal bukan karena gensetnya rusak, tapi karena pengatur otomatis salah setel sehingga tidak pernah menyala. Uji UPS dan genset berkala bersama teknisi, lalu catat berapa lama tahannya.\n\nUPS di rumah atau kantor lo tahan berapa menit? Kapan terakhir dites?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Genset #UPS #PusatData #BackupListrik",
@@ -4519,7 +4603,7 @@
       "cadangan listrik server"
     ]
   },
-  "2027-05-06_08-00": {
+  "2027-03-25_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/252.mp4",
     "title": "Stop Kontak Anti Petir Cukup Buat Router? Ini Batasnya",
     "description": "Pelindung lonjakan biasa membantu untuk lonjakan kecil, tapi tidak untuk sambaran petir langsung. Kabel LAN dari luar rumah juga bisa menjadi jalan masuk, jadi cabut semuanya sebelum badai datang.\n\nRouter atau TV lo pernah mati habis hujan petir? Waktu itu pakai pelindung nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SurgeProtector #StopKontak #AmanDariPetir",
@@ -4534,7 +4618,7 @@
       "pelindung lonjakan"
     ]
   },
-  "2027-05-07_08-00": {
+  "2027-03-26_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/253.mp4",
     "title": "Paket UDP Datang Acak dan Dobel? Beresin Pakai Nomor Urut",
     "description": "Paket UDP bisa tiba tertukar atau dobel. Kasih nomor di tiap pesan, lalu di penerima buang yang dobel dan urutkan; nomor yang bolong menandakan ada pesan yang hilang dan perlu diminta ulang.\n\nMenurut lo game online lebih butuh data lengkap atau data terbaru?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PaketUDP #NomorUrut #NetworkProgramming",
@@ -4549,7 +4633,7 @@
       "belajar protokol jaringan"
     ]
   },
-  "2027-05-08_08-00": {
+  "2027-03-27_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/425.mp4",
     "title": "Jadwal Backup Jalan Jam 7 Pagi? Server Lo Pakai Jam UTC",
     "description": "Banyak server memakai UTC, sedangkan WIB lebih cepat tujuh jam, jadi jadwal tengah malam bisa jalan jam 7 pagi. Geser jam jadwalnya atau atur zona waktu Asia/Jakarta kalau alatnya mendukung.\n\nJadwal otomatis apa di tempat lo yang pernah jalan di jam yang salah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CronJob #ZonaWaktu #UTC #Python",
@@ -4565,7 +4649,7 @@
       "jadwal backup otomatis"
     ]
   },
-  "2027-05-09_08-00": {
+  "2027-03-28_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/427.mp4",
     "title": "Jangan Ubah Setelan Jaringan Jumat Sore, Ini Alasannya",
     "description": "Sebagian besar gangguan layanan muncul setelah ada perubahan. Pilih waktu saat tim masih lengkap, simpan setelan lama, tulis cara membatalkannya, dan ubah satu hal sekaligus dites.\n\nTim lo punya jam terlarang buat ngubah setelan? Hari apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ChangeManagement #AdminJaringan #Rollback",
@@ -4581,7 +4665,7 @@
       "maintenance window"
     ]
   },
-  "2027-05-10_08-00": {
+  "2027-03-29_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/254.mp4",
     "title": "Scam Detection Google Masuk Indonesia, HP Mana yang Dapat?",
     "description": "Scam Detection di aplikasi Telepon Google bisa memberi peringatan saat pola obrolan mirip penipuan. Di Indonesia baru tersedia di sebagian HP Pixel, jadi pemilik HP lain tetap perlu mengenali tiga tanda penipu.\n\nHP lo merek apa, dan sudah punya peringatan penipuan bawaan belum?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ScamDetection #GooglePixel #AntiPenipuan",
@@ -4596,7 +4680,7 @@
       "peringatan penipuan hp"
     ]
   },
-  "2027-05-11_08-00": {
+  "2027-03-30_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/255.mp4",
     "title": "Kirim File Lewat WiFi Pelan tapi Nonton Lancar, Kenapa?",
     "description": "Kecepatan WiFi dua arah bisa beda karena pemancar di laptop biasanya lebih kecil daripada di router. Tes dua arah dengan iperf3 biasa dan opsi -R, lalu dekatkan laptop atau pakai kabel untuk file besar.\n\nArah mana yang lebih pelan di rumah lo, kirim atau terima?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#UploadWiFi #TransferFile #WiFiRumah",
@@ -4611,7 +4695,7 @@
       "transfer file antar laptop"
     ]
   },
-  "2027-05-12_08-00": {
+  "2027-03-31_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/424.mp4",
     "title": "Data Hilang Setelah Container Dihapus? Pakai Docker Volume",
     "description": "Data yang ditulis di dalam container ikut hilang waktu container dihapus. Simpan database dan file pengguna di volume supaya tetap ada, dan tetap bikin backup di tempat lain.\n\nData apa yang pernah hilang gara-gara lo lupa pasang volume?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DockerVolume #Docker #Database",
@@ -4627,7 +4711,7 @@
       "backup volume"
     ]
   },
-  "2027-05-13_08-00": {
+  "2027-04-01_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/428.mp4",
     "title": "Lima Layanan 99,9% Digabung, Kok Jadi 99,5%? Ini Hitungannya",
     "description": "Kalau aplikasi butuh lima layanan sekaligus, ketersediaannya dikalikan, jadi 99,9 persen bisa turun ke 99,5 persen. Kurangi yang wajib dan siapkan cadangan untuk bagian yang paling penting.\n\nAplikasi lo bergantung ke berapa layanan luar? Coba hitung dan tulis.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Availability #ArsitekturAplikasi #Reliability",
@@ -4643,7 +4727,7 @@
       "python hitung uptime"
     ]
   },
-  "2027-05-14_08-00": {
+  "2027-04-02_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/256.mp4",
     "title": "asyncio TaskGroup: Satu Tugas Gagal, yang Lain Ikut Berhenti",
     "description": "TaskGroup di Python membuat beberapa tugas async senasib: kalau satu gagal, tugas yang belum selesai dihentikan sehingga tidak ada yang jalan sendiri. Cocok kalau semua hasil memang harus lengkap.\n\nLo lebih suka program berhenti total waktu ada yang gagal, atau lanjut seadanya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Asyncio #TaskGroup #PythonAsync #Programmer",
@@ -4658,7 +4742,7 @@
       "structured concurrency"
     ]
   },
-  "2027-05-15_08-00": {
+  "2027-04-03_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/257.mp4",
     "title": "Buka Folder Kantor Pakai Nama, Bukan IP: Siap-siap NTLM Mati",
     "description": "Folder bersama yang dibuka lewat alamat IP sering memakai NTLM, cara login lama yang direncanakan Microsoft nonaktif secara bawaan. Biasakan membuka lewat nama server dan mulai data alat yang masih bergantung pada cara lama.\n\nDi kantor lo folder bersama dibuka pakai nama atau angka IP?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NTLM #Kerberos #FolderSharing #ITSupport",
@@ -4673,7 +4757,7 @@
       "smb nama server"
     ]
   },
-  "2027-05-16_08-00": {
+  "2027-04-04_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/429.mp4",
     "title": "Angka 1000 Dikirim Jadi 59395? Urutan Byte Big-Endian di Python",
     "description": "Angka yang dikirim lewat jaringan dipecah jadi beberapa byte, dan urutannya bisa big-endian atau little-endian. Kalau pengirim dan penerima beda urutan, angkanya berubah. Di modul struct Python, pakai tanda seru supaya selalu memakai urutan jaringan.\n\nPernah nemu angka aneh waktu baca data dari alat atau sensor? Ceritain di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#BigEndian #ByteOrder #PythonStruct #PemrogramanJaringan",
@@ -4689,7 +4773,7 @@
       "python socket angka"
     ]
   },
-  "2027-05-17_08-00": {
+  "2027-04-05_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/430.mp4",
     "title": "Target Internet 100 Mbps di 2028: Apa Artinya Buat Rumah Lo?",
     "description": "Komdigi menargetkan kecepatan internet rata-rata nasional 100 Mbps pada 2028, sementara APJII menyebut internet rumah sekarang rata-rata sekitar 50 Mbps. Angka rata-rata tidak bisa dipakai menebak kecepatan rumah lo; yang menentukan paket, jaringan di daerah, upload, dan batas wajar pemakaian.\n\nInternet rumah lo sekarang dapat berapa Mbps waktu malam? Tulis di komentar plus kotanya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Internet100Mbps #InternetRumah #Komdigi #BelajarJaringan",
@@ -4705,7 +4789,7 @@
       "pilih paket internet rumah"
     ]
   },
-  "2027-05-18_08-00": {
+  "2027-04-06_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/431.mp4",
     "title": "Ganti Router Baru, Kamera dan TV Nggak Nyambung? Samakan Nama WiFi",
     "description": "Setelah ganti router atau pindah provider, alat pintar seperti kamera, printer, dan TV sering gagal tersambung karena masih mencari nama dan password WiFi lama. Pakai nama dan password yang sama persis, matikan WiFi router lama, restart alat yang belum nyambung, dan pilih mode keamanan WPA2/WPA3 kalau ada alat lama.\n\nWaktu ganti router, alat apa yang paling susah disambungin lagi di rumah lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#GantiRouter #NamaWiFi #SmartHome #TipsWiFi",
@@ -4721,7 +4805,7 @@
       "smart tv tidak nyambung wifi baru"
     ]
   },
-  "2027-05-19_08-00": {
+  "2027-04-07_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/432.mp4",
     "title": "Python 3.15 Pakai UTF-8 Bawaan: Kenapa File Lama Windows Jadi Error",
     "description": "Mulai Python 3.15, open() tanpa encoding selalu memakai UTF-8, bukan lagi encoding bawaan Windows. File teks lama yang disimpan pakai cp1252 bisa memunculkan UnicodeDecodeError. Solusinya, tulis encoding secara jelas waktu membuka file.\n\nScript lo masih banyak open() tanpa encoding? Coba hitung ada berapa, tulis di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Python315 #UTF8 #UnicodeDecodeError #BelajarPython",
@@ -4737,7 +4821,7 @@
       "python file windows error"
     ]
   },
-  "2027-05-20_08-00": {
+  "2027-04-08_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/433.mp4",
     "title": "Kontrol Orang Tua di Router: 2 Anggapan Keliru yang Sering Dipercaya",
     "description": "Blokir dan jadwal internet di router cuma berlaku selama HP tersambung ke WiFi rumah; pakai data seluler, aturannya tidak ikut. Jadwal per HP juga bisa meleset karena HP memakai alamat MAC pribadi yang bisa berganti. Pasang juga kontrol orang tua bawaan di HP anak.\n\nDi rumah lo, aturan internet buat anak dipasang di router, di HP, atau dua-duanya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KontrolOrangTua #ParentalControl #MACAddress #KeamananAnak",
@@ -4753,7 +4837,7 @@
       "private wifi address"
     ]
   },
-  "2027-05-21_08-00": {
+  "2027-04-09_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/434.mp4",
     "title": "Kuis IP Privat: 192.168, 169.254, atau 100.64? Python Kasih Jawaban",
     "description": "Modul ipaddress Python bisa mengecek apakah alamat IP privat atau global. 192.168.x dan 169.254.x dianggap privat, tapi 100.64.x adalah ruang bersama untuk CGNAT di provider, sehingga is_private dan is_global sama-sama False. Untuk cek alamat yang bisa dijangkau dari internet, pakai is_global.\n\nJawaban lo tadi benar berapa dari tiga? Tulis skornya di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IPPrivat #PythonIpaddress #CGNAT #PemrogramanJaringan",
@@ -4769,7 +4853,7 @@
       "is_global python"
     ]
   },
-  "2027-05-22_08-00": {
+  "2027-04-10_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/435.mp4",
     "title": "Snapshot Bukan Backup: Kenapa Server Tetap Butuh Salinan di Tempat Lain",
     "description": "Snapshot di mesin virtual cuma mencatat perubahan sejak titik tertentu dan tetap bergantung pada disk aslinya. Kalau disk asli rusak, snapshot ikut tidak berguna, dan makin lama disimpan makin besar serta bisa memperlambat server. Pakai snapshot untuk jalan mundur sementara, simpan backup di tempat lain.\n\nSnapshot paling lama yang pernah lo biarin di server berapa hari? Jujur aja di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Snapshot #BackupServer #VirtualMachine #SysAdmin",

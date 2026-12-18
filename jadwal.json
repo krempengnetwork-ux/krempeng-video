@@ -4718,5 +4718,21 @@
       "pep 686",
       "python file windows error"
     ]
+  },
+  "2027-05-20_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/433.mp4",
+    "title": "Kontrol Orang Tua di Router: 2 Anggapan Keliru yang Sering Dipercaya",
+    "description": "Blokir dan jadwal internet di router cuma berlaku selama HP tersambung ke WiFi rumah; pakai data seluler, aturannya tidak ikut. Jadwal per HP juga bisa meleset karena HP memakai alamat MAC pribadi yang bisa berganti. Pasang juga kontrol orang tua bawaan di HP anak.\n\nDi rumah lo, aturan internet buat anak dipasang di router, di HP, atau dua-duanya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KontrolOrangTua #ParentalControl #MACAddress #KeamananAnak",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "parental control router",
+      "kontrol orang tua wifi",
+      "blokir internet anak",
+      "jadwal internet anak router",
+      "private wifi address"
+    ]
   }
 }

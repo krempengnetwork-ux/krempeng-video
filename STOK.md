@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **289 video**. Tekan judul untuk menonton.
+Total di jadwal: **290 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -1060,3 +1060,9 @@ Total di jadwal: **289 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Python 3.15 Pakai UTF-8 Bawaan: Kenapa File Lama Windows Jadi Error](video/432.mp4) |
+
+## Kamis, 20-05-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [Kontrol Orang Tua di Router: 2 Anggapan Keliru yang Sering Dipercaya](video/433.mp4) |

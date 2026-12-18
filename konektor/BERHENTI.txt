@@ -1,0 +1,3 @@
+Upload dihentikan karena YouTube menolak.
+2026-12-18 11:33 WIB, setelah 9 video: Google menjawab 429: Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:73050046711'.
+Hapus file ini kalau mau upload dijalankan lagi.

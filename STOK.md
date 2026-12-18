@@ -237,55 +237,55 @@ Total di jadwal: **292 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [CAPTCHA Palsu Minta Tekan Win+R? Jangan Diikuti, Itu Jebakan](video/152.mp4) |
+| 08.00 | [CAPTCHA Palsu Minta Tekan Win+R? Jangan Diikuti, Itu Jebakan](https://www.youtube.com/watch?v=2h0HocvTX18) |
 
 ## Minggu, 03-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Akun Dibajak Padahal OTP Nyala? Kenali Pencurian Sesi Login](video/153.mp4) |
+| 08.00 | [Akun Dibajak Padahal OTP Nyala? Kenali Pencurian Sesi Login](https://www.youtube.com/watch?v=d-E9qxspMEU) |
 
 ## Senin, 04-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Wajib Ganti Password Tiap 3 Bulan? Aturan Barunya Beda](video/154.mp4) |
+| 08.00 | [Wajib Ganti Password Tiap 3 Bulan? Aturan Barunya Beda](https://www.youtube.com/watch?v=yu49zxLep5s) |
 
 ## Selasa, 05-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [VPN Gratis Bisa Menjual Internet Lo? Ini Cara Kerjanya](video/155.mp4) |
+| 08.00 | [VPN Gratis Bisa Menjual Internet Lo? Ini Cara Kerjanya](https://www.youtube.com/watch?v=8mXFXgdGr_Y) |
 
 ## Rabu, 06-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Diminta Share Screen Sama Orang Bank? Tutup Teleponnya](video/156.mp4) |
+| 08.00 | [Diminta Share Screen Sama Orang Bank? Tutup Teleponnya](https://www.youtube.com/watch?v=Nb1Cppk5PE8) |
 
 ## Kamis, 07-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Cara Cek Email Lo Pernah Ikut Data Bocor atau Belum](video/157.mp4) |
+| 08.00 | [Cara Cek Email Lo Pernah Ikut Data Bocor atau Belum](https://www.youtube.com/watch?v=6YTWIZkJRDI) |
 
 ## Jumat, 08-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [WiFi 5 GHz Hilang Sendiri? Bisa Jadi Router Lo Dengar Radar](video/158.mp4) |
+| 08.00 | [WiFi 5 GHz Hilang Sendiri? Bisa Jadi Router Lo Dengar Radar](https://www.youtube.com/watch?v=GjZ2mUHabAY) |
 
 ## Sabtu, 09-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [WiFi Lemot Waktu Colok Harddisk USB 3? Ini Penyebabnya](video/159.mp4) |
+| 08.00 | [WiFi Lemot Waktu Colok Harddisk USB 3? Ini Penyebabnya](https://www.youtube.com/watch?v=B2gFoVACGog) |
 
 ## Minggu, 10-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Kabel LAN CCA vs Tembaga Murni: Kenapa yang Murah Berisiko](video/160.mp4) |
+| 08.00 | [Kabel LAN CCA vs Tembaga Murni: Kenapa yang Murah Berisiko](https://www.youtube.com/watch?v=ZfIUwbNRnDk) |
 
 ## Senin, 11-01-2027
 

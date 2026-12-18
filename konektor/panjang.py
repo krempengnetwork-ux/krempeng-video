@@ -1,0 +1,43 @@
+"""Upload satu video panjang (horizontal) ke YouTube, terjadwal Public, lengkap dengan thumbnail.
+  python3 konektor/panjang.py panjang/wifi-lemot.json
+Data video di file json itu: title, description, tags, video, thumbnail, publishAt.
+Hasilnya (ID video) dicatat di file json yang sama, jadi video tidak pernah diupload dua kali.
+Terpisah dari upload Shorts (youtube.py) dan tidak terpengaruh konektor/BERHENTI.txt.
+"""
+import datetime as d, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from youtube import API, Gagal, masuk, cek_channel, minta
+
+p = sys.argv[1]
+v = json.load(open(p))
+folder = os.path.dirname(os.path.abspath(p))
+auth = masuk()
+cek_channel(auth)
+print("Login berhasil: Perjalanan Krempeng.")
+jam = d.datetime.fromisoformat(v["publishAt"]).astimezone(d.timezone.utc)
+if not v.get("youtube"):
+    if jam < d.datetime.now(d.timezone.utc) + d.timedelta(minutes=30):
+        raise Gagal(f"jam tayang {v['publishAt']} sudah lewat atau terlalu dekat")
+    isi = open(os.path.join(folder, v["video"]), "rb").read()
+    meta = {"snippet": {"title": v["title"], "description": v["description"], "tags": v["tags"], "categoryId": "27",
+                        "defaultLanguage": "id", "defaultAudioLanguage": "id"},
+            "status": {"privacyStatus": "private", "publishAt": jam.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                       "selfDeclaredMadeForKids": False}}
+    h, _ = minta(f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", json.dumps(meta).encode(),
+                 {**auth, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4",
+                  "X-Upload-Content-Length": str(len(isi))}, "POST", coba=3)
+    _, b = minta(h["Location"], isi, {**auth, "Content-Type": "video/mp4"}, "PUT")
+    v["youtube"] = json.loads(b)["id"]
+    json.dump(v, open(p, "w"), ensure_ascii=False, indent=1)
+    print(f"Terupload, tayang Public {v['publishAt']}: https://www.youtube.com/watch?v={v['youtube']}")
+if v.get("thumbnail") and not v.get("thumbnail_ok"):
+    try:
+        gambar = open(os.path.join(folder, v["thumbnail"]), "rb").read()
+        minta(f"{API}/upload/youtube/v3/thumbnails/set?videoId={v['youtube']}", gambar,
+              {**auth, "Content-Type": "image/png"}, "POST", coba=3)
+        v["thumbnail_ok"] = True
+        print("Thumbnail terpasang.")
+    except Gagal as e:
+        v["thumbnail_gagal"] = str(e)
+        print("Thumbnail gagal dipasang (videonya tetap aman):", e)
+    json.dump(v, open(p, "w"), ensure_ascii=False, indent=1)

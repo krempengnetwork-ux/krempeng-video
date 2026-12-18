@@ -1,0 +1,23 @@
+{
+ "title": "Bayar 100 Mbps, Download Cuma 12? 10 Penyebab WiFi Lemot",
+ "description": "WiFi lemot di rumah? Speedtest 100 Mbps tapi download cuma 12? Ini 10 penyebab WiFi lemot yang bisa lo cek sendiri tanpa panggil teknisi, dari posisi router, 2,4 vs 5 GHz, channel tetangga, sampai kabel LAN.\n\nMulai dari tes 1 menit buat tahu masalahnya di WiFi atau di provider, lalu cek satu per satu. Jawaban kenapa 100 Mbps cuma jadi 12 ada di penyebab nomor 10.\n\n00:00 Pembuka\n00:26 Tes 1 menit: WiFi atau provider?\n01:00 Penyebab 1: posisi router\n01:35 Penyebab 2: 2,4 GHz atau 5 GHz\n02:09 Penyebab 3: tabrakan channel tetangga\n02:46 Penyebab 4: ada yang nyedot di belakang\n03:22 Penyebab 5: satu HP lemot, semua nunggu\n03:57 Penyebab 6: game lag waktu ada yang upload\n04:33 Penyebab 7: router capek dan firmware lama\n05:14 Penyebab 8: kabel LAN nyangkut di 100 Mbps\n05:47 Penyebab 9: VPN dan DNS\n06:21 Penyebab 10: jawaban 100 Mbps tapi cuma 12\n07:03 Bonus: ukur sinyal pakai angka dBm\n07:45 Bonus: rumah besar, extender, mesh, atau access point?\n08:23 Rangkuman\n\nYang dibahas:\n- Cara bedain WiFi lemot vs internet dari provider yang lemot\n- Posisi router, penghalang sinyal, dan pilihan 2,4 GHz atau 5 GHz\n- Channel WiFi yang tabrakan sama tetangga (2,4 GHz: 1, 6, 11)\n- Perangkat yang diam-diam nyedot internet, dan satu HP lambat yang bikin semua nunggu\n- Ping naik waktu ada yang upload (bufferbloat) dan fitur SQM / QoS\n- Router yang perlu restart terus, firmware lama, kabel LAN yang nyangkut di 100 Mbps\n- VPN, DNS, dan beda Mbps vs MB/s\n- Bonus: ukur sinyal pakai dBm, dan kapan perlu extender, mesh, atau access point\n\nPenyebab nomor berapa yang kena di rumah lo? Tulis di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WiFiLemot #InternetLemot #BelajarJaringan",
+ "tags": [
+  "wifi lemot",
+  "penyebab wifi lemot",
+  "internet lemot",
+  "cara mengatasi wifi lemot",
+  "100 mbps tapi download 12",
+  "mbps vs mb/s",
+  "2.4 ghz vs 5 ghz",
+  "channel wifi",
+  "bufferbloat",
+  "sqm qos",
+  "link speed 100 mbps",
+  "dbm sinyal wifi",
+  "mesh wifi",
+  "perjalanan krempeng"
+ ],
+ "video": "wifi-lemot-10-penyebab.mp4",
+ "thumbnail": "thumbnail.png",
+ "publishAt": "2026-12-19T07:00:00+07:00"
+}

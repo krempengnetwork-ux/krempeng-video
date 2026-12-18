@@ -4750,5 +4750,21 @@
       "169.254 link local",
       "is_global python"
     ]
+  },
+  "2027-05-22_08-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/435.mp4",
+    "title": "Snapshot Bukan Backup: Kenapa Server Tetap Butuh Salinan di Tempat Lain",
+    "description": "Snapshot di mesin virtual cuma mencatat perubahan sejak titik tertentu dan tetap bergantung pada disk aslinya. Kalau disk asli rusak, snapshot ikut tidak berguna, dan makin lama disimpan makin besar serta bisa memperlambat server. Pakai snapshot untuk jalan mundur sementara, simpan backup di tempat lain.\n\nSnapshot paling lama yang pernah lo biarin di server berapa hari? Jujur aja di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Snapshot #BackupServer #VirtualMachine #SysAdmin",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "snapshot bukan backup",
+      "snapshot vm berapa lama",
+      "beda snapshot dan backup",
+      "vmware snapshot 72 jam",
+      "backup server virtual"
+    ]
   }
 }

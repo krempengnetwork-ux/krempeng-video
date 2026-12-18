@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **291 video**. Tekan judul untuk menonton.
+Total di jadwal: **292 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -1072,3 +1072,9 @@ Total di jadwal: **291 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Kuis IP Privat: 192.168, 169.254, atau 100.64? Python Kasih Jawaban](video/434.mp4) |
+
+## Sabtu, 22-05-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 08.00 | [Snapshot Bukan Backup: Kenapa Server Tetap Butuh Salinan di Tempat Lain](video/435.mp4) |

@@ -1,1 +1,4 @@
-Upload semua video yang belum di YouTube, langsung Public, mulai 2026-12-18 11:21 WIB. Berhenti permanen begitu YouTube menolak (lihat konektor/BERHENTI.txt).
+upload-pagi 2026-12-19_08-00
+Baris pertama = perintah yang dijalankan jadwal otomatis dan push file ini.
+Permintaan pemilik channel, 18 Des 2026 19.33 WIB: semua video pendek yang belum di YouTube dijadwalkan tayang besok pagi, 19 Des 2026 mulai 08.00 WIB, selang 1 menit.
+Kalau batas harian YouTube tercapai, sisanya di-upload setelah kuota pulih (sekitar 15.00 WIB) dan langsung Public.

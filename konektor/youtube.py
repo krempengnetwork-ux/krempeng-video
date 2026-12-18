@@ -1,6 +1,9 @@
 """Konektor YouTube buatan sendiri untuk Perjalanan Krempeng. Tanpa pustaka tambahan.
   python3 konektor/youtube.py cek          cek login, channel, dan stok yang belum masuk YouTube
   python3 konektor/youtube.py upload N     rapikan jadwal (1 video per hari), lalu jadwalkan N video berikutnya
+  python3 konektor/youtube.py upload-pagi 2026-12-19_08-00
+                                           upload semua yang belum di YouTube, tayang mulai jam itu, selang 1 menit.
+                                           Kalau jam itu sudah lewat (sisa karena batas harian), langsung Public.
   python3 konektor/youtube.py jadwal-ulang pindahkan video yang sudah di YouTube tapi belum tayang
                                            ke jadwal 1 video per hari (butuh izin youtube.force-ssl)
 Kunci dibaca dari YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. Jangan pernah dicetak atau disimpan di repository.
@@ -200,6 +203,46 @@ def upload_semua(auth, j, hari):
     print("Semua video sudah di YouTube.")
 
 
+def upload_pagi(auth, j, hari, mulai):
+    """Permintaan pemilik channel (18 Des 2026 malam): semua video pendek yang belum di YouTube
+    dijadwalkan tayang besok pagi, mulai jam `mulai`, selang 1 menit (kunci jadwal tetap unik).
+    Kena batas harian YouTube: berhenti, dicoba lagi di jadwal berikutnya. Video yang baru masuk
+    setelah jam tayangnya lewat langsung Public. Penolakan lain: tulis BERHENTI.txt."""
+    slot = waktu(mulai)
+    antre = [k for k in sorted(j) if not j[k].get("youtube")]
+    print(f"Upload pagi: {len(antre)} video, tayang mulai {slot:%Y-%m-%d %H:%M} WIB.")
+    for n, k in enumerate(antre, 1):
+        v = j[k]
+        if not os.path.exists(os.path.join(ROOT, "video", os.path.basename(v["video"]))):
+            print(f"Dilewati {k}: file video belum ada")
+            continue
+        sekarang = d.datetime.now(WIB)
+        publik = slot < sekarang + d.timedelta(minutes=20)
+        if publik:
+            slot = sekarang.replace(second=0, microsecond=0) + d.timedelta(minutes=1)
+        while slot.strftime("%Y-%m-%d_%H-%M") in j and slot.strftime("%Y-%m-%d_%H-%M") != k:
+            slot += d.timedelta(minutes=1)
+        kunci = slot.strftime("%Y-%m-%d_%H-%M")
+        try:
+            vid = upload(auth, kunci, v, publik=publik)
+        except Gagal as e:
+            if "Video Uploads per day" in str(e) or "exceeded the number of videos" in str(e):
+                print(f"Batas harian YouTube tercapai setelah {n - 1} video. Sisanya dicoba lagi di jadwal berikutnya.")
+                return
+            alasan = f"{sekarang:%Y-%m-%d %H:%M} WIB, setelah {n - 1} video: {e}"
+            open(BERHENTI, "w").write("Upload dihentikan karena YouTube menolak.\n" + alasan + "\n"
+                                      "Hapus file ini kalau mau upload dijalankan lagi.\n")
+            print("YouTube menolak, upload dihentikan:", alasan)
+            return
+        del j[k]
+        v["youtube"], v["diunggah"] = vid, hari
+        j[kunci] = v
+        simpan(dict(sorted(j.items())))
+        print(f"{'Public' if publik else 'Terjadwal ' + kunci} {n}/{len(antre)}: {v['title']} https://www.youtube.com/watch?v={vid}")
+        slot += d.timedelta(minutes=1)
+    print("Semua video sudah di YouTube.")
+
+
 def main():
     perintah = sys.argv[1] if len(sys.argv) > 1 else "cek"
     if perintah.startswith("upload") and os.path.exists(BERHENTI):
@@ -224,11 +267,14 @@ def main():
     if perintah == "jadwal-ulang":
         simpan(jadwal_ulang(auth, j))
         return
+    if perintah == "upload-pagi":
+        upload_pagi(auth, j, hari, sys.argv[2])
+        return
     if perintah == "upload-semua":
         upload_semua(auth, j, hari)
         return
     if perintah != "upload":
-        raise Gagal("perintah hanya cek, upload, upload-semua, atau jadwal-ulang")
+        raise Gagal("perintah hanya cek, upload, upload-pagi, upload-semua, atau jadwal-ulang")
     j = rapikan(j, kunci_youtube(j))
     antre = [k for k in sorted(j) if not j[k].get("youtube") and waktu(k) > batas]
     simpan(j)

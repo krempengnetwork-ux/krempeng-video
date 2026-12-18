@@ -1,0 +1,53 @@
+name: Kirim ke Facebook
+on:
+  workflow_dispatch:
+    inputs:
+      perintah:
+        description: Yang mau dijalankan
+        type: choice
+        options: [cek, masuk, pendek, dongeng]
+        default: cek
+      jumlah:
+        description: Jumlah video pendek (paling banyak 5)
+        default: "1"
+  # Hanya kalau variabel FB_OTOMATIS diisi "ya".
+  # 06.13 WIB: episode dongeng hari ini (dijadwalkan Facebook tepat jam 07.00 WIB).
+  # 08.13 WIB: satu video pendek, setelah tayang di YouTube jam 08.00.
+  schedule:
+    - cron: "13 23 * * *"
+    - cron: "13 1 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: facebook
+  cancel-in-progress: false
+jobs:
+  facebook:
+    if: github.event_name == 'workflow_dispatch' || vars.FB_OTOMATIS == 'ya'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Jalankan konektor
+        env:
+          FB_APP_ID: ${{ vars.FB_APP_ID }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+          FB_APP_SECRET: ${{ secrets.FB_APP_SECRET }}
+          FB_USER_TOKEN: ${{ secrets.FB_USER_TOKEN }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          GH_TOKEN: ${{ secrets.FB_GH_PAT }}
+          PERINTAH: ${{ inputs.perintah || (github.event.schedule == '13 23 * * *' && 'dongeng' || 'pendek') }}
+          JUMLAH: ${{ inputs.jumlah || '1' }}
+        run: python3 facebook/facebook.py "$PERINTAH" "$JUMLAH"
+      - name: Simpan catatan
+        if: always()
+        run: |
+          [ -f facebook/facebook.json ] || exit 0
+          git config user.name "konektor-facebook"
+          git config user.email "konektor-facebook@users.noreply.github.com"
+          git add facebook/facebook.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Catat video yang sudah dikirim ke Facebook"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done; exit 1

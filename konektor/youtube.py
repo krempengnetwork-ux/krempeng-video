@@ -95,7 +95,7 @@ def simpan(j):
 PER_HARI = 100  # paling banyak 100 upload per hari (WIB). Ini upload Private terjadwal; yang tayang tetap 1 per hari.
 
 
-def upload(auth, kunci, v):
+def upload(auth, kunci, v, publik=False):
     berkas = os.path.join(ROOT, "video", os.path.basename(v["video"]))
     with open(berkas, "rb") as f:
         isi = f.read()
@@ -105,6 +105,8 @@ def upload(auth, kunci, v):
         "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
                    "publishAt": waktu(kunci).astimezone(d.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")},
     }
+    if publik:  # perintah upload-semua: langsung Public, tanpa jadwal
+        meta["status"] = {"privacyStatus": "public", "selfDeclaredMadeForKids": False}
     h, _ = minta(f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", json.dumps(meta).encode(),
                  {**auth, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4",
                   "X-Upload-Content-Length": str(len(isi))}, "POST", coba=3)
@@ -172,8 +174,37 @@ def jadwal_ulang(auth, j):
     return baru
 
 
+BERHENTI = os.path.join(ROOT, "konektor", "BERHENTI.txt")
+
+
+def upload_semua(auth, j, hari):
+    """Permintaan pemilik channel (18 Des 2026): upload semua video yang belum di YouTube, langsung Public,
+    sampai YouTube menolak. Begitu ditolak, tulis konektor/BERHENTI.txt dan jangan upload lagi di jadwal mana pun."""
+    antre = [k for k in sorted(j) if not j[k].get("youtube")]
+    print(f"Upload semua: {len(antre)} video, langsung Public.")
+    for n, k in enumerate(antre, 1):
+        if not os.path.exists(os.path.join(ROOT, "video", os.path.basename(j[k]["video"]))):
+            print(f"Dilewati {k}: file video belum ada")
+            continue
+        try:
+            j[k]["youtube"] = upload(auth, k, j[k], publik=True)
+        except Gagal as e:
+            alasan = f"{d.datetime.now(WIB):%Y-%m-%d %H:%M} WIB, setelah {n - 1} video: {e}"
+            open(BERHENTI, "w").write("Upload dihentikan karena YouTube menolak.\n" + alasan + "\n"
+                                      "Hapus file ini kalau mau upload dijalankan lagi.\n")
+            print("YouTube menolak, upload dihentikan dan tidak dilanjutkan lagi:", alasan)
+            return
+        j[k]["diunggah"] = hari
+        simpan(j)
+        print(f"Public {n}/{len(antre)}: {j[k]['title']} https://www.youtube.com/watch?v={j[k]['youtube']}")
+    print("Semua video sudah di YouTube.")
+
+
 def main():
     perintah = sys.argv[1] if len(sys.argv) > 1 else "cek"
+    if perintah.startswith("upload") and os.path.exists(BERHENTI):
+        print("Upload tidak dijalankan:", open(BERHENTI).read())
+        return
     auth = masuk()
     ada = judul_di_youtube(auth, cek_channel(auth))
     j = json.load(open(JADWAL))
@@ -193,8 +224,11 @@ def main():
     if perintah == "jadwal-ulang":
         simpan(jadwal_ulang(auth, j))
         return
+    if perintah == "upload-semua":
+        upload_semua(auth, j, hari)
+        return
     if perintah != "upload":
-        raise Gagal("perintah hanya cek, upload, atau jadwal-ulang")
+        raise Gagal("perintah hanya cek, upload, upload-semua, atau jadwal-ulang")
     j = rapikan(j, kunci_youtube(j))
     antre = [k for k in sorted(j) if not j[k].get("youtube") and waktu(k) > batas]
     simpan(j)

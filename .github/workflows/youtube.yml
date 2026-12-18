@@ -5,13 +5,17 @@ on:
       perintah:
         description: Cek login saja, upload, atau jadwal-ulang (pindahkan video terjadwal ke 1 per hari)
         type: choice
-        options: [cek, upload, jadwal-ulang]
+        options: [cek, upload, upload-semua, jadwal-ulang]
         default: cek
       jumlah:
         description: Jumlah video kalau upload (paling banyak 100)
         default: "1"
   # Upload Private terjadwal paling banyak 100 per hari; yang TAYANG cuma 1 per hari jam 08.00 WIB (konektor/rapikan.py).
   # Tiap hari jam 10.17, 13.47, 15.17, dan 22.47 WIB, sampai jatah hari itu habis.
+  # Push ke konektor/MULAI.txt menjalankan upload-semua saat itu juga.
+  push:
+    branches: [main]
+    paths: [konektor/MULAI.txt]
   schedule:
     - cron: "47 15 * * *"
     - cron: "17 8 * * *"
@@ -25,7 +29,7 @@ concurrency:
 jobs:
   youtube:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,7 +39,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          PERINTAH: ${{ inputs.perintah || 'upload' }}
+          PERINTAH: ${{ inputs.perintah || 'upload-semua' }}
           JUMLAH: ${{ inputs.jumlah || '100' }}
         run: python3 konektor/youtube.py "$PERINTAH" "$JUMLAH"
       - name: Simpan catatan jadwal
@@ -44,9 +48,11 @@ jobs:
           git config user.name "konektor-youtube"
           git config user.email "konektor-youtube@users.noreply.github.com"
           cp jadwal.json /tmp/catatan.json
+          cp konektor/BERHENTI.txt /tmp/BERHENTI.txt 2>/dev/null || true
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
             python3 konektor/gabung.py /tmp/catatan.json
+            if [ -f /tmp/BERHENTI.txt ]; then cp /tmp/BERHENTI.txt konektor/BERHENTI.txt; git add konektor/BERHENTI.txt; fi
             python3 kode/jadwalkan.py status > /dev/null
             git add jadwal.json STOK.md
             git diff --cached --quiet && exit 0

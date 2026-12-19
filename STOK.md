@@ -88,6 +88,55 @@ Total di jadwal: **292 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
+| 07.00 | [Ping ke Amerika Tetap Tinggi? Kecepatan Cahaya Batasnya](https://www.youtube.com/watch?v=W2xDwSCYv8o) |
+| 07.01 | [Error JSON Gara-gara Koma di Ujung? Baca Pesan Errornya](https://www.youtube.com/watch?v=QVbSCKWG6wM) |
+| 07.02 | [Tombol Bayar Kepencet 2x, Kok Cuma Ketagih Sekali?](https://www.youtube.com/watch?v=UU8mTDKcIFQ) |
+| 07.03 | [Error CORS Bikin Pusing? Yang Dibetulin Servernya](https://www.youtube.com/watch?v=zq1OOHAEq7c) |
+| 07.04 | [Auracast: Satu HP Siaran ke Banyak Headset Sekaligus](https://www.youtube.com/watch?v=CtYTJPpBF_I) |
+| 07.05 | [File YAML Gagal Padahal Benar? Hitung Lagi Spasinya](https://www.youtube.com/watch?v=L5dZY29VcfI) |
+| 07.06 | [Limit Paylater Dicairkan Orang Asing? Kenali Modusnya](https://www.youtube.com/watch?v=1XTi18vFE8k) |
+| 07.07 | [Address Already in Use: Kenapa Server Nggak Mau Nyala Lagi?](https://www.youtube.com/watch?v=ZW24mVGxI-Q) |
+| 07.08 | [L4S Itu Apa? Standar Baru Biar Rapat Online Nggak Patah](https://www.youtube.com/watch?v=4Wtl8IaND_8) |
+| 07.09 | [Telanjur Transfer ke Penipu? Lakukan 3 Langkah Ini Sekarang](https://www.youtube.com/watch?v=1DckayfGstE) |
+| 07.10 | [Program Python Diam Menunggu Terus? Pasang Timeout](https://www.youtube.com/watch?v=k4qXBifEQxE) |
+| 07.11 | [Nama Kontak Muncul di Layar, tapi Penelepon Asli Bukan?](https://www.youtube.com/watch?v=C5A5ikY00k8) |
+| 07.12 | [Beda 404, 403, dan 401: Arti Angka Waktu Web Nggak Kebuka](https://www.youtube.com/watch?v=bCX60UUPJxU) |
+| 07.13 | [File Diterima Cuma Sepotong? recv Harus Diulang](https://www.youtube.com/watch?v=S6U3NGcEOsc) |
+| 07.14 | [Toko Online Palsu: Tanda yang Kelihatan Sebelum Bayar](https://www.youtube.com/watch?v=lwFzo88w_SE) |
+| 07.15 | [Pindah File Antar Laptop Tanpa Flashdisk, Cukup Python](https://www.youtube.com/watch?v=OcABA5aZt8s) |
+| 07.16 | [Muncul 429 Too Many Requests? Jangan Dimuat Ulang Terus](https://www.youtube.com/watch?v=5iEIhE9MudA) |
+| 07.17 | [Siapa yang Bikin Gembok HTTPS? Kenalan Sama Buku Catatannya](https://www.youtube.com/watch?v=QUb68HDe5TA) |
+| 07.18 | [Error "has host bits set" di Python: Salah Tulis Alamat Jaringan](https://www.youtube.com/watch?v=LMBGvrBzfzg) |
+| 07.19 | [Chrome Nanya Dulu Sebelum Buka Web? Itu Peringatan HTTP](https://www.youtube.com/watch?v=Au6w6g09400) |
+| 07.20 | [Petir Sudah Dekat, Jangan Cabut Kabel Router: Ini Waktunya](https://www.youtube.com/watch?v=2N_VsWend1I) |
+| 07.21 | [Server Python Lambat Saat Ramai? Satu Baris Ini Bedanya](https://www.youtube.com/watch?v=uUmRYLLPAdQ) |
+| 07.22 | [Kurir Bilang Paket Diretur Lalu Kirim Link? Awas Penipuan](https://www.youtube.com/watch?v=pjFu7i00_vU) |
+| 07.23 | [NAT Type Strict di PS5 atau Xbox? Cek Router Bertumpuk](https://www.youtube.com/watch?v=qQUiYmFvecE) |
+| 07.24 | [Configuration Drift: Setelan Switch Berubah Diam-diam](https://www.youtube.com/watch?v=Cchy2GWYGbU) |
+| 07.25 | [WiFi Kantor Gagal Login Otomatis Setelah Update Windows 11](https://www.youtube.com/watch?v=klmIATJXAbI) |
+| 07.26 | [Lemot karena WiFi atau Provider? Buktikan Pakai iperf3](https://www.youtube.com/watch?v=JXltzhDWRbA) |
+| 07.27 | [pip install Paket yang Baru Terbit? Kasih Jeda 7 Hari Dulu](https://www.youtube.com/watch?v=ctSlERfuoNk) |
+| 07.28 | [Disuruh Buka Opsi Pengembang Saat Telepon? Itu Modus Penipu](https://www.youtube.com/watch?v=8fewRposREs) |
+| 07.29 | [Lampu Pintar Nggak Mau Konek ke Router WiFi 7? Coba Ini](https://www.youtube.com/watch?v=LzNEIMkKstM) |
+| 07.30 | [Setelan 50 Cabang Cukup Satu Pola: Template di Python](https://www.youtube.com/watch?v=GwOrhU1_-v8) |
+| 07.31 | [Username WhatsApp: Nomor HP Nggak Disebar, tapi Cek Ini Dulu](https://www.youtube.com/watch?v=YVZzsSyPER8) |
+| 07.32 | [30 Laptop Ujian Online Macet? Hitung HP di Kantong Juga](https://www.youtube.com/watch?v=bFH2V-xn6so) |
+| 07.33 | [Container Docker Nggak Saling Nyambung? Cek Jaringannya](https://www.youtube.com/watch?v=Wav7caa5wlQ) |
+| 07.34 | [File Download Rusak? Cocokkan SHA-256 Pakai Python](https://www.youtube.com/watch?v=58ya7Rj35D8) |
+| 07.35 | [MTTR dan MTBF: Cara Ngukur Seberapa Parah Internet Kantor](https://www.youtube.com/watch?v=H8-o84T53kw) |
+| 07.36 | [Pindah Password Manager, Apakah Passkey Ikut Kebawa?](https://www.youtube.com/watch?v=lO3MHu50Wb4) |
+| 07.37 | [Siapa yang Ubah Setelan Router? Git Bisa Kasih Jawabannya](https://www.youtube.com/watch?v=6d38O-zExTQ) |
+| 07.38 | [WiFi Nyala tapi Kuota iPhone Habis? Cek Connectivity Assist](https://www.youtube.com/watch?v=83KRmPT-oPI) |
+| 07.39 | [SSH Muncul Peringatan Post-Quantum? Yang Dibenahi Servernya](https://www.youtube.com/watch?v=WlK5xnPF_Qk) |
+| 07.40 | [UDP Bilang Terkirim Padahal Nggak Ada yang Terima, Kok Bisa?](https://www.youtube.com/watch?v=-fQ80YIDjA8) |
+| 07.41 | [Ping Bisa tapi Aplikasi Gagal? Tes Port di Windows Begini](https://www.youtube.com/watch?v=3JUFIuL3YYI) |
+| 07.42 | [Server Cadangan Ikut Tumbang? Salah Hitung Kapasitas Failover](https://www.youtube.com/watch?v=D5McsoM9RIk) |
+| 07.43 | [P95 Itu Apa? Rata-rata Web Cepat tapi Banyak yang Ngeluh](https://www.youtube.com/watch?v=zgdQTn9EMdE) |
+| 07.44 | [File Hosts di Windows: Kenapa Web Bisa Nyasar ke Halaman Lain](https://www.youtube.com/watch?v=wWzInrDGxEs) |
+| 07.45 | [Lab Jaringan Gratis di Laptop: Packet Tracer, CML, atau GNS3?](https://www.youtube.com/watch?v=XeN3ZpwACiY) |
+| 07.46 | [RPO dan RTO: Dua Angka yang Dicek Sebelum Server Rusak](https://www.youtube.com/watch?v=3N24IaN9Spo) |
+| 07.47 | [Laptop Lama Jadi Server Rumah: 4 Langkah Awal yang Aman](https://www.youtube.com/watch?v=7KtMajhZdc0) |
+| 07.48 | [Kubernetes Service Buat Pemula, dan Nasib Ingress NGINX](https://www.youtube.com/watch?v=oc15jw8pP6c) |
 | 08.00 | [Modem vs Router: Beda Tugas, Kenapa Sering Jadi Satu Kotak?](https://www.youtube.com/watch?v=8aat1L3nL74) |
 | 08.30 | [MAC Address di HP: Alamat Kedua yang Jarang Orang Tahu](https://www.youtube.com/watch?v=5sHJD8axEik) |
 | 09.00 | [Port 443, 80, dan 53 Itu Apa? Nomor Pintu di Server](https://www.youtube.com/watch?v=mxyWYf0RP_Y) |
@@ -333,537 +382,243 @@ Total di jadwal: **292 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Ping ke Amerika Tetap Tinggi? Kecepatan Cahaya Batasnya](video/203.mp4) |
+| 08.00 | [Runbook Itu Apa? Panduan Biar Nggak Panik Saat Server Mati](video/411.mp4) |
 
 ## Selasa, 12-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Error JSON Gara-gara Koma di Ujung? Baca Pesan Errornya](video/204.mp4) |
+| 08.00 | [Edge Computing di Kamera Pintar: Kenapa Upload Jadi Irit](video/405.mp4) |
 
 ## Rabu, 13-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Tombol Bayar Kepencet 2x, Kok Cuma Ketagih Sekali?](video/206.mp4) |
+| 08.00 | [Blameless Postmortem: Laporan Gangguan Tanpa Cari Kambing Hitam](video/408.mp4) |
 
 ## Kamis, 14-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Error CORS Bikin Pusing? Yang Dibetulin Servernya](video/207.mp4) |
+| 08.00 | [Jangan Pasang Update ke Semua Server Sekaligus, Coba 5% Dulu](video/407.mp4) |
 
 ## Jumat, 15-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Auracast: Satu HP Siaran ke Banyak Headset Sekaligus](video/208.mp4) |
+| 08.00 | [Mau Hapus Satu, Kehapus Semua? Awas Isian Kosong di Kode](video/245.mp4) |
 
 ## Sabtu, 16-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [File YAML Gagal Padahal Benar? Hitung Lagi Spasinya](video/209.mp4) |
+| 08.00 | [Investasi Cair di Awal, Macet Saat Tarik Besar? Itu Polanya](video/246.mp4) |
 
 ## Minggu, 17-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Limit Paylater Dicairkan Orang Asing? Kenali Modusnya](video/210.mp4) |
+| 08.00 | [TCP Keepalive: Cara Aplikasi Tahu Server Sudah Mati](video/247.mp4) |
 
 ## Senin, 18-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Address Already in Use: Kenapa Server Nggak Mau Nyala Lagi?](video/211.mp4) |
+| 08.00 | [Cukup Kuota HP atau Perlu Pasang Internet Rumah? Hitung Ini](video/248.mp4) |
 
 ## Selasa, 19-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [L4S Itu Apa? Standar Baru Biar Rapat Online Nggak Patah](video/212.mp4) |
+| 08.00 | [pip uninstall Belum Cukup: Sisa Paket Python Jahat Bisa Jalan](video/249.mp4) |
 
 ## Rabu, 20-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Telanjur Transfer ke Penipu? Lakukan 3 Langkah Ini Sekarang](video/213.mp4) |
+| 08.00 | [Cara Nanya di Forum IT Biar Dijawab: Tulis 4 Hal Ini](video/416.mp4) |
 
 ## Kamis, 21-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Program Python Diam Menunggu Terus? Pasang Timeout](video/214.mp4) |
+| 08.00 | [Cara Baca Error Python: Mulai dari Baris Paling Bawah](video/417.mp4) |
 
 ## Jumat, 22-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Nama Kontak Muncul di Layar, tapi Penelepon Asli Bukan?](video/215.mp4) |
+| 08.00 | [Circuit Breaker: Biar Satu Layanan Mati Nggak Bikin Semua Macet](video/422.mp4) |
 
 ## Sabtu, 23-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Beda 404, 403, dan 401: Arti Angka Waktu Web Nggak Kebuka](video/216.mp4) |
+| 08.00 | [Portofolio Jaringan Buat Pemula: Satu Project, Taruh di GitHub](video/421.mp4) |
 
 ## Minggu, 24-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [File Diterima Cuma Sepotong? recv Harus Diulang](video/217.mp4) |
+| 08.00 | [NOC, SOC, dan SRE: Beda Tugas Tiga Kerjaan di Dunia Jaringan](video/418.mp4) |
 
 ## Senin, 25-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Toko Online Palsu: Tanda yang Kelihatan Sebelum Bayar](video/218.mp4) |
+| 08.00 | [Ping Berhasil tapi Web Mati? Ini Gunanya Health Check](video/413.mp4) |
 
 ## Selasa, 26-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Pindah File Antar Laptop Tanpa Flashdisk, Cukup Python](video/219.mp4) |
+| 08.00 | [Belajar Jaringan Pakai ChatGPT dan AI Lain, Amankah Jawabannya?](video/420.mp4) |
 
 ## Rabu, 27-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Muncul 429 Too Many Requests? Jangan Dimuat Ulang Terus](video/220.mp4) |
+| 08.00 | [Autoscaling Nggak Instan: Cara Siapkan Server Sebelum Promo](video/414.mp4) |
 
 ## Kamis, 28-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Siapa yang Bikin Gembok HTTPS? Kenalan Sama Buku Catatannya](video/205.mp4) |
+| 08.00 | [Arti Kurung Siku dan Kurawal di Dokumentasi Perintah Router](video/419.mp4) |
 
 ## Jumat, 29-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Error "has host bits set" di Python: Salah Tulis Alamat Jaringan](video/221.mp4) |
+| 08.00 | [Biaya Egress Cloud: Kenapa Data Keluar Bisa Bikin Tagihan Naik](video/412.mp4) |
 
 ## Sabtu, 30-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Chrome Nanya Dulu Sebelum Buka Web? Itu Peringatan HTTP](video/222.mp4) |
+| 08.00 | [Serverless Tetap Pakai Server, dan Kenapa Klik Pertama Lama](video/415.mp4) |
 
 ## Minggu, 31-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Petir Sudah Dekat, Jangan Cabut Kabel Router: Ini Waktunya](video/223.mp4) |
+| 08.00 | [Harddisk Server Penuh Gara-gara Log? Batasi Ukurannya](video/423.mp4) |
 
 ## Senin, 01-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Server Python Lambat Saat Ramai? Satu Baris Ini Bedanya](video/224.mp4) |
+| 08.00 | [Jangan Asal Pakai Tag latest di Docker, Ini Risikonya](video/426.mp4) |
 
 ## Selasa, 02-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Kurir Bilang Paket Diretur Lalu Kirim Link? Awas Penipuan](video/225.mp4) |
+| 08.00 | [Printer Nggak Ketemu di Laptop? Cek Satu Jaringan atau Bukan](video/250.mp4) |
 
 ## Rabu, 03-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [NAT Type Strict di PS5 atau Xbox? Cek Router Bertumpuk](video/226.mp4) |
+| 08.00 | [Genset Ada tapi Server Tetap Mati? Cek Pengatur Otomatisnya](video/251.mp4) |
 
 ## Kamis, 04-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Configuration Drift: Setelan Switch Berubah Diam-diam](video/227.mp4) |
+| 08.00 | [Stop Kontak Anti Petir Cukup Buat Router? Ini Batasnya](video/252.mp4) |
 
 ## Jumat, 05-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [WiFi Kantor Gagal Login Otomatis Setelah Update Windows 11](video/228.mp4) |
+| 08.00 | [Paket UDP Datang Acak dan Dobel? Beresin Pakai Nomor Urut](video/253.mp4) |
 
 ## Sabtu, 06-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Lemot karena WiFi atau Provider? Buktikan Pakai iperf3](video/229.mp4) |
+| 08.00 | [Jadwal Backup Jalan Jam 7 Pagi? Server Lo Pakai Jam UTC](video/425.mp4) |
 
 ## Minggu, 07-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [pip install Paket yang Baru Terbit? Kasih Jeda 7 Hari Dulu](video/230.mp4) |
+| 08.00 | [Jangan Ubah Setelan Jaringan Jumat Sore, Ini Alasannya](video/427.mp4) |
 
 ## Senin, 08-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Disuruh Buka Opsi Pengembang Saat Telepon? Itu Modus Penipu](video/231.mp4) |
+| 08.00 | [Scam Detection Google Masuk Indonesia, HP Mana yang Dapat?](video/254.mp4) |
 
 ## Selasa, 09-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Lampu Pintar Nggak Mau Konek ke Router WiFi 7? Coba Ini](video/232.mp4) |
+| 08.00 | [Kirim File Lewat WiFi Pelan tapi Nonton Lancar, Kenapa?](video/255.mp4) |
 
 ## Rabu, 10-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Setelan 50 Cabang Cukup Satu Pola: Template di Python](video/233.mp4) |
+| 08.00 | [Data Hilang Setelah Container Dihapus? Pakai Docker Volume](video/424.mp4) |
 
 ## Kamis, 11-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Username WhatsApp: Nomor HP Nggak Disebar, tapi Cek Ini Dulu](video/234.mp4) |
+| 08.00 | [Lima Layanan 99,9% Digabung, Kok Jadi 99,5%? Ini Hitungannya](video/428.mp4) |
 
 ## Jumat, 12-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [30 Laptop Ujian Online Macet? Hitung HP di Kantong Juga](video/235.mp4) |
+| 08.00 | [asyncio TaskGroup: Satu Tugas Gagal, yang Lain Ikut Berhenti](video/256.mp4) |
 
 ## Sabtu, 13-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Container Docker Nggak Saling Nyambung? Cek Jaringannya](video/401.mp4) |
+| 08.00 | [Buka Folder Kantor Pakai Nama, Bukan IP: Siap-siap NTLM Mati](video/257.mp4) |
 
 ## Minggu, 14-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [File Download Rusak? Cocokkan SHA-256 Pakai Python](video/236.mp4) |
+| 08.00 | [Angka 1000 Dikirim Jadi 59395? Urutan Byte Big-Endian di Python](video/429.mp4) |
 
 ## Senin, 15-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [MTTR dan MTBF: Cara Ngukur Seberapa Parah Internet Kantor](video/406.mp4) |
+| 08.00 | [Target Internet 100 Mbps di 2028: Apa Artinya Buat Rumah Lo?](video/430.mp4) |
 
 ## Selasa, 16-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Pindah Password Manager, Apakah Passkey Ikut Kebawa?](video/237.mp4) |
+| 08.00 | [Ganti Router Baru, Kamera dan TV Nggak Nyambung? Samakan Nama WiFi](video/431.mp4) |
 
 ## Rabu, 17-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [Siapa yang Ubah Setelan Router? Git Bisa Kasih Jawabannya](video/238.mp4) |
+| 08.00 | [Python 3.15 Pakai UTF-8 Bawaan: Kenapa File Lama Windows Jadi Error](video/432.mp4) |
 
 ## Kamis, 18-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [WiFi Nyala tapi Kuota iPhone Habis? Cek Connectivity Assist](video/239.mp4) |
+| 08.00 | [Kontrol Orang Tua di Router: 2 Anggapan Keliru yang Sering Dipercaya](video/433.mp4) |
 
 ## Jumat, 19-02-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 08.00 | [SSH Muncul Peringatan Post-Quantum? Yang Dibenahi Servernya](video/240.mp4) |
-
-## Sabtu, 20-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [UDP Bilang Terkirim Padahal Nggak Ada yang Terima, Kok Bisa?](video/241.mp4) |
-
-## Minggu, 21-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Ping Bisa tapi Aplikasi Gagal? Tes Port di Windows Begini](video/242.mp4) |
-
-## Senin, 22-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Server Cadangan Ikut Tumbang? Salah Hitung Kapasitas Failover](video/243.mp4) |
-
-## Selasa, 23-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [P95 Itu Apa? Rata-rata Web Cepat tapi Banyak yang Ngeluh](video/402.mp4) |
-
-## Rabu, 24-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [File Hosts di Windows: Kenapa Web Bisa Nyasar ke Halaman Lain](video/244.mp4) |
-
-## Kamis, 25-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Lab Jaringan Gratis di Laptop: Packet Tracer, CML, atau GNS3?](video/410.mp4) |
-
-## Jumat, 26-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [RPO dan RTO: Dua Angka yang Dicek Sebelum Server Rusak](video/403.mp4) |
-
-## Sabtu, 27-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Laptop Lama Jadi Server Rumah: 4 Langkah Awal yang Aman](video/409.mp4) |
-
-## Minggu, 28-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Kubernetes Service Buat Pemula, dan Nasib Ingress NGINX](video/404.mp4) |
-
-## Senin, 01-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Runbook Itu Apa? Panduan Biar Nggak Panik Saat Server Mati](video/411.mp4) |
-
-## Selasa, 02-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Edge Computing di Kamera Pintar: Kenapa Upload Jadi Irit](video/405.mp4) |
-
-## Rabu, 03-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Blameless Postmortem: Laporan Gangguan Tanpa Cari Kambing Hitam](video/408.mp4) |
-
-## Kamis, 04-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Jangan Pasang Update ke Semua Server Sekaligus, Coba 5% Dulu](video/407.mp4) |
-
-## Jumat, 05-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Mau Hapus Satu, Kehapus Semua? Awas Isian Kosong di Kode](video/245.mp4) |
-
-## Sabtu, 06-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Investasi Cair di Awal, Macet Saat Tarik Besar? Itu Polanya](video/246.mp4) |
-
-## Minggu, 07-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [TCP Keepalive: Cara Aplikasi Tahu Server Sudah Mati](video/247.mp4) |
-
-## Senin, 08-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Cukup Kuota HP atau Perlu Pasang Internet Rumah? Hitung Ini](video/248.mp4) |
-
-## Selasa, 09-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [pip uninstall Belum Cukup: Sisa Paket Python Jahat Bisa Jalan](video/249.mp4) |
-
-## Rabu, 10-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Cara Nanya di Forum IT Biar Dijawab: Tulis 4 Hal Ini](video/416.mp4) |
-
-## Kamis, 11-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Cara Baca Error Python: Mulai dari Baris Paling Bawah](video/417.mp4) |
-
-## Jumat, 12-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Circuit Breaker: Biar Satu Layanan Mati Nggak Bikin Semua Macet](video/422.mp4) |
-
-## Sabtu, 13-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Portofolio Jaringan Buat Pemula: Satu Project, Taruh di GitHub](video/421.mp4) |
-
-## Minggu, 14-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [NOC, SOC, dan SRE: Beda Tugas Tiga Kerjaan di Dunia Jaringan](video/418.mp4) |
-
-## Senin, 15-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Ping Berhasil tapi Web Mati? Ini Gunanya Health Check](video/413.mp4) |
-
-## Selasa, 16-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Belajar Jaringan Pakai ChatGPT dan AI Lain, Amankah Jawabannya?](video/420.mp4) |
-
-## Rabu, 17-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Autoscaling Nggak Instan: Cara Siapkan Server Sebelum Promo](video/414.mp4) |
-
-## Kamis, 18-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Arti Kurung Siku dan Kurawal di Dokumentasi Perintah Router](video/419.mp4) |
-
-## Jumat, 19-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Biaya Egress Cloud: Kenapa Data Keluar Bisa Bikin Tagihan Naik](video/412.mp4) |
-
-## Sabtu, 20-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Serverless Tetap Pakai Server, dan Kenapa Klik Pertama Lama](video/415.mp4) |
-
-## Minggu, 21-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Harddisk Server Penuh Gara-gara Log? Batasi Ukurannya](video/423.mp4) |
-
-## Senin, 22-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Jangan Asal Pakai Tag latest di Docker, Ini Risikonya](video/426.mp4) |
-
-## Selasa, 23-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Printer Nggak Ketemu di Laptop? Cek Satu Jaringan atau Bukan](video/250.mp4) |
-
-## Rabu, 24-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Genset Ada tapi Server Tetap Mati? Cek Pengatur Otomatisnya](video/251.mp4) |
-
-## Kamis, 25-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Stop Kontak Anti Petir Cukup Buat Router? Ini Batasnya](video/252.mp4) |
-
-## Jumat, 26-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Paket UDP Datang Acak dan Dobel? Beresin Pakai Nomor Urut](video/253.mp4) |
-
-## Sabtu, 27-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Jadwal Backup Jalan Jam 7 Pagi? Server Lo Pakai Jam UTC](video/425.mp4) |
-
-## Minggu, 28-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Jangan Ubah Setelan Jaringan Jumat Sore, Ini Alasannya](video/427.mp4) |
-
-## Senin, 29-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Scam Detection Google Masuk Indonesia, HP Mana yang Dapat?](video/254.mp4) |
-
-## Selasa, 30-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Kirim File Lewat WiFi Pelan tapi Nonton Lancar, Kenapa?](video/255.mp4) |
-
-## Rabu, 31-03-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Data Hilang Setelah Container Dihapus? Pakai Docker Volume](video/424.mp4) |
-
-## Kamis, 01-04-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Lima Layanan 99,9% Digabung, Kok Jadi 99,5%? Ini Hitungannya](video/428.mp4) |
-
-## Jumat, 02-04-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [asyncio TaskGroup: Satu Tugas Gagal, yang Lain Ikut Berhenti](video/256.mp4) |
-
-## Sabtu, 03-04-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Buka Folder Kantor Pakai Nama, Bukan IP: Siap-siap NTLM Mati](video/257.mp4) |
-
-## Minggu, 04-04-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Angka 1000 Dikirim Jadi 59395? Urutan Byte Big-Endian di Python](video/429.mp4) |
-
-## Senin, 05-04-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Target Internet 100 Mbps di 2028: Apa Artinya Buat Rumah Lo?](video/430.mp4) |
-
-## Selasa, 06-04-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Ganti Router Baru, Kamera dan TV Nggak Nyambung? Samakan Nama WiFi](video/431.mp4) |
-
-## Rabu, 07-04-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Python 3.15 Pakai UTF-8 Bawaan: Kenapa File Lama Windows Jadi Error](video/432.mp4) |
-
-## Kamis, 08-04-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Kontrol Orang Tua di Router: 2 Anggapan Keliru yang Sering Dipercaya](video/433.mp4) |
-
-## Jumat, 09-04-2027
-
-| Jam (WIB) | Video |
-|---|---|
 | 08.00 | [Kuis IP Privat: 192.168, 169.254, atau 100.64? Python Kasih Jawaban](video/434.mp4) |
 
-## Sabtu, 10-04-2027
+## Sabtu, 20-02-2027
 
 | Jam (WIB) | Video |
 |---|---|

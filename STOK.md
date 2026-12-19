@@ -144,8 +144,42 @@ Total di jadwal: **292 video**. Tekan judul untuk menonton.
 | 07.53 | [Mau Hapus Satu, Kehapus Semua? Awas Isian Kosong di Kode](https://www.youtube.com/watch?v=g0tQIsWhyzY) |
 | 07.54 | [Investasi Cair di Awal, Macet Saat Tarik Besar? Itu Polanya](https://www.youtube.com/watch?v=AN2qmOOLXyY) |
 | 07.55 | [TCP Keepalive: Cara Aplikasi Tahu Server Sudah Mati](https://www.youtube.com/watch?v=ty0DZc2dYNY) |
+| 07.56 | [Cukup Kuota HP atau Perlu Pasang Internet Rumah? Hitung Ini](https://www.youtube.com/watch?v=paZZcBhyyZg) |
+| 07.57 | [pip uninstall Belum Cukup: Sisa Paket Python Jahat Bisa Jalan](https://www.youtube.com/watch?v=r7fT_JCdEq8) |
+| 07.58 | [Cara Nanya di Forum IT Biar Dijawab: Tulis 4 Hal Ini](https://www.youtube.com/watch?v=vBnwfAN5WDU) |
+| 07.59 | [Cara Baca Error Python: Mulai dari Baris Paling Bawah](https://www.youtube.com/watch?v=38YzaEapUi0) |
 | 08.00 | [Modem vs Router: Beda Tugas, Kenapa Sering Jadi Satu Kotak?](https://www.youtube.com/watch?v=8aat1L3nL74) |
+| 08.01 | [Circuit Breaker: Biar Satu Layanan Mati Nggak Bikin Semua Macet](https://www.youtube.com/watch?v=PnJqsguud84) |
+| 08.02 | [Portofolio Jaringan Buat Pemula: Satu Project, Taruh di GitHub](https://www.youtube.com/watch?v=BI3qc2kcMYc) |
+| 08.03 | [NOC, SOC, dan SRE: Beda Tugas Tiga Kerjaan di Dunia Jaringan](https://www.youtube.com/watch?v=6K8HxZNESUQ) |
+| 08.04 | [Ping Berhasil tapi Web Mati? Ini Gunanya Health Check](https://www.youtube.com/watch?v=ct0JRV_34kA) |
+| 08.05 | [Belajar Jaringan Pakai ChatGPT dan AI Lain, Amankah Jawabannya?](https://www.youtube.com/watch?v=QL_oi6iW7Ss) |
+| 08.06 | [Autoscaling Nggak Instan: Cara Siapkan Server Sebelum Promo](https://www.youtube.com/watch?v=Q2VmvhAkwmc) |
+| 08.07 | [Arti Kurung Siku dan Kurawal di Dokumentasi Perintah Router](https://www.youtube.com/watch?v=IEBWv-K0Vhg) |
+| 08.08 | [Biaya Egress Cloud: Kenapa Data Keluar Bisa Bikin Tagihan Naik](https://www.youtube.com/watch?v=XqPkJ1johaU) |
+| 08.09 | [Serverless Tetap Pakai Server, dan Kenapa Klik Pertama Lama](https://www.youtube.com/watch?v=Iw1xNhK_KCs) |
+| 08.10 | [Harddisk Server Penuh Gara-gara Log? Batasi Ukurannya](https://www.youtube.com/watch?v=LIxhdQEj9Ls) |
+| 08.11 | [Jangan Asal Pakai Tag latest di Docker, Ini Risikonya](https://www.youtube.com/watch?v=oWJEHkPP5po) |
+| 08.12 | [Printer Nggak Ketemu di Laptop? Cek Satu Jaringan atau Bukan](https://www.youtube.com/watch?v=5hES5J6RqyI) |
+| 08.13 | [Genset Ada tapi Server Tetap Mati? Cek Pengatur Otomatisnya](https://www.youtube.com/watch?v=K_icCHpnai0) |
+| 08.14 | [Stop Kontak Anti Petir Cukup Buat Router? Ini Batasnya](https://www.youtube.com/watch?v=yOd1G18raC8) |
+| 08.15 | [Paket UDP Datang Acak dan Dobel? Beresin Pakai Nomor Urut](https://www.youtube.com/watch?v=CJs516lZhqU) |
+| 08.16 | [Jadwal Backup Jalan Jam 7 Pagi? Server Lo Pakai Jam UTC](https://www.youtube.com/watch?v=lLSdSFeWysc) |
+| 08.17 | [Jangan Ubah Setelan Jaringan Jumat Sore, Ini Alasannya](https://www.youtube.com/watch?v=ak0qzuOXxtQ) |
+| 08.18 | [Scam Detection Google Masuk Indonesia, HP Mana yang Dapat?](https://www.youtube.com/watch?v=qEjbW5ckhNg) |
+| 08.19 | [Kirim File Lewat WiFi Pelan tapi Nonton Lancar, Kenapa?](https://www.youtube.com/watch?v=3iRWjdT2BVg) |
+| 08.20 | [Data Hilang Setelah Container Dihapus? Pakai Docker Volume](https://www.youtube.com/watch?v=YK6V-LUWvAs) |
+| 08.21 | [Lima Layanan 99,9% Digabung, Kok Jadi 99,5%? Ini Hitungannya](https://www.youtube.com/watch?v=tpPy8ZmlP10) |
+| 08.22 | [asyncio TaskGroup: Satu Tugas Gagal, yang Lain Ikut Berhenti](https://www.youtube.com/watch?v=9mU8rVOkL-8) |
+| 08.23 | [Buka Folder Kantor Pakai Nama, Bukan IP: Siap-siap NTLM Mati](https://www.youtube.com/watch?v=qdCOY7VonYc) |
+| 08.24 | [Angka 1000 Dikirim Jadi 59395? Urutan Byte Big-Endian di Python](https://www.youtube.com/watch?v=TcR0oZr32Y8) |
+| 08.25 | [Target Internet 100 Mbps di 2028: Apa Artinya Buat Rumah Lo?](https://www.youtube.com/watch?v=7OheH0HNpcU) |
+| 08.26 | [Ganti Router Baru, Kamera dan TV Nggak Nyambung? Samakan Nama WiFi](https://www.youtube.com/watch?v=43JD1699cAs) |
+| 08.27 | [Python 3.15 Pakai UTF-8 Bawaan: Kenapa File Lama Windows Jadi Error](https://www.youtube.com/watch?v=0Mv1jhyZBtk) |
+| 08.28 | [Kontrol Orang Tua di Router: 2 Anggapan Keliru yang Sering Dipercaya](https://www.youtube.com/watch?v=NFVXJV2nUvU) |
+| 08.29 | [Kuis IP Privat: 192.168, 169.254, atau 100.64? Python Kasih Jawaban](https://www.youtube.com/watch?v=hlyPwiWfdgU) |
 | 08.30 | [MAC Address di HP: Alamat Kedua yang Jarang Orang Tahu](https://www.youtube.com/watch?v=5sHJD8axEik) |
+| 08.31 | [Snapshot Bukan Backup: Kenapa Server Tetap Butuh Salinan di Tempat Lain](https://www.youtube.com/watch?v=dexUGO38N0Q) |
 | 09.00 | [Port 443, 80, dan 53 Itu Apa? Nomor Pintu di Server](https://www.youtube.com/watch?v=mxyWYf0RP_Y) |
 | 09.30 | [Printer Bisa, Internet Mati? Cek Default Gateway di Laptop](https://www.youtube.com/watch?v=gsCuR691xCo) |
 | 10.00 | [255.255.255.0 Artinya Apa? Subnet Mask Buat Pemula](https://www.youtube.com/watch?v=vMHqkr6ClAo) |
@@ -384,207 +418,3 @@ Total di jadwal: **292 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 08.00 | [Kabel LAN CCA vs Tembaga Murni: Kenapa yang Murah Berisiko](https://www.youtube.com/watch?v=ZfIUwbNRnDk) |
-
-## Senin, 11-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Cukup Kuota HP atau Perlu Pasang Internet Rumah? Hitung Ini](video/248.mp4) |
-
-## Selasa, 12-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [pip uninstall Belum Cukup: Sisa Paket Python Jahat Bisa Jalan](video/249.mp4) |
-
-## Rabu, 13-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Cara Nanya di Forum IT Biar Dijawab: Tulis 4 Hal Ini](video/416.mp4) |
-
-## Kamis, 14-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Cara Baca Error Python: Mulai dari Baris Paling Bawah](video/417.mp4) |
-
-## Jumat, 15-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Circuit Breaker: Biar Satu Layanan Mati Nggak Bikin Semua Macet](video/422.mp4) |
-
-## Sabtu, 16-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Portofolio Jaringan Buat Pemula: Satu Project, Taruh di GitHub](video/421.mp4) |
-
-## Minggu, 17-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [NOC, SOC, dan SRE: Beda Tugas Tiga Kerjaan di Dunia Jaringan](video/418.mp4) |
-
-## Senin, 18-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Ping Berhasil tapi Web Mati? Ini Gunanya Health Check](video/413.mp4) |
-
-## Selasa, 19-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Belajar Jaringan Pakai ChatGPT dan AI Lain, Amankah Jawabannya?](video/420.mp4) |
-
-## Rabu, 20-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Autoscaling Nggak Instan: Cara Siapkan Server Sebelum Promo](video/414.mp4) |
-
-## Kamis, 21-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Arti Kurung Siku dan Kurawal di Dokumentasi Perintah Router](video/419.mp4) |
-
-## Jumat, 22-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Biaya Egress Cloud: Kenapa Data Keluar Bisa Bikin Tagihan Naik](video/412.mp4) |
-
-## Sabtu, 23-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Serverless Tetap Pakai Server, dan Kenapa Klik Pertama Lama](video/415.mp4) |
-
-## Minggu, 24-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Harddisk Server Penuh Gara-gara Log? Batasi Ukurannya](video/423.mp4) |
-
-## Senin, 25-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Jangan Asal Pakai Tag latest di Docker, Ini Risikonya](video/426.mp4) |
-
-## Selasa, 26-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Printer Nggak Ketemu di Laptop? Cek Satu Jaringan atau Bukan](video/250.mp4) |
-
-## Rabu, 27-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Genset Ada tapi Server Tetap Mati? Cek Pengatur Otomatisnya](video/251.mp4) |
-
-## Kamis, 28-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Stop Kontak Anti Petir Cukup Buat Router? Ini Batasnya](video/252.mp4) |
-
-## Jumat, 29-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Paket UDP Datang Acak dan Dobel? Beresin Pakai Nomor Urut](video/253.mp4) |
-
-## Sabtu, 30-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Jadwal Backup Jalan Jam 7 Pagi? Server Lo Pakai Jam UTC](video/425.mp4) |
-
-## Minggu, 31-01-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Jangan Ubah Setelan Jaringan Jumat Sore, Ini Alasannya](video/427.mp4) |
-
-## Senin, 01-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Scam Detection Google Masuk Indonesia, HP Mana yang Dapat?](video/254.mp4) |
-
-## Selasa, 02-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Kirim File Lewat WiFi Pelan tapi Nonton Lancar, Kenapa?](video/255.mp4) |
-
-## Rabu, 03-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Data Hilang Setelah Container Dihapus? Pakai Docker Volume](video/424.mp4) |
-
-## Kamis, 04-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Lima Layanan 99,9% Digabung, Kok Jadi 99,5%? Ini Hitungannya](video/428.mp4) |
-
-## Jumat, 05-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [asyncio TaskGroup: Satu Tugas Gagal, yang Lain Ikut Berhenti](video/256.mp4) |
-
-## Sabtu, 06-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Buka Folder Kantor Pakai Nama, Bukan IP: Siap-siap NTLM Mati](video/257.mp4) |
-
-## Minggu, 07-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Angka 1000 Dikirim Jadi 59395? Urutan Byte Big-Endian di Python](video/429.mp4) |
-
-## Senin, 08-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Target Internet 100 Mbps di 2028: Apa Artinya Buat Rumah Lo?](video/430.mp4) |
-
-## Selasa, 09-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Ganti Router Baru, Kamera dan TV Nggak Nyambung? Samakan Nama WiFi](video/431.mp4) |
-
-## Rabu, 10-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Python 3.15 Pakai UTF-8 Bawaan: Kenapa File Lama Windows Jadi Error](video/432.mp4) |
-
-## Kamis, 11-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Kontrol Orang Tua di Router: 2 Anggapan Keliru yang Sering Dipercaya](video/433.mp4) |
-
-## Jumat, 12-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Kuis IP Privat: 192.168, 169.254, atau 100.64? Python Kasih Jawaban](video/434.mp4) |
-
-## Sabtu, 13-02-2027
-
-| Jam (WIB) | Video |
-|---|---|
-| 08.00 | [Snapshot Bukan Backup: Kenapa Server Tetap Butuh Salinan di Tempat Lain](video/435.mp4) |

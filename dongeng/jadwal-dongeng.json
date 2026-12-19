@@ -98,5 +98,30 @@
   "made_for_kids": true,
   "category": "Film & Animation",
   "language": "id"
+ },
+ "2026-12-23": {
+  "episode": 5,
+  "jam": "07:00",
+  "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/dongeng/ep05.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/dongeng/ep05.jpg",
+  "title": "Keong Mas: Putri yang Dikutuk! (Anime) | Arsip Dongeng Nusantara Ep. 5",
+  "description": "File dongeng Keong Mas terkunci! Si Durhaka mengenkripsi cerita sang putri supaya ia menjadi keong emas selamanya. Bisakah Krempeng membuka kuncinya?\n\nEpisode ini dibuat dengan animasi 2D yang digambar per frame, bergaya anime.\n\nDi episode ini:\n- Kisah Keong Mas: Putri Candra Kirana, Galuh Ajeng yang iri, penyihir, Mbok Rondo, dan Raden Inu\n- Keong emas yang diam-diam memasak, lalu berubah kembali menjadi putri\n- Pesan moral: rasa iri hanya membawa celaka, kebaikan pasti menemukan jalannya\n- Tips digital: jangan buka file atau link aneh dari orang yang tidak kamu kenal, dan rajin backup datamu\n\nBab:\n0:00 File dongeng terkunci\n0:15 Putri Candra Kirana\n0:29 Penyihir dan kutukan keong emas\n0:45 Mbok Rondo menemukan keong\n1:03 Si Durhaka mengunci file\n1:14 Keong berubah jadi putri\n1:34 Raden Inu mencari\n1:53 Pesan, tips backup, dan penutup\n\nJangan lupa subscribe!\n\nArsip Dongeng Nusantara adalah serial animasi original yang menceritakan ulang dongeng-dongeng Indonesia dengan sentuhan dunia digital. Musik dan karakter dibuat khusus untuk serial ini. Suara karakter dibuat dengan bantuan AI.\n\n#DongengIndonesia #KeongMas #AnimeIndonesia",
+  "tags": [
+   "dongeng indonesia",
+   "keong mas",
+   "candra kirana",
+   "cerita rakyat jawa timur",
+   "anime indonesia",
+   "animasi 2d indonesia",
+   "dongeng anak",
+   "legenda indonesia",
+   "arsip dongeng nusantara",
+   "krempeng",
+   "keamanan digital",
+   "kartun indonesia"
+  ],
+  "made_for_kids": true,
+  "category": "Film & Animation",
+  "language": "id"
  }
 }

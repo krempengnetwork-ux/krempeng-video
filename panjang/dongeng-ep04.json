@@ -19,7 +19,7 @@
  "thumbnail": "../dongeng/ep04.jpg",
  "publishAt": "2026-12-22T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": true,
+ "madeForKids": false,
  "youtube": "j_EuIsHBINs",
  "thumbnail_ok": true
 }

@@ -19,7 +19,7 @@
  "thumbnail": "../dongeng/ep03.jpg",
  "publishAt": "2026-12-21T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": true,
+ "madeForKids": false,
  "youtube": "EWAoP-slI1U",
  "thumbnail_ok": true
 }

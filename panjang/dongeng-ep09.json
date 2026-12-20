@@ -17,7 +17,7 @@
  "thumbnail": "../dongeng/ep09.jpg",
  "publishAt": "2026-12-25T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": true,
+ "madeForKids": false,
  "youtube": "am8Im4VDuqw",
  "thumbnail_ok": true
 }

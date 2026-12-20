@@ -6,7 +6,7 @@ Terpisah dari upload Shorts (youtube.py) dan tidak terpengaruh konektor/BERHENTI
 """
 import datetime as d, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from youtube import API, Gagal, masuk, cek_channel, minta
+from youtube import API, Gagal, masuk, cek_channel, minta, ambil, STATUS_BISA_DIUBAH
 
 p = sys.argv[1]
 v = json.load(open(p))
@@ -40,4 +40,24 @@ if v.get("thumbnail") and not v.get("thumbnail_ok"):
     except Gagal as e:
         v["thumbnail_gagal"] = str(e)
         print("Thumbnail gagal dipasang (videonya tetap aman):", e)
+    json.dump(v, open(p, "w"), ensure_ascii=False, indent=1)
+
+# Label "dibuat untuk anak-anak" disamakan dengan file json (berlaku juga untuk video yang sudah terupload).
+mau = bool(v.get("madeForKids", False))
+if v.get("youtube") and v.get("mfk_ok") is not mau:
+    try:
+        r = ambil(auth, "videos", part="status", id=v["youtube"]).get("items") or []
+        if not r:
+            raise Gagal("video tidak ditemukan")
+        st = r[0]["status"]
+        baru = {f: st[f] for f in STATUS_BISA_DIUBAH if f in st}
+        baru["selfDeclaredMadeForKids"] = mau
+        minta(f"{API}/youtube/v3/videos?part=status", json.dumps({"id": v["youtube"], "status": baru}).encode(),
+              {**auth, "Content-Type": "application/json; charset=UTF-8"}, "PUT", coba=3)
+        v["mfk_ok"] = mau
+        v.pop("mfk_gagal", None)
+        print("Label anak-anak diatur:", "untuk anak-anak" if mau else "bukan untuk anak-anak (semua umur)")
+    except Gagal as e:
+        v["mfk_gagal"] = str(e)
+        print("Label anak-anak gagal diubah (videonya tetap aman):", e)
     json.dump(v, open(p, "w"), ensure_ascii=False, indent=1)

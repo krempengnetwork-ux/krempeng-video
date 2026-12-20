@@ -19,7 +19,7 @@
  "thumbnail": "../dongeng/ep05.jpg",
  "publishAt": "2026-12-23T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": true,
+ "madeForKids": false,
  "youtube": "hm7cZk5tXSE",
  "thumbnail_ok": true
 }

@@ -28,6 +28,7 @@ if not v.get("youtube"):
                   "X-Upload-Content-Length": str(len(isi))}, "POST", coba=3)
     _, b = minta(h["Location"], isi, {**auth, "Content-Type": "video/mp4"}, "PUT")
     v["youtube"] = json.loads(b)["id"]
+    v["mfk_ok"] = bool(v.get("madeForKids", False))
     json.dump(v, open(p, "w"), ensure_ascii=False, indent=1)
     print(f"Terupload, tayang Public {v['publishAt']}: https://www.youtube.com/watch?v={v['youtube']}")
 if v.get("thumbnail") and not v.get("thumbnail_ok"):

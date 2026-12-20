@@ -18,5 +18,6 @@
  "publishAt": "2026-12-23T21:01:00+07:00",
  "categoryId": "1",
  "madeForKids": false,
- "youtube": "HizeFTS4S7s"
+ "youtube": "HizeFTS4S7s",
+ "mfk_gagal": "Google menjawab 403: Request had insufficient authentication scopes."
 }

@@ -19,5 +19,6 @@
  "categoryId": "1",
  "madeForKids": false,
  "youtube": "D6bZDphKO8o",
- "thumbnail_ok": true
+ "thumbnail_ok": true,
+ "mfk_gagal": "Google menjawab 403: Request had insufficient authentication scopes."
 }

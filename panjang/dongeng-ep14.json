@@ -18,5 +18,8 @@
  "thumbnail": "../dongeng/ep14.jpg",
  "publishAt": "2026-12-30T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": false
+ "madeForKids": false,
+ "youtube": "QCTl9PJXz2I",
+ "mfk_ok": false,
+ "thumbnail_ok": true
 }

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **330 video**. Tekan judul untuk menonton.
+Total di jadwal: **331 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -461,3 +461,4 @@ Total di jadwal: **330 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Round Robin Dijelasin Pakai Tiga Dapur dan 4 Baris Python](video/472.mp4) |
 | 07.01 | [WiFi di Pesawat Dapat Internet dari Mana? Garuda Sudah Uji Coba](video/473.mp4) |
+| 07.02 | [Alamat IPv6 di ipconfig Banyak Banget? Kenali fe80 dan Temporary](video/474.mp4) |

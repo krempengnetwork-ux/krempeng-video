@@ -5728,5 +5728,21 @@
       "inflight connectivity",
       "satelit pesawat"
     ]
+  },
+  "2027-01-11_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/474.mp4",
+    "title": "Alamat IPv6 di ipconfig Banyak Banget? Kenali fe80 dan Temporary",
+    "description": "Satu laptop wajar punya beberapa alamat IPv6. fe80 hanya untuk jaringan sendiri dan selalu ada, alamat berawalan 2 dipakai ke internet, dan alamat sementara diganti berkala demi privasi. Cuma ada fe80 berarti belum dapat IPv6 dari luar.\n\nCoba buka ipconfig, ada berapa baris IPv6 di laptop lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IPv6 #ipconfig #LinkLocal",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "fe80 artinya",
+      "alamat ipv6 banyak di ipconfig",
+      "temporary ipv6 address",
+      "link local ipv6",
+      "ipv6 laptop"
+    ]
   }
 }

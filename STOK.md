@@ -410,8 +410,8 @@ Total di jadwal: **312 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Harddisk Backup Jangan Nyolok Terus, Ransomware Bisa Ikut Masuk](https://www.youtube.com/watch?v=XbhuCN1j_e0) |
-| 07.01 | [WiFi Kencang Dipakai Sendiri, Anjlok Dipakai Bareng? Hidden Node](video/453.mp4) |
-| 07.02 | [Router Berlabel 6G Sudah Dijual? Tebak 3 Fakta Ini Dulu](video/454.mp4) |
+| 07.01 | [WiFi Kencang Dipakai Sendiri, Anjlok Dipakai Bareng? Hidden Node](https://www.youtube.com/watch?v=E4YscBR79oo) |
+| 07.02 | [Router Berlabel 6G Sudah Dijual? Tebak 3 Fakta Ini Dulu](https://www.youtube.com/watch?v=ZYLdNXhpuQc) |
 | 07.03 | [IPv4 vs IPv6 Balapan Tiap Lo Buka Web, Siapa yang Dipakai?](video/455.mp4) |
 | 08.00 | [Diminta Share Screen Sama Orang Bank? Tutup Teleponnya](https://www.youtube.com/watch?v=Nb1Cppk5PE8) |
 

@@ -5926,5 +5926,21 @@
       "multiplexing",
       "web lambat hosting"
     ]
+  },
+  "2027-01-13_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/485.mp4",
+    "title": "SD-WAN Buat Kantor Cabang: Internet Kedua Jangan Cuma Nganggur",
+    "description": "SD-WAN mengukur latensi dan paket hilang di tiap jalur internet, lalu memilih jalur per aplikasi. Rapat video bisa dipindah saat fiber memburuk. Satu toko kecil cukup failover biasa, sedangkan belasan cabang mulai terasa manfaatnya.\n\nInternet cadangan di kantor lo pernah kepakai atau cuma dibayar?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SDWAN #KantorCabang #InternetCadangan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "sd-wan adalah",
+      "dua internet kantor",
+      "pilih jalur per aplikasi",
+      "failover vs sd-wan",
+      "jaringan kantor cabang"
+    ]
   }
 }

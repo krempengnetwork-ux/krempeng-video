@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **341 video**. Tekan judul untuk menonton.
+Total di jadwal: **342 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -482,3 +482,4 @@ Total di jadwal: **341 video**. Tekan judul untuk menonton.
 | 07.00 | [printer.local Bisa Dibuka Tanpa Internet? Kenalan Sama mDNS](https://www.youtube.com/watch?v=KS4SHNyHpW8) |
 | 07.01 | [OpenRoaming: WiFi Umum Tanpa Isi Nama dan Email Tiap Datang](video/483.mp4) |
 | 07.02 | [HTTP/2 vs HTTP/1.1: Kenapa Gambar Besar Nggak Bikin Tombol Nunggu](video/484.mp4) |
+| 07.03 | [SD-WAN Buat Kantor Cabang: Internet Kedua Jangan Cuma Nganggur](video/485.mp4) |

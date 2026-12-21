@@ -6016,5 +6016,21 @@
       "redemption period",
       "domain dibeli orang"
     ]
+  },
+  "2027-01-14_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/490.mp4",
+    "title": "Video Call Lewat Server atau Langsung? Kenalan Sama STUN dan TURN",
+    "description": "HP di belakang router bertanya ke server STUN untuk tahu alamat luarnya, lalu mencoba tersambung langsung. Kalau router terlalu ketat, gambar dan suara dititip lewat server TURN yang jalurnya lebih jauh.\n\nVideo call lo lebih lancar di WiFi atau di data seluler?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WebRTC #VideoCall #STUNTURN",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "stun turn adalah",
+      "webrtc cara kerja",
+      "video call patah di wifi kantor",
+      "nat traversal",
+      "video call langsung antar hp"
+    ]
   }
 }

@@ -391,7 +391,7 @@ Total di jadwal: **304 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Colok Kabel ke Switch Kantor, Kok Baru Jalan 30 Detik Kemudian?](https://www.youtube.com/watch?v=kWbZmthNORo) |
 | 07.01 | [Hapus Cache atau Cookie? Salah Pilih, Semua Akun Ikut Logout](https://www.youtube.com/watch?v=oS3vs0OA4YI) |
-| 07.02 | [Video Streaming Mendadak Buram? Itu Sengaja, Bukan Rusak](video/446.mp4) |
+| 07.02 | [Video Streaming Mendadak Buram? Itu Sengaja, Bukan Rusak](https://www.youtube.com/watch?v=JPNpf7hbF6Y) |
 | 07.03 | [Zip 100 Foto Kok Ukurannya Tetap? Ini Cara Kerja Kompresi](video/447.mp4) |
 | 08.00 | [Wajib Ganti Password Tiap 3 Bulan? Aturan Barunya Beda](https://www.youtube.com/watch?v=yu49zxLep5s) |
 

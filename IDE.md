@@ -144,8 +144,8 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Test-NetConnection di Windows: cek port tanpa instal
 
 ## F. Desain jaringan dan routing
-- Tabel routing: kenapa jalan yang paling spesifik menang
-- Default route: jalan terakhir kalau nggak tahu
+- Tabel routing: kenapa jalan yang paling spesifik menang (sudah dibuat, 21-12-2026)
+- Default route: jalan terakhir kalau nggak tahu (sudah dibuat, 21-12-2026)
 - OSPF: semua router punya peta yang sama
 - BGP komunitas: label kecil penentu jalur
 - Anycast: satu alamat, banyak lokasi
@@ -169,7 +169,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 ## G. Nirkabel dan seluler
 - CSMA/CA: kenapa WiFi harus gantian ngomong
 - Hidden node: dua HP nggak saling dengar
-- Airtime: satu HP lambat bikin semua nunggu
+- Airtime: satu HP lambat bikin semua nunggu (sudah dibuat, 21-12-2026)
 - Target Wake Time: alat pintar baterainya awet
 - DFS: kenapa WiFi 5 GHz tiba-tiba pindah channel
 - Antena banyak: bukan berarti lebih jauh
@@ -185,7 +185,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 
 ## H. Keamanan buat bertahan
 - Hash vs enkripsi: beda dan kenapa password di-hash
-- Garam di password: kenapa password sama hasilnya beda
+- Garam di password: kenapa password sama hasilnya beda (sudah dibuat, 21-12-2026)
 - Kunci publik dan privat: gembok yang boleh disebar
 - Tanda tangan digital: bukan gambar tanda tangan
 - Zero trust: di dalam kantor pun dicek

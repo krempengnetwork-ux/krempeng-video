@@ -1,6 +1,6 @@
 """Rapikan jadwal.json: paling banyak 5 video tayang per hari (permintaan pemilik channel, 21 Des 2026).
 
-Jam tayang: 08.00, 10.00, 12.00, 15.00, 18.00 WIB. Video yang sudah di YouTube tidak dipindah.
+Jam tayang: kelimanya jam 07.00 WIB (07.00-07.04), permintaan pemilik channel. Video yang sudah di YouTube tidak dipindah.
 Video yang belum di YouTube diberi slot kosong paling awal mulai besok, di hari yang tayangnya
 masih di bawah 5 (hari lama yang sudah berisi lebih dari 5 dibiarkan, tidak ditambah).
 Tetap wajib: tiap video beda topik, bentuk, dan penutupnya (lihat PANDUAN.md), supaya tidak dianggap spam.
@@ -12,7 +12,7 @@ Dipakai juga oleh konektor/youtube.py, konektor/gabung.py, dan kode/jadwalkan.py
 import collections, datetime as d, json, os, sys
 
 WIB = d.timezone(d.timedelta(hours=7))
-JAM = ["08-00", "10-00", "12-00", "15-00", "18-00"]
+JAM = ["07-00", "07-01", "07-02", "07-03", "07-04"]  # tayang bareng jam 07.00 (YouTube butuh menit yang beda)
 PER_HARI = 5
 P = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "jadwal.json")
 

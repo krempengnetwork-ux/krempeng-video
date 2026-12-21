@@ -1,7 +1,7 @@
 # Panduan bikin video harian
 
 Channel: Perjalanan Krempeng (YouTube). Topik: jaringan komputer buat pemula, bahasa santai (lo, nggak).
-Video yang sudah dijadwalkan disimpan di GitHub dulu. GitHub Actions (`konektor/youtube.py`) memasukkannya ke YouTube sebagai Private dengan jam tayang, jam 10.17, 13.47, 15.17, dan 22.47 WIB. **Yang tayang 5 video per hari, jam 08.00, 10.00, 12.00, 15.00, dan 18.00 WIB** (permintaan pemilik channel, 21 Des 2026; `konektor/rapikan.py` merapikan jadwal otomatis).
+Video yang sudah dijadwalkan disimpan di GitHub dulu. GitHub Actions (`konektor/youtube.py`) memasukkannya ke YouTube sebagai Private dengan jam tayang, langsung tiap ada push `jadwal.json`, plus cadangan jam 10.17, 13.47, 15.17, dan 22.47 WIB. **Yang tayang 5 video per hari, bareng jam 07.00 WIB** (permintaan pemilik channel, 21 Des 2026; `konektor/rapikan.py` merapikan jadwal otomatis). Tiap push `jadwal.json` langsung menjalankan upload, jadi video masuk YouTube begitu selesai.
 
 ## Kenapa tiap video harus beda (wajib dibaca)
 Aturan spam YouTube menyebut contoh pelanggaran: channel dengan musik latar yang sama persis dan gambar AI berulang di banyak video, tiap video membacakan naskah AI. Aturan monetisasi juga menolak channel yang isinya banyak konten template yang mirip-mirip. Sampai video 429, semua video memakai musik, suara, struktur 5 adegan, dan kalimat penutup yang sama. Itu yang harus berhenti. Dengan 5 video tayang per hari, aturan di bawah makin penting: lima video di hari yang sama wajib beda topik dan bentuk.

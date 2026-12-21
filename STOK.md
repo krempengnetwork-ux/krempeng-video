@@ -470,7 +470,7 @@ Total di jadwal: **338 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Kuota 1 GB Cukup Buat Nonton Berapa Menit? Ini Hitungannya](https://www.youtube.com/watch?v=H631qQGmgMY) |
-| 07.01 | [curl -v: Lihat Percakapan Browser dan Server yang Tersembunyi](video/478.mp4) |
-| 07.02 | [Satu Kolom Kosong Bikin Cloud Sedunia Tumbang: Gunanya Feature Flag](video/479.mp4) |
+| 07.01 | [curl -v: Lihat Percakapan Browser dan Server yang Tersembunyi](https://www.youtube.com/watch?v=4YBApqCxEuU) |
+| 07.02 | [Satu Kolom Kosong Bikin Cloud Sedunia Tumbang: Gunanya Feature Flag](https://www.youtube.com/watch?v=OMAKOz9vYj0) |
 | 07.03 | [CVE-2026 Itu Kode Apa? Cara Tahu Celah Mana yang Harus Dikejar](video/480.mp4) |
 | 07.04 | [Masuk Server Pakai SSH Key: Mana yang Boleh Disebar, Mana Jangan](video/481.mp4) |

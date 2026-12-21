@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **347 video**. Tekan judul untuk menonton.
+Total di jadwal: **348 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -493,3 +493,4 @@ Total di jadwal: **347 video**. Tekan judul untuk menonton.
 | 07.01 | [Listrik Padam, Kenapa Sinyal HP Hilang Beberapa Jam Kemudian?](https://www.youtube.com/watch?v=pYCeteTiSXg) |
 | 07.02 | [Lupa Perpanjang Domain? Ini yang Terjadi dari Bulan ke Bulan](https://www.youtube.com/watch?v=w7eZm656V5c) |
 | 07.03 | [Video Call Lewat Server atau Langsung? Kenalan Sama STUN dan TURN](video/490.mp4) |
+| 07.04 | [HSTS: Kenapa Kunjungan Kedua ke Web Bisa Lebih Aman dari Pertama](video/491.mp4) |

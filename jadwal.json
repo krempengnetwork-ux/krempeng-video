@@ -6036,5 +6036,21 @@
       "nat traversal",
       "video call langsung antar hp"
     ]
+  },
+  "2027-01-14_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/491.mp4",
+    "title": "HSTS: Kenapa Kunjungan Kedua ke Web Bisa Lebih Aman dari Pertama",
+    "description": "Setelah satu kunjungan aman, web bisa menitipkan aturan HSTS sehingga browser otomatis memakai HTTPS sebelum berangkat. Kunjungan pertama dilindungi kalau web terdaftar di daftar bawaan browser. Pemilik web sebaiknya mulai dari masa berlaku pendek.\n\nLo biasanya ngetik alamat lengkap atau cukup nama webnya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HSTS #HTTPS #AmanBrowsing",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "hsts adalah",
+      "strict-transport-security",
+      "max-age 31536000",
+      "hsts preload",
+      "http ke https otomatis"
+    ]
   }
 }

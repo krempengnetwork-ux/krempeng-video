@@ -5623,6 +5623,22 @@
       "aplikasi autentikator"
     ]
   },
+  "2027-01-10_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/469.mp4",
+    "title": "Pindah Server Web Tanpa Nyasar: Turunkan TTL DNS Sehari Sebelumnya",
+    "description": "Setelah pindah server, sebagian pengunjung masih ke alamat lama karena jawaban DNS disimpan selama TTL. Turunkan TTL jadi 5 menit sehari sebelum pindah, tunggu simpanan lama habis, baru ganti alamatnya.\n\nWeb lo pernah tampil beda di HP orang lain setelah pindahan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TTLDNS #PindahHosting #PemilikWeb",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ttl dns adalah",
+      "pindah hosting tanpa down",
+      "dns propagasi lama",
+      "web masih versi lama",
+      "ganti ip server"
+    ]
+  },
   "2027-01-10_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/160.mp4",
     "title": "Kabel LAN CCA vs Tembaga Murni: Kenapa yang Murah Berisiko",

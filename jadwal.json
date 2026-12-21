@@ -5892,5 +5892,21 @@
       "hp tidak menemukan tv",
       "multicast dns"
     ]
+  },
+  "2027-01-13_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/483.mp4",
+    "title": "OpenRoaming: WiFi Umum Tanpa Isi Nama dan Email Tiap Datang",
+    "description": "OpenRoaming memakai profil di HP sebagai tanda pengenal, jadi HP tersambung otomatis ke WiFi peserta dan sambungannya dienkripsi dari awal. Belum semua tempat punya, jadi isi formulir WiFi seperlunya dan jangan beri nomor KTP.\n\nData apa yang paling aneh pernah diminta WiFi gratis?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#OpenRoaming #WiFiPublik #PrivasiData",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "openroaming adalah",
+      "passpoint wifi",
+      "wifi umum aman",
+      "wifi gratis minta data",
+      "hotspot 2.0"
+    ]
   }
 }

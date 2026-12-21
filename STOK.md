@@ -469,6 +469,6 @@ Total di jadwal: **336 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Kuota 1 GB Cukup Buat Nonton Berapa Menit? Ini Hitungannya](video/477.mp4) |
+| 07.00 | [Kuota 1 GB Cukup Buat Nonton Berapa Menit? Ini Hitungannya](https://www.youtube.com/watch?v=H631qQGmgMY) |
 | 07.01 | [curl -v: Lihat Percakapan Browser dan Server yang Tersembunyi](video/478.mp4) |
 | 07.02 | [Satu Kolom Kosong Bikin Cloud Sedunia Tumbang: Gunanya Feature Flag](video/479.mp4) |

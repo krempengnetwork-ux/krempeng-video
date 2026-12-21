@@ -358,5 +358,27 @@
   "made_for_kids": false,
   "category": "Film & Animation",
   "language": "id"
+ },
+ "2027-01-03": {
+  "episode": 18,
+  "jam": "07:00",
+  "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/dongeng/ep18.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/dongeng/ep18.jpg",
+  "title": "Lebai Malang: Hulu atau Hilir?! (Anime) | Arsip Dongeng Nusantara Ep. 18",
+  "description": "Pak Lebai diundang ke dua kenduri di hari yang sama: di hulu ada gulai kepala kerbau, di hilir ada rendang dan kue. Si Durhaka membanjirinya dengan notifikasi \"di hilir lebih banyak!\", \"eh, di hulu ada kerbau!\" sampai Pak Lebai bolak-balik mendayung sampan...\n\nDi episode ini:\n- Pak Lebai yang selalu ragu\n- Undangan kenduri di hulu dan di hilir\n- Notifikasi palsu Si Durhaka\n- Bolak-balik di sungai\n- Kenduri yang sudah habis\n- Pesan moral: kalau harus memilih, pikirkan baik-baik lalu putuskan, jangan serakah ingin semuanya\n- Tips digital: terlalu banyak notifikasi dan pilihan bikin bingung, pilih yang penting dulu\n\nBab:\n0:00 Si Durhaka menyusup\n0:08 Pak Lebai yang peragu\n0:17 Dua undangan kenduri\n0:29 Mendayung ke hulu\n0:33 Notifikasi palsu\n0:44 Bolak-balik di sungai\n0:55 Kenduri sudah habis\n1:10 Notifikasi palsu dihapus\n1:17 Pesan dan penutup\n\nJangan lupa subscribe!\n\nArsip Dongeng Nusantara adalah serial animasi original yang menceritakan ulang dongeng Indonesia dengan sentuhan dunia digital, digambar per frame bergaya anime. Suara karakter dibuat dengan bantuan AI.\n\n#DongengIndonesia #LebaiMalang #CeritaRakyat",
+  "tags": [
+   "lebai malang",
+   "cerita rakyat minangkabau",
+   "cerita rakyat sumatera barat",
+   "cerita lucu",
+   "dongeng indonesia",
+   "anime indonesia",
+   "animasi 2d indonesia",
+   "arsip dongeng nusantara",
+   "krempeng"
+  ],
+  "made_for_kids": false,
+  "category": "Film & Animation",
+  "language": "id"
  }
 }

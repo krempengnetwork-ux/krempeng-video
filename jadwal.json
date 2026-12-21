@@ -5029,6 +5029,22 @@
       "tampilkan yang asli gmail"
     ]
   },
+  "2027-01-03_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/443.mp4",
+    "title": "Anycast: Satu Alamat 1.1.1.1 Dijawab Server di Ratusan Kota",
+    "description": "Satu alamat IP bisa dipakai banyak lokasi sekaligus, namanya anycast. Router memilih jalur terdekat, dan kalau satu lokasi mati, paket pindah sendiri. Kota yang menjawab lo bisa dilihat di 1.1.1.1/cdn-cgi/trace, baris colo.\n\nCoba buka alamatnya, baris colo punya lo isinya kode kota apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Anycast #Routing #DNS",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "anycast adalah",
+      "1.1.1.1 server di mana",
+      "cdn-cgi trace colo",
+      "cara kerja anycast",
+      "dns cloudflare jakarta"
+    ]
+  },
   "2027-01-03_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/153.mp4",
     "title": "Akun Dibajak Padahal OTP Nyala? Kenali Pencurian Sesi Login",

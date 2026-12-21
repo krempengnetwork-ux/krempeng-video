@@ -5872,5 +5872,21 @@
       "matikan password ssh",
       "login server aman"
     ]
+  },
+  "2027-01-13_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/482.mp4",
+    "title": "printer.local Bisa Dibuka Tanpa Internet? Kenalan Sama mDNS",
+    "description": "Nama berakhiran .local ditanyakan ke jaringan sendiri lewat multicast DNS, lalu alat yang punya nama itu menjawab langsung. Pertanyaan ini nggak menyeberang ke WiFi tamu dan bisa terhalang isolasi klien di router.\n\nAlat apa di rumah lo yang suka hilang dari daftar pencarian?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#mDNS #PrinterJaringan #WiFiTamu",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "printer.local tidak bisa dibuka",
+      "mdns adalah",
+      "ap isolation router",
+      "hp tidak menemukan tv",
+      "multicast dns"
+    ]
   }
 }

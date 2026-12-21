@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **338 video**. Tekan judul untuk menonton.
+Total di jadwal: **339 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -474,3 +474,9 @@ Total di jadwal: **338 video**. Tekan judul untuk menonton.
 | 07.02 | [Satu Kolom Kosong Bikin Cloud Sedunia Tumbang: Gunanya Feature Flag](https://www.youtube.com/watch?v=OMAKOz9vYj0) |
 | 07.03 | [CVE-2026 Itu Kode Apa? Cara Tahu Celah Mana yang Harus Dikejar](video/480.mp4) |
 | 07.04 | [Masuk Server Pakai SSH Key: Mana yang Boleh Disebar, Mana Jangan](video/481.mp4) |
+
+## Rabu, 13-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [printer.local Bisa Dibuka Tanpa Internet? Kenalan Sama mDNS](video/482.mp4) |

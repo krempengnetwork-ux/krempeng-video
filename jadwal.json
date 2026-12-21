@@ -4903,6 +4903,22 @@
       "access point rumah"
     ]
   },
+  "2027-01-02_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/437.mp4",
+    "title": "Salt di Password: Sandi Kembar, Isi Database Kok Beda?",
+    "description": "Web yang benar menyimpan hash, bukan password asli. Supaya dua orang dengan password sama tidak punya hash yang sama, tiap akun diberi salt acak sebelum dihitung. Contohnya dijalankan pakai hashlib.scrypt di Python.\n\nPernah dapat email berisi password lama lo apa adanya? Ceritakan, tapi jangan tulis password-nya ya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HashPassword #SaltPassword #PythonPemula",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "hash password",
+      "salt password",
+      "hashlib scrypt python",
+      "cara web menyimpan password",
+      "hash vs enkripsi"
+    ]
+  },
   "2027-01-02_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/152.mp4",
     "title": "CAPTCHA Palsu Minta Tekan Win+R? Jangan Diikuti, Itu Jebakan",

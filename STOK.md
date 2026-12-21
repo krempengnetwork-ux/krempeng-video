@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **293 video**. Tekan judul untuk menonton.
+Total di jadwal: **294 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -370,6 +370,7 @@ Total di jadwal: **293 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Satu HP Sinyal Lemah Bisa Bikin WiFi Serumah Lemot, Kok Bisa?](video/436.mp4) |
+| 07.01 | [Salt di Password: Sandi Kembar, Isi Database Kok Beda?](video/437.mp4) |
 | 08.00 | [CAPTCHA Palsu Minta Tekan Win+R? Jangan Diikuti, Itu Jebakan](https://www.youtube.com/watch?v=2h0HocvTX18) |
 
 ## Minggu, 03-01-2027

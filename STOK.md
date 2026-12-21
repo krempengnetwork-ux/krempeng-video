@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **296 video**. Tekan judul untuk menonton.
+Total di jadwal: **297 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -379,6 +379,7 @@ Total di jadwal: **296 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
+| 07.00 | [Villa Murah tapi Minta DP ke Rekening Pribadi? Cek Ini Dulu](video/440.mp4) |
 | 08.00 | [Akun Dibajak Padahal OTP Nyala? Kenali Pencurian Sesi Login](https://www.youtube.com/watch?v=d-E9qxspMEU) |
 
 ## Senin, 04-01-2027

@@ -5908,5 +5908,21 @@
       "wifi gratis minta data",
       "hotspot 2.0"
     ]
+  },
+  "2027-01-13_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/484.mp4",
+    "title": "HTTP/2 vs HTTP/1.1: Kenapa Gambar Besar Nggak Bikin Tombol Nunggu",
+    "description": "HTTP/1.1 membuka sampai enam jalur dan tiap jalur mengerjakan satu file. HTTP/2 cukup satu jalur, tapi file dipotong dan dikirim selang-seling. Cek kolom Protocol di tab Network browser: h2 atau h3 berarti sudah baru.\n\nKolom Protocol di web lo tulisannya h2, h3, atau http/1.1?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HTTP2 #KecepatanWeb #WebHosting",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "http2 adalah",
+      "http/1.1 vs http/2",
+      "cek protokol web chrome",
+      "multiplexing",
+      "web lambat hosting"
+    ]
   }
 }

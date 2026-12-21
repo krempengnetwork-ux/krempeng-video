@@ -503,4 +503,4 @@ Total di jadwal: **353 video**. Tekan judul untuk menonton.
 | 07.01 | [dig +trace: Lihat 3 Pihak yang Ditanya Sebelum Web Kebuka](https://www.youtube.com/watch?v=JW7qbmF_qSY) |
 | 07.02 | [Data Sensor 38 Byte Jadi 9 Byte: Bedanya JSON dan Format Biner](https://www.youtube.com/watch?v=17M4O265ytk) |
 | 07.03 | [Skrip Python Lambat? Jangan Salaman ke Server Berkali-kali](https://www.youtube.com/watch?v=WL-tdToJs4o) |
-| 07.04 | [Contoh Pesan Maintenance Internet Kantor yang Nggak Bikin Marah](video/496.mp4) |
+| 07.04 | [Contoh Pesan Maintenance Internet Kantor yang Nggak Bikin Marah](https://www.youtube.com/watch?v=g9CfqJOxmas) |

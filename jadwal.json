@@ -5982,5 +5982,21 @@
       "limit offset sql",
       "data dobel api"
     ]
+  },
+  "2027-01-14_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/488.mp4",
+    "title": "Listrik Padam, Kenapa Sinyal HP Hilang Beberapa Jam Kemudian?",
+    "description": "Menara seluler punya baterai cadangan yang biasanya kuat 3 sampai 5 jam. Setelah itu butuh genset, dan nggak semua menara punya. Pakai jam-jam pertama untuk mengabari keluarga, mengunduh peta, dan mencatat nomor penting.\n\nDi daerah lo, berapa lama sinyal bertahan waktu listrik padam?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PemadamanListrik #MenaraSeluler #SiapDarurat",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "sinyal hilang saat listrik padam",
+      "baterai bts berapa jam",
+      "genset menara seluler",
+      "internet mati listrik padam",
+      "persiapan pemadaman"
+    ]
   }
 }

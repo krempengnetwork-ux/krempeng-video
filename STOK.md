@@ -429,7 +429,7 @@ Total di jadwal: **318 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Web Salah Nebak Kota Lo? Ini Alasan Lokasi IP Sering Meleset](video/460.mp4) |
+| 07.00 | [Web Salah Nebak Kota Lo? Ini Alasan Lokasi IP Sering Meleset](https://www.youtube.com/watch?v=jShlLShrUYg) |
 | 07.01 | [Muncul Kirim Ulang Formulir? Hati-hati, Pesanan Bisa Dobel](video/461.mp4) |
 | 08.00 | [WiFi 5 GHz Hilang Sendiri? Bisa Jadi Router Lo Dengar Radar](https://www.youtube.com/watch?v=GjZ2mUHabAY) |
 

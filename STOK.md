@@ -420,8 +420,8 @@ Total di jadwal: **316 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Web Sekolah atau Usaha Lo Disusupi Judi? Cek Pakai Google](https://www.youtube.com/watch?v=UBaaWXR8LwQ) |
-| 07.01 | [Sinyal HP Penuh di Konser tapi Foto Nggak Terkirim, Kenapa?](video/457.mp4) |
-| 07.02 | [Mau Beli Router Bekas? Reset Pabrik Aja Belum Tentu Cukup](video/458.mp4) |
+| 07.01 | [Sinyal HP Penuh di Konser tapi Foto Nggak Terkirim, Kenapa?](https://www.youtube.com/watch?v=PgOaJadX7aw) |
+| 07.02 | [Mau Beli Router Bekas? Reset Pabrik Aja Belum Tentu Cukup](https://www.youtube.com/watch?v=C5fRFyv6Hn4) |
 | 07.03 | [Speedtest Langsung dari Taskbar Windows 11, Klik Kanan Ikon WiFi](video/459.mp4) |
 | 08.00 | [Cara Cek Email Lo Pernah Ikut Data Bocor atau Belum](https://www.youtube.com/watch?v=6YTWIZkJRDI) |
 

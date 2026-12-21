@@ -5942,5 +5942,21 @@
       "failover vs sd-wan",
       "jaringan kantor cabang"
     ]
+  },
+  "2027-01-13_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/486.mp4",
+    "title": "Roaming di Luar Negeri Lemot? Data Lo Mungkin Pulang Dulu",
+    "description": "Saat roaming, data sering dikirim balik ke operator asal sebelum ke tujuan, jadi latensi naik dan web mengira lo masih di Indonesia. Di satu jaringan Jepang tercatat 54 ms lewat jalur lokal dan 543 ms lewat Madrid.\n\nPernah pakai eSIM wisata? Lancar buat video call atau cuma chat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Roaming #eSIMWisata #Latensi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "roaming lambat kenapa",
+      "esim wisata jepang",
+      "home routed roaming",
+      "ip indonesia di luar negeri",
+      "latency roaming"
+    ]
   }
 }

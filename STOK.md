@@ -452,7 +452,7 @@ Total di jadwal: **330 video**. Tekan judul untuk menonton.
 | 07.00 | [Sinyal HP Hilang Mendadak? Bisa Jadi Nomor Lo Dibajak SIM Swap](https://www.youtube.com/watch?v=2neOvzXVolw) |
 | 07.01 | [Pindah Server Web Tanpa Nyasar: Turunkan TTL DNS Sehari Sebelumnya](https://www.youtube.com/watch?v=ettnNRI0Oro) |
 | 07.02 | [Tanda Tangan di PDF Cuma Gambar? Begini Cara Cek yang Asli](https://www.youtube.com/watch?v=Kz-BiXyyexY) |
-| 07.03 | [Baterai Sensor WiFi Cepat Habis? Cari Tulisan TWT Sebelum Beli](video/471.mp4) |
+| 07.03 | [Baterai Sensor WiFi Cepat Habis? Cari Tulisan TWT Sebelum Beli](https://www.youtube.com/watch?v=tpBspmzawi8) |
 | 08.00 | [Kabel LAN CCA vs Tembaga Murni: Kenapa yang Murah Berisiko](https://www.youtube.com/watch?v=ZfIUwbNRnDk) |
 
 ## Senin, 11-01-2027

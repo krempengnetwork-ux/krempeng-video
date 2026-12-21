@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **300 video**. Tekan judul untuk menonton.
+Total di jadwal: **301 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -389,6 +389,7 @@ Total di jadwal: **300 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
+| 07.00 | [Colok Kabel ke Switch Kantor, Kok Baru Jalan 30 Detik Kemudian?](video/444.mp4) |
 | 08.00 | [Wajib Ganti Password Tiap 3 Bulan? Aturan Barunya Beda](https://www.youtube.com/watch?v=yu49zxLep5s) |
 
 ## Selasa, 05-01-2027

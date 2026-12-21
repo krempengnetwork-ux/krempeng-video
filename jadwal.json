@@ -5063,6 +5063,22 @@
     "youtube": "d-E9qxspMEU",
     "diunggah": "2026-12-18"
   },
+  "2027-01-04_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/444.mp4",
+    "title": "Colok Kabel ke Switch Kantor, Kok Baru Jalan 30 Detik Kemudian?",
+    "description": "Port switch kantor menunggu sekitar 30 detik karena Spanning Tree sedang memastikan jaringan nggak berputar. Buat port ke komputer, pakai PortFast atau edge port ditambah BPDU Guard, dan jangan dipasang di kabel antar switch.\n\nDi kantor lo, laptop pernah gagal login domain pagi-pagi gara-gara ini?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SpanningTree #PortFast #SwitchKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "portfast adalah",
+      "port switch lama aktif",
+      "spanning tree 30 detik",
+      "bpdu guard",
+      "dhcp gagal saat boot"
+    ]
+  },
   "2027-01-04_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/154.mp4",
     "title": "Wajib Ganti Password Tiap 3 Bulan? Aturan Barunya Beda",

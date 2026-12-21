@@ -390,7 +390,7 @@ Total di jadwal: **302 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Colok Kabel ke Switch Kantor, Kok Baru Jalan 30 Detik Kemudian?](https://www.youtube.com/watch?v=kWbZmthNORo) |
-| 07.01 | [Hapus Cache atau Cookie? Salah Pilih, Semua Akun Ikut Logout](video/445.mp4) |
+| 07.01 | [Hapus Cache atau Cookie? Salah Pilih, Semua Akun Ikut Logout](https://www.youtube.com/watch?v=oS3vs0OA4YI) |
 | 08.00 | [Wajib Ganti Password Tiap 3 Bulan? Aturan Barunya Beda](https://www.youtube.com/watch?v=yu49zxLep5s) |
 
 ## Selasa, 05-01-2027

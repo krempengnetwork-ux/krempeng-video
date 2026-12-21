@@ -3,14 +3,14 @@ on:
   workflow_dispatch:
     inputs:
       perintah:
-        description: Cek login saja, upload, atau jadwal-ulang (pindahkan video terjadwal ke 1 per hari)
+        description: Cek login saja, upload, atau jadwal-ulang (pindahkan video terjadwal ke 5 per hari)
         type: choice
         options: [cek, upload, upload-pagi, upload-semua, jadwal-ulang]
         default: cek
       jumlah:
         description: Jumlah video kalau upload (paling banyak 100)
         default: "1"
-  # Upload Private terjadwal paling banyak 100 per hari; yang TAYANG cuma 1 per hari jam 08.00 WIB (konektor/rapikan.py).
+  # Upload Private terjadwal paling banyak 100 per hari; yang TAYANG 5 per hari, jam 08.00-18.00 WIB (konektor/rapikan.py).
   # Tiap hari jam 10.17, 13.47, 15.17, dan 22.47 WIB, sampai jatah hari itu habis.
   # Push ke konektor/MULAI.txt menjalankan perintah di baris pertamanya saat itu juga.
   push:

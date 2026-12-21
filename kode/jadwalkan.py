@@ -9,16 +9,16 @@ Judul, intro, ajakan, dan susunan hashtag wajib beda dari semua video lain.
 """
 import sys,json,os,re,difflib,datetime as d
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","konektor"))
-from rapikan import rapikan,kunci_youtube
+from rapikan import rapikan,kunci_youtube,slot_kosong,JAM
 os.chdir(os.path.dirname(os.path.abspath(__file__)));P='../jadwal.json';J=json.load(open(P))
-S=["08-00"]  # 1 video tayang per hari (lihat konektor/rapikan.py)
+S=JAM  # 5 video tayang per hari (lihat konektor/rapikan.py)
 U="https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/"
 AI="Animasi dan suara dibuat dengan bantuan AI."
 B=["jaringan","networking","belajar jaringan","perjalanan krempeng"]
 WIB=d.datetime.now(d.timezone.utc)+d.timedelta(hours=7)
 besok=WIB.date()+d.timedelta(days=1)
 stok=sum(k[:10]>=str(besok) for k in J)
-kosong=[k for i in range(365) for s in S if (k:=f"{besok+d.timedelta(days=i)}_{s}") not in J]
+kosong=[slot_kosong(J,besok)]
 def daftar():
     HR=['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu'];o=['# Stok video Perjalanan Krempeng','',f'Total di jadwal: **{len(J)} video**. Tekan judul untuk menonton.'];t=''
     for k,v in sorted(J.items()):

@@ -1,17 +1,19 @@
-"""Rapikan jadwal.json: paling banyak 1 video tayang per hari, jam 08.00 WIB.
+"""Rapikan jadwal.json: paling banyak 5 video tayang per hari (permintaan pemilik channel, 21 Des 2026).
 
-Alasan: upload banyak video mirip setiap hari adalah pola yang disebut di aturan spam
-dan "inauthentic content" YouTube. Satu video per hari jauh lebih aman.
+Jam tayang: 08.00, 10.00, 12.00, 15.00, 18.00 WIB. Video yang sudah di YouTube tidak dipindah.
+Video yang belum di YouTube diberi slot kosong paling awal mulai besok, di hari yang tayangnya
+masih di bawah 5 (hari lama yang sudah berisi lebih dari 5 dibiarkan, tidak ditambah).
+Tetap wajib: tiap video beda topik, bentuk, dan penutupnya (lihat PANDUAN.md), supaya tidak dianggap spam.
 
-  python3 konektor/rapikan.py      rapikan jadwal.json (video yang sudah di YouTube tidak dipindah)
+  python3 konektor/rapikan.py      rapikan jadwal.json
 
 Dipakai juga oleh konektor/youtube.py, konektor/gabung.py, dan kode/jadwalkan.py.
 """
-import datetime as d, json, os, sys
+import collections, datetime as d, json, os, sys
 
 WIB = d.timezone(d.timedelta(hours=7))
-JAM = "08-00"
-PER_HARI = 1
+JAM = ["08-00", "10-00", "12-00", "15-00", "18-00"]
+PER_HARI = 5
 P = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "jadwal.json")
 
 
@@ -19,21 +21,26 @@ def waktu(k):
     return d.datetime.strptime(k, "%Y-%m-%d_%H-%M").replace(tzinfo=WIB)
 
 
-def rapikan(j, tetap):
-    """Kunci di `tetap` tidak dipindah. Video lain diurutkan menurut jadwal lamanya,
-    lalu diberi satu slot per hari jam 08.00, mulai besok atau sehari setelah video tetap terakhir."""
-    hasil = {k: j[k] for k in j if k in tetap}
-    sisa = [j[k] for k in sorted(j) if k not in tetap]
-    besok = (d.datetime.now(WIB) + d.timedelta(days=1)).date()
-    akhir = max((waktu(k).date() for k in hasil), default=besok - d.timedelta(days=1))
-    hari = max(besok, akhir + d.timedelta(days=1))
-    for v in sisa:
-        k = f"{hari}_{JAM}"
-        while k in hasil:
-            hari += d.timedelta(days=1)
-            k = f"{hari}_{JAM}"
-        hasil[k] = v
+def slot_kosong(terisi, mulai):
+    """Slot pertama mulai tanggal `mulai` yang belum terisi, di hari yang isinya masih < PER_HARI."""
+    per_hari = collections.Counter(k[:10] for k in terisi)
+    hari = mulai
+    while True:
+        if per_hari[str(hari)] < PER_HARI:
+            for j in JAM:
+                k = f"{hari}_{j}"
+                if k not in terisi:
+                    return k
         hari += d.timedelta(days=1)
+
+
+def rapikan(j, tetap):
+    """Kunci di `tetap` tidak dipindah. Video lain, urut jadwal lamanya, diberi slot kosong paling awal mulai besok."""
+    hasil = {k: j[k] for k in j if k in tetap}
+    besok = (d.datetime.now(WIB) + d.timedelta(days=1)).date()
+    for k in sorted(j):
+        if k not in tetap:
+            hasil[slot_kosong(hasil, besok)] = j[k]
     return dict(sorted(hasil.items()))
 
 

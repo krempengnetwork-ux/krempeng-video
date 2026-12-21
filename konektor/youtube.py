@@ -1,11 +1,11 @@
 """Konektor YouTube buatan sendiri untuk Perjalanan Krempeng. Tanpa pustaka tambahan.
   python3 konektor/youtube.py cek          cek login, channel, dan stok yang belum masuk YouTube
-  python3 konektor/youtube.py upload N     rapikan jadwal (1 video per hari), lalu jadwalkan N video berikutnya
+  python3 konektor/youtube.py upload N     rapikan jadwal (5 video per hari), lalu jadwalkan N video berikutnya
   python3 konektor/youtube.py upload-pagi 2026-12-19_08-00
                                            upload semua yang belum di YouTube, tayang mulai jam itu, selang 1 menit.
                                            Kalau jam itu sudah lewat (sisa karena batas harian), langsung Public.
   python3 konektor/youtube.py jadwal-ulang pindahkan video yang sudah di YouTube tapi belum tayang
-                                           ke jadwal 1 video per hari (butuh izin youtube.force-ssl)
+                                           ke jadwal 5 video per hari (butuh izin youtube.force-ssl)
 Kunci dibaca dari YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. Jangan pernah dicetak atau disimpan di repository.
 """
 import datetime as d, json, os, sys, time, urllib.error, urllib.parse, urllib.request
@@ -95,7 +95,7 @@ def simpan(j):
     os.replace(JADWAL + ".tmp", JADWAL)
 
 
-PER_HARI = 100  # paling banyak 100 upload per hari (WIB). Ini upload Private terjadwal; yang tayang tetap 1 per hari.
+PER_HARI = 100  # paling banyak 100 upload per hari (WIB). Ini upload Private terjadwal; yang tayang 5 per hari.
 
 
 def upload(auth, kunci, v, publik=False):
@@ -138,7 +138,7 @@ def pindah_tayang(auth, vid, kunci):
 
 
 def jadwal_ulang(auth, j):
-    """Video yang tayang lebih dari 2 jam lagi dipindah ke slot 1 video per hari.
+    """Video yang tayang lebih dari 2 jam lagi dipindah ke slot 5 video per hari.
     Berhenti di kegagalan pertama; jadwal.json hanya mencatat yang benar-benar berhasil dipindah."""
     batas = d.datetime.now(WIB) + d.timedelta(hours=2)
     tetap = {k for k, v in j.items() if v.get("youtube") and waktu(k) <= batas}

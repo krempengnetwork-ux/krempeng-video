@@ -1,7 +1,7 @@
 """Pindahkan catatan upload dari salinan jadwal (argumen 1) ke jadwal.json terbaru, lalu rapikan jadwalnya.
 
 Video dicocokkan lewat judul. Video yang sudah di YouTube ditaruh di jam tayang yang tercatat
-di salinan (jam itu yang dipakai YouTube). Sisanya dirapikan: 1 video per hari (konektor/rapikan.py).
+di salinan (jam itu yang dipakai YouTube). Sisanya dirapikan: 5 video per hari (konektor/rapikan.py).
 """
 import json, os, sys
 

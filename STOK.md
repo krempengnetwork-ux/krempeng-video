@@ -459,7 +459,7 @@ Total di jadwal: **332 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Round Robin Dijelasin Pakai Tiga Dapur dan 4 Baris Python](video/472.mp4) |
-| 07.01 | [WiFi di Pesawat Dapat Internet dari Mana? Garuda Sudah Uji Coba](video/473.mp4) |
+| 07.00 | [Round Robin Dijelasin Pakai Tiga Dapur dan 4 Baris Python](https://www.youtube.com/watch?v=ZZyaMHLUl2g) |
+| 07.01 | [WiFi di Pesawat Dapat Internet dari Mana? Garuda Sudah Uji Coba](https://www.youtube.com/watch?v=lZFj5xc7ulU) |
 | 07.02 | [Alamat IPv6 di ipconfig Banyak Banget? Kenali fe80 dan Temporary](video/474.mp4) |
 | 07.03 | [CSV vs JSON: Nomor HP Hilang Nol Depannya, Pilih yang Mana?](video/475.mp4) |

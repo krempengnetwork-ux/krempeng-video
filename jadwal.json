@@ -5171,6 +5171,22 @@
       "batas aman skrip"
     ]
   },
+  "2027-01-05_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/449.mp4",
+    "title": "Tes Mata: 2 Alamat Web Ini Kembar, tapi Salah Satunya Palsu",
+    "description": "Huruf o Latin dan o Kiril terlihat sama, padahal buat komputer alamatnya beda. Bentuk aslinya diawali xn--, dan browser seperti Chrome biasanya menampilkan versi itu kalau hurufnya campuran. Password manager juga nggak akan mengisi di alamat yang beda.\n\nJujur, lo kelihatan bedanya sebelum dikasih tahu atau nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Punycode #Phishing #KeamananOnline",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "alamat web palsu mirip asli",
+      "xn-- artinya",
+      "homograph attack",
+      "punycode",
+      "cek link palsu"
+    ]
+  },
   "2027-01-05_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/155.mp4",
     "title": "VPN Gratis Bisa Menjual Internet Lo? Ini Cara Kerjanya",

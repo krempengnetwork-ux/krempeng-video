@@ -4935,6 +4935,22 @@
       "keamanan usb android"
     ]
   },
+  "2027-01-02_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/439.mp4",
+    "title": "Tebak Rute: Kalau 3 Jalan Cocok, Router Pilih yang Mana?",
+    "description": "Router memilih rute yang paling spesifik, yaitu yang angka setelah garis miringnya paling besar. Kalau tidak ada yang cocok, paket lewat default route 0.0.0.0/0. Aturan ini juga dipakai saat VPN kantor dan internet rumah jalan bareng.\n\nTebakan lo tadi A, B, atau C? Tulis jawaban pertama lo sebelum lihat penjelasannya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TabelRouting #DefaultRoute #LongestPrefixMatch",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "tabel routing",
+      "longest prefix match",
+      "default route",
+      "route print windows",
+      "belajar routing"
+    ]
+  },
   "2027-01-02_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/152.mp4",
     "title": "CAPTCHA Palsu Minta Tekan Win+R? Jangan Diikuti, Itu Jebakan",

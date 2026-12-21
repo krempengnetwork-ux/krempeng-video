@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **352 video**. Tekan judul untuk menonton.
+Total di jadwal: **353 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -503,3 +503,4 @@ Total di jadwal: **352 video**. Tekan judul untuk menonton.
 | 07.01 | [dig +trace: Lihat 3 Pihak yang Ditanya Sebelum Web Kebuka](https://www.youtube.com/watch?v=JW7qbmF_qSY) |
 | 07.02 | [Data Sensor 38 Byte Jadi 9 Byte: Bedanya JSON dan Format Biner](video/494.mp4) |
 | 07.03 | [Skrip Python Lambat? Jangan Salaman ke Server Berkali-kali](video/495.mp4) |
+| 07.04 | [Contoh Pesan Maintenance Internet Kantor yang Nggak Bikin Marah](video/496.mp4) |

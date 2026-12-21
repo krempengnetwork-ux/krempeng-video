@@ -482,5 +482,5 @@ Total di jadwal: **343 video**. Tekan judul untuk menonton.
 | 07.00 | [printer.local Bisa Dibuka Tanpa Internet? Kenalan Sama mDNS](https://www.youtube.com/watch?v=KS4SHNyHpW8) |
 | 07.01 | [OpenRoaming: WiFi Umum Tanpa Isi Nama dan Email Tiap Datang](https://www.youtube.com/watch?v=a1OzZG6c0_k) |
 | 07.02 | [HTTP/2 vs HTTP/1.1: Kenapa Gambar Besar Nggak Bikin Tombol Nunggu](https://www.youtube.com/watch?v=rU317IbSrZg) |
-| 07.03 | [SD-WAN Buat Kantor Cabang: Internet Kedua Jangan Cuma Nganggur](video/485.mp4) |
-| 07.04 | [Roaming di Luar Negeri Lemot? Data Lo Mungkin Pulang Dulu](video/486.mp4) |
+| 07.03 | [SD-WAN Buat Kantor Cabang: Internet Kedua Jangan Cuma Nganggur](https://www.youtube.com/watch?v=uiPP6YaFUXQ) |
+| 07.04 | [Roaming di Luar Negeri Lemot? Data Lo Mungkin Pulang Dulu](https://www.youtube.com/watch?v=njBzfohPzj0) |

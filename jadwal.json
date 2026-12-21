@@ -6052,5 +6052,21 @@
       "hsts preload",
       "http ke https otomatis"
     ]
+  },
+  "2027-01-15_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/492.mp4",
+    "title": "Dua Petugas Otomatis Rebutan, Catatan DNS Kosong, Aplikasi Tumbang",
+    "description": "Oktober 2025, dua proses otomatis mengurus catatan DNS yang sama. Yang lambat menimpa dengan versi lama tepat saat versi itu dibersihkan, sehingga alamatnya kosong. Pelajarannya: cek versi sebelum menimpa.\n\nPernah kehilangan kerjaan karena file lo ditimpa orang lain?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RaceCondition #DNS #BelajarDariGangguan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "race condition adalah",
+      "gangguan cloud oktober 2025",
+      "dns kosong",
+      "file ketimpa versi lama",
+      "dynamodb outage"
+    ]
   }
 }

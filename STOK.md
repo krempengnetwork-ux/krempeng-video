@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **348 video**. Tekan judul untuk menonton.
+Total di jadwal: **349 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -494,3 +494,9 @@ Total di jadwal: **348 video**. Tekan judul untuk menonton.
 | 07.02 | [Lupa Perpanjang Domain? Ini yang Terjadi dari Bulan ke Bulan](https://www.youtube.com/watch?v=w7eZm656V5c) |
 | 07.03 | [Video Call Lewat Server atau Langsung? Kenalan Sama STUN dan TURN](video/490.mp4) |
 | 07.04 | [HSTS: Kenapa Kunjungan Kedua ke Web Bisa Lebih Aman dari Pertama](video/491.mp4) |
+
+## Jumat, 15-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Dua Petugas Otomatis Rebutan, Catatan DNS Kosong, Aplikasi Tumbang](video/492.mp4) |

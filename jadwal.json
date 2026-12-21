@@ -6086,5 +6086,21 @@
       "authoritative name server",
       "domain tidak bisa diakses"
     ]
+  },
+  "2027-01-15_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/494.mp4",
+    "title": "Data Sensor 38 Byte Jadi 9 Byte: Bedanya JSON dan Format Biner",
+    "description": "JSON menulis nama kolom terus-menerus, sedangkan format biner cukup mengirim isinya kalau urutannya sudah disepakati. Dicoba dengan struct Python: 38 byte jadi 9 byte. Protobuf menyimpan kesepakatannya di satu file.\n\nProyek sensor lo kirim datanya pakai JSON atau sudah biner?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Protobuf #DataBiner #ProyekIoT",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "protobuf vs json",
+      "struct pack python",
+      "kirim data sensor hemat",
+      "format biner",
+      "iot data kecil"
+    ]
   }
 }

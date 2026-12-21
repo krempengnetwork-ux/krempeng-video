@@ -5836,5 +5836,21 @@
       "matikan fitur tanpa deploy",
       "null pointer outage"
     ]
+  },
+  "2027-01-12_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/480.mp4",
+    "title": "CVE-2026 Itu Kode Apa? Cara Tahu Celah Mana yang Harus Dikejar",
+    "description": "CVE adalah nomor identitas celah keamanan: tahun didaftarkan dan nomor urut. Jumlahnya di 2026 sudah lewat 100 ribu, jadi utamakan yang alatnya lo punya, terbuka ke internet, dan sudah dieksploitasi.\n\nSudah coba cari merek router lo ditambah kata CVE? Muncul berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CVE #CelahKeamanan #UpdateRouter",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cve adalah",
+      "arti nomor cve",
+      "prioritas patch keamanan",
+      "cek cve router",
+      "celah keamanan 2026"
+    ]
   }
 }

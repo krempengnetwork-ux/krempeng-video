@@ -432,7 +432,7 @@ Total di jadwal: **322 video**. Tekan judul untuk menonton.
 | 07.00 | [Web Salah Nebak Kota Lo? Ini Alasan Lokasi IP Sering Meleset](https://www.youtube.com/watch?v=jShlLShrUYg) |
 | 07.01 | [Muncul Kirim Ulang Formulir? Hati-hati, Pesanan Bisa Dobel](https://www.youtube.com/watch?v=i9sT6W7ahcA) |
 | 07.02 | [Cadangan Chat WhatsApp Belum Tentu Terkunci, Nyalakan Ini](https://www.youtube.com/watch?v=sXAkb_1Zlzs) |
-| 07.03 | [1.000 Orang IT Ditanya: AI Boleh Ubah Jaringan Sendiri?](video/463.mp4) |
+| 07.03 | [1.000 Orang IT Ditanya: AI Boleh Ubah Jaringan Sendiri?](https://www.youtube.com/watch?v=Il5-jbG89v4) |
 | 08.00 | [WiFi 5 GHz Hilang Sendiri? Bisa Jadi Router Lo Dengar Radar](https://www.youtube.com/watch?v=GjZ2mUHabAY) |
 
 ## Sabtu, 09-01-2027

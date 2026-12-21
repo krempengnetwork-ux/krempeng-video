@@ -78,7 +78,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - WebSocket: chat masuk tanpa refresh
 - Server-Sent Events: teks jawaban AI muncul sedikit-sedikit
 - WebRTC: video call yang bisa langsung antar perangkat
-- STUN dan TURN: cari jalan di balik NAT
+- STUN dan TURN: cari jalan di balik NAT (sudah dibuat, video 490)
 - Streaming video ganti kualitas sendiri: adaptive bitrate (sudah dibuat, video 446)
 - HTTP/2 multiplexing: satu jalan banyak kiriman (sudah dibuat, video 484)
 - Kompresi: kenapa file teks dikirim lebih kecil (sudah dibuat, video 447)
@@ -97,10 +97,10 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Kunci terlanjur tersebar: langkah pertama yang benar (sudah dibuat, video 464)
 - Rate limit: kenapa API membatasi
 - Idempotent: tombol bayar ketekan dua kali
-- Pagination: data sejuta baris nggak dikirim sekaligus
+- Pagination: data sejuta baris nggak dikirim sekaligus (sudah dibuat, video 487)
 - MQTT: bahasa hemat alat rumah pintar
 - Antrean pesan: pesanan ramai nggak hilang
-- Protobuf vs JSON: ukuran dan kecepatan
+- Protobuf vs JSON: ukuran dan kecepatan (sudah dibuat, video 494)
 
 ## D. Otomasi jaringan
 - Kenapa teknisi jaringan sekarang belajar Python
@@ -270,23 +270,23 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Uji beban di server sendiri sebelum promo: yang dilihat apa
 - Feature flag: mematikan satu fitur tanpa pasang ulang (sudah dibuat, video 479)
 - Object storage vs harddisk server: foto pengguna taruh di mana
-- Jadwal perawatan: cara ngabarin orang sebelum internet dimatikan
+- Jadwal perawatan: cara ngabarin orang sebelum internet dimatikan (sudah dibuat, video 496)
 - Ganti giliran jaga malam: catatan serah terima yang cukup
 - Baca changelog sebelum update: tiga kata yang dicari
 - Contoh laporan gangguan satu halaman buat bos yang bukan orang IT
 
 ## N. Tambahan 21-12-2026 (belum dibuat)
-- Satu catatan DNS kosong bikin ribuan aplikasi mati: dua petugas otomatis saling mendahului (gangguan AWS Oktober 2025, beda dari video 448 dan 479)
+- Satu catatan DNS kosong bikin ribuan aplikasi mati: dua petugas otomatis saling mendahului (gangguan AWS Oktober 2025, beda dari video 448 dan 479) (sudah dibuat, video 492)
 - Android 17: operator bisa mematikan 2G dari awal, apa artinya buat HP lama (beda dari video 125; cek operator Indonesia dulu)
 - Google minta aplikasi menjelaskan kenapa butuh lokasi mulai Januari 2027 (cek pengumuman resmi Google Play)
-- Baterai menara seluler: kenapa sinyal HP ikut hilang beberapa jam setelah listrik padam
-- HTTP keep-alive: kenapa buka halaman kedua lebih cepat dari yang pertama
-- dig +trace: siapa saja yang ditanya sebelum alamat web ketemu
-- HSTS: kenapa ngetik alamat tanpa https tetap aman di sebagian web
-- Domain lupa diperpanjang: apa yang terjadi hari demi hari (cek kebijakan PANDI terbaru)
+- Baterai menara seluler: kenapa sinyal HP ikut hilang beberapa jam setelah listrik padam (sudah dibuat, video 488)
+- HTTP keep-alive: kenapa buka halaman kedua lebih cepat dari yang pertama (sudah dibuat, video 495)
+- dig +trace: siapa saja yang ditanya sebelum alamat web ketemu (sudah dibuat, video 493)
+- HSTS: kenapa ngetik alamat tanpa https tetap aman di sebagian web (sudah dibuat, video 491)
+- Domain lupa diperpanjang: apa yang terjadi hari demi hari (cek kebijakan PANDI terbaru) (sudah dibuat, video 489)
 - Object storage vs harddisk server: foto pengguna taruh di mana
-- Jadwal perawatan: contoh pesan ke karyawan sebelum internet dimatikan
-- Pagination: kenapa data sejuta baris nggak dikirim sekaligus
-- Protobuf vs JSON: ukuran datanya dihitung langsung di Python
-- STUN dan TURN: kenapa video call kadang lewat server, kadang langsung
+- Jadwal perawatan: contoh pesan ke karyawan sebelum internet dimatikan (sudah dibuat, video 496)
+- Pagination: kenapa data sejuta baris nggak dikirim sekaligus (sudah dibuat, video 487)
+- Protobuf vs JSON: ukuran datanya dihitung langsung di Python (sudah dibuat, video 494)
+- STUN dan TURN: kenapa video call kadang lewat server, kadang langsung (sudah dibuat, video 490)
 - Kabel udara semrawut dirapikan: yang perlu disiapkan pelanggan waktu provider memindah jalur

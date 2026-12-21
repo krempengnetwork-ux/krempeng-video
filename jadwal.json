@@ -5802,5 +5802,21 @@
       "hemat kuota streaming",
       "360p vs 720p"
     ]
+  },
+  "2027-01-12_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/478.mp4",
+    "title": "curl -v: Lihat Percakapan Browser dan Server yang Tersembunyi",
+    "description": "Perintah curl -v menampilkan permintaan yang lo kirim dan jawaban server, termasuk kode 200 atau 404. Berguna untuk membedakan server diam, menolak, atau salah alamat. Contohnya memakai server di laptop sendiri.\n\nWeb apa yang error-nya mau lo bongkar pakai curl?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#curl #HTTPDasar #PerintahTerminal",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "curl -v artinya",
+      "cara baca http header",
+      "cek error web pakai curl",
+      "404 file not found",
+      "server python lokal"
+    ]
   }
 }

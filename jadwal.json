@@ -5297,6 +5297,22 @@
       "beda 5g dan 6g"
     ]
   },
+  "2027-01-06_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/455.mp4",
+    "title": "IPv4 vs IPv6 Balapan Tiap Lo Buka Web, Siapa yang Dipakai?",
+    "description": "Browser mencoba IPv6 lebih dulu, dan kalau dalam sekitar 250 milidetik belum tersambung, IPv4 ikut mencoba. Cara ini bernama Happy Eyeballs. Efeknya, IPv6 yang rusak di rumah sering nggak ketahuan, jadi tes dengan ping -6.\n\nCoba ping -6 di rumah lo, dibalas atau gagal?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HappyEyeballs #IPv6 #BrowserTips",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "happy eyeballs adalah",
+      "ipv6 rusak web lambat",
+      "ping -6",
+      "browser pilih ipv4 atau ipv6",
+      "tes ipv6 di rumah"
+    ]
+  },
   "2027-01-06_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/156.mp4",
     "title": "Diminta Share Screen Sama Orang Bank? Tutup Teleponnya",

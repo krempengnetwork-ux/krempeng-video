@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **318 video**. Tekan judul untuk menonton.
+Total di jadwal: **319 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -431,6 +431,7 @@ Total di jadwal: **318 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Web Salah Nebak Kota Lo? Ini Alasan Lokasi IP Sering Meleset](https://www.youtube.com/watch?v=jShlLShrUYg) |
 | 07.01 | [Muncul Kirim Ulang Formulir? Hati-hati, Pesanan Bisa Dobel](video/461.mp4) |
+| 07.02 | [Cadangan Chat WhatsApp Belum Tentu Terkunci, Nyalakan Ini](video/462.mp4) |
 | 08.00 | [WiFi 5 GHz Hilang Sendiri? Bisa Jadi Router Lo Dengar Radar](https://www.youtube.com/watch?v=GjZ2mUHabAY) |
 
 ## Sabtu, 09-01-2027

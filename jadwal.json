@@ -5694,5 +5694,21 @@
     ],
     "youtube": "ZfIUwbNRnDk",
     "diunggah": "2026-12-18"
+  },
+  "2027-01-11_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/472.mp4",
+    "title": "Round Robin Dijelasin Pakai Tiga Dapur dan 4 Baris Python",
+    "description": "Round robin membagi permintaan bergiliran ke beberapa server. Jumlahnya adil, tapi beratnya belum tentu, jadi ada cara lain yang memilih antrean terpendek. Server yang mati harus dilewati dulu.\n\nKalau lo yang bagi pesanan, pilih digilir atau lihat antrean?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LoadBalancer #RoundRobin #BelajarPython",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "round robin adalah",
+      "load balancer cara kerja",
+      "least connection",
+      "itertools cycle",
+      "bagi beban server"
+    ]
   }
 }

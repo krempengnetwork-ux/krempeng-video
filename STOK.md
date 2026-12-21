@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **328 video**. Tekan judul untuk menonton.
+Total di jadwal: **329 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -454,3 +454,9 @@ Total di jadwal: **328 video**. Tekan judul untuk menonton.
 | 07.02 | [Tanda Tangan di PDF Cuma Gambar? Begini Cara Cek yang Asli](https://www.youtube.com/watch?v=Kz-BiXyyexY) |
 | 07.03 | [Baterai Sensor WiFi Cepat Habis? Cari Tulisan TWT Sebelum Beli](video/471.mp4) |
 | 08.00 | [Kabel LAN CCA vs Tembaga Murni: Kenapa yang Murah Berisiko](https://www.youtube.com/watch?v=ZfIUwbNRnDk) |
+
+## Senin, 11-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Round Robin Dijelasin Pakai Tiga Dapur dan 4 Baris Python](video/472.mp4) |

@@ -5966,5 +5966,21 @@
     ],
     "youtube": "njBzfohPzj0",
     "diunggah": "2026-12-21"
+  },
+  "2027-01-14_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/487.mp4",
+    "title": "Kenapa Postingan yang Sama Muncul Dua Kali Waktu Scroll?",
+    "description": "Aplikasi mengambil isi per halaman dengan cara melewati sejumlah baris. Kalau ada postingan baru masuk di tengah jalan, semua bergeser dan satu isi terulang. Solusinya melanjutkan dari nomor terakhir, bukan dari posisi.\n\nAplikasi apa yang paling sering kasih lo postingan dobel?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Pagination #SQL #BelajarDatabase",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "postingan muncul dua kali",
+      "offset pagination",
+      "cursor pagination",
+      "limit offset sql",
+      "data dobel api"
+    ]
   }
 }

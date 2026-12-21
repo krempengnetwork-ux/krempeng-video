@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **343 video**. Tekan judul untuk menonton.
+Total di jadwal: **344 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -484,3 +484,9 @@ Total di jadwal: **343 video**. Tekan judul untuk menonton.
 | 07.02 | [HTTP/2 vs HTTP/1.1: Kenapa Gambar Besar Nggak Bikin Tombol Nunggu](https://www.youtube.com/watch?v=rU317IbSrZg) |
 | 07.03 | [SD-WAN Buat Kantor Cabang: Internet Kedua Jangan Cuma Nganggur](https://www.youtube.com/watch?v=uiPP6YaFUXQ) |
 | 07.04 | [Roaming di Luar Negeri Lemot? Data Lo Mungkin Pulang Dulu](https://www.youtube.com/watch?v=njBzfohPzj0) |
+
+## Kamis, 14-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Kenapa Postingan yang Sama Muncul Dua Kali Waktu Scroll?](video/487.mp4) |

@@ -5011,6 +5011,22 @@
       "web luar negeri lambat"
     ]
   },
+  "2027-01-03_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/442.mp4",
+    "title": "Invoice Masuk Folder Spam? Cek SPF, DKIM, dan DMARC Domain Lo",
+    "description": "Email dari domain sendiri sering dianggap spam karena penerima nggak bisa memastikan pengirimnya asli. Pasang SPF, DKIM, dan DMARC di DNS, lalu tes dengan mengirim ke Gmail dan buka Tampilkan yang asli.\n\nEmail usaha lo pakai domain sendiri? Tiga-tiganya sudah PASS atau ada yang gagal?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DMARC #EmailBisnis #DNS",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "email masuk spam",
+      "spf dkim dmarc",
+      "setting email domain",
+      "email bisnis masuk spam",
+      "tampilkan yang asli gmail"
+    ]
+  },
   "2027-01-03_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/153.mp4",
     "title": "Akun Dibajak Padahal OTP Nyala? Kenali Pencurian Sesi Login",

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **298 video**. Tekan judul untuk menonton.
+Total di jadwal: **299 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -381,6 +381,7 @@ Total di jadwal: **298 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Villa Murah tapi Minta DP ke Rekening Pribadi? Cek Ini Dulu](https://www.youtube.com/watch?v=5X3WGHIiRd0) |
 | 07.01 | [TCP Slow Start: Kenapa File Kecil Nggak Pernah Ngebut?](video/441.mp4) |
+| 07.02 | [Invoice Masuk Folder Spam? Cek SPF, DKIM, dan DMARC Domain Lo](video/442.mp4) |
 | 08.00 | [Akun Dibajak Padahal OTP Nyala? Kenali Pencurian Sesi Login](https://www.youtube.com/watch?v=d-E9qxspMEU) |
 
 ## Senin, 04-01-2027

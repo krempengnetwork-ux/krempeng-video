@@ -18,5 +18,8 @@
  "thumbnail": "../dongeng/ep19.jpg",
  "publishAt": "2027-01-04T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": false
+ "madeForKids": false,
+ "youtube": "qfXzfVufcfo",
+ "mfk_ok": false,
+ "thumbnail_ok": true
 }

@@ -449,6 +449,6 @@ Total di jadwal: **326 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Sinyal HP Hilang Mendadak? Bisa Jadi Nomor Lo Dibajak SIM Swap](video/468.mp4) |
+| 07.00 | [Sinyal HP Hilang Mendadak? Bisa Jadi Nomor Lo Dibajak SIM Swap](https://www.youtube.com/watch?v=2neOvzXVolw) |
 | 07.01 | [Pindah Server Web Tanpa Nyasar: Turunkan TTL DNS Sehari Sebelumnya](video/469.mp4) |
 | 08.00 | [Kabel LAN CCA vs Tembaga Murni: Kenapa yang Murah Berisiko](https://www.youtube.com/watch?v=ZfIUwbNRnDk) |

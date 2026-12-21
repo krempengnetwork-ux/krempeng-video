@@ -5565,6 +5565,22 @@
       "peringatan pelacak asing"
     ]
   },
+  "2027-01-09_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/467.mp4",
+    "title": "IDS vs IPS: Kamera yang Teriak atau Satpam yang Nutup Pintu",
+    "description": "IDS memantau lalu lintas dan memberi peringatan, sedangkan IPS berdiri di jalur dan langsung memblokir. IPS yang salah tebak bisa menghentikan kasir, jadi mulai dari mode pantau, benahi alarm palsu, lalu aktifkan blokir bertahap.\n\nBuat toko kecil, lo lebih butuh yang teriak atau yang langsung nutup?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IDSvsIPS #KeamananJaringan #Firewall",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "beda ids dan ips",
+      "intrusion detection system",
+      "alarm palsu ips",
+      "keamanan jaringan toko",
+      "mode pantau ips"
+    ]
+  },
   "2027-01-09_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/159.mp4",
     "title": "WiFi Lemot Waktu Colok Harddisk USB 3? Ini Penyebabnya",

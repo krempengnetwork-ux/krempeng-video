@@ -5744,5 +5744,21 @@
       "link local ipv6",
       "ipv6 laptop"
     ]
+  },
+  "2027-01-11_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/475.mp4",
+    "title": "CSV vs JSON: Nomor HP Hilang Nol Depannya, Pilih yang Mana?",
+    "description": "CSV lebih ringan karena judul kolom ditulis sekali: 1.000 baris yang sama 11 ribu byte dibanding 34 ribu byte JSON. Tapi angka nol di depan bisa hilang saat CSV dibuka di Excel, sedangkan JSON menandai teks dan menampung data bertingkat.\n\nData apa yang pernah rusak gara-gara dibuka di Excel?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CSVvsJSON #OlahData #TipsExcel",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "csv vs json",
+      "nol di depan hilang excel",
+      "format data api",
+      "json bertingkat",
+      "ekspor data pelanggan"
+    ]
   }
 }

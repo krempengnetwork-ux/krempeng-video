@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **321 video**. Tekan judul untuk menonton.
+Total di jadwal: **322 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -440,6 +440,7 @@ Total di jadwal: **321 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [API Key Telanjur Masuk GitHub? Menghapus Kodenya Belum Cukup](video/464.mp4) |
+| 07.01 | [Aplikasi Sudah Ditutup, Kok Notifikasi Chat Tetap Masuk?](video/465.mp4) |
 | 08.00 | [WiFi Lemot Waktu Colok Harddisk USB 3? Ini Penyebabnya](https://www.youtube.com/watch?v=B2gFoVACGog) |
 
 ## Minggu, 10-01-2027

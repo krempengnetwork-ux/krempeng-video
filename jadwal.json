@@ -5531,6 +5531,22 @@
       "secret leak"
     ]
   },
+  "2027-01-09_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/465.mp4",
+    "title": "Aplikasi Sudah Ditutup, Kok Notifikasi Chat Tetap Masuk?",
+    "description": "Di kebanyakan Android, satu sambungan milik layanan Google dipakai bersama semua aplikasi untuk menerima notifikasi, jadi baterai lebih hemat. Kalau notifikasi telat, cek hemat baterai, izin notifikasi, dan jalur di WiFi.\n\nAplikasi apa di HP lo yang notifikasinya paling sering telat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NotifikasiHP #PushNotification #Android",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "notifikasi whatsapp telat",
+      "cara kerja push notification",
+      "fcm android",
+      "notifikasi tidak masuk di wifi",
+      "hemat baterai notifikasi"
+    ]
+  },
   "2027-01-09_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/159.mp4",
     "title": "WiFi Lemot Waktu Colok Harddisk USB 3? Ini Penyebabnya",

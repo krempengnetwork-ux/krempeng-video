@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **324 video**. Tekan judul untuk menonton.
+Total di jadwal: **325 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -449,4 +449,5 @@ Total di jadwal: **324 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
+| 07.00 | [Sinyal HP Hilang Mendadak? Bisa Jadi Nomor Lo Dibajak SIM Swap](video/468.mp4) |
 | 08.00 | [Kabel LAN CCA vs Tembaga Murni: Kenapa yang Murah Berisiko](https://www.youtube.com/watch?v=ZfIUwbNRnDk) |

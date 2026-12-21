@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **333 video**. Tekan judul untuk menonton.
+Total di jadwal: **334 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -464,3 +464,9 @@ Total di jadwal: **333 video**. Tekan judul untuk menonton.
 | 07.02 | [Alamat IPv6 di ipconfig Banyak Banget? Kenali fe80 dan Temporary](https://www.youtube.com/watch?v=ayeaQebB02c) |
 | 07.03 | [CSV vs JSON: Nomor HP Hilang Nol Depannya, Pilih yang Mana?](https://www.youtube.com/watch?v=BH-P_yxb9PQ) |
 | 07.04 | [Listrik Padam dan Internet Lemot Barengan, Belum Tentu Satu Sebab](https://www.youtube.com/watch?v=cRvXEcrpvlg) |
+
+## Selasa, 12-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Kuota 1 GB Cukup Buat Nonton Berapa Menit? Ini Hitungannya](video/477.mp4) |

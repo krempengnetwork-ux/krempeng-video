@@ -5818,5 +5818,21 @@
       "404 file not found",
       "server python lokal"
     ]
+  },
+  "2027-01-12_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/479.mp4",
+    "title": "Satu Kolom Kosong Bikin Cloud Sedunia Tumbang: Gunanya Feature Flag",
+    "description": "Pada Juni 2025, kode tanpa saklar pengaman langsung mati di semua wilayah karena data kosong. Feature flag membuat fitur baru terpasang tapi mati, dinyalakan bertahap, dan bisa dimatikan tanpa pasang ulang.\n\nFitur apa di aplikasi lo yang paling butuh saklar darurat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#FeatureFlag #DevOps #RilisAplikasi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "feature flag adalah",
+      "rilis bertahap aplikasi",
+      "gangguan cloud juni 2025",
+      "matikan fitur tanpa deploy",
+      "null pointer outage"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **335 video**. Tekan judul untuk menonton.
+Total di jadwal: **336 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -471,3 +471,4 @@ Total di jadwal: **335 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Kuota 1 GB Cukup Buat Nonton Berapa Menit? Ini Hitungannya](video/477.mp4) |
 | 07.01 | [curl -v: Lihat Percakapan Browser dan Server yang Tersembunyi](video/478.mp4) |
+| 07.02 | [Satu Kolom Kosong Bikin Cloud Sedunia Tumbang: Gunanya Feature Flag](video/479.mp4) |

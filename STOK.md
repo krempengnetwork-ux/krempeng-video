@@ -382,14 +382,14 @@ Total di jadwal: **302 video**. Tekan judul untuk menonton.
 | 07.00 | [Villa Murah tapi Minta DP ke Rekening Pribadi? Cek Ini Dulu](https://www.youtube.com/watch?v=5X3WGHIiRd0) |
 | 07.01 | [TCP Slow Start: Kenapa File Kecil Nggak Pernah Ngebut?](https://www.youtube.com/watch?v=WYMspBMsCv0) |
 | 07.02 | [Invoice Masuk Folder Spam? Cek SPF, DKIM, dan DMARC Domain Lo](https://www.youtube.com/watch?v=EZ0ubPNk_do) |
-| 07.03 | [Anycast: Satu Alamat 1.1.1.1 Dijawab Server di Ratusan Kota](video/443.mp4) |
+| 07.03 | [Anycast: Satu Alamat 1.1.1.1 Dijawab Server di Ratusan Kota](https://www.youtube.com/watch?v=LVZSMkFrTLk) |
 | 08.00 | [Akun Dibajak Padahal OTP Nyala? Kenali Pencurian Sesi Login](https://www.youtube.com/watch?v=d-E9qxspMEU) |
 
 ## Senin, 04-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Colok Kabel ke Switch Kantor, Kok Baru Jalan 30 Detik Kemudian?](video/444.mp4) |
+| 07.00 | [Colok Kabel ke Switch Kantor, Kok Baru Jalan 30 Detik Kemudian?](https://www.youtube.com/watch?v=kWbZmthNORo) |
 | 07.01 | [Hapus Cache atau Cookie? Salah Pilih, Semua Akun Ikut Logout](video/445.mp4) |
 | 08.00 | [Wajib Ganti Password Tiap 3 Bulan? Aturan Barunya Beda](https://www.youtube.com/watch?v=yu49zxLep5s) |
 

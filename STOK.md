@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **307 video**. Tekan judul untuk menonton.
+Total di jadwal: **308 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -402,6 +402,7 @@ Total di jadwal: **307 video**. Tekan judul untuk menonton.
 | 07.00 | [Cloud Mati 5 Jam Gara-gara Robot Perawatan: Pelajaran buat Skrip Lo](video/448.mp4) |
 | 07.01 | [Tes Mata: 2 Alamat Web Ini Kembar, tapi Salah Satunya Palsu](video/449.mp4) |
 | 07.02 | [Router Kantor Mati tapi Rapat Jalan Terus: Begini Cara Kerja VRRP](video/450.mp4) |
+| 07.03 | [Port 50 Ribuan di netstat Itu Apa? Kenalan Sama Port Sementara](video/451.mp4) |
 | 08.00 | [VPN Gratis Bisa Menjual Internet Lo? Ini Cara Kerjanya](https://www.youtube.com/watch?v=8mXFXgdGr_Y) |
 
 ## Rabu, 06-01-2027

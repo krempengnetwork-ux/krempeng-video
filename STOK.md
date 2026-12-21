@@ -441,8 +441,8 @@ Total di jadwal: **324 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [API Key Telanjur Masuk GitHub? Menghapus Kodenya Belum Cukup](https://www.youtube.com/watch?v=IQwUDx1ZqFw) |
 | 07.01 | [Aplikasi Sudah Ditutup, Kok Notifikasi Chat Tetap Masuk?](https://www.youtube.com/watch?v=qVOt9cRM61U) |
-| 07.02 | [Pelacak Barang Tanpa GPS dan SIM: Kok Bisa Ketemu Lokasinya?](video/466.mp4) |
-| 07.03 | [IDS vs IPS: Kamera yang Teriak atau Satpam yang Nutup Pintu](video/467.mp4) |
+| 07.02 | [Pelacak Barang Tanpa GPS dan SIM: Kok Bisa Ketemu Lokasinya?](https://www.youtube.com/watch?v=n9u7HfZw9pM) |
+| 07.03 | [IDS vs IPS: Kamera yang Teriak atau Satpam yang Nutup Pintu](https://www.youtube.com/watch?v=559iDRnjqk0) |
 | 08.00 | [WiFi Lemot Waktu Colok Harddisk USB 3? Ini Penyebabnya](https://www.youtube.com/watch?v=B2gFoVACGog) |
 
 ## Minggu, 10-01-2027

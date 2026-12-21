@@ -26,7 +26,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Socket itu apa: colokan tempat aplikasi ngobrol
 - Server 6 baris di laptop sendiri pakai Python
 - bind, listen, accept: tiga langkah server siap nerima tamu
-- Kenapa client nggak perlu milih port sendiri (port sementara)
+- Kenapa client nggak perlu milih port sendiri (port sementara) (sudah dibuat, video 451)
 - "Address already in use": kenapa server nggak bisa nyala lagi
 - 127.0.0.1 vs 0.0.0.0: kenapa aplikasi cuma kebuka di laptop sendiri
 - localhost bisa, dari HP nggak bisa: tiga hal yang dicek
@@ -51,7 +51,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Soket Unix: ngobrol antar aplikasi tanpa lewat jaringan
 - Modul ipaddress Python: ngitung subnet tanpa salah
 - getaddrinfo: satu nama bisa punya banyak alamat
-- Happy Eyeballs: lomba IPv4 dan IPv6 waktu buka web
+- Happy Eyeballs: lomba IPv4 dan IPv6 waktu buka web (sudah dibuat, video 455)
 - Bikin program cek internet hidup atau mati sederhana
 - Soket dengan QUIC: apa yang beda dari TCP dan UDP
 - Checksum: cara tahu data rusak di jalan
@@ -59,7 +59,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 ## B. Cara kerja TCP dan web
 - Nomor urut TCP: paket datang acak, kok filenya rapi
 - Jendela TCP: kenapa jarak jauh bikin download nggak maksimal
-- Slow start: kenapa download pelan dulu baru kencang
+- Slow start: kenapa download pelan dulu baru kencang (sudah dibuat, video 441)
 - Congestion control: jalan macet, semua ngerem bareng
 - Bufferbloat: ping naik pas ada yang upload
 - L4S: usaha baru menurunkan antrean internet
@@ -70,18 +70,18 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Kode 200, 301, 404, 500: cara web ngasih tahu masalah
 - 502, 503, 504: siapa yang salah sebenarnya
 - 429 Too Many Requests: kenapa lo disuruh pelan
-- GET vs POST: beda minta dan ngirim
+- GET vs POST: beda minta dan ngirim (sudah dibuat, video 461)
 - Header HTTP: catatan kecil di tiap permintaan
 - Cookie vs token: cara web ingat lo
-- Cache browser: kenapa web lama masih muncul
+- Cache browser: kenapa web lama masih muncul (sudah dibuat, video 445)
 - CORS: error yang bikin pemula pusing
 - WebSocket: chat masuk tanpa refresh
 - Server-Sent Events: teks jawaban AI muncul sedikit-sedikit
 - WebRTC: video call yang bisa langsung antar perangkat
 - STUN dan TURN: cari jalan di balik NAT
-- Streaming video ganti kualitas sendiri: adaptive bitrate
-- HTTP/2 multiplexing: satu jalan banyak kiriman
-- Kompresi: kenapa file teks dikirim lebih kecil
+- Streaming video ganti kualitas sendiri: adaptive bitrate (sudah dibuat, video 446)
+- HTTP/2 multiplexing: satu jalan banyak kiriman (sudah dibuat, video 484)
+- Kompresi: kenapa file teks dikirim lebih kecil (sudah dibuat, video 447)
 - robots.txt dan bot AI: papan izin di depan web
 - Apa isi sertifikat web dan siapa yang tanda tangan
 - Encrypted Client Hello: nyembunyiin nama web yang dituju
@@ -93,8 +93,8 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - JSON: kenapa satu koma bisa bikin error
 - YAML: kenapa spasi bisa bikin sistem gagal
 - Webhook vs polling: dikabari atau nanya terus
-- Kunci API jangan ditaruh di kode: simpan di mana
-- Kunci terlanjur tersebar: langkah pertama yang benar
+- Kunci API jangan ditaruh di kode: simpan di mana (sudah dibuat, video 464)
+- Kunci terlanjur tersebar: langkah pertama yang benar (sudah dibuat, video 464)
 - Rate limit: kenapa API membatasi
 - Idempotent: tombol bayar ketekan dua kali
 - Pagination: data sejuta baris nggak dikirim sekaligus
@@ -129,13 +129,13 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 ## E. Linux dan alat terminal
 - ip a, ip r: ganti ifconfig yang lama
 - ss: lihat port yang terbuka di komputer sendiri
-- curl -v: lihat percakapan browser dan server
+- curl -v: lihat percakapan browser dan server (sudah dibuat, video 478)
 - dig: baca jawaban DNS baris per baris
 - mtr: ping dan traceroute jadi satu
 - iperf3: ukur kecepatan dalam rumah tanpa internet
 - tcpdump di komputer sendiri: filter yang paling berguna
 - Wireshark: baca satu koneksi dari awal sampai tutup
-- SSH key: masuk server tanpa ngetik password
+- SSH key: masuk server tanpa ngetik password (sudah dibuat, video 481)
 - scp, rsync, sftp: pilih yang mana buat mindahin file
 - netcat: tes port di komputer sendiri
 - File hosts: ganti alamat sebelum tanya DNS
@@ -148,19 +148,19 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Default route: jalan terakhir kalau nggak tahu (sudah dibuat, 21-12-2026)
 - OSPF: semua router punya peta yang sama
 - BGP komunitas: label kecil penentu jalur
-- Anycast: satu alamat, banyak lokasi
-- VRRP: gateway cadangan langsung gantiin
-- STP: kenapa port switch baru nyala setelah beberapa detik
+- Anycast: satu alamat, banyak lokasi (sudah dibuat, video 443)
+- VRRP: gateway cadangan langsung gantiin (sudah dibuat, video 450)
+- STP: kenapa port switch baru nyala setelah beberapa detik (sudah dibuat, video 444)
 - LACP: dua kabel jadi satu jalur
 - VXLAN: VLAN yang bisa lewat antar gedung
 - Spine-leaf: bentuk jaringan pusat data
 - Jaringan buat AI: kenapa antar GPU butuh jalur khusus
-- SD-WAN: pilih jalur per aplikasi
+- SD-WAN: pilih jalur per aplikasi (sudah dibuat, video 485)
 - SASE: pengaman pindah dari kantor ke cloud
 - CIDR: cara baca /24 tanpa hafalan
 - Bagi satu jaringan jadi empat: hitung bareng
 - IPv6 SLAAC: alat bikin alamat sendiri
-- Alamat link-local fe80: selalu ada, jangan panik
+- Alamat link-local fe80: selalu ada, jangan panik (sudah dibuat, video 474)
 - Dual stack vs NAT64: dua jalan ke IPv6
 - DHCP relay: satu server buat banyak VLAN
 - DHCP snooping: cegah pembagi IP palsu
@@ -168,40 +168,40 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 
 ## G. Nirkabel dan seluler
 - CSMA/CA: kenapa WiFi harus gantian ngomong
-- Hidden node: dua HP nggak saling dengar
+- Hidden node: dua HP nggak saling dengar (sudah dibuat, video 453)
 - Airtime: satu HP lambat bikin semua nunggu (sudah dibuat, 21-12-2026)
-- Target Wake Time: alat pintar baterainya awet
+- Target Wake Time: alat pintar baterainya awet (sudah dibuat, video 471)
 - DFS: kenapa WiFi 5 GHz tiba-tiba pindah channel
 - Antena banyak: bukan berarti lebih jauh
 - Roaming 802.11k, v, r: pindah titik tanpa putus
-- OpenRoaming: WiFi umum tanpa halaman login
+- OpenRoaming: WiFi umum tanpa halaman login (sudah dibuat, video 483)
 - Carrier aggregation: 4G gabungin beberapa jalur
 - Network slicing 5G: satu jaringan banyak jalur khusus
 - HP langsung ke satelit: sampai mana kemampuannya
-- 6G: yang sudah pasti dan yang masih rencana
+- 6G: yang sudah pasti dan yang masih rencana (sudah dibuat, video 454)
 - WiFi HaLow dan LoRa: jauh tapi pelan
 - Bluetooth vs WiFi: kenapa bisa saling ganggu
-- UWB: cari barang sampai hitungan sentimeter
+- UWB: cari barang sampai hitungan sentimeter (sudah dibuat, video 466)
 
 ## H. Keamanan buat bertahan
 - Hash vs enkripsi: beda dan kenapa password di-hash
 - Garam di password: kenapa password sama hasilnya beda (sudah dibuat, 21-12-2026)
-- Kunci publik dan privat: gembok yang boleh disebar
-- Tanda tangan digital: bukan gambar tanda tangan
+- Kunci publik dan privat: gembok yang boleh disebar (sudah dibuat, video 481)
+- Tanda tangan digital: bukan gambar tanda tangan (sudah dibuat, video 470)
 - Zero trust: di dalam kantor pun dicek
 - Segmentasi: satu laptop kena, yang lain selamat
-- SPF, DKIM, DMARC: cegah orang ngaku jadi email kantor lo
+- SPF, DKIM, DMARC: cegah orang ngaku jadi email kantor lo (sudah dibuat, video 442)
 - DNS filtering: nyaring situs berbahaya di rumah
-- IDS vs IPS: alarm atau penjaga pintu
+- IDS vs IPS: alarm atau penjaga pintu (sudah dibuat, video 467)
 - Honeypot: umpan buat kenal serangan
 - Log disimpan di tempat lain: kenapa penting
 - SBOM: daftar bahan sebuah aplikasi
 - Serangan rantai pasok: paket kode populer disusupi
-- Typosquatting: salah ketik nama paket atau web
+- Typosquatting: salah ketik nama paket atau web (sudah dibuat, video 449)
 - Password manager: kenapa satu kunci utama lebih aman
 - Kebocoran data: langkah 10 menit pertama
 - Infostealer: kenapa sesi login bisa dicuri
-- Ransomware: kenapa backup harus terpisah
+- Ransomware: kenapa backup harus terpisah (sudah dibuat, video 452)
 
 ## I. Server, cloud, dan operasional
 - Serverless: servernya tetap ada
@@ -252,7 +252,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - NTLM dimatikan di Windows: folder kantor dan printer lama yang bisa kena (cek pengumuman Microsoft)
 - Target kecepatan internet rumah dari Komdigi vs kenyataan di rumah (angka cepat berubah, bahas cara ngukurnya)
 - Deteksi penipuan di aplikasi Telepon dan Pesan Google: sudah ada di Indonesia atau belum (cek halaman bantuan)
-- JSON vs CSV: kapan pakai yang mana
+- JSON vs CSV: kapan pakai yang mana (sudah dibuat, video 475)
 
 ## M. Tambahan 18-12-2026 (belum dibuat)
 - Scam Detection di aplikasi Telepon Google: sudah ada di sebagian Pixel di Indonesia, apa yang dicek (blog.google, Desember 2026)
@@ -268,9 +268,25 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 ## M. Tambahan 18-12-2026 (belum dibuat; ide bagian I dan K di atas sudah dipakai video 401-428)
 - Snapshot bukan backup: kapan dipakai, kapan bahaya (cek dokumentasi pembuat VM)
 - Uji beban di server sendiri sebelum promo: yang dilihat apa
-- Feature flag: mematikan satu fitur tanpa pasang ulang
+- Feature flag: mematikan satu fitur tanpa pasang ulang (sudah dibuat, video 479)
 - Object storage vs harddisk server: foto pengguna taruh di mana
 - Jadwal perawatan: cara ngabarin orang sebelum internet dimatikan
 - Ganti giliran jaga malam: catatan serah terima yang cukup
 - Baca changelog sebelum update: tiga kata yang dicari
 - Contoh laporan gangguan satu halaman buat bos yang bukan orang IT
+
+## N. Tambahan 21-12-2026 (belum dibuat)
+- Satu catatan DNS kosong bikin ribuan aplikasi mati: dua petugas otomatis saling mendahului (gangguan AWS Oktober 2025, beda dari video 448 dan 479)
+- Android 17: operator bisa mematikan 2G dari awal, apa artinya buat HP lama (beda dari video 125; cek operator Indonesia dulu)
+- Google minta aplikasi menjelaskan kenapa butuh lokasi mulai Januari 2027 (cek pengumuman resmi Google Play)
+- Baterai menara seluler: kenapa sinyal HP ikut hilang beberapa jam setelah listrik padam
+- HTTP keep-alive: kenapa buka halaman kedua lebih cepat dari yang pertama
+- dig +trace: siapa saja yang ditanya sebelum alamat web ketemu
+- HSTS: kenapa ngetik alamat tanpa https tetap aman di sebagian web
+- Domain lupa diperpanjang: apa yang terjadi hari demi hari (cek kebijakan PANDI terbaru)
+- Object storage vs harddisk server: foto pengguna taruh di mana
+- Jadwal perawatan: contoh pesan ke karyawan sebelum internet dimatikan
+- Pagination: kenapa data sejuta baris nggak dikirim sekaligus
+- Protobuf vs JSON: ukuran datanya dihitung langsung di Python
+- STUN dan TURN: kenapa video call kadang lewat server, kadang langsung
+- Kabel udara semrawut dirapikan: yang perlu disiapkan pelanggan waktu provider memindah jalur

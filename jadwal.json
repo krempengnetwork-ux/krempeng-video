@@ -5515,6 +5515,22 @@
     "youtube": "GjZ2mUHabAY",
     "diunggah": "2026-12-18"
   },
+  "2027-01-09_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/464.mp4",
+    "title": "API Key Telanjur Masuk GitHub? Menghapus Kodenya Belum Cukup",
+    "description": "Git menyimpan riwayat, jadi kunci rahasia yang dihapus masih ada di versi lama. Langkah pertama adalah mematikan kunci itu dan membuat yang baru, lalu simpan kunci di variabel lingkungan, bukan di dalam kode.\n\nPernah nemu kunci atau password nyasar di repo sendiri?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#APIKey #GitHub #KeamananKode",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "api key bocor github",
+      "hapus rahasia dari git",
+      "revoke api key",
+      "environment variable python",
+      "secret leak"
+    ]
+  },
   "2027-01-09_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/159.mp4",
     "title": "WiFi Lemot Waktu Colok Harddisk USB 3? Ini Penyebabnya",

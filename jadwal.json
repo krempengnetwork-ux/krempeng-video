@@ -5852,5 +5852,21 @@
       "cek cve router",
       "celah keamanan 2026"
     ]
+  },
+  "2027-01-12_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/481.mp4",
+    "title": "Masuk Server Pakai SSH Key: Mana yang Boleh Disebar, Mana Jangan",
+    "description": "ssh-keygen membuat dua file: yang berakhiran .pub adalah gembok dan boleh ditaruh di server, satunya kunci rahasia yang tetap di laptop. Beri frasa sandi, tes dari jendela kedua, baru matikan login password.\n\nServer lo masih login pakai password atau sudah pakai kunci?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SSHKey #LinuxServer #AdminServer",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ssh key adalah",
+      "ssh-keygen ed25519",
+      "public key private key",
+      "matikan password ssh",
+      "login server aman"
+    ]
   }
 }

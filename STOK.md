@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **345 video**. Tekan judul untuk menonton.
+Total di jadwal: **346 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -491,3 +491,4 @@ Total di jadwal: **345 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Kenapa Postingan yang Sama Muncul Dua Kali Waktu Scroll?](https://www.youtube.com/watch?v=DQ-o7dm-cmk) |
 | 07.01 | [Listrik Padam, Kenapa Sinyal HP Hilang Beberapa Jam Kemudian?](video/488.mp4) |
+| 07.02 | [Lupa Perpanjang Domain? Ini yang Terjadi dari Bulan ke Bulan](video/489.mp4) |

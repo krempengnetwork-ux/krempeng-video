@@ -5119,6 +5119,22 @@
       "video buram padahal internet kencang"
     ]
   },
+  "2027-01-04_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/447.mp4",
+    "title": "Zip 100 Foto Kok Ukurannya Tetap? Ini Cara Kerja Kompresi",
+    "description": "Kompresi bekerja dengan meringkas data yang berulang. Di Python, 31.000 byte teks berulang jadi 132 byte, sedangkan data acak malah bertambah. JPG dan video sudah dikompres, jadi zip hampir nggak mengecilkannya.\n\nFile apa yang pernah lo zip tapi ukurannya nggak turun sama sekali?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Kompresi #Python #ZipFile",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "kenapa zip foto tidak mengecil",
+      "cara kerja kompresi",
+      "zlib python",
+      "kecilkan ukuran foto",
+      "gzip"
+    ]
+  },
   "2027-01-04_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/154.mp4",
     "title": "Wajib Ganti Password Tiap 3 Bulan? Aturan Barunya Beda",

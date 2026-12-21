@@ -4995,6 +4995,22 @@
     "youtube": "5X3WGHIiRd0",
     "diunggah": "2026-12-21"
   },
+  "2027-01-03_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/441.mp4",
+    "title": "TCP Slow Start: Kenapa File Kecil Nggak Pernah Ngebut?",
+    "description": "TCP mulai dengan sekitar 10 paket, lalu jumlahnya dobel tiap ada balasan. File 1000 paket butuh kira-kira 7 kali bolak-balik, jadi jarak ke server lebih terasa daripada angka Mbps. Hitungannya dicoba langsung pakai Python.\n\nWeb apa yang menurut lo selalu kerasa berat padahal speedtest bagus?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SlowStart #TCP #PythonPemula",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "tcp slow start",
+      "kenapa download pelan di awal",
+      "ping vs mbps",
+      "round trip time",
+      "web luar negeri lambat"
+    ]
+  },
   "2027-01-03_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/153.mp4",
     "title": "Akun Dibajak Padahal OTP Nyala? Kenali Pencurian Sesi Login",

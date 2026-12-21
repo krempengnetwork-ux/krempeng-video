@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **309 video**. Tekan judul untuk menonton.
+Total di jadwal: **310 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -410,6 +410,7 @@ Total di jadwal: **309 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Harddisk Backup Jangan Nyolok Terus, Ransomware Bisa Ikut Masuk](video/452.mp4) |
+| 07.01 | [WiFi Kencang Dipakai Sendiri, Anjlok Dipakai Bareng? Hidden Node](video/453.mp4) |
 | 08.00 | [Diminta Share Screen Sama Orang Bank? Tutup Teleponnya](https://www.youtube.com/watch?v=Nb1Cppk5PE8) |
 
 ## Kamis, 07-01-2027

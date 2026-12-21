@@ -6102,5 +6102,21 @@
       "format biner",
       "iot data kecil"
     ]
+  },
+  "2027-01-15_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/495.mp4",
+    "title": "Skrip Python Lambat? Jangan Salaman ke Server Berkali-kali",
+    "description": "Tiap sambungan baru butuh salaman TCP dulu. Lima permintaan dengan sambungan ditutup terus mengetuk server lima kali, sedangkan sambungan yang dipakai ulang cukup sekali. Di requests, pakai satu Session.\n\nSkrip lo sudah pakai Session atau masih buka sambungan terus?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KeepAlive #PythonRequests #SkripCepat",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "requests session python",
+      "http keep alive",
+      "koneksi tcp dipakai ulang",
+      "skrip python lambat",
+      "persistent connection"
+    ]
   }
 }

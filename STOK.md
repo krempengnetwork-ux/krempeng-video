@@ -463,4 +463,4 @@ Total di jadwal: **333 video**. Tekan judul untuk menonton.
 | 07.01 | [WiFi di Pesawat Dapat Internet dari Mana? Garuda Sudah Uji Coba](https://www.youtube.com/watch?v=lZFj5xc7ulU) |
 | 07.02 | [Alamat IPv6 di ipconfig Banyak Banget? Kenali fe80 dan Temporary](https://www.youtube.com/watch?v=ayeaQebB02c) |
 | 07.03 | [CSV vs JSON: Nomor HP Hilang Nol Depannya, Pilih yang Mana?](https://www.youtube.com/watch?v=BH-P_yxb9PQ) |
-| 07.04 | [Listrik Padam dan Internet Lemot Barengan, Belum Tentu Satu Sebab](video/476.mp4) |
+| 07.04 | [Listrik Padam dan Internet Lemot Barengan, Belum Tentu Satu Sebab](https://www.youtube.com/watch?v=cRvXEcrpvlg) |

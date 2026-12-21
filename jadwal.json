@@ -6053,7 +6053,9 @@
       "max-age 31536000",
       "hsts preload",
       "http ke https otomatis"
-    ]
+    ],
+    "youtube": "sslmk9OEzbk",
+    "diunggah": "2026-12-21"
   },
   "2027-01-15_07-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/492.mp4",
@@ -6069,7 +6071,9 @@
       "dns kosong",
       "file ketimpa versi lama",
       "dynamodb outage"
-    ]
+    ],
+    "youtube": "HOLaS7otgX0",
+    "diunggah": "2026-12-21"
   },
   "2027-01-15_07-01": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/493.mp4",
@@ -6085,7 +6089,9 @@
       "root server dns",
       "authoritative name server",
       "domain tidak bisa diakses"
-    ]
+    ],
+    "youtube": "JW7qbmF_qSY",
+    "diunggah": "2026-12-21"
   },
   "2027-01-15_07-02": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/494.mp4",

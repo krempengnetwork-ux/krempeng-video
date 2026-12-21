@@ -493,13 +493,13 @@ Total di jadwal: **352 video**. Tekan judul untuk menonton.
 | 07.01 | [Listrik Padam, Kenapa Sinyal HP Hilang Beberapa Jam Kemudian?](https://www.youtube.com/watch?v=pYCeteTiSXg) |
 | 07.02 | [Lupa Perpanjang Domain? Ini yang Terjadi dari Bulan ke Bulan](https://www.youtube.com/watch?v=w7eZm656V5c) |
 | 07.03 | [Video Call Lewat Server atau Langsung? Kenalan Sama STUN dan TURN](https://www.youtube.com/watch?v=osrBtj8QBkk) |
-| 07.04 | [HSTS: Kenapa Kunjungan Kedua ke Web Bisa Lebih Aman dari Pertama](video/491.mp4) |
+| 07.04 | [HSTS: Kenapa Kunjungan Kedua ke Web Bisa Lebih Aman dari Pertama](https://www.youtube.com/watch?v=sslmk9OEzbk) |
 
 ## Jumat, 15-01-2027
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Dua Petugas Otomatis Rebutan, Catatan DNS Kosong, Aplikasi Tumbang](video/492.mp4) |
-| 07.01 | [dig +trace: Lihat 3 Pihak yang Ditanya Sebelum Web Kebuka](video/493.mp4) |
+| 07.00 | [Dua Petugas Otomatis Rebutan, Catatan DNS Kosong, Aplikasi Tumbang](https://www.youtube.com/watch?v=HOLaS7otgX0) |
+| 07.01 | [dig +trace: Lihat 3 Pihak yang Ditanya Sebelum Web Kebuka](https://www.youtube.com/watch?v=JW7qbmF_qSY) |
 | 07.02 | [Data Sensor 38 Byte Jadi 9 Byte: Bedanya JSON dan Format Biner](video/494.mp4) |
 | 07.03 | [Skrip Python Lambat? Jangan Salaman ke Server Berkali-kali](video/495.mp4) |

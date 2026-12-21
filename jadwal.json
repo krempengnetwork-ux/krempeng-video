@@ -5189,6 +5189,22 @@
       "cek link palsu"
     ]
   },
+  "2027-01-05_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/450.mp4",
+    "title": "Router Kantor Mati tapi Rapat Jalan Terus: Begini Cara Kerja VRRP",
+    "description": "VRRP membuat dua router berbagi satu alamat gateway. Router utama mengirim kabar tiap detik, dan kalau tiga kali nggak terdengar, cadangan mengambil alih dalam hitungan detik. Pastikan listrik dan internetnya juga nggak satu sumber.\n\nKalau router kantor lo dicabut sekarang, ada cadangannya atau semua berhenti?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#VRRP #RouterKantor #HighAvailability",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "vrrp adalah",
+      "router cadangan otomatis",
+      "gateway redundan",
+      "failover router kantor",
+      "high availability jaringan"
+    ]
+  },
   "2027-01-05_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/155.mp4",
     "title": "VPN Gratis Bisa Menjual Internet Lo? Ini Cara Kerjanya",

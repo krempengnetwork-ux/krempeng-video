@@ -5081,6 +5081,22 @@
       "dhcp gagal saat boot"
     ]
   },
+  "2027-01-04_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/445.mp4",
+    "title": "Hapus Cache atau Cookie? Salah Pilih, Semua Akun Ikut Logout",
+    "description": "Cache menyimpan gambar dan potongan halaman supaya web cepat terbuka, sedangkan cookie menyimpan status login. Tampilan berantakan cukup hapus cache, login berputar-putar hapus cookie, dan sebaiknya hanya untuk web yang bermasalah.\n\nLo tim hapus semuanya sekaligus atau hapus satu web saja?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Cookie #CacheBrowser #TipsChrome",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "beda cache dan cookie",
+      "hapus cache chrome",
+      "hapus cookie satu situs",
+      "login terus menerus",
+      "web tampilan lama"
+    ]
+  },
   "2027-01-04_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/154.mp4",
     "title": "Wajib Ganti Password Tiap 3 Bulan? Aturan Barunya Beda",

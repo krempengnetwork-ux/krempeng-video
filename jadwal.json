@@ -5443,6 +5443,22 @@
       "izin lokasi aplikasi"
     ]
   },
+  "2027-01-08_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/461.mp4",
+    "title": "Muncul Kirim Ulang Formulir? Hati-hati, Pesanan Bisa Dobel",
+    "description": "Browser memakai GET untuk melihat dan POST untuk mengirim pesanan. Memuat ulang halaman setelah POST bisa mengirim pesanan lagi. Dicoba di server Python sendiri: tiga GET tetap nol, tiga POST jadi tiga pesanan.\n\nPernah dapat barang dobel gara-gara memuat ulang halaman?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#GETvsPOST #BelajarWeb #BelanjaOnline",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "kirim ulang formulir artinya",
+      "get vs post",
+      "confirm form resubmission",
+      "pesanan dobel",
+      "http method"
+    ]
+  },
   "2027-01-08_08-00": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/158.mp4",
     "title": "WiFi 5 GHz Hilang Sendiri? Bisa Jadi Router Lo Dengar Radar",

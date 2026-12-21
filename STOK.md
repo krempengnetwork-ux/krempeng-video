@@ -422,7 +422,7 @@ Total di jadwal: **316 video**. Tekan judul untuk menonton.
 | 07.00 | [Web Sekolah atau Usaha Lo Disusupi Judi? Cek Pakai Google](https://www.youtube.com/watch?v=UBaaWXR8LwQ) |
 | 07.01 | [Sinyal HP Penuh di Konser tapi Foto Nggak Terkirim, Kenapa?](https://www.youtube.com/watch?v=PgOaJadX7aw) |
 | 07.02 | [Mau Beli Router Bekas? Reset Pabrik Aja Belum Tentu Cukup](https://www.youtube.com/watch?v=C5fRFyv6Hn4) |
-| 07.03 | [Speedtest Langsung dari Taskbar Windows 11, Klik Kanan Ikon WiFi](video/459.mp4) |
+| 07.03 | [Speedtest Langsung dari Taskbar Windows 11, Klik Kanan Ikon WiFi](https://www.youtube.com/watch?v=WpIIj8XftOw) |
 | 08.00 | [Cara Cek Email Lo Pernah Ikut Data Bocor atau Belum](https://www.youtube.com/watch?v=6YTWIZkJRDI) |
 
 ## Jumat, 08-01-2027

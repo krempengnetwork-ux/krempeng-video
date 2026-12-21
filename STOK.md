@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **349 video**. Tekan judul untuk menonton.
+Total di jadwal: **350 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -500,3 +500,4 @@ Total di jadwal: **349 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Dua Petugas Otomatis Rebutan, Catatan DNS Kosong, Aplikasi Tumbang](video/492.mp4) |
+| 07.01 | [dig +trace: Lihat 3 Pihak yang Ditanya Sebelum Web Kebuka](video/493.mp4) |

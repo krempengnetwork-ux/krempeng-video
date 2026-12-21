@@ -6070,5 +6070,21 @@
       "file ketimpa versi lama",
       "dynamodb outage"
     ]
+  },
+  "2027-01-15_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/493.mp4",
+    "title": "dig +trace: Lihat 3 Pihak yang Ditanya Sebelum Web Kebuka",
+    "description": "Untuk menemukan alamat web, server akar menunjuk pengurus akhiran .id, pengurus menunjuk server domain, dan server domain memberi alamatnya. dig +trace menampilkan urutan itu, jadi ketahuan mentoknya di mana.\n\nKalau lo coba dig +trace, domain apa yang pertama mau lo telusuri?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#digtrace #ServerDNS #LinuxTools",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "dig trace",
+      "cara kerja dns lengkap",
+      "root server dns",
+      "authoritative name server",
+      "domain tidak bisa diakses"
+    ]
   }
 }

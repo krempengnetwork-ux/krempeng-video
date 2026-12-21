@@ -479,6 +479,6 @@ Total di jadwal: **341 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [printer.local Bisa Dibuka Tanpa Internet? Kenalan Sama mDNS](video/482.mp4) |
+| 07.00 | [printer.local Bisa Dibuka Tanpa Internet? Kenalan Sama mDNS](https://www.youtube.com/watch?v=KS4SHNyHpW8) |
 | 07.01 | [OpenRoaming: WiFi Umum Tanpa Isi Nama dan Email Tiap Datang](video/483.mp4) |
 | 07.02 | [HTTP/2 vs HTTP/1.1: Kenapa Gambar Besar Nggak Bikin Tombol Nunggu](video/484.mp4) |

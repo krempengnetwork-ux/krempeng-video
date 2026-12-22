@@ -519,4 +519,4 @@ Total di jadwal: **359 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Kabel Internet Dipindah ke Bawah Tanah: Siapkan 3 Hal Sebelum Putus](video/502.mp4) |
+| 07.00 | [Kabel Internet Dipindah ke Bawah Tanah: Siapkan 3 Hal Sebelum Putus](https://www.youtube.com/watch?v=NTnn53CZzx8) |

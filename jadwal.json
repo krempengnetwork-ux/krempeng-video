@@ -6164,5 +6164,21 @@
     ],
     "youtube": "zDSvqC9VThg",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-16_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/498.mp4",
+    "title": "WebSocket vs Refresh: Kenapa Skor dan Chat di Web Bisa Muncul Sendiri",
+    "description": "Web yang memperbarui skor atau chat tanpa refresh biasanya memakai WebSocket: sambungan dibuka sekali lalu dibiarkan nyala, jadi server bisa mengirim kabar duluan. Cara lama, browser bertanya berulang kali ke server dan banyak jawabannya cuma belum ada apa-apa.\n\nWeb atau aplikasi apa yang menurut lo paling cepat munculin update tanpa refresh?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WebSocket #CaraKerjaWeb #Polling #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "websocket itu apa",
+      "websocket vs polling",
+      "kenapa web update tanpa refresh",
+      "chat web real time",
+      "koneksi dua arah browser server"
+    ]
   }
 }

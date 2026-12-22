@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **354 video**. Tekan judul untuk menonton.
+Total di jadwal: **355 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -510,3 +510,4 @@ Total di jadwal: **354 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Intrusion Logging Android 17: Kotak Hitam HP yang Harus Dinyalakan Sendiri](https://www.youtube.com/watch?v=zDSvqC9VThg) |
+| 07.01 | [WebSocket vs Refresh: Kenapa Skor dan Chat di Web Bisa Muncul Sendiri](video/498.mp4) |

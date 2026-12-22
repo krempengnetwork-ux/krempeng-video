@@ -45,10 +45,10 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Event loop: kenapa satu fungsi lambat bikin semua nunggu
 - Connection refused vs timed out: artinya beda
 - Connection reset: lawan bicara nutup mendadak
-- Broken pipe: ngomong ke telepon yang sudah ditutup
+- Broken pipe: ngomong ke telepon yang sudah ditutup (sudah dibuat, video 503)
 - Nutup koneksi yang benar dan arti TIME_WAIT
 - Keepalive: cara tahu lawan bicara masih ada
-- Soket Unix: ngobrol antar aplikasi tanpa lewat jaringan
+- Soket Unix: ngobrol antar aplikasi tanpa lewat jaringan (sudah dibuat, video 507)
 - Modul ipaddress Python: ngitung subnet tanpa salah
 - getaddrinfo: satu nama bisa punya banyak alamat
 - Happy Eyeballs: lomba IPv4 dan IPv6 waktu buka web (sudah dibuat, video 455)
@@ -75,7 +75,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Cookie vs token: cara web ingat lo
 - Cache browser: kenapa web lama masih muncul (sudah dibuat, video 445)
 - CORS: error yang bikin pemula pusing
-- WebSocket: chat masuk tanpa refresh
+- WebSocket: chat masuk tanpa refresh (sudah dibuat, video 498)
 - Server-Sent Events: teks jawaban AI muncul sedikit-sedikit
 - WebRTC: video call yang bisa langsung antar perangkat
 - STUN dan TURN: cari jalan di balik NAT (sudah dibuat, video 490)
@@ -98,7 +98,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Rate limit: kenapa API membatasi
 - Idempotent: tombol bayar ketekan dua kali
 - Pagination: data sejuta baris nggak dikirim sekaligus (sudah dibuat, video 487)
-- MQTT: bahasa hemat alat rumah pintar
+- MQTT: bahasa hemat alat rumah pintar (sudah dibuat, video 504)
 - Antrean pesan: pesanan ramai nggak hilang
 - Protobuf vs JSON: ukuran dan kecepatan (sudah dibuat, video 494)
 
@@ -159,7 +159,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - SASE: pengaman pindah dari kantor ke cloud
 - CIDR: cara baca /24 tanpa hafalan
 - Bagi satu jaringan jadi empat: hitung bareng
-- IPv6 SLAAC: alat bikin alamat sendiri
+- IPv6 SLAAC: alat bikin alamat sendiri (sudah dibuat, video 501)
 - Alamat link-local fe80: selalu ada, jangan panik (sudah dibuat, video 474)
 - Dual stack vs NAT64: dua jalan ke IPv6
 - DHCP relay: satu server buat banyak VLAN
@@ -175,27 +175,27 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Antena banyak: bukan berarti lebih jauh
 - Roaming 802.11k, v, r: pindah titik tanpa putus
 - OpenRoaming: WiFi umum tanpa halaman login (sudah dibuat, video 483)
-- Carrier aggregation: 4G gabungin beberapa jalur
+- Carrier aggregation: 4G gabungin beberapa jalur (sudah dibuat, video 505)
 - Network slicing 5G: satu jaringan banyak jalur khusus
 - HP langsung ke satelit: sampai mana kemampuannya
 - 6G: yang sudah pasti dan yang masih rencana (sudah dibuat, video 454)
-- WiFi HaLow dan LoRa: jauh tapi pelan
+- WiFi HaLow dan LoRa: jauh tapi pelan (sudah dibuat, video 509)
 - Bluetooth vs WiFi: kenapa bisa saling ganggu
 - UWB: cari barang sampai hitungan sentimeter (sudah dibuat, video 466)
 
 ## H. Keamanan buat bertahan
-- Hash vs enkripsi: beda dan kenapa password di-hash
+- Hash vs enkripsi: beda dan kenapa password di-hash (sudah dibuat, video 499)
 - Garam di password: kenapa password sama hasilnya beda (sudah dibuat, 21-12-2026)
 - Kunci publik dan privat: gembok yang boleh disebar (sudah dibuat, video 481)
 - Tanda tangan digital: bukan gambar tanda tangan (sudah dibuat, video 470)
 - Zero trust: di dalam kantor pun dicek
-- Segmentasi: satu laptop kena, yang lain selamat
+- Segmentasi: satu laptop kena, yang lain selamat (sudah dibuat, video 510)
 - SPF, DKIM, DMARC: cegah orang ngaku jadi email kantor lo (sudah dibuat, video 442)
-- DNS filtering: nyaring situs berbahaya di rumah
+- DNS filtering: nyaring situs berbahaya di rumah (sudah dibuat, video 506)
 - IDS vs IPS: alarm atau penjaga pintu (sudah dibuat, video 467)
-- Honeypot: umpan buat kenal serangan
+- Honeypot: umpan buat kenal serangan (sudah dibuat, video 500)
 - Log disimpan di tempat lain: kenapa penting
-- SBOM: daftar bahan sebuah aplikasi
+- SBOM: daftar bahan sebuah aplikasi (sudah dibuat, video 508)
 - Serangan rantai pasok: paket kode populer disusupi
 - Typosquatting: salah ketik nama paket atau web (sudah dibuat, video 449)
 - Password manager: kenapa satu kunci utama lebih aman
@@ -289,4 +289,8 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Pagination: kenapa data sejuta baris nggak dikirim sekaligus (sudah dibuat, video 487)
 - Protobuf vs JSON: ukuran datanya dihitung langsung di Python (sudah dibuat, video 494)
 - STUN dan TURN: kenapa video call kadang lewat server, kadang langsung (sudah dibuat, video 490)
-- Kabel udara semrawut dirapikan: yang perlu disiapkan pelanggan waktu provider memindah jalur
+- Kabel udara semrawut dirapikan: yang perlu disiapkan pelanggan waktu provider memindah jalur (sudah dibuat, video 502)
+
+## O. Catatan 23-12-2026
+- Banyak ide lama di bagian A-K sudah dibuat tanpa ditandai. Sebelum pakai satu ide, grep judul di `python3 kode/jadwalkan.py status`.
+- Android 17 Intrusion Logging sudah dibuat (video 497).

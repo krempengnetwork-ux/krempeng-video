@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **353 video**. Tekan judul untuk menonton.
+Total di jadwal: **354 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -504,3 +504,9 @@ Total di jadwal: **353 video**. Tekan judul untuk menonton.
 | 07.02 | [Data Sensor 38 Byte Jadi 9 Byte: Bedanya JSON dan Format Biner](https://www.youtube.com/watch?v=17M4O265ytk) |
 | 07.03 | [Skrip Python Lambat? Jangan Salaman ke Server Berkali-kali](https://www.youtube.com/watch?v=WL-tdToJs4o) |
 | 07.04 | [Contoh Pesan Maintenance Internet Kantor yang Nggak Bikin Marah](https://www.youtube.com/watch?v=g9CfqJOxmas) |
+
+## Sabtu, 16-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Intrusion Logging Android 17: Kotak Hitam HP yang Harus Dinyalakan Sendiri](video/497.mp4) |

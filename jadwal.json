@@ -6272,5 +6272,21 @@
     ],
     "youtube": "m4cJ38fC0w0",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-17_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/504.mp4",
+    "title": "MQTT Buat Rumah Pintar: Sensor Nggak Perlu Kenal Siapa yang Baca",
+    "description": "Di MQTT, sensor dan alat rumah pintar tidak saling bicara langsung; semua pesan lewat broker dan diberi alamat berupa topik seperti rumah/dapur/suhu. Alat yang butuh tinggal berlangganan topik, broker bisa menyimpan pesan terakhir, dan topik membedakan huruf besar dan kecil.\n\nKalau lo bikin rumah pintar sendiri, topik pertama yang bakal lo bikin apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#MQTT #RumahPintar #IoT #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "mqtt itu apa",
+      "mqtt broker",
+      "topik mqtt wildcard",
+      "publish subscribe iot",
+      "mqtt case sensitive"
+    ]
   }
 }

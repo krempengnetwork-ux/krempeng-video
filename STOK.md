@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **360 video**. Tekan judul untuk menonton.
+Total di jadwal: **361 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -521,3 +521,4 @@ Total di jadwal: **360 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Kabel Internet Dipindah ke Bawah Tanah: Siapkan 3 Hal Sebelum Putus](https://www.youtube.com/watch?v=NTnn53CZzx8) |
 | 07.01 | [BrokenPipeError di Python: Kenapa Kiriman Pertama Lolos, Kedua Gagal](https://www.youtube.com/watch?v=m4cJ38fC0w0) |
+| 07.02 | [MQTT Buat Rumah Pintar: Sensor Nggak Perlu Kenal Siapa yang Baca](video/504.mp4) |

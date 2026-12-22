@@ -522,4 +522,4 @@ Total di jadwal: **362 video**. Tekan judul untuk menonton.
 | 07.00 | [Kabel Internet Dipindah ke Bawah Tanah: Siapkan 3 Hal Sebelum Putus](https://www.youtube.com/watch?v=NTnn53CZzx8) |
 | 07.01 | [BrokenPipeError di Python: Kenapa Kiriman Pertama Lolos, Kedua Gagal](https://www.youtube.com/watch?v=m4cJ38fC0w0) |
 | 07.02 | [MQTT Buat Rumah Pintar: Sensor Nggak Perlu Kenal Siapa yang Baca](https://www.youtube.com/watch?v=YM174vnkAPQ) |
-| 07.03 | [Tulisan 4G+ di HP Artinya Apa? 2 Anggapan Keliru Soal Carrier Aggregation](video/505.mp4) |
+| 07.03 | [Tulisan 4G+ di HP Artinya Apa? 2 Anggapan Keliru Soal Carrier Aggregation](https://www.youtube.com/watch?v=KC8YzYLc6MY) |

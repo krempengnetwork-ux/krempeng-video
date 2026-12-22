@@ -512,5 +512,5 @@ Total di jadwal: **358 video**. Tekan judul untuk menonton.
 | 07.00 | [Intrusion Logging Android 17: Kotak Hitam HP yang Harus Dinyalakan Sendiri](https://www.youtube.com/watch?v=zDSvqC9VThg) |
 | 07.01 | [WebSocket vs Refresh: Kenapa Skor dan Chat di Web Bisa Muncul Sendiri](https://www.youtube.com/watch?v=V8lbKO8g2Rs) |
 | 07.02 | [Web Kirim Password Lama Lewat Email? Tanda Password Lo Nggak Di-hash](https://www.youtube.com/watch?v=VHzhIf5vtwk) |
-| 07.03 | [File Umpan di Jaringan Kantor: Cara Tahu Ada Penyusup Lebih Cepat](video/500.mp4) |
+| 07.03 | [File Umpan di Jaringan Kantor: Cara Tahu Ada Penyusup Lebih Cepat](https://www.youtube.com/watch?v=A5-sptCYxuM) |
 | 07.04 | [Router Nggak Bagi IPv6 Lewat DHCP, Kok HP Tetap Dapat Alamat? Kuis SLAAC](video/501.mp4) |

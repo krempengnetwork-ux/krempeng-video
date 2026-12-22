@@ -6380,5 +6380,21 @@
     ],
     "youtube": "-XmRcXRP3bY",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-18_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/510.mp4",
+    "title": "Satu Laptop Kena Virus, Kasir dan Kamera Ikut Aneh? Pisahkan Jaringannya",
+    "description": "Di jaringan datar, satu perangkat yang kebobolan bisa dipakai penyusup untuk bergerak menyamping ke kasir, kamera, dan alat lain. Segmentasi membagi jaringan jadi beberapa ruang dengan pintu yang dibatasi, jadi kebobolan bisa dikurung. Mulai dari memisahkan WiFi tamu dan kamera dari komputer kerja.\n\nDi tempat kerja lo, kamera dan WiFi tamu masih satu jaringan sama komputer kasir nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Segmentasi #KeamananToko #LateralMovement #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "segmentasi jaringan",
+      "lateral movement",
+      "pisahkan jaringan kasir",
+      "jaringan datar bahaya",
+      "microsegmentation"
+    ]
   }
 }

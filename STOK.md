@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **364 video**. Tekan judul untuk menonton.
+Total di jadwal: **365 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -530,3 +530,4 @@ Total di jadwal: **364 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Soket Unix: Dua Aplikasi Ngobrol Tanpa IP dan Port, Dicoba di Python](https://www.youtube.com/watch?v=oxm6OpdTQOU) |
+| 07.01 | [SBOM Itu Apa? Daftar Bahan Aplikasi Biar Cepat Tahu Kena Celah atau Nggak](video/508.mp4) |

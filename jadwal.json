@@ -6344,5 +6344,21 @@
     ],
     "youtube": "oxm6OpdTQOU",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-18_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/508.mp4",
+    "title": "SBOM Itu Apa? Daftar Bahan Aplikasi Biar Cepat Tahu Kena Celah atau Nggak",
+    "description": "SBOM adalah daftar bahan sebuah aplikasi: nama komponen, versi, pembuat, lisensi, hash, dan hubungan antar komponen sampai lapisan terdalam. Saat ada celah baru di satu komponen, kantor yang punya SBOM tinggal mencari di daftar untuk tahu aplikasi mana yang perlu ditambal.\n\nKalau besok ada celah di satu komponen populer, berapa lama kantor lo bisa tahu kena atau nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SBOM #RantaiPasokSoftware #KeamananAplikasi #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "sbom itu apa",
+      "software bill of materials",
+      "daftar komponen aplikasi",
+      "celah keamanan library",
+      "supply chain security"
+    ]
   }
 }

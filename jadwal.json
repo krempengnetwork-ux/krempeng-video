@@ -6308,5 +6308,21 @@
     ],
     "youtube": "KC8YzYLc6MY",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-17_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/506.mp4",
+    "title": "DNS Penyaring di Router: Saring Web Penipuan Buat Semua HP Sekaligus",
+    "description": "DNS penyaring seperti 1.1.1.2 menolak memberi alamat web yang masuk daftar malware dan phishing, sedangkan 1.1.1.3 juga menyaring konten dewasa. Dipasang di kolom DNS router, semua perangkat di WiFi ikut tersaring, tapi aplikasi dengan jalur DNS sendiri bisa lolos dan isi web tidak ikut dicek.\n\nRouter di rumah lo sekarang pakai DNS bawaan provider atau sudah lo ganti?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DNSFiltering #KeamananRumah #SettingRouter #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "dns penyaring",
+      "1.1.1.3 families",
+      "blokir situs penipuan di router",
+      "dns filtering rumah",
+      "ganti dns router"
+    ]
   }
 }

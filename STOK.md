@@ -511,4 +511,4 @@ Total di jadwal: **356 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Intrusion Logging Android 17: Kotak Hitam HP yang Harus Dinyalakan Sendiri](https://www.youtube.com/watch?v=zDSvqC9VThg) |
 | 07.01 | [WebSocket vs Refresh: Kenapa Skor dan Chat di Web Bisa Muncul Sendiri](https://www.youtube.com/watch?v=V8lbKO8g2Rs) |
-| 07.02 | [Web Kirim Password Lama Lewat Email? Tanda Password Lo Nggak Di-hash](video/499.mp4) |
+| 07.02 | [Web Kirim Password Lama Lewat Email? Tanda Password Lo Nggak Di-hash](https://www.youtube.com/watch?v=VHzhIf5vtwk) |

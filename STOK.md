@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **358 video**. Tekan judul untuk menonton.
+Total di jadwal: **359 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -514,3 +514,9 @@ Total di jadwal: **358 video**. Tekan judul untuk menonton.
 | 07.02 | [Web Kirim Password Lama Lewat Email? Tanda Password Lo Nggak Di-hash](https://www.youtube.com/watch?v=VHzhIf5vtwk) |
 | 07.03 | [File Umpan di Jaringan Kantor: Cara Tahu Ada Penyusup Lebih Cepat](https://www.youtube.com/watch?v=A5-sptCYxuM) |
 | 07.04 | [Router Nggak Bagi IPv6 Lewat DHCP, Kok HP Tetap Dapat Alamat? Kuis SLAAC](https://www.youtube.com/watch?v=rlaQfisXR4Y) |
+
+## Minggu, 17-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Kabel Internet Dipindah ke Bawah Tanah: Siapkan 3 Hal Sebelum Putus](video/502.mp4) |

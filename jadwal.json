@@ -6182,5 +6182,21 @@
     ],
     "youtube": "V8lbKO8g2Rs",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-16_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/499.mp4",
+    "title": "Web Kirim Password Lama Lewat Email? Tanda Password Lo Nggak Di-hash",
+    "description": "Web yang benar menyimpan password dalam bentuk hash, satu arah dan tidak bisa dibalik, bukan dienkripsi yang bisa dibuka dengan kunci. Karena itu admin tidak bisa melihat password asli, dan web yang aman cuma mengirim link reset, bukan password lama.\n\nPernah nemu web atau aplikasi yang ngirim password lama lo apa adanya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HashPassword #Enkripsi #KeamananAkun #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "hash vs enkripsi",
+      "password di hash",
+      "kenapa admin tidak bisa lihat password",
+      "lupa password dikirim email bahaya",
+      "cara web menyimpan password"
+    ]
   }
 }

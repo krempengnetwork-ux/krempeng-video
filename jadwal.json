@@ -6290,5 +6290,21 @@
     ],
     "youtube": "YM174vnkAPQ",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-17_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/505.mp4",
+    "title": "Tulisan 4G+ di HP Artinya Apa? 2 Anggapan Keliru Soal Carrier Aggregation",
+    "description": "4G+ atau LTE-A bukan tanda sinyal lebih kuat, tapi tanda HP sedang memakai beberapa jalur frekuensi sekaligus lewat carrier aggregation, sehingga kecepatan puncak naik. Tanda plus bisa muncul dan hilang tergantung sinyal, dan butuh dukungan dari HP sekaligus jaringan.\n\nDi rumah lo, HP lebih sering nunjukin 4G, 4G+, atau 5G?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#4GPlus #CarrierAggregation #SinyalHP #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "4g+ artinya apa",
+      "carrier aggregation",
+      "lte advanced",
+      "4g plus hilang",
+      "beda 4g dan 4g+"
+    ]
   }
 }

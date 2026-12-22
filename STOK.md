@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **357 video**. Tekan judul untuk menonton.
+Total di jadwal: **358 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -513,3 +513,4 @@ Total di jadwal: **357 video**. Tekan judul untuk menonton.
 | 07.01 | [WebSocket vs Refresh: Kenapa Skor dan Chat di Web Bisa Muncul Sendiri](https://www.youtube.com/watch?v=V8lbKO8g2Rs) |
 | 07.02 | [Web Kirim Password Lama Lewat Email? Tanda Password Lo Nggak Di-hash](https://www.youtube.com/watch?v=VHzhIf5vtwk) |
 | 07.03 | [File Umpan di Jaringan Kantor: Cara Tahu Ada Penyusup Lebih Cepat](video/500.mp4) |
+| 07.04 | [Router Nggak Bagi IPv6 Lewat DHCP, Kok HP Tetap Dapat Alamat? Kuis SLAAC](video/501.mp4) |

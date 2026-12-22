@@ -6216,5 +6216,21 @@
       "canary token kantor",
       "deteksi peretas di jaringan sendiri"
     ]
+  },
+  "2027-01-16_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/501.mp4",
+    "title": "Router Nggak Bagi IPv6 Lewat DHCP, Kok HP Tetap Dapat Alamat? Kuis SLAAC",
+    "description": "Lewat SLAAC, router cukup mengumumkan awalan alamat IPv6, lalu HP merakit sisa alamatnya sendiri dan mengecek dulu apakah ada perangkat lain yang memakainya. Karena itu IPv6 di rumah bisa jalan walau router tidak punya DHCP untuk IPv6.\n\nSebelum nonton, lo jawab A, B, atau C?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SLAAC #IPv6 #AlamatIP #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "slaac ipv6",
+      "ipv6 tanpa dhcp",
+      "hp dapat alamat ipv6 dari mana",
+      "router advertisement",
+      "autokonfigurasi ipv6"
+    ]
   }
 }

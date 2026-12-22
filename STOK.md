@@ -529,4 +529,4 @@ Total di jadwal: **364 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Soket Unix: Dua Aplikasi Ngobrol Tanpa IP dan Port, Dicoba di Python](video/507.mp4) |
+| 07.00 | [Soket Unix: Dua Aplikasi Ngobrol Tanpa IP dan Port, Dicoba di Python](https://www.youtube.com/watch?v=oxm6OpdTQOU) |

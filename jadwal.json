@@ -6200,5 +6200,21 @@
     ],
     "youtube": "VHzhIf5vtwk",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-16_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/500.mp4",
+    "title": "File Umpan di Jaringan Kantor: Cara Tahu Ada Penyusup Lebih Cepat",
+    "description": "Honeytoken adalah umpan kecil seperti file palsu bernama menggoda atau akun admin yang tidak pernah dipakai. Karena karyawan tidak punya alasan menyentuhnya, begitu umpan dibuka alarmnya hampir pasti tanda penyusup, bukan alarm palsu. Versi besarnya disebut honeypot.\n\nKalau lo pasang file umpan di kantor, nama file apa yang paling menggoda buat penyusup?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Honeytoken #Honeypot #KeamananKantor #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "honeytoken itu apa",
+      "honeypot jaringan",
+      "file umpan deteksi penyusup",
+      "canary token kantor",
+      "deteksi peretas di jaringan sendiri"
+    ]
   }
 }

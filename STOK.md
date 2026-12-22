@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **363 video**. Tekan judul untuk menonton.
+Total di jadwal: **364 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -524,3 +524,9 @@ Total di jadwal: **363 video**. Tekan judul untuk menonton.
 | 07.02 | [MQTT Buat Rumah Pintar: Sensor Nggak Perlu Kenal Siapa yang Baca](https://www.youtube.com/watch?v=YM174vnkAPQ) |
 | 07.03 | [Tulisan 4G+ di HP Artinya Apa? 2 Anggapan Keliru Soal Carrier Aggregation](https://www.youtube.com/watch?v=KC8YzYLc6MY) |
 | 07.04 | [DNS Penyaring di Router: Saring Web Penipuan Buat Semua HP Sekaligus](https://www.youtube.com/watch?v=dlnq4Sqhml8) |
+
+## Senin, 18-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Soket Unix: Dua Aplikasi Ngobrol Tanpa IP dan Port, Dicoba di Python](video/507.mp4) |

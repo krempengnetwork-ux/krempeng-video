@@ -6326,5 +6326,21 @@
     ],
     "youtube": "dlnq4Sqhml8",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-18_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/507.mp4",
+    "title": "Soket Unix: Dua Aplikasi Ngobrol Tanpa IP dan Port, Dicoba di Python",
+    "description": "Soket Unix membuat dua aplikasi di satu komputer bisa bertukar data lewat file khusus, bukan alamat IP dan port. Di Python cukup AF_UNIX, ls -l menandainya dengan huruf s, aksesnya diatur izin file, dan Docker di Linux juga memakai cara ini lewat docker.sock.\n\nLo pernah nemu file berakhiran .sock di laptop atau server? Punya aplikasi apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SoketUnix #PythonSocket #Linux #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "unix domain socket",
+      "af_unix python",
+      "file .sock itu apa",
+      "docker.sock",
+      "komunikasi antar aplikasi linux"
+    ]
   }
 }

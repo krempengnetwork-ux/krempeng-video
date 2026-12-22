@@ -1,0 +1,7 @@
+const sawah=(y)=>{c.fillStyle='#7BC67E';c.fillRect(0,y,1080,1920-y);for(let i=0;i<14;i++)for(let j=0;j<5;j++)line(40+i*75,y+40+j*70,50+i*75,y+10+j*70,'#3E8E41',6)};
+const tiang=(x,y,s)=>at(x,y,s,0,()=>{rr(-10,0,20,180,6,INK,0);rr(-60,-60,120,80,16,W);disc(0,-20,18,TEAL,0)});
+const V=[[SKY,(t,q)=>{sawah(900);house(200,820,1,'');tiang(860,780,1.2);const p=seg(t,.6,1.8);c.save();c.setLineDash([20,20]);line(300,760,lerp(300,800,p),760,INK,8);c.restore();if(t>1.8)tx('1 km',550,720,56,INK,'center');if(t>2.4){wifi(330,560,.9,INK,1);mark(600,580,.8,'x')}if(t>3.2)tx('pakai apa?',540,1500,90,INK,'center')}],
+[CRM,(t,q)=>{tx('WiFi HaLow',80,300,104,TEAL);rows(t,460,200,[[.6,'1','di bawah 1 GHz','jangkauan jauh',TEAL],[1.8,'2','lebih dari 1 km','kata Wi-Fi Alliance',TEAL],[q[1],'3','WPA3','keluarga WiFi',TEAL]])}],
+[INK,(t,q)=>{tx('LoRa',80,300,120,ORG);card(t,.6,520,'belasan km','di tempat terbuka',ORG);card(t,2,740,'baterai awet','bisa bertahun-tahun',TEAL);card(t,q[1],960,'kiriman kecil','angka, bukan video',RED)}],
+[YEL,(t,q)=>{tx('Pilih dari isinya',80,300,92);tabel(t,420,['Kebutuhan','HaLow','LoRa'],[[.4,'data lumayan','pas','\u2013'],[1.6,'angka sesekali','\u2013','pas'],[2.8,'jauh banget','\u2013','pas']],TEAL,ORG,140)}],
+[GRN,(t,q)=>{pop(t,.3,()=>{rr(-260,-180,520,360,30,W);tx('MHz?',0,-30,110,INK,'center');tx('frekuensi alat',0,80,44,TEAL,'center')},540,640);if(t>1.6)pill(t,1.6,540,940,'boleh di Indonesia?',INK,W,600);if(t>3.2)verdict(t,3.2,['Alat impor belum tentu','cocok aturan sini'],RED,1120)}]];

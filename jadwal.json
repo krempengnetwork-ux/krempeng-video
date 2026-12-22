@@ -6362,5 +6362,21 @@
     ],
     "youtube": "hpMODjMGHnY",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-18_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/509.mp4",
+    "title": "WiFi HaLow vs LoRa: Sensor Jauh di Sawah atau Kebun Pakai yang Mana?",
+    "description": "WiFi HaLow bekerja di bawah 1 GHz dengan jangkauan lebih dari satu kilometer dan keamanan WPA3, cocok untuk data yang lumayan banyak. LoRa bisa menjangkau belasan kilometer di tempat terbuka dengan baterai bertahun-tahun, tapi kirimannya kecil. Cek juga apakah frekuensi alat boleh dipakai di Indonesia.\n\nKalau lo pasang sensor jauh dari rumah, yang mau lo pantau apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WiFiHaLow #LoRa #IoTPertanian #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "wifi halow vs lora",
+      "lorawan jangkauan",
+      "sensor sawah jarak jauh",
+      "iot jarak jauh hemat baterai",
+      "wifi 802.11ah"
+    ]
   }
 }

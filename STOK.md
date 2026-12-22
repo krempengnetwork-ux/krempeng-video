@@ -509,4 +509,4 @@ Total di jadwal: **354 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Intrusion Logging Android 17: Kotak Hitam HP yang Harus Dinyalakan Sendiri](video/497.mp4) |
+| 07.00 | [Intrusion Logging Android 17: Kotak Hitam HP yang Harus Dinyalakan Sendiri](https://www.youtube.com/watch?v=zDSvqC9VThg) |

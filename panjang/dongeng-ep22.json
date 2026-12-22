@@ -18,5 +18,8 @@
  "thumbnail": "../dongeng/ep22.jpg",
  "publishAt": "2027-01-07T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": false
+ "madeForKids": false,
+ "youtube": "4iWvkPh4kvA",
+ "mfk_ok": false,
+ "thumbnail_ok": true
 }

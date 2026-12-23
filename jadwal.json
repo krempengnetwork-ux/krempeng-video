@@ -6945,5 +6945,21 @@
     ],
     "youtube": "PF3YKbc-dmE",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-24_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/540.mp4",
+    "title": "Kuis IPv6: HP Cuma Dapat IPv6, Web Lama Cuma IPv4, Kok Tetap Kebuka?",
+    "description": "Di jaringan seluler yang hanya memberi IPv6, web yang cuma punya IPv4 tetap bisa dibuka lewat penerjemah. DNS64 membuat alamat IPv6 buatan dengan awalan 64:ff9b::, lalu NAT64 di operator menerjemahkan balik ke IPv4. Untuk aplikasi yang langsung memakai angka IPv4, HP punya CLAT, dan gabungannya disebut 464XLAT.\n\nCoba cek alamat IP di HP lo pakai data seluler: ada IPv4-nya, atau cuma IPv6?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NAT64 #464XLAT #IPv6 #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "nat64 dns64",
+      "464xlat",
+      "ipv6 only",
+      "clat android",
+      "64:ff9b"
+    ]
   }
 }

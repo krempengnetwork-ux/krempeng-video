@@ -590,4 +590,4 @@ Total di jadwal: **395 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Video Call Patah Tiap Pindah Kamar Padahal Mesh? Cek Fast Roaming](https://www.youtube.com/watch?v=GVEemPXHSKA) |
-| 07.01 | [Paket Kode Populer Bisa Disusupi: 3 Anggapan Keliru Soal Update Library](video/538.mp4) |
+| 07.01 | [Paket Kode Populer Bisa Disusupi: 3 Anggapan Keliru Soal Update Library](https://www.youtube.com/watch?v=uVzBzf0Q6wo) |

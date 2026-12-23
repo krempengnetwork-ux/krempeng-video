@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **378 video**. Tekan judul untuk menonton.
+Total di jadwal: **379 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -554,3 +554,9 @@ Total di jadwal: **378 video**. Tekan judul untuk menonton.
 | 07.02 | [Router Antena 8 Pasti Lebih Jauh? 2 Anggapan Keliru Soal Antena](https://www.youtube.com/watch?v=H0mtjoI2Gjg) |
 | 07.03 | [Kuis TCP Window: Ping 200 ms, Jendela 64 KB, Maksimal Secepat Apa?](https://www.youtube.com/watch?v=VroIQE-BOn0) |
 | 07.04 | [Alat Pintar WiFi 7 tapi Cuma 20 MHz: Palsu atau Memang Begitu?](https://www.youtube.com/watch?v=iH-3Q5muJFo) |
+
+## Kamis, 21-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [REST, GraphQL, atau gRPC? Beda Cara Aplikasi Pesan Data ke Server](video/522.mp4) |

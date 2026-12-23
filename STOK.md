@@ -579,4 +579,4 @@ Total di jadwal: **389 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Flash Sale Bikin Pesanan Hilang? Taruh Antrean Pesan di Tengah](video/532.mp4) |
+| 07.00 | [Flash Sale Bikin Pesanan Hilang? Taruh Antrean Pesan di Tengah](https://www.youtube.com/watch?v=b1-ABpe_0EU) |

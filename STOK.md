@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **398 video**. Tekan judul untuk menonton.
+Total di jadwal: **399 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -594,3 +594,9 @@ Total di jadwal: **398 video**. Tekan judul untuk menonton.
 | 07.02 | [Async Python Tetap Lambat? Satu time.sleep Bikin Semua Tugas Antre](https://www.youtube.com/watch?v=PF3YKbc-dmE) |
 | 07.03 | [Kuis IPv6: HP Cuma Dapat IPv6, Web Lama Cuma IPv4, Kok Tetap Kebuka?](https://www.youtube.com/watch?v=_4rOObBZBRw) |
 | 07.04 | [Pita 6 GHz Jadi Rebutan: WiFi, Seluler, dan Bluetooth Mau Numpang](https://www.youtube.com/watch?v=r594BHbGneQ) |
+
+## Senin, 25-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Pindah Provider Internet Tanpa Lama Putus: Urutan 4 Langkah yang Aman](video/542.mp4) |

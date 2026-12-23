@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **373 video**. Tekan judul untuk menonton.
+Total di jadwal: **374 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -544,3 +544,9 @@ Total di jadwal: **373 video**. Tekan judul untuk menonton.
 | 07.02 | [Dua Kabel LAN ke NAS Digabung, Kok Copy File Nggak Jadi 2x Cepat?](https://www.youtube.com/watch?v=ZxOgyQXDY_c) |
 | 07.03 | [OSPF Buat Pemula: Kabel Putus, Router Cari Jalan Lain Sendiri](https://www.youtube.com/watch?v=akK8Hbg5JOM) |
 | 07.04 | [Internet Dedicated vs Internet Rumah: Sama 100 Mbps, Kok Beda Kelas?](https://www.youtube.com/watch?v=Qn39oyAogEY) |
+
+## Rabu, 20-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Kabel LAN di Plafon Digigit Tikus? Switch Bisa Ukur Jarak Putusnya](video/517.mp4) |

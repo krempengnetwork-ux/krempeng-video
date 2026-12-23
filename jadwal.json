@@ -6512,5 +6512,22 @@
     ],
     "youtube": "Qn39oyAogEY",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-20_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/517.mp4",
+    "title": "Kabel LAN di Plafon Digigit Tikus? Switch Bisa Ukur Jarak Putusnya",
+    "description": "Banyak switch managed punya fitur cek kabel TDR: switch mengirim denyut listrik lalu membaca pantulannya, dan dari waktunya bisa memperkirakan di meter berapa kabel putus atau korslet per pasangan. Selama dites port terputus sebentar, PoE sebaiknya dimatikan, dan kabel di bawah 10 meter bisa tidak terbaca. Ukur sepanjang jalur kabel dari switch, buka di titik itu, lalu tes ulang.\n\nPernah nemu kabel LAN digigit tikus atau ketindih sesuatu? Ketemunya di mana dan butuh berapa lama nyarinya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TDR #CableDiagnostics #KabelLAN #TeknisiJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "tdr switch",
+      "cable diagnostics switch",
+      "kabel lan digigit tikus",
+      "cari kabel lan putus",
+      "cek kabel dari switch managed",
+      "jarak kabel putus"
+    ]
   }
 }

@@ -7476,5 +7476,22 @@
     ],
     "youtube": "ikzMco_Cmb4",
     "diunggah": "2026-12-24"
+  },
+  "2027-01-30_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/569.mp4",
+    "title": "Laptop Punya 3 Alamat IPv6 Sekaligus? Peta Tugas Alamat Lokal, Tetap, dan Sementara",
+    "description": "Satu perangkat bisa punya beberapa alamat IPv6: alamat fe80 untuk jaringan lokal, alamat tetap untuk dihubungi dari luar, dan alamat sementara yang bagian belakangnya acak untuk memulai koneksi ke web dan aplikasi. Alamat sementara dibuat demi privasi dan diganti rutin, bawaannya dipakai untuk koneksi baru sekitar sehari dan berlaku dua hari, tapi router lo tetap melihat semuanya.\n\nCoba buka detail jaringan di laptop atau HP lo: ada berapa alamat IPv6 yang muncul? Tulis jumlahnya di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IPv6Sementara #PrivasiIPv6 #AlamatIPv6 #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "alamat ipv6 lebih dari satu",
+      "temporary ipv6 address",
+      "ipv6 privacy extension",
+      "alamat ipv6 sementara",
+      "fe80 ipv6",
+      "kenapa ipv6 berganti"
+    ]
   }
 }

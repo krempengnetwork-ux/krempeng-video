@@ -6721,5 +6721,22 @@
     ],
     "youtube": "XycknMpQ5Jg",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-22_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/528.mp4",
+    "title": "Set Top Box TV Internet Bikin Laptop Lemot? Cek IGMP Snooping di Switch",
+    "description": "Siaran TV internet (IPTV) sering dikirim pakai multicast. Switch tanpa IGMP snooping menyebarkan kiriman itu ke semua port, sehingga laptop, access point, dan printer ikut menerima siaran yang tidak diminta. Dengan IGMP snooping, switch mendengar permintaan join dari set top box dan hanya meneruskan siaran ke port yang meminta; di switch managed fitur ini umumnya tersedia dan sering sudah aktif.\n\nDi rumah lo, set top box TV internet dicolok langsung ke router atau lewat switch tambahan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IGMPSnooping #IPTV #Multicast #SwitchRumah",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "igmp snooping",
+      "iptv bikin internet lemot",
+      "set top box lewat switch",
+      "multicast iptv",
+      "switch managed igmp",
+      "tv internet lemot"
+    ]
   }
 }

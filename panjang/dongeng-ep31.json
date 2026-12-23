@@ -16,5 +16,8 @@
  "thumbnail": "../dongeng/ep31.jpg",
  "publishAt": "2027-01-16T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": false
+ "madeForKids": false,
+ "youtube": "C1dokediSnA",
+ "mfk_ok": false,
+ "thumbnail_ok": true
 }

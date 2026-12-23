@@ -7420,5 +7420,22 @@
     ],
     "youtube": "qP18TLfTNyk",
     "diunggah": "2026-12-24"
+  },
+  "2027-01-29_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/566.mp4",
+    "title": "Kabel LAN Tembaga Tunggal vs Serabut: Mana Buat Tembok, Mana Buat Colok ke Laptop?",
+    "description": "Kabel LAN punya dua jenis isi: tembaga tunggal (solid) yang kaku tapi redamannya kecil, dan serabut (stranded) yang lentur. Standar kabel mewajibkan tembaga tunggal untuk jalur panjang di tembok ke soket dan patch panel, sedangkan serabut dipakai untuk patch cord pendek karena redamannya 20 sampai 50 persen lebih besar dan dibatasi sekitar 10 meter di satu jalur 100 meter.\n\nKabel LAN yang lo tarik ke kamar dulu jenis tunggal atau serabut? Coba cek tulisan di badan kabelnya, lalu share di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KabelSerabut #KabelSolid #PatchCord #InstalasiJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "kabel lan solid vs stranded",
+      "kabel lan serabut",
+      "kabel lan tembaga tunggal",
+      "patch cord",
+      "kabel lan dalam tembok",
+      "panjang maksimal patch cord"
+    ]
   }
 }

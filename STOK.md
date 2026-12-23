@@ -619,4 +619,4 @@ Total di jadwal: **409 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Error 429 Too Many Requests? Cara Kerja Ember Token Dicoba Pakai Python](video/552.mp4) |
+| 07.00 | [Error 429 Too Many Requests? Cara Kerja Ember Token Dicoba Pakai Python](https://www.youtube.com/watch?v=fRaU3wZGzdI) |

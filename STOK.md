@@ -550,4 +550,4 @@ Total di jadwal: **375 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Kabel LAN di Plafon Digigit Tikus? Switch Bisa Ukur Jarak Putusnya](https://www.youtube.com/watch?v=tNuX4hF8uPk) |
-| 07.01 | [ifconfig Command Not Found di Linux? Ganti Pakai ip a, ip r, ip n](video/518.mp4) |
+| 07.01 | [ifconfig Command Not Found di Linux? Ganti Pakai ip a, ip r, ip n](https://www.youtube.com/watch?v=Eao47M6hgPo) |

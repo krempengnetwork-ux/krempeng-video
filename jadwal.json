@@ -6569,5 +6569,22 @@
     ],
     "youtube": "H0mtjoI2Gjg",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-20_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/520.mp4",
+    "title": "Kuis TCP Window: Ping 200 ms, Jendela 64 KB, Maksimal Secepat Apa?",
+    "description": "Kecepatan satu sambungan TCP dibatasi jendela dibagi waktu bolak-balik: jendela 64 KB ke server 200 ms cuma sekitar 2,6 Mbps, sedangkan ke server 10 ms sekitar 52 Mbps, dihitung langsung di Python. Window scaling (RFC 7323) bisa memperbesar jendela sampai 1 GB kalau kedua pihak sepakat saat handshake. Ini sebabnya download dari server jauh bisa pelan per sambungan.\n\nJawaban lo tadi A, B, atau C? Dan server mana yang paling pelan kalau lo download?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TCPWindow #WindowScaling #KuisJaringan #BelajarPython",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "tcp window size",
+      "window scaling rfc 7323",
+      "bandwidth delay product",
+      "download server luar negeri pelan",
+      "rumus throughput tcp",
+      "64 kb tcp window"
+    ]
   }
 }

@@ -7439,5 +7439,21 @@
     ],
     "youtube": "ffKeuFnaQ1E",
     "diunggah": "2026-12-24"
+  },
+  "2027-01-30_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/567.mp4",
+    "title": "Semua Web Muncul Your Clock Is Behind? Sertifikat Aman, Jam Laptop yang Salah",
+    "description": "Peringatan Your clock is behind atau NET::ERR_CERT_DATE_INVALID di browser biasanya muncul karena jam laptop salah, bukan karena internet. Tiap sertifikat HTTPS punya tanggal mulai dan tanggal habis, jadi jam yang meleset jauh membuat sertifikat sah terlihat tidak berlaku. Solusinya nyalakan Set time automatically di Windows (Time and language, lalu Date and time) dan muat ulang halaman.\n\nPernah ketemu peringatan jam ini di laptop lama atau komputer kantor? Waktu itu jamnya meleset ke tahun berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#YourClockIsBehind #ERR_CERT_DATE_INVALID #SertifikatHTTPS #TipsLaptop",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "your clock is behind",
+      "net err cert date invalid",
+      "jam laptop salah web tidak bisa dibuka",
+      "set time automatically windows",
+      "sertifikat https kedaluwarsa"
+    ]
   }
 }

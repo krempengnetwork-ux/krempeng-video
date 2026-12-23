@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **423 video**. Tekan judul untuk menonton.
+Total di jadwal: **424 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -644,3 +644,9 @@ Total di jadwal: **423 video**. Tekan judul untuk menonton.
 | 07.02 | [Connection Reset by Peer Artinya Apa? Errornya Dibikin Sendiri Pakai Python](https://www.youtube.com/watch?v=0Q6ANKLEHkU) |
 | 07.03 | [Sembunyikan Nama WiFi dan Filter MAC Bikin Aman? 2 Mitos yang Masih Dipercaya](https://www.youtube.com/watch?v=qP18TLfTNyk) |
 | 07.04 | [Kabel LAN Tembaga Tunggal vs Serabut: Mana Buat Tembok, Mana Buat Colok ke Laptop?](https://www.youtube.com/watch?v=ffKeuFnaQ1E) |
+
+## Sabtu, 30-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Semua Web Muncul Your Clock Is Behind? Sertifikat Aman, Jam Laptop yang Salah](video/567.mp4) |

@@ -7382,5 +7382,22 @@
     ],
     "youtube": "t_DwfjcMYPY",
     "diunggah": "2026-12-24"
+  },
+  "2027-01-29_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/564.mp4",
+    "title": "Connection Reset by Peer Artinya Apa? Errornya Dibikin Sendiri Pakai Python",
+    "description": "Connection reset by peer muncul saat pihak seberang memutus koneksi TCP secara kasar dengan tanda RST, bukan pamit baik-baik dengan FIN. Di Python, server yang ditutup biasa membuat client menerima data kosong, sedangkan server dengan setelan SO_LINGER nol membuat client langsung dapat ConnectionResetError. Kalau ketemu error ini, cek log server atau firewall di tengah jalan.\n\nError koneksi apa yang paling sering bikin lo bingung waktu ngoding? Tulis pesan errornya di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ConnectionReset #TCPReset #PythonSocket #ErrorJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "connection reset by peer",
+      "connectionreseterror python",
+      "tcp rst vs fin",
+      "so_linger 0",
+      "errno 104",
+      "arti connection reset"
+    ]
   }
 }

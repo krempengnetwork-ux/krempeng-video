@@ -6455,5 +6455,22 @@
     ],
     "youtube": "S3mrdKupzsM",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-19_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/514.mp4",
+    "title": "Dua Kabel LAN ke NAS Digabung, Kok Copy File Nggak Jadi 2x Cepat?",
+    "description": "Link aggregation atau LACP menggabungkan dua port LAN, tapi satu sambungan biasanya tetap lewat satu kabel, jadi satu laptop tetap mentok di 1 Gbps. Manfaatnya terasa saat banyak perangkat akses NAS barengan dan sebagai cadangan kalau satu kabel putus. Switch harus mendukung LACP (IEEE 802.3ad) dan kedua sisi harus diatur.\n\nNAS atau server di tempat lo pakai satu kabel, dua kabel, atau sudah port 2.5G?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LACP #LinkAggregation #NAS #JaringanKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "link aggregation nas",
+      "lacp tidak menambah kecepatan",
+      "802.3ad",
+      "bonding dua kabel lan",
+      "switch managed lacp",
+      "nas dua port lan"
+    ]
   }
 }

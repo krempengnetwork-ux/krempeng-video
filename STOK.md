@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **370 video**. Tekan judul untuk menonton.
+Total di jadwal: **371 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -541,3 +541,4 @@ Total di jadwal: **370 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Base64 Bukan Enkripsi: Dibalik Satu Baris Python Tanpa Kunci](https://www.youtube.com/watch?v=MHKZNpMDeIQ) |
 | 07.01 | [Nomor Penipu Cuma Lo Blokir di HP? Laporkan ke AduanNomor.id](https://www.youtube.com/watch?v=S3mrdKupzsM) |
+| 07.02 | [Dua Kabel LAN ke NAS Digabung, Kok Copy File Nggak Jadi 2x Cepat?](video/514.mp4) |

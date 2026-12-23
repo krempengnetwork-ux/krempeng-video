@@ -613,4 +613,4 @@ Total di jadwal: **408 video**. Tekan judul untuk menonton.
 | 07.01 | [Checksum Header IP Dihitung Pakai Python: Kenapa Tukar Posisi Nggak Ketahuan](https://www.youtube.com/watch?v=K0sYeaWcaCs) |
 | 07.02 | [VLAN vs VXLAN: Kenapa Pusat Data Butuh Lebih dari 4094 Jaringan](https://www.youtube.com/watch?v=op72s7CEQsE) |
 | 07.03 | [Kuis TCP: Satu Paket Hilang Waktu Download, Laptop Lo Ngerem atau Ngebut?](https://www.youtube.com/watch?v=1NspxkjxWiY) |
-| 07.04 | [SASE Itu VPN Versi Baru? 2 Anggapan Keliru Soal Keamanan Kerja dari Mana Saja](video/551.mp4) |
+| 07.04 | [SASE Itu VPN Versi Baru? 2 Anggapan Keliru Soal Keamanan Kerja dari Mana Saja](https://www.youtube.com/watch?v=n88-KrWDZGQ) |

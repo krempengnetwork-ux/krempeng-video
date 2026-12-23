@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **369 video**. Tekan judul untuk menonton.
+Total di jadwal: **370 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -540,3 +540,4 @@ Total di jadwal: **369 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Base64 Bukan Enkripsi: Dibalik Satu Baris Python Tanpa Kunci](https://www.youtube.com/watch?v=MHKZNpMDeIQ) |
+| 07.01 | [Nomor Penipu Cuma Lo Blokir di HP? Laporkan ke AduanNomor.id](video/513.mp4) |

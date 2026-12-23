@@ -6759,5 +6759,22 @@
     ],
     "youtube": "pmJb3g5G2-8",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-22_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/530.mp4",
+    "title": "Kuis Versi: 2.4.1 ke 3.0.0 Aman Nggak? Baca 3 Kata di Changelog",
+    "description": "Menurut Semantic Versioning, angka depan (MAJOR) naik berarti ada perubahan yang tidak cocok dengan versi lama, angka tengah fitur baru, dan angka belakang perbaikan bug; versi 0.x masih tahap awal dan apa pun bisa berubah. Sebelum update, cari kata Breaking, Deprecated, dan Security di changelog.\n\nPernah update aplikasi atau firmware terus ada yang rusak? Versinya dari berapa ke berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SemanticVersioning #Changelog #UpdateServer #BelajarIT",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "semantic versioning",
+      "arti versi major minor patch",
+      "baca changelog",
+      "breaking change",
+      "deprecated artinya",
+      "update aman server"
+    ]
   }
 }

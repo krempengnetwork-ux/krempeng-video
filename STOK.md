@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **412 video**. Tekan judul untuk menonton.
+Total di jadwal: **413 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -623,3 +623,4 @@ Total di jadwal: **412 video**. Tekan judul untuk menonton.
 | 07.01 | [Internet Kantor Lemot Tiap Pagi? Cek Delivery Optimization Windows Update](video/553.mp4) |
 | 07.02 | [Kabel LAN Cat8 Bikin Internet Rumah Ngebut? 3 Anggapan Keliru Sebelum Beli](video/554.mp4) |
 | 07.03 | [Kuis Jumbo Frame: MTU 9000 di Laptop, Switch Masih 1500, Hasilnya Apa?](video/555.mp4) |
+| 07.04 | [Dari Ketuk Nama WiFi Sampai Tersambung: 4 Tahap dan Gejala Gagalnya](video/556.mp4) |

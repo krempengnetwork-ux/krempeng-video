@@ -6493,5 +6493,22 @@
     ],
     "youtube": "akK8Hbg5JOM",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-19_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/516.mp4",
+    "title": "Internet Dedicated vs Internet Rumah: Sama 100 Mbps, Kok Beda Kelas?",
+    "description": "Internet rumah (broadband) memakai kapasitas bersama pelanggan lain, jadi bisa turun di jam ramai, sedangkan internet dedicated kapasitasnya 1:1 untuk satu pelanggan. Dedicated biasanya punya SLA tertulis, misalnya 99,8% yang berarti total gangguan maksimal sekitar 17 jam setahun, plus dukungan prioritas 24 jam. Dedicated tidak selalu lebih kencang, yang dijual adalah kestabilan.\n\nToko atau kantor lo masih pakai internet rumahan atau sudah dedicated? Pernah kerasa bedanya di jam ramai?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#InternetDedicated #SLA #InternetKantor #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "internet dedicated vs broadband",
+      "beda internet dedicated",
+      "sla 99.8 persen artinya",
+      "internet kantor stabil",
+      "bandwidth 1:1",
+      "internet untuk usaha"
+    ]
   }
 }

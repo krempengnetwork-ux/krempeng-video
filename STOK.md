@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **438 video**. Tekan judul untuk menonton.
+Total di jadwal: **439 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -674,3 +674,9 @@ Total di jadwal: **438 video**. Tekan judul untuk menonton.
 | 07.02 | [Flashdisk 64 GB Kebaca 59,6 GB? Beda GB dan GiB Dihitung Pakai Python](https://www.youtube.com/watch?v=7ASLRK9cEcU) |
 | 07.03 | [DNSSEC Itu Apa? Rantai Tanda Tangan dari Akar DNS Biar Jawaban Palsu Ketahuan](https://www.youtube.com/watch?v=fA_HNqFfZqY) |
 | 07.04 | [Ada Gembok di Alamat Web Berarti Aman? 2 Anggapan Keliru Soal HTTPS](https://www.youtube.com/watch?v=TlMIRx_LsVA) |
+
+## Selasa, 02-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Alamat IP Sebenarnya Cuma Satu Angka Besar: 192.168.1.1 Dibongkar Pakai Python](video/582.mp4) |

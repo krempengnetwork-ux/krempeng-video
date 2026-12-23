@@ -7723,5 +7723,22 @@
     ],
     "youtube": "TlMIRx_LsVA",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-02_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/582.mp4",
+    "title": "Alamat IP Sebenarnya Cuma Satu Angka Besar: 192.168.1.1 Dibongkar Pakai Python",
+    "description": "Alamat IPv4 seperti 192.168.1.1 sebenarnya satu angka 32 bit. Dengan modul ipaddress di Python, alamat itu jadi 3232235777 dan bisa dibalik lagi, dan dalam biner terlihat 32 angka nol dan satu yang dibagi empat kelompok delapan bit. Karena tiap bagian 8 bit maksimal 255 dan totalnya cuma sekitar 4,3 miliar alamat, IPv4 bisa habis.\n\nCoba tebak: alamat 10.0.0.1 kalau diubah jadi satu angka, hasilnya berapa? Tulis tebakan lo di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AlamatIPv4 #BinerIP #PythonIpaddress #BelajarSubnet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ip address dalam biner",
+      "ipv4 32 bit",
+      "kenapa ip maksimal 255",
+      "ip address ke angka",
+      "python ipaddress int",
+      "ipv4 habis"
+    ]
   }
 }

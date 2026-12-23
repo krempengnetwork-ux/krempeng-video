@@ -1,0 +1,7 @@
+const KI=['import ipaddress as ia','ip = ia.ip_address("192.168.1.1")','print(int(ip))','print(ia.ip_address(3232235777))','print(f"{int(ip):032b}")'];
+const okt=(t,a,y)=>{['11000000','10101000','00000001','00000001'].forEach((b,i)=>pop(t,a+i*.3,()=>{rr(-205,-60,410,120,20,[TEAL,ORG,LIL,SKY][i],8);tx(b,0,18,48,INK,'center',MONO)},300+(i%2)*480,y+Math.floor(i/2)*230));['192','168','1','1'].forEach((n,i)=>{if(t>a+1.6+i*.2)tx(n,300+(i%2)*480,y+Math.floor(i/2)*230+115,48,TEAL,'center')})};
+const V=[[SKY,(t,q)=>{big(t,.3,600,'192.168.1.1',130,INK);arrow(540,700,540,820,INK,14,seg(t,1.2,1.7));big(t,1.8,960,'satu angka?',100,RED)}],
+[INK,(t,q)=>{tx('Dibuktikan Python',80,300,88,W);panelKode(t,.3,400,'ip.py',KI.slice(0,4),[[1,2],[q[1],3]],40,72);hasil(t,q[0]*.75,840,[['3232235777',G,56]].concat(t>q[1]+.5?[['192.168.1.1',G,56]]:[]))}],
+[CRM,(t,q)=>{tx('32 digit biner',80,300,92);panelKode(t,.3,400,'ip.py',[KI[4]],[[.5,0]],40,72);hasil(t,.9,560,[['11000000101010000000000100000001',G,40]]);if(t>q[0]*.5)okt(t,q[0]*.5,860)}],
+[YEL,(t,q)=>{tx('Batasnya',80,300,100);card(t,.5,560,'8 bit','maksimal 255 per bagian',INK);if(t>q[1]){big(t,q[1],860,'2\u00b3\u00b2 \u2248 4,3 miliar',90,RED);pill(t,q[1]+1.2,540,1020,'IPv4 bisa habis',INK,W,460)}}],
+[TEAL,(t,q)=>{head(t,.2,['Titik buat manusia,','mesin lihat 0 & 1'],330,92,W);tx('11000000 10101000',540,850,56,YEL,'center',MONO);tx('00000001 00000001',540,930,56,YEL,'center',MONO)}]];

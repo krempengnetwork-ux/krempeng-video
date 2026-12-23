@@ -7194,7 +7194,9 @@
       "batasi bandwidth windows update",
       "internet kantor lambat pagi",
       "update windows jaringan lokal"
-    ]
+    ],
+    "youtube": "O1EDU5fyykU",
+    "diunggah": "2026-12-23"
   },
   "2027-01-27_07-02": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/554.mp4",
@@ -7210,7 +7212,9 @@
       "kabel lan buat rumah",
       "cat8 untuk internet rumah",
       "cat6a 10 gbps"
-    ]
+    ],
+    "youtube": "8ArPUFZri8g",
+    "diunggah": "2026-12-23"
   },
   "2027-01-27_07-03": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/555.mp4",
@@ -7226,7 +7230,9 @@
       "jumbo frame nas",
       "mtu mismatch",
       "ping -f -l"
-    ]
+    ],
+    "youtube": "l7NRtHmc4Z8",
+    "diunggah": "2026-12-23"
   },
   "2027-01-27_07-04": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/556.mp4",
@@ -7242,6 +7248,8 @@
       "4 way handshake",
       "mendapatkan alamat ip wifi",
       "beacon probe association"
-    ]
+    ],
+    "youtube": "mq58TkJgqaE",
+    "diunggah": "2026-12-23"
   }
 }

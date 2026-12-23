@@ -620,7 +620,7 @@ Total di jadwal: **413 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Error 429 Too Many Requests? Cara Kerja Ember Token Dicoba Pakai Python](https://www.youtube.com/watch?v=fRaU3wZGzdI) |
-| 07.01 | [Internet Kantor Lemot Tiap Pagi? Cek Delivery Optimization Windows Update](video/553.mp4) |
-| 07.02 | [Kabel LAN Cat8 Bikin Internet Rumah Ngebut? 3 Anggapan Keliru Sebelum Beli](video/554.mp4) |
-| 07.03 | [Kuis Jumbo Frame: MTU 9000 di Laptop, Switch Masih 1500, Hasilnya Apa?](video/555.mp4) |
-| 07.04 | [Dari Ketuk Nama WiFi Sampai Tersambung: 4 Tahap dan Gejala Gagalnya](video/556.mp4) |
+| 07.01 | [Internet Kantor Lemot Tiap Pagi? Cek Delivery Optimization Windows Update](https://www.youtube.com/watch?v=O1EDU5fyykU) |
+| 07.02 | [Kabel LAN Cat8 Bikin Internet Rumah Ngebut? 3 Anggapan Keliru Sebelum Beli](https://www.youtube.com/watch?v=8ArPUFZri8g) |
+| 07.03 | [Kuis Jumbo Frame: MTU 9000 di Laptop, Switch Masih 1500, Hasilnya Apa?](https://www.youtube.com/watch?v=l7NRtHmc4Z8) |
+| 07.04 | [Dari Ketuk Nama WiFi Sampai Tersambung: 4 Tahap dan Gejala Gagalnya](https://www.youtube.com/watch?v=mq58TkJgqaE) |

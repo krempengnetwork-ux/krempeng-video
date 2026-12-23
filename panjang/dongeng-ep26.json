@@ -16,5 +16,8 @@
  "thumbnail": "../dongeng/ep26.jpg",
  "publishAt": "2027-01-11T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": false
+ "madeForKids": false,
+ "youtube": "jWlJ3sfx6R8",
+ "mfk_ok": false,
+ "thumbnail_ok": true
 }

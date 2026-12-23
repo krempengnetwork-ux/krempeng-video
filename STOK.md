@@ -603,7 +603,7 @@ Total di jadwal: **404 video**. Tekan judul untuk menonton.
 | 07.01 | [Netmiko, NAPALM, atau Nornir? Beda Tugas Tiga Alat Otomasi Jaringan Python](https://www.youtube.com/watch?v=VC-onVR3cwE) |
 | 07.02 | [RT/RW Net Pasti Ilegal? 2 Anggapan Keliru Soal Internet dari Tetangga](https://www.youtube.com/watch?v=dzqNP1opGpo) |
 | 07.03 | [Kuis HTTPS: Siapa yang Nunjukin Sertifikat? Kenalan Sama mTLS Dua Arah](https://www.youtube.com/watch?v=q4iwxwXOrx8) |
-| 07.04 | [Certificate Transparency: Buku Catatan Publik yang Mengawasi Sertifikat Web](video/547.mp4) |
+| 07.04 | [Certificate Transparency: Buku Catatan Publik yang Mengawasi Sertifikat Web](https://www.youtube.com/watch?v=IMiald475s8) |
 
 ## Selasa, 26-01-2027
 

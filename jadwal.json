@@ -6963,5 +6963,21 @@
     ],
     "youtube": "_4rOObBZBRw",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-24_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/541.mp4",
+    "title": "Pita 6 GHz Jadi Rebutan: WiFi, Seluler, dan Bluetooth Mau Numpang",
+    "description": "Pita 6 GHz dibagi dua. Bagian bawah 5925-6425 MHz sudah dibuka di Indonesia untuk WiFi dalam ruangan, sedangkan bagian atas 6425-7125 MHz di banyak negara masih diperdebatkan antara seluler dan perangkat tanpa izin. Bluetooth juga menyiapkan aturan untuk ikut, dan sejak Juni 2026 pengelola standar WiFi dan Bluetooth mulai kerja bareng soal koeksistensi.\n\nMenurut lo, bagian atas 6 GHz lebih berguna buat WiFi rumah atau buat sinyal seluler?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Pita6GHz #WiFiBluetooth #Spektrum #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "6 ghz indonesia",
+      "bluetooth 6 ghz",
+      "wifi alliance bluetooth sig",
+      "upper 6 ghz",
+      "koeksistensi wifi bluetooth"
+    ]
   }
 }

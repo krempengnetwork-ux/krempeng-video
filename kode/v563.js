@@ -1,0 +1,8 @@
+const KS=['from ipaddress import *','lan = ip_network("192.168.1.0/24")','a = ip_address("192.168.1.20")','b = ip_address("192.168.2.10")','print(a in lan, b in lan)'];
+const dua=(t,b)=>{swbox(540,640,1.1,t);laptop(230,960,1.05,t,1);laptop(850,960,1.05,t,1);line(300,890,460,690,INK,10);line(780,890,620,690,INK,10);tx('192.168.1.10',230,1130,40,INK,'center',MONO);tx('192.168.2.10',850,1130,40,b?RED:INK,'center',MONO);tx('/24',540,1200,40,TEAL,'center',MONO)};
+const V=[[YEL,(t,q)=>{pill(t,.1,220,250,'KUIS',INK,YEL,220);tx('Satu switch, tanpa router',80,400,72);dua(t,0);if(t>q[1]){pill(t,q[1]+1.2,300,1370,'A. bisa',W,INK,380);pill(t,q[1]+1.7,780,1370,'B. nggak bisa',W,INK,380)}}],
+[CRM,(t,q)=>{pill(t,.1,540,260,'Jawaban: B',RED,W,460);dua(t,1);kotak(t,.9,540,1370,920,150,INK,()=>{tx('192.168.1',-400,20,56,GRN,'left',MONO);tx('vs',30,20,44,W,'left');tx('192.168.2',110,20,56,RED,'left',MONO)})}],
+[INK,(t,q)=>{tx('Dicek pakai Python',80,300,84,W);panelKode(t,.3,400,'subnet.py',KS,[[.9,1],[q[0]+.1,4]],40,72);hasil(t,q[0]+.1,900,[['True False',G,52]])}],
+[SKY,(t,q)=>{tx('Dititip ke gateway',80,300,84);laptop(220,720,1,t,1);arrow(360,720,700,720,INK,14,seg(t,.6,1.6));disc(840,720,110,W,12);tx('?',840,750,110,RED,'center');tx('gateway',840,900,48,INK,'center');if(t>q[0]+.4)verdict(t,q[0]+.4,['Gateway nggak ada:','paket nggak sampai'],RED,1150)}],
+[TEAL,(t,q)=>{tx('Solusinya',80,300,100,W);card(t,.5,640,'Samakan angka ketiga','192.168.1.10 & 192.168.1.11',INK);if(t>q[0]*.55)card(t,q[0]*.55,880,'Atau pasang router','nyambungin dua jaringan',ORG);router(540,1240,.8,'ok',t)}],
+[INK,(t,q)=>{head(t,.2,['Satu kabel','belum tentu','satu jaringan'],330,100,W);verdict(t,2.2,['Yang nentuin:','angka di alamatnya'],TEAL,1050)}]];

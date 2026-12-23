@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **419 video**. Tekan judul untuk menonton.
+Total di jadwal: **420 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -640,3 +640,4 @@ Total di jadwal: **419 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Main ke Rumah Orang Tua? Daftar Cek 15 Menit Buat Router Mereka](https://www.youtube.com/watch?v=76wt10tKtsk) |
+| 07.01 | [Kuis Subnet: Dua Laptop Satu Switch Tanpa Router, Kok Nggak Bisa Saling Ping?](video/563.mp4) |

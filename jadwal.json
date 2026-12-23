@@ -7363,5 +7363,22 @@
     ],
     "youtube": "76wt10tKtsk",
     "diunggah": "2026-12-24"
+  },
+  "2027-01-29_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/563.mp4",
+    "title": "Kuis Subnet: Dua Laptop Satu Switch Tanpa Router, Kok Nggak Bisa Saling Ping?",
+    "description": "Dua laptop di switch yang sama belum tentu satu jaringan. Dengan mask /24 (255.255.255.0), tiga angka depan alamat IP harus sama, jadi 192.168.1.10 dan 192.168.2.10 dianggap beda jaringan dan paketnya dititip ke gateway. Dicek pakai modul ipaddress di Python, lalu solusinya: samakan angka ketiga atau pasang router.\n\nPernah salah ketik satu angka di IP statis sampai printer atau CCTV nggak kelihatan? Ceritain di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KuisSubnet #SubnetMask #IPStatis #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "beda subnet tidak bisa ping",
+      "dua laptop satu switch",
+      "subnet mask 24",
+      "ip statis beda jaringan",
+      "python ipaddress",
+      "laptop tidak bisa ping"
+    ]
   }
 }

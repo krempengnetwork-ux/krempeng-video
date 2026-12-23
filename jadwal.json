@@ -6873,5 +6873,21 @@
     ],
     "youtube": "Ps5r52ICrzo",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-23_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/536.mp4",
+    "title": "Blokir di Firewall Nggak Mempan? Urutan Aturan Dicoba Pakai Python",
+    "description": "Firewall membaca aturan dari atas ke bawah dan berhenti di aturan pertama yang cocok. Kalau aturan izinkan satu jaringan ada di atas aturan blokir satu alamat, blokirnya nggak pernah dibaca. Di video ini urutannya ditiru pakai 6 baris Python, lalu dibalik.\n\nLo pernah bikin aturan blokir yang ternyata nggak jalan? Ketemu penyebabnya di urutan atau di tempat lain?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#UrutanFirewall #FirewallRule #PythonJaringan #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "urutan aturan firewall",
+      "first match wins",
+      "firewall blokir tidak jalan",
+      "ufw insert",
+      "python firewall"
+    ]
   }
 }

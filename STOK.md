@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **392 video**. Tekan judul untuk menonton.
+Total di jadwal: **393 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -583,3 +583,4 @@ Total di jadwal: **392 video**. Tekan judul untuk menonton.
 | 07.01 | [Network Slicing 5G: Bisa Beli Jalur Khusus Buat HP? 2 Anggapan Keliru](https://www.youtube.com/watch?v=RolGf8ont4Y) |
 | 07.02 | [Domain Baru .ai.id: Siapa yang Boleh Daftar dan Apa Syaratnya?](https://www.youtube.com/watch?v=HijTINzvF3I) |
 | 07.03 | [Ngetik Alamat Web Lalu Enter: Ada 4 Kali Bolak-Balik Sebelum Halaman Datang](https://www.youtube.com/watch?v=Ps5r52ICrzo) |
+| 07.04 | [Blokir di Firewall Nggak Mempan? Urutan Aturan Dicoba Pakai Python](video/536.mp4) |

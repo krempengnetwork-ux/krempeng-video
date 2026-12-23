@@ -561,4 +561,4 @@ Total di jadwal: **381 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [REST, GraphQL, atau gRPC? Beda Cara Aplikasi Pesan Data ke Server](https://www.youtube.com/watch?v=mVaYLmLXQu0) |
 | 07.01 | [Kuis AI: Satu Jalur Macet, Ratusan GPU Ikut Nunggu? Kenalan Ultra Ethernet](https://www.youtube.com/watch?v=lzpIisLDBlk) |
-| 07.02 | [Internet Toko Mati, Aplikasi Kasir Ikut Macet? Cek Mode Offline-nya](video/524.mp4) |
+| 07.02 | [Internet Toko Mati, Aplikasi Kasir Ikut Macet? Cek Mode Offline-nya](https://www.youtube.com/watch?v=5niUnCmNkBg) |

@@ -7704,5 +7704,22 @@
     ],
     "youtube": "fA_HNqFfZqY",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-01_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/581.mp4",
+    "title": "Ada Gembok di Alamat Web Berarti Aman? 2 Anggapan Keliru Soal HTTPS",
+    "description": "Ikon gembok hanya berarti sambungan ke web dienkripsi lewat HTTPS, bukan jaminan webnya asli atau jujur, dan hampir semua web phishing juga memakai HTTPS. Riset Google tahun 2021 menemukan hanya 11 persen peserta yang paham arti persis ikon gembok, sehingga Chrome menggantinya dengan ikon setelan. Yang perlu dicek tetap ejaan domain dan dari mana link itu didapat.\n\nLo biasanya ngecek apa dulu sebelum masukin password di sebuah web? Bagi tipsnya di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IkonGembok #WebPhishing #CekLink #KeamananOnline",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "gembok https artinya",
+      "web https pasti aman",
+      "ciri web phishing",
+      "ikon gembok chrome hilang",
+      "https bukan jaminan aman",
+      "cek link palsu"
+    ]
   }
 }

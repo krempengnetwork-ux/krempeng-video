@@ -679,4 +679,4 @@ Total di jadwal: **439 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Alamat IP Sebenarnya Cuma Satu Angka Besar: 192.168.1.1 Dibongkar Pakai Python](video/582.mp4) |
+| 07.00 | [Alamat IP Sebenarnya Cuma Satu Angka Besar: 192.168.1.1 Dibongkar Pakai Python](https://www.youtube.com/watch?v=nikK3fxyMcg) |

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **418 video**. Tekan judul untuk menonton.
+Total di jadwal: **419 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -634,3 +634,9 @@ Total di jadwal: **418 video**. Tekan judul untuk menonton.
 | 07.02 | [Peta Jalan Email: 4 Pemberhentian dari Tombol Kirim Sampai Kotak Masuk](https://www.youtube.com/watch?v=pD9DZ2JO9eU) |
 | 07.03 | [Kabel LAN, Mesh, atau Powerline: Pilih Mana Buat Kamar yang Nggak Dapat WiFi?](https://www.youtube.com/watch?v=TUD3fTtaje8) |
 | 07.04 | [Kuis Tap to Share Android 17: NFC, Bluetooth, atau WiFi yang Ngangkut File?](https://www.youtube.com/watch?v=28IP9aI22EU) |
+
+## Jumat, 29-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Main ke Rumah Orang Tua? Daftar Cek 15 Menit Buat Router Mereka](video/562.mp4) |

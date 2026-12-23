@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **383 video**. Tekan judul untuk menonton.
+Total di jadwal: **384 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -564,3 +564,9 @@ Total di jadwal: **383 video**. Tekan judul untuk menonton.
 | 07.02 | [Internet Toko Mati, Aplikasi Kasir Ikut Macet? Cek Mode Offline-nya](https://www.youtube.com/watch?v=5niUnCmNkBg) |
 | 07.03 | [rsync Buat Backup Foto: Jalankan Ulang, Cuma File Baru yang Dikirim](https://www.youtube.com/watch?v=zVpHRUdfgZA) |
 | 07.04 | [Object Storage Bukan Harddisk di Cloud: Foto Taruh Sini, Database Jangan](https://www.youtube.com/watch?v=y3HtK0RiECk) |
+
+## Jumat, 22-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Spine-Leaf Itu Apa? Pola Kabel Pusat Data yang Jaraknya Selalu Sama](video/527.mp4) |

@@ -6702,5 +6702,22 @@
     ],
     "youtube": "y3HtK0RiECk",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-22_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/527.mp4",
+    "title": "Spine-Leaf Itu Apa? Pola Kabel Pusat Data yang Jaraknya Selalu Sama",
+    "description": "Spine-leaf adalah desain jaringan pusat data dua lapis: server tersambung ke switch leaf, dan setiap leaf tersambung ke semua switch spine. Akibatnya, server di leaf berbeda selalu terhubung lewat jumlah lompatan yang sama sehingga latensinya bisa ditebak, semua jalur aktif dan dibagi rata (ECMP) tanpa STP yang memblokir jalur cadangan. Kapasitas ditambah dengan spine baru, port ditambah dengan leaf baru.\n\nLo pernah lihat langsung rak switch di pusat data, atau baru lihat dari gambar?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SpineLeaf #DataCenter #DesainJaringan #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "spine leaf",
+      "arsitektur spine leaf",
+      "jaringan pusat data",
+      "leaf switch spine switch",
+      "ecmp",
+      "east west traffic"
+    ]
   }
 }

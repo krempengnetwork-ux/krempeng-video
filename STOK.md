@@ -591,4 +591,4 @@ Total di jadwal: **396 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Video Call Patah Tiap Pindah Kamar Padahal Mesh? Cek Fast Roaming](https://www.youtube.com/watch?v=GVEemPXHSKA) |
 | 07.01 | [Paket Kode Populer Bisa Disusupi: 3 Anggapan Keliru Soal Update Library](https://www.youtube.com/watch?v=uVzBzf0Q6wo) |
-| 07.02 | [Async Python Tetap Lambat? Satu time.sleep Bikin Semua Tugas Antre](video/539.mp4) |
+| 07.02 | [Async Python Tetap Lambat? Satu time.sleep Bikin Semua Tugas Antre](https://www.youtube.com/watch?v=PF3YKbc-dmE) |

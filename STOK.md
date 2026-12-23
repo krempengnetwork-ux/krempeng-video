@@ -670,4 +670,4 @@ Total di jadwal: **435 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [WiFi Kos Sinyal Penuh tapi Web Baru Nggak Kebuka Tiap Malam? Cek Tabel Koneksi Router](https://www.youtube.com/watch?v=WfEwinHYJ8w) |
-| 07.01 | [IP Printer Pindah-pindah? Pilih IP Statis atau Reservasi DHCP di Router](video/578.mp4) |
+| 07.01 | [IP Printer Pindah-pindah? Pilih IP Statis atau Reservasi DHCP di Router](https://www.youtube.com/watch?v=Kw2u3m7b3So) |

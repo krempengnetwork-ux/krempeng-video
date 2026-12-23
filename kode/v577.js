@@ -1,0 +1,7 @@
+const tabelK=(t,n,full)=>{rr(80,480,920,640,24,W,10);for(let i=0;i<8;i++){const y=520+i*72,on=i<n;rr(100,y,880,58,10,on?(full?'#FBD3CC':'#DCEFE3'):'#F1F3F6',0);if(on)tx(`192.168.1.${20+i*7}:${50000+i*311} \u2192 203.0.113.${5+i}:443`,120,y+40,30,INK,'left',MONO)}};
+const V=[[INK,(t,q)=>{tx('Kos 20 kamar',80,300,96,W);wifi(540,700,2,W,3);pill(t,1.2,540,900,'sinyal penuh',GRN,W,420);if(t>q[0]*.6)pill(t,q[0]*.6,540,1050,'web baru gagal',RED,W,460)}],
+[CRM,(t,q)=>{tx('Tabel koneksi',80,300,96);tx('di router (NAT)',80,400,64,TEAL);tabelK(t,Math.min(8,Math.floor(t*2)),0)}],
+[YEL,(t,q)=>{tx('Kalau penuh',80,300,100);tabelK(t,8,1);if(t>.8)big(t,.8,1230,'PENUH',110,RED);if(t>1.8)hasil(t,1.8,1330,[['nf_conntrack: table full,','#FF7F6B',36],['dropping packet','#FF7F6B',36]],'contoh log router Linux')}],
+[SKY,(t,q)=>{tx('Biangnya',80,300,100);laptop(300,720,1.1,t,1);for(let i=0;i<14;i++){const a=-.9+i*.13;line(440,700,440+Math.cos(a)*420,700+Math.sin(a)*420,ORG,5)}pill(t,1,300,960,'ribuan koneksi',RED,W,420);card(t,q[0]*.55,1180,'Aplikasi download','yang nyambung ke banyak orang',INK);card(t,q[0]*.8,1370,'Perangkat kena virus','buka koneksi terus',RED)}],
+[TEAL,(t,q)=>{tx('Solusinya',80,300,100,W);rows(t,500,210,[[.5,'v','Cari yang paling rakus','daftar koneksi router',GRN],[1.2,'v','Batasi perangkatnya','',GRN]]);if(t>q[1])card(t,q[1],1000,'Penghuni banyak?','router yang lebih kuat',INK)}],
+[ORG,(t,q)=>{head(t,.2,['Restart =','kosong sebentar'],330,104);router(540,860,1.1,'bad',t);verdict(t,1.8,['Biang masih nyala,','besok penuh lagi'],INK,1130)}]];

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **433 video**. Tekan judul untuk menonton.
+Total di jadwal: **434 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -664,3 +664,9 @@ Total di jadwal: **433 video**. Tekan judul untuk menonton.
 | 07.02 | [Wireshark Buat Pemula: Baca Obrolan Satu Koneksi Pakai Follow TCP Stream](https://www.youtube.com/watch?v=493yQG83MJM) |
 | 07.03 | [Kuis GPON: Satu Serat Fiber Dibagi Banyak Rumah, Upload-nya Barengan atau Gantian?](https://www.youtube.com/watch?v=BHeqXsCrCf8) |
 | 07.04 | [Gabung Kabel atau SMB Multichannel? Biar Copy Satu File ke NAS Lewat Dua Jalur](https://www.youtube.com/watch?v=TfbfG1hwJtE) |
+
+## Senin, 01-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [WiFi Kos Sinyal Penuh tapi Web Baru Nggak Kebuka Tiap Malam? Cek Tabel Koneksi Router](video/577.mp4) |

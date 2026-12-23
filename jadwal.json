@@ -7628,5 +7628,22 @@
     ],
     "youtube": "TfbfG1hwJtE",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-01_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/577.mp4",
+    "title": "WiFi Kos Sinyal Penuh tapi Web Baru Nggak Kebuka Tiap Malam? Cek Tabel Koneksi Router",
+    "description": "Router mencatat setiap koneksi yang lewat NAT di tabel koneksi (di router berbasis Linux disebut conntrack). Tabel itu punya batas, dan kalau penuh koneksi baru dibuang sehingga web baru gagal dibuka walau sinyal WiFi penuh. Biasanya penyebabnya satu perangkat yang membuka ribuan koneksi, misalnya aplikasi download yang tersambung ke banyak orang atau perangkat terkena virus; cari dan batasi perangkatnya, karena restart hanya mengosongkan tabel sementara.\n\nWiFi di kos atau kantor lo pernah ngadat cuma di jam-jam tertentu? Jam berapa biasanya, dan berapa orang yang pakai?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Conntrack #TabelNAT #WiFiKos #RouterLemot",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "router hang banyak koneksi",
+      "conntrack table full",
+      "wifi kos lemot malam",
+      "tabel nat penuh",
+      "web tidak bisa dibuka sinyal penuh",
+      "batas koneksi router"
+    ]
   }
 }

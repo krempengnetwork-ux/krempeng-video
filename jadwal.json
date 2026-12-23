@@ -7590,5 +7590,22 @@
     ],
     "youtube": "493yQG83MJM",
     "diunggah": "2026-12-24"
+  },
+  "2027-01-31_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/575.mp4",
+    "title": "Kuis GPON: Satu Serat Fiber Dibagi Banyak Rumah, Upload-nya Barengan atau Gantian?",
+    "description": "Di jaringan fiber GPON, satu serat dari provider dibagi ke banyak rumah lewat splitter, misalnya 1:32. Upload dari tiap modem dikirim gantian sesuai jatah waktu yang diatur alat di provider, sedangkan data ke rumah disiarkan ke semua modem tapi dienkripsi. Kapasitas GPON sekitar 2,5 Gbps turun dan 1,25 Gbps naik untuk dibagi bersama, sementara XGS-PON sekitar 10 Gbps dua arah dan bisa berbagi serat yang sama.\n\nInternet rumah lo pakai fiber? Coba intip label di modem fiber-nya, tertulis GPON atau XGS-PON? Share di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#GPON #XGSPON #FiberOptik #InternetRumah",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "gpon adalah",
+      "cara kerja fiber rumah",
+      "splitter fiber 1:32",
+      "xgs-pon",
+      "upload fiber lebih kecil",
+      "modem ont gpon"
+    ]
   }
 }

@@ -7571,5 +7571,22 @@
     ],
     "youtube": "mbD4QvXWE_4",
     "diunggah": "2026-12-24"
+  },
+  "2027-01-31_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/574.mp4",
+    "title": "Wireshark Buat Pemula: Baca Obrolan Satu Koneksi Pakai Follow TCP Stream",
+    "description": "Di Wireshark, Follow TCP Stream menampilkan isi satu koneksi secara urut tanpa harus membaca ribuan baris. Caranya pilih satu paket dari koneksi itu, klik kanan atau buka menu Analyze, pilih Follow lalu TCP Stream; Wireshark otomatis memasang filter untuk koneksi itu. Data dari client tampil merah dan dari server biru, koneksi HTTPS butuh kunci TLS untuk dibuka, dan tombol Back mengembalikan filter sebelumnya.\n\nLo sudah pernah buka Wireshark? Kalau sudah, protokol apa yang paling sering nongol di rekaman lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Wireshark #FollowTCPStream #AnalisaPaket #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "wireshark pemula",
+      "follow tcp stream",
+      "cara pakai wireshark",
+      "filter wireshark",
+      "membaca paket jaringan",
+      "wireshark https"
+    ]
   }
 }

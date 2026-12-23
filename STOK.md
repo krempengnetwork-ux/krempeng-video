@@ -643,4 +643,4 @@ Total di jadwal: **423 video**. Tekan judul untuk menonton.
 | 07.01 | [Kuis Subnet: Dua Laptop Satu Switch Tanpa Router, Kok Nggak Bisa Saling Ping?](https://www.youtube.com/watch?v=t_DwfjcMYPY) |
 | 07.02 | [Connection Reset by Peer Artinya Apa? Errornya Dibikin Sendiri Pakai Python](https://www.youtube.com/watch?v=0Q6ANKLEHkU) |
 | 07.03 | [Sembunyikan Nama WiFi dan Filter MAC Bikin Aman? 2 Mitos yang Masih Dipercaya](https://www.youtube.com/watch?v=qP18TLfTNyk) |
-| 07.04 | [Kabel LAN Tembaga Tunggal vs Serabut: Mana Buat Tembok, Mana Buat Colok ke Laptop?](video/566.mp4) |
+| 07.04 | [Kabel LAN Tembaga Tunggal vs Serabut: Mana Buat Tembok, Mana Buat Colok ke Laptop?](https://www.youtube.com/watch?v=ffKeuFnaQ1E) |

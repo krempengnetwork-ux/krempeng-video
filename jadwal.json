@@ -6909,5 +6909,21 @@
     ],
     "youtube": "GVEemPXHSKA",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-24_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/538.mp4",
+    "title": "Paket Kode Populer Bisa Disusupi: 3 Anggapan Keliru Soal Update Library",
+    "description": "Serangan rantai pasok terjadi saat paket kode yang dipakai banyak project disusupi, misalnya lewat akun pengelola lama yang email pemulihannya kedaluwarsa. Versi jahat datang sebagai versi terbaru, jadi kunci versi dengan lockfile dan beri jeda sebelum update. Kalau sempat terpasang, ganti semua kunci dan token di komputer itu.\n\nProject lo masih pakai versi library yang bebas naik sendiri, atau sudah dikunci pakai lockfile?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SupplyChainAttack #Lockfile #KeamananKode #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "serangan rantai pasok",
+      "paket npm disusupi",
+      "lockfile",
+      "package-lock.json",
+      "ganti token setelah malware"
+    ]
   }
 }

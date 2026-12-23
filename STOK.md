@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **394 video**. Tekan judul untuk menonton.
+Total di jadwal: **395 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -590,3 +590,4 @@ Total di jadwal: **394 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Video Call Patah Tiap Pindah Kamar Padahal Mesh? Cek Fast Roaming](https://www.youtube.com/watch?v=GVEemPXHSKA) |
+| 07.01 | [Paket Kode Populer Bisa Disusupi: 3 Anggapan Keliru Soal Update Library](video/538.mp4) |

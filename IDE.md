@@ -60,7 +60,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Nomor urut TCP: paket datang acak, kok filenya rapi
 - Jendela TCP: kenapa jarak jauh bikin download nggak maksimal (sudah dibuat, video 520)
 - Slow start: kenapa download pelan dulu baru kencang (sudah dibuat, video 441)
-- Congestion control: jalan macet, semua ngerem bareng
+- Congestion control: jalan macet, semua ngerem bareng (sudah dibuat, video 550)
 - Bufferbloat: ping naik pas ada yang upload
 - L4S: usaha baru menurunkan antrean internet
 - Head-of-line blocking: satu macet, belakang ikut nunggu
@@ -95,7 +95,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Webhook vs polling: dikabari atau nanya terus
 - Kunci API jangan ditaruh di kode: simpan di mana (sudah dibuat, video 464)
 - Kunci terlanjur tersebar: langkah pertama yang benar (sudah dibuat, video 464)
-- Rate limit: kenapa API membatasi
+- Rate limit: kenapa API membatasi (sudah dibuat, video 552)
 - Idempotent: tombol bayar ketekan dua kali
 - Pagination: data sejuta baris nggak dikirim sekaligus (sudah dibuat, video 487)
 - MQTT: bahasa hemat alat rumah pintar (sudah dibuat, video 504)
@@ -152,11 +152,11 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - VRRP: gateway cadangan langsung gantiin (sudah dibuat, video 450)
 - STP: kenapa port switch baru nyala setelah beberapa detik (sudah dibuat, video 444)
 - LACP: dua kabel jadi satu jalur (sudah dibuat, video 170; video 514 tidak sengaja dobel)
-- VXLAN: VLAN yang bisa lewat antar gedung
+- VXLAN: VLAN yang bisa lewat antar gedung (sudah dibuat, video 549)
 - Spine-leaf: bentuk jaringan pusat data
 - Jaringan buat AI: kenapa antar GPU butuh jalur khusus (sudah dibuat, video 523)
 - SD-WAN: pilih jalur per aplikasi (sudah dibuat, video 485)
-- SASE: pengaman pindah dari kantor ke cloud
+- SASE: pengaman pindah dari kantor ke cloud (sudah dibuat, video 551)
 - CIDR: cara baca /24 tanpa hafalan
 - Bagi satu jaringan jadi empat: hitung bareng
 - IPv6 SLAAC: alat bikin alamat sendiri (sudah dibuat, video 501)
@@ -317,10 +317,12 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 ## Q. Catatan 23-12-2026 sore
 - Sudah dibuat: urutan aturan firewall first match (536), RT/RW Net legal vs ilegal (544), cek admin router dari luar pakai data HP (546), Certificate Transparency (547).
 - Ide baru belum dibuat (cek nama lain di daftar judul dulu):
-- VLAN vs VXLAN: kenapa pusat data butuh lebih dari 4094 VLAN
-- SASE: pengaman kantor pindah ke cloud, bedanya sama VPN kantor
-- Congestion control: kenapa semua koneksi ngerem bareng waktu jalur penuh (beda dari slow start 441 dan bufferbloat)
+- VLAN vs VXLAN: kenapa pusat data butuh lebih dari 4094 VLAN (sudah dibuat, video 549)
+- SASE: pengaman kantor pindah ke cloud, bedanya sama VPN kantor (sudah dibuat, video 551)
+- Congestion control: kenapa semua koneksi ngerem bareng waktu jalur penuh (sudah dibuat, video 550)
 - Router habis masa dukungan di rumah orang tua: daftar cek waktu mudik (SANS ISC Des 2026; beda dari video router lama nggak dapat update)
 - Local Network Protection Android 17 sudah dibuat (29-12); jangan diulang
 - Batch approval rilis npm dan min-release-age: cara tim kecil ngerem update otomatis (TuxCare Des 2026)
 - Getaddrinfo: satu nama banyak alamat (butuh mesin yang punya IPv6 buat demo; kalau tidak ada, jelaskan konsep saja)
+- Sudah dibuat juga 23-12 sore: token bucket 429 (552), Delivery Optimization Windows (553), mitos kabel Cat8 (554), kuis jumbo frame (555), 4 tahap WiFi tersambung (556).
+- Ide baru belum dibuat: WPA3 SAE vs WPA2 PSK kenapa tebak password offline lebih susah; Private DNS di Android vs DNS di router; DHCP lease time kantor ramai tamu; Wi-Fi 7 MLO di HP yang beredar (cek spesifikasi resmi); Starlink/satelit langsung ke HP status Indonesia (cek Komdigi).

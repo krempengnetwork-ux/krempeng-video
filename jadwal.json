@@ -7107,5 +7107,21 @@
     ],
     "youtube": "K0sYeaWcaCs",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-26_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/549.mp4",
+    "title": "VLAN vs VXLAN: Kenapa Pusat Data Butuh Lebih dari 4094 Jaringan",
+    "description": "Nomor VLAN hanya 12 bit, jadi maksimal 4094 VLAN, dan VLAN hidup di satu jaringan switch. VXLAN memakai nomor 24 bit (VNI) sehingga bisa lebih dari 16 juta segmen, dan membungkus frame Ethernet ke paket UDP port 4789 supaya bisa menyeberang jaringan IP. Yang membungkus disebut VTEP, dan karena paket VXLAN tidak boleh dipecah, MTU jalurnya harus lebih besar.\n\nJaringan kantor lo sekarang pakai berapa VLAN? Pernah kepikiran bakal kurang?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#VXLAN #VLAN #PusatData #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "vlan vs vxlan",
+      "vxlan itu apa",
+      "vni 24 bit",
+      "vtep",
+      "udp 4789"
+    ]
   }
 }

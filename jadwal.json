@@ -6626,5 +6626,22 @@
     ],
     "youtube": "mVaYLmLXQu0",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-21_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/523.mp4",
+    "title": "Kuis AI: Satu Jalur Macet, Ratusan GPU Ikut Nunggu? Kenalan Ultra Ethernet",
+    "description": "Latihan AI membagi kerja ke banyak GPU yang harus kompak, jadi satu kiriman yang telat karena antrean switch bisa membuat semuanya menunggu. Tanda macet ECN lama hanya satu bit tanpa info lokasi. Ultra Ethernet 1.1 (Oktober 2026) menambah tanda kemacetan yang diperbarui tiap switch di jalur dan switch yang ikut menjumlah hasil kerja GPU.\n\nMenurut lo, jaringan kantor atau rumah lo paling sering macet di titik mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#UltraEthernet #JaringanAI #GPU #KuisJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ultra ethernet",
+      "jaringan untuk ai",
+      "gpu cluster network",
+      "uec 1.1",
+      "congestion control ai",
+      "ecn"
+    ]
   }
 }

@@ -1,0 +1,7 @@
+const KT=['ember, MAX = 3.0, 3','def minta(jeda):','  global ember','  ember = min(MAX, ember + jeda)','  if ember < 1: return "429"','  ember -= 1; return "200"'];
+const ember=(x,y,n,s=1)=>at(x,y,s,0,()=>{c.beginPath();c.moveTo(-150,-120);c.lineTo(150,-120);c.lineTo(110,140);c.lineTo(-110,140);c.closePath();c.fillStyle=W;c.fill();c.lineWidth=12;c.strokeStyle=INK;c.stroke();for(let i=0;i<n;i++)disc(0,95-i*80,34,YEL,8)});
+const V=[[INK,(t,q)=>{tx('5 permintaan',80,300,96,W);tx('beruntun',80,410,96,W);['200','200','200','429','429'].forEach((s,i)=>pill(t,.8+i*.35,540,600+i*130,s,s=='429'?RED:GRN,W,300));if(t>3.2)tx('kok bisa?',540,1350,80,YEL,'center')}],
+[CRM,(t,q)=>{tx('Ember token',80,300,100);const n=t<q[1]?3-Math.min(3,Math.floor(Math.max(0,t-1)/.8)):Math.min(3,Math.floor((t-q[1])/1));ember(540,760,n,1.6);tx('muat 3 token',540,1100,52,INK,'center');if(t>q[1])pill(t,q[1],540,1220,'+1 token tiap detik',TEAL,W,560)}],
+[INK,(t,q)=>{tx('6 baris Python',80,300,92,W);panelKode(t,.3,420,'ember.py',KT,[[q[0]+1.6,3],[q[1],4]],40)}],
+[TEAL,(t,q)=>{tx('Dicoba',80,300,100,W);hasil(t,.4,420,[['print([minta(0) for _ in range(5)])',W,34],["['200', '200', '200', '429', '429']",G,34]]);if(t>q[1])hasil(t,q[1],760,[['print(minta(2), minta(0), minta(0))',W,34],['200 200 429',G]],'tunggu 2 detik')}],
+[YEL,(t,q)=>{head(t,.2,['Kena 429?','Jangan makin','cepat'],330,100);ember(540,1000,Math.min(3,Math.floor(t)),1.1);verdict(t,2.4,['Tunggu, embernya','keisi sendiri'],INK,1250)}]];

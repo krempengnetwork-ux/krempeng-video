@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **408 video**. Tekan judul untuk menonton.
+Total di jadwal: **409 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -614,3 +614,9 @@ Total di jadwal: **408 video**. Tekan judul untuk menonton.
 | 07.02 | [VLAN vs VXLAN: Kenapa Pusat Data Butuh Lebih dari 4094 Jaringan](https://www.youtube.com/watch?v=op72s7CEQsE) |
 | 07.03 | [Kuis TCP: Satu Paket Hilang Waktu Download, Laptop Lo Ngerem atau Ngebut?](https://www.youtube.com/watch?v=1NspxkjxWiY) |
 | 07.04 | [SASE Itu VPN Versi Baru? 2 Anggapan Keliru Soal Keamanan Kerja dari Mana Saja](https://www.youtube.com/watch?v=n88-KrWDZGQ) |
+
+## Rabu, 27-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Error 429 Too Many Requests? Cara Kerja Ember Token Dicoba Pakai Python](video/552.mp4) |

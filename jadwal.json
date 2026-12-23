@@ -7161,5 +7161,21 @@
     ],
     "youtube": "n88-KrWDZGQ",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-27_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/552.mp4",
+    "title": "Error 429 Too Many Requests? Cara Kerja Ember Token Dicoba Pakai Python",
+    "description": "Banyak layanan API membatasi permintaan dengan algoritma token bucket: ember berisi sejumlah token, tiap permintaan mengambil satu, dan token terisi lagi dengan laju tetap. Kalau ember kosong, permintaan ditolak dengan 429 Too Many Requests. Di video ini ember 3 token ditiru dengan 6 baris Python: lima permintaan beruntun, tiga lolos dan dua ditolak, lalu setelah jeda dua detik dapat token lagi.\n\nSkrip atau aplikasi lo pernah kena 429? Lo kasih jeda berapa lama sebelum coba lagi?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TokenBucket #RateLimit #Error429 #PythonJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "429 too many requests",
+      "token bucket",
+      "rate limit api",
+      "throttling api",
+      "python rate limit"
+    ]
   }
 }

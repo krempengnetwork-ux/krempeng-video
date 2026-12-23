@@ -269,7 +269,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Snapshot bukan backup: kapan dipakai, kapan bahaya (cek dokumentasi pembuat VM)
 - Uji beban di server sendiri sebelum promo: yang dilihat apa
 - Feature flag: mematikan satu fitur tanpa pasang ulang (sudah dibuat, video 479)
-- Object storage vs harddisk server: foto pengguna taruh di mana
+- Object storage vs harddisk server: foto pengguna taruh di mana (sudah dibuat, video 526)
 - Jadwal perawatan: cara ngabarin orang sebelum internet dimatikan (sudah dibuat, video 496)
 - Ganti giliran jaga malam: catatan serah terima yang cukup
 - Baca changelog sebelum update: tiga kata yang dicari
@@ -284,7 +284,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - dig +trace: siapa saja yang ditanya sebelum alamat web ketemu (sudah dibuat, video 493)
 - HSTS: kenapa ngetik alamat tanpa https tetap aman di sebagian web (sudah dibuat, video 491)
 - Domain lupa diperpanjang: apa yang terjadi hari demi hari (cek kebijakan PANDI terbaru) (sudah dibuat, video 489)
-- Object storage vs harddisk server: foto pengguna taruh di mana
+- Object storage vs harddisk server: foto pengguna taruh di mana (sudah dibuat, video 526)
 - Jadwal perawatan: contoh pesan ke karyawan sebelum internet dimatikan (sudah dibuat, video 496)
 - Pagination: kenapa data sejuta baris nggak dikirim sekaligus (sudah dibuat, video 487)
 - Protobuf vs JSON: ukuran datanya dihitung langsung di Python (sudah dibuat, video 494)
@@ -298,16 +298,18 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Sudah dibuat 23-12: Base64 bukan enkripsi (512), AduanNomor.id (513), internet dedicated vs rumah (516), WiFi 7 khusus 20 MHz (521).
 
 ## P. Tambahan 23-12-2026 (belum dibuat, cek dulu nama lain di daftar judul)
-- Spine-leaf: bentuk jaringan pusat data, kenapa semua jalur sama jauhnya
-- Telemetry vs SNMP: alat jaringan lapor sendiri atau ditanya tiap lima menit
-- Antrean pesan (message queue): pesanan ramai nggak hilang waktu server sibuk
-- Object storage vs harddisk server: foto pengguna taruh di mana
-- Baca changelog sebelum update: kata BREAKING, deprecated, security
-- Mesin kasir tetap jalan waktu internet mati: mode offline dan sinkron belakangan
-- Domain .id: yang dicek sebelum beli (cek aturan PANDI terbaru)
+- Spine-leaf: bentuk jaringan pusat data, kenapa semua jalur sama jauhnya (sudah dibuat, video 527)
+- Telemetry vs SNMP: alat jaringan lapor sendiri atau ditanya tiap lima menit (sudah dibuat, video 529)
+- Antrean pesan (message queue): pesanan ramai nggak hilang waktu server sibuk (sudah dibuat, video 532)
+- Object storage vs harddisk server: foto pengguna taruh di mana (sudah dibuat, video 526)
+- Baca changelog sebelum update: kata BREAKING, deprecated, security (sudah dibuat, video 530)
+- Mesin kasir tetap jalan waktu internet mati: mode offline dan sinkron belakangan (sudah dibuat, video 524)
+- Domain .id: yang dicek sebelum beli (cek aturan PANDI terbaru) (sebagian dibahas di video 534 soal .ai.id)
 - Pindah provider internet: urutan biar putusnya sebentar
-- rsync vs scp: kirim ulang cuma yang berubah
-- DHCP relay: satu server DHCP buat banyak VLAN
-- IGMP snooping: kenapa IPTV bikin switch murah kebanjiran
-- Network slicing 5G: yang sudah jalan dan yang masih rencana (cek operator Indonesia)
+- rsync vs scp: kirim ulang cuma yang berubah (sudah dibuat, video 525)
+- DHCP relay: satu server DHCP buat banyak VLAN (sudah dibuat, video 531)
+- IGMP snooping: kenapa IPTV bikin switch murah kebanjiran (sudah dibuat, video 528)
+- Network slicing 5G: yang sudah jalan dan yang masih rencana (cek operator Indonesia) (sudah dibuat, video 533)
 - Wi-Fi Alliance dan Bluetooth SIG kerja bareng soal berbagi pita 6 GHz (Juni 2026, masih tahap awal; beda dari video Bluetooth rebutan WiFi)
+- Sudah dibuat 23-12 juga: urutan DNS-TCP-TLS-GET dan hitungan bolak-balik (535).
+- Ide baru belum dibuat: SMB Multichannel (beda dari video Link Aggregation), Keep a Changelog 2.0 penanda Breaking (sebagian di 530), Wi-Fi/Bluetooth koeksistensi 6 GHz, pindah provider tanpa lama putus.

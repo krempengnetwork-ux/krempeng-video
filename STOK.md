@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **389 video**. Tekan judul untuk menonton.
+Total di jadwal: **390 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -580,3 +580,4 @@ Total di jadwal: **389 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Flash Sale Bikin Pesanan Hilang? Taruh Antrean Pesan di Tengah](https://www.youtube.com/watch?v=b1-ABpe_0EU) |
+| 07.01 | [Network Slicing 5G: Bisa Beli Jalur Khusus Buat HP? 2 Anggapan Keliru](video/533.mp4) |

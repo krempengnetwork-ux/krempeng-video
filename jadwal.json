@@ -6816,5 +6816,22 @@
     ],
     "youtube": "b1-ABpe_0EU",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-23_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/533.mp4",
+    "title": "Network Slicing 5G: Bisa Beli Jalur Khusus Buat HP? 2 Anggapan Keliru",
+    "description": "Network slicing membagi satu jaringan 5G fisik menjadi beberapa jaringan virtual, masing-masing dengan kapasitas, keamanan, dan waktu tunda sendiri, jadi bukan sekadar label prioritas. Materi operator di Indonesia masih menyasar bisnis dan IoT; contoh yang sudah berjalan adalah jaringan 5G privat untuk pabrik di Batam. Kalau ada iklan jalur khusus 5G, tanyakan apakah itu slice sungguhan atau paket prioritas biasa.\n\nDi kota lo, sinyal 5G sudah sering muncul di HP atau masih jarang?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NetworkSlicing #5GIndonesia #Jaringan5G #MitosTeknologi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "network slicing 5g",
+      "apa itu network slicing",
+      "5g private network indonesia",
+      "slicing vs qos",
+      "5g untuk industri",
+      "jaringan 5g pabrik batam"
+    ]
   }
 }

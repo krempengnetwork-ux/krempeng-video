@@ -7053,5 +7053,21 @@
     ],
     "youtube": "q4iwxwXOrx8",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-25_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/547.mp4",
+    "title": "Certificate Transparency: Buku Catatan Publik yang Mengawasi Sertifikat Web",
+    "description": "Certificate Transparency (CT) membuat setiap sertifikat web yang diterbitkan dicatat di log publik yang hanya bisa ditambah, tidak bisa dihapus atau diubah. Browser meminta bukti pencatatan dan bisa menolak sertifikat yang belum tercatat, sementara pemilik web bisa memantau log untuk menemukan sertifikat atas nama domainnya yang tidak pernah diminta. Android 17 mengaktifkan pengecekan CT secara bawaan.\n\nLo punya domain sendiri? Pernah cek ada sertifikat apa saja yang terbit atas nama domain lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CertificateTransparency #SertifikatSSL #KeamananWeb #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "certificate transparency",
+      "ct log",
+      "sertifikat palsu",
+      "sct sertifikat",
+      "android 17 keamanan"
+    ]
   }
 }

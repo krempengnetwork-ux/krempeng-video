@@ -7647,5 +7647,22 @@
     ],
     "youtube": "WfEwinHYJ8w",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-01_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/578.mp4",
+    "title": "IP Printer Pindah-pindah? Pilih IP Statis atau Reservasi DHCP di Router",
+    "description": "Supaya alamat printer kantor tidak berubah ada dua cara: IP statis yang diketik manual di perangkat, atau reservasi DHCP di router yang mengunci MAC address ke satu alamat. Statis pasti tetap tapi rawan salah ketik dan susah dicatat, sedangkan reservasi tetap lewat DHCP biasa dan perubahan DNS atau gateway cukup diatur di router. Panduan umumnya: server dan switch statis, printer dan kamera reservasi, laptop dan HP otomatis.\n\nDi kantor atau rumah lo, printer dan CCTV pakai IP statis atau reservasi? Pernah ada drama alamat bentrok?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ReservasiDHCP #IPPrinter #AlamatTetap #JaringanKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "dhcp reservation",
+      "ip printer berubah",
+      "reservasi ip router",
+      "ip statis vs dhcp reservation",
+      "printer kantor tidak terdeteksi",
+      "alamat ip tetap printer"
+    ]
   }
 }

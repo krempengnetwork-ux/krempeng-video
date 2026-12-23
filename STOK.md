@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **434 video**. Tekan judul untuk menonton.
+Total di jadwal: **435 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -670,3 +670,4 @@ Total di jadwal: **434 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [WiFi Kos Sinyal Penuh tapi Web Baru Nggak Kebuka Tiap Malam? Cek Tabel Koneksi Router](https://www.youtube.com/watch?v=WfEwinHYJ8w) |
+| 07.01 | [IP Printer Pindah-pindah? Pilih IP Statis atau Reservasi DHCP di Router](video/578.mp4) |

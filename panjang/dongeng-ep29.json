@@ -16,5 +16,8 @@
  "thumbnail": "../dongeng/ep29.jpg",
  "publishAt": "2027-01-14T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": false
+ "madeForKids": false,
+ "youtube": "yiEQXLSh3nA",
+ "mfk_ok": false,
+ "thumbnail_ok": true
 }

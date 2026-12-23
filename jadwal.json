@@ -6797,5 +6797,22 @@
     ],
     "youtube": "6pEFseSZJSs",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-23_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/532.mp4",
+    "title": "Flash Sale Bikin Pesanan Hilang? Taruh Antrean Pesan di Tengah",
+    "description": "Kalau halaman pesanan menunggu server pembayaran secara langsung, satu bagian lambat membuat semuanya macet saat lonjakan. Message queue menyimpan pesanan sampai diproses dan dihapus, jadi halaman pesanan cukup menaruh pesanan dan server pembayaran mengambil satu per satu sesuai kemampuan; pemroses bisa ditambah. Sebagian antrean mengirim pesan lebih dari sekali, jadi pemroses harus tahan duplikat.\n\nLo pernah checkout pas flash sale terus pesanan nyangkut atau malah dobel? Ceritain.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#MessageQueue #FlashSale #AntreanPesan #BelajarBackend",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "message queue",
+      "antrean pesan",
+      "flash sale server down",
+      "sqs untuk pemula",
+      "decoupling aplikasi",
+      "at least once delivery"
+    ]
   }
 }

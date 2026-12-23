@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **388 video**. Tekan judul untuk menonton.
+Total di jadwal: **389 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -574,3 +574,9 @@ Total di jadwal: **388 video**. Tekan judul untuk menonton.
 | 07.02 | [Grafik Bilang Santai, Video Call Patah? SNMP vs Streaming Telemetry](https://www.youtube.com/watch?v=pmJb3g5G2-8) |
 | 07.03 | [Kuis Versi: 2.4.1 ke 3.0.0 Aman Nggak? Baca 3 Kata di Changelog](https://www.youtube.com/watch?v=81Dmxnm-Tuc) |
 | 07.04 | [Tiap VLAN Wajib Punya Server DHCP Sendiri? Kenalan Sama DHCP Relay](https://www.youtube.com/watch?v=6pEFseSZJSs) |
+
+## Sabtu, 23-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Flash Sale Bikin Pesanan Hilang? Taruh Antrean Pesan di Tengah](video/532.mp4) |

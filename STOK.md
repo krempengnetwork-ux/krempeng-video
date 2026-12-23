@@ -572,4 +572,4 @@ Total di jadwal: **387 video**. Tekan judul untuk menonton.
 | 07.00 | [Spine-Leaf Itu Apa? Pola Kabel Pusat Data yang Jaraknya Selalu Sama](https://www.youtube.com/watch?v=XycknMpQ5Jg) |
 | 07.01 | [Set Top Box TV Internet Bikin Laptop Lemot? Cek IGMP Snooping di Switch](https://www.youtube.com/watch?v=KLNG6pJzqc4) |
 | 07.02 | [Grafik Bilang Santai, Video Call Patah? SNMP vs Streaming Telemetry](https://www.youtube.com/watch?v=pmJb3g5G2-8) |
-| 07.03 | [Kuis Versi: 2.4.1 ke 3.0.0 Aman Nggak? Baca 3 Kata di Changelog](video/530.mp4) |
+| 07.03 | [Kuis Versi: 2.4.1 ke 3.0.0 Aman Nggak? Baca 3 Kata di Changelog](https://www.youtube.com/watch?v=81Dmxnm-Tuc) |

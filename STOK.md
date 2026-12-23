@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **413 video**. Tekan judul untuk menonton.
+Total di jadwal: **414 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -624,3 +624,9 @@ Total di jadwal: **413 video**. Tekan judul untuk menonton.
 | 07.02 | [Kabel LAN Cat8 Bikin Internet Rumah Ngebut? 3 Anggapan Keliru Sebelum Beli](https://www.youtube.com/watch?v=8ArPUFZri8g) |
 | 07.03 | [Kuis Jumbo Frame: MTU 9000 di Laptop, Switch Masih 1500, Hasilnya Apa?](https://www.youtube.com/watch?v=l7NRtHmc4Z8) |
 | 07.04 | [Dari Ketuk Nama WiFi Sampai Tersambung: 4 Tahap dan Gejala Gagalnya](https://www.youtube.com/watch?v=mq58TkJgqaE) |
+
+## Kamis, 28-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [WiFi Tamu Kafe Nggak Kasih IP Padahal Sepi? Cek Masa Sewa DHCP](video/557.mp4) |

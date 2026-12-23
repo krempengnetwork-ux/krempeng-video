@@ -7251,5 +7251,21 @@
     ],
     "youtube": "mq58TkJgqaE",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-28_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/557.mp4",
+    "title": "WiFi Tamu Kafe Nggak Kasih IP Padahal Sepi? Cek Masa Sewa DHCP",
+    "description": "Router meminjamkan alamat IP dengan masa sewa (lease). Selama sewa belum habis, alamat dianggap masih dipakai, jadi kalau sewa di WiFi tamu berhari-hari, HP pengunjung kemarin masih memegang jatah dan jaringan sekitar 250 alamat bisa habis. Solusinya pendekkan masa sewa di jaringan tamu, misalnya 8 jam untuk HP yang keluar masuk, atau perbesar rentang alamat.\n\nMasa sewa DHCP di router lo sekarang berapa lama? Coba cek, lalu tulis angkanya di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DHCPLease #WiFiTamu #MasaSewaIP #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "dhcp lease time",
+      "wifi tamu tidak dapat ip",
+      "obtaining ip address",
+      "masa sewa dhcp",
+      "dhcp pool habis"
+    ]
   }
 }

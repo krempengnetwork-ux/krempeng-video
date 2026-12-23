@@ -7552,5 +7552,22 @@
     ],
     "youtube": "pyqsbtBDzM0",
     "diunggah": "2026-12-24"
+  },
+  "2027-01-31_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/573.mp4",
+    "title": "Satu IP Dipakai Ratusan Web: Server Tahu Tujuan Lo dari SNI dan Header Host",
+    "description": "Banyak web bisa berbagi satu alamat IP. Server membedakannya lewat nama yang disebut browser: SNI saat salaman HTTPS untuk memilih sertifikat yang cocok, lalu header Host di dalam permintaan untuk memilih isi web. Kalau namanya tidak dikenal, server biasanya memberi web bawaan, makanya membuka web cuma pakai IP sering nyasar.\n\nPernah coba buka web pakai alamat IP-nya langsung? Yang muncul web yang benar atau malah halaman lain?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HeaderHost #SNI #VirtualHost #CaraKerjaWeb",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "satu ip banyak website",
+      "virtual host",
+      "header host http",
+      "sni adalah",
+      "buka web pakai ip",
+      "name based virtual hosting"
+    ]
   }
 }

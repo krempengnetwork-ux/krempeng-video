@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **429 video**. Tekan judul untuk menonton.
+Total di jadwal: **430 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -660,3 +660,4 @@ Total di jadwal: **429 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Kenapa Spasi di Link Jadi %20? Percent-Encoding Dicoba Pakai Python](https://www.youtube.com/watch?v=pyqsbtBDzM0) |
+| 07.01 | [Satu IP Dipakai Ratusan Web: Server Tahu Tujuan Lo dari SNI dan Header Host](video/573.mp4) |

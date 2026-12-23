@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **403 video**. Tekan judul untuk menonton.
+Total di jadwal: **404 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -604,3 +604,9 @@ Total di jadwal: **403 video**. Tekan judul untuk menonton.
 | 07.02 | [RT/RW Net Pasti Ilegal? 2 Anggapan Keliru Soal Internet dari Tetangga](https://www.youtube.com/watch?v=dzqNP1opGpo) |
 | 07.03 | [Kuis HTTPS: Siapa yang Nunjukin Sertifikat? Kenalan Sama mTLS Dua Arah](https://www.youtube.com/watch?v=q4iwxwXOrx8) |
 | 07.04 | [Certificate Transparency: Buku Catatan Publik yang Mengawasi Sertifikat Web](video/547.mp4) |
+
+## Selasa, 26-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Halaman Admin Router Bisa Dibuka dari Internet? Tes 5 Menit Pakai Data HP](video/546.mp4) |

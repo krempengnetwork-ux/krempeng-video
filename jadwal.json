@@ -7069,5 +7069,21 @@
       "sct sertifikat",
       "android 17 keamanan"
     ]
+  },
+  "2027-01-26_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/546.mp4",
+    "title": "Halaman Admin Router Bisa Dibuka dari Internet? Tes 5 Menit Pakai Data HP",
+    "description": "Botnet rajin memindai internet mencari halaman admin router, terutama menu ping dan diagnosa yang rawan disusupi perintah. Cara mengecek router sendiri: catat IP WAN di halaman status router, matikan WiFi HP dan pakai data seluler, lalu buka IP itu di browser, juga dengan port 8080. Kalau halaman login muncul, matikan remote management, update firmware, dan ganti password admin.\n\nHabis dites, halaman admin router lo muncul dari data seluler atau aman?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RemoteManagement #KeamananRouter #Botnet #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "remote management router",
+      "cek admin router dari luar",
+      "botnet router",
+      "ip wan router",
+      "keamanan router rumah"
+    ]
   }
 }

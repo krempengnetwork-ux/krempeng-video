@@ -1,0 +1,8 @@
+const KP=['import socket','for p in (80, 8080):','  s = socket.socket()','  try: s.bind(("127.0.0.1", p))','  except OSError as e: print(p, e)','  else: print(p, "OK")'];
+const garis=(t)=>{rr(80,640,920,90,45,W,10);const p=eo(seg(t,.6,1.6));c.save();c.beginPath();c.roundRect(86,646,908,78,40);c.clip();c.fillStyle=RED;c.fillRect(86,646,230*p,78);c.fillStyle=GRN;c.fillRect(316,646,678*seg(t,1.4,2.4),78);c.restore();line(316,600,316,780,INK,10);tx('0',90,830,44);tx('1024',316,830,44,INK,'center');tx('65535',1000,830,44,INK,'right')};
+const V=[[SKY,(t,q)=>{head(t,.2,['8080,','bukan 80?'],330,120);laptop(540,880,1.6,t);pill(t,1.2,540,1150,'127.0.0.1:8080',INK,YEL,560)}],
+[CRM,(t,q)=>{tx('Port istimewa',80,300,96);tx('di Linux',80,410,72,TEAL);garis(t);card(t,1.2,1000,'0 sampai 1023','cuma admin (root)',RED);card(t,2.2,1220,'1024 ke atas','pengguna biasa boleh',GRN)}],
+[INK,(t,q)=>{tx('Pengguna biasa',80,300,84,W);panelKode(t,.3,400,'port.py',KP,[[.8,1],[q[1],3]],40,70);if(t>q[1])hasil(t,q[1],960,[['80 [Errno 13] Permission denied','#FF7F6B',36],['8080 OK',G,40]])}],
+[YEL,(t,q)=>{head(t,.2,['Biar nggak','ada yang nyamar'],330,96);perisai(300,880,1.1,TEAL,'v');[['80','web'],['443','HTTPS'],['22','SSH']].forEach(([a,b],i)=>pill(t,.8+i*.4,730,760+i*140,a+'  '+b,INK,W,400))}],
+[LIL,(t,q)=>{tx('Android juga',80,300,96);phone(300,860,.75,t);pill(t,.9,750,700,'Android 13+',INK,W,380);pill(t,1.5,750,820,'update sistem',TEAL,W,380);pill(t,2.1,750,940,'Google Play',TEAL,W,380);if(t>q[1])card(t,q[1],1270,'Port 445','berbagi file',INK)}],
+[ORG,(t,q)=>{head(t,.2,['8080 =','pintu samping'],330,110);kunci(540,900,1.4,true,W);verdict(t,1.8,['Nggak butuh','kunci admin'],INK,1180)}]];

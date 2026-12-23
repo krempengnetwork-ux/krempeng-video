@@ -7269,5 +7269,22 @@
     ],
     "youtube": "XzOO57hEnZk",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-28_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/558.mp4",
+    "title": "Kenapa Aplikasi Latihan Jalan di Port 8080, Bukan 80? Port Istimewa di Linux",
+    "description": "Di Linux, port 0 sampai 1023 disebut port istimewa (privileged port) dan biasanya cuma boleh dipakai admin atau program dengan izin khusus. Dites pakai Python sebagai pengguna biasa: port 80 ditolak dengan Permission denied, port 8080 langsung jalan. Android juga mulai membuka beberapa port seperti 445 buat berbagi file lewat pembaruan sistem Google Play.\n\nAplikasi atau server latihan lo biasanya jalan di port berapa? Tulis angkanya di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PrivilegedPort #Port8080 #PythonSocket #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "port 8080 vs 80",
+      "privileged port linux",
+      "permission denied port 80",
+      "port di bawah 1024",
+      "python socket bind",
+      "android port 445"
+    ]
   }
 }

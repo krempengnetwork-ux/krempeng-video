@@ -6999,5 +6999,21 @@
     ],
     "youtube": "lhog-7TpvLw",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-25_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/543.mp4",
+    "title": "Netmiko, NAPALM, atau Nornir? Beda Tugas Tiga Alat Otomasi Jaringan Python",
+    "description": "Netmiko login ke alat jaringan lewat SSH, mengirim perintah, dan mengembalikan hasil berupa teks. NAPALM memberi perintah yang sama untuk banyak merek dengan hasil data yang seragam, seperti get_facts. Nornir adalah kerangka Python yang memegang daftar alat dan menjalankan tugas ke banyak alat sekaligus, dengan Netmiko atau NAPALM sebagai penghubungnya.\n\nKalau mulai belajar otomasi jaringan, lo bakal coba yang mana dulu, dan buat alat apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Netmiko #NAPALM #Nornir #OtomasiJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "netmiko vs napalm",
+      "nornir python",
+      "otomasi jaringan python",
+      "network automation pemula",
+      "get_facts napalm"
+    ]
   }
 }

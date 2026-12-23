@@ -7761,5 +7761,22 @@
     ],
     "youtube": "0enEykWTVTs",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-02_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/584.mp4",
+    "title": "Mau Cast dari HP ke TV tapi Nama TV Nggak Muncul? Cek 3 Hal di Jaringan Rumah",
+    "description": "Kalau nama TV tidak muncul saat mau cast dari HP, cek tiga hal: HP dan TV benar-benar di jaringan WiFi yang sama (bukan HP di WiFi tamu), isolasi klien (AP isolation) di router yang membuat perangkat tidak bisa saling lihat, dan VPN yang aktif di HP atau laptop. Taruh HP dan TV di jaringan yang sama dengan isolasi klien mati di jaringan utama, sementara WiFi tamu tetap dibiarkan terisolasi.\n\nLo biasa nyambungin HP ke TV pakai cast, kabel HDMI, atau aplikasi lain? Yang paling sering bikin gagal apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CastKeTV #APIsolation #WiFiTamu #TipsTV",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "tv tidak muncul saat cast",
+      "hp tidak bisa cast ke tv",
+      "ap isolation",
+      "client isolation router",
+      "cast wifi tamu",
+      "no cast destination found"
+    ]
   }
 }

@@ -7211,5 +7211,21 @@
       "cat8 untuk internet rumah",
       "cat6a 10 gbps"
     ]
+  },
+  "2027-01-27_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/555.mp4",
+    "title": "Kuis Jumbo Frame: MTU 9000 di Laptop, Switch Masih 1500, Hasilnya Apa?",
+    "description": "Jumbo frame (MTU sekitar 9000 byte) hanya bekerja kalau semua alat di jalur, termasuk kartu jaringan, switch, dan NAS, memakai ukuran yang sama. Kalau satu saja masih 1500, paket bisa dibuang dan transfer jadi lambat atau putus. Kalau cocok, jumlah paket lebih sedikit dan prosesor lebih ringan, paling terasa di 10G ke atas untuk NAS dan backup; tes dengan ping besar bertanda jangan dipecah.\n\nLo pernah nyalain jumbo frame di NAS atau PC? Hasilnya beneran lebih cepat atau malah aneh?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#JumboFrame #MTU9000 #NASRumah #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "jumbo frame",
+      "mtu 9000",
+      "jumbo frame nas",
+      "mtu mismatch",
+      "ping -f -l"
+    ]
   }
 }

@@ -6645,5 +6645,22 @@
     ],
     "youtube": "lzpIisLDBlk",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-21_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/524.mp4",
+    "title": "Internet Toko Mati, Aplikasi Kasir Ikut Macet? Cek Mode Offline-nya",
+    "description": "Aplikasi kasir yang sepenuhnya online berhenti saat internet putus karena tiap transaksi harus ke server. Kasir dengan mode offline menyimpan transaksi di perangkat lalu menyinkronkannya otomatis saat internet kembali. Batasnya: pembayaran QRIS tetap butuh internet untuk cek uang masuk, stok antar cabang telat sampai sinkron, dan data bisa hilang kalau perangkat rusak sebelum sinkron.\n\nToko lo pernah kena internet mati pas lagi ramai? Waktu itu kasirnya tetap jalan atau balik ke nota tulis tangan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KasirOffline #AplikasiKasir #UMKM #InternetToko",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "aplikasi kasir offline",
+      "pos mode offline",
+      "internet toko mati",
+      "kasir tetap jalan tanpa internet",
+      "sinkron data kasir",
+      "qris butuh internet"
+    ]
   }
 }

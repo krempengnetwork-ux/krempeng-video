@@ -1,0 +1,7 @@
+const LEG=['CAT6','UTP','4PR','23AWG','CMR','0500FT'];
+function kabel(t,y,hl,a=0){rr(60,y,950,120,60,'#2B6CB0',0);c.font='700 40px "DejaVu Sans Mono"';let x=80;LEG.forEach((s,i)=>{const w=c.measureText(s).width;if(hl.includes(i)&&t>a)rr(x-10,y+22,w+20,76,14,YEL,0);c.save();c.globalAlpha=seg(t,.2+i*.1,.5+i*.1);tx(s,x,y+76,40,hl.includes(i)&&t>a?INK:W,'left',MONO);c.restore();x+=w+34})}
+const V=[[YEL,(t,q)=>{pill(t,.1,220,250,'KUIS',INK,YEL,220);tx('Kawat mana lebih tebal?',80,400,70);pop(t,.8,()=>{rr(-200,-90,400,180,30,W,10);tx('24AWG',0,22,70,INK,'center',MONO)},300,700);pop(t,1.3,()=>{rr(-200,-90,400,180,30,W,10);tx('23AWG',0,22,70,INK,'center',MONO)},780,700);if(t>q[1]){pill(t,q[1],300,880,'A',INK,W,120);pill(t,q[1]+.4,780,880,'B',INK,W,120)}}],
+[CRM,(t,q)=>{pill(t,.1,540,260,'Jawaban: B',RED,W,460);disc(330,700,70,ORG,10);disc(760,700,105,ORG,10);tx('24',330,880,64,INK,'center',MONO);tx('23',760,880,64,INK,'center',MONO);verdict(t,1.4,['AWG makin kecil,','kawat makin tebal'],INK,1050)}],
+[INK,(t,q)=>{tx('Baca tulisannya',80,300,88,W);kabel(t,440,[0,1,2],.8);card(t,.9,760,'CAT6','kelas kabel',TEAL);card(t,1.8,950,'UTP','tanpa pelindung logam',ORG);if(t>q[1])card(t,q[1],1140,'4PR','empat pasang kawat',GRN)}],
+[SKY,(t,q)=>{tx('Kode lainnya',80,300,96);kabel(t,440,[4,5],.6);card(t,.8,760,'CMR','tahan api (kode Amerika)',RED);if(t>q[1])card(t,q[1],960,'0500FT','penanda panjang',INK)}],
+[TEAL,(t,q)=>{head(t,.2,['Beli kabel?','Foto tulisannya'],330,100,W);kabel(t,700,[],9);phone(540,1130,.5,t);verdict(t,2.4,['Kosong? Tanya penjual'],INK,1400)}]];

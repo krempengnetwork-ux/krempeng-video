@@ -7495,5 +7495,22 @@
     ],
     "youtube": "eJWmI1vNrr8",
     "diunggah": "2026-12-24"
+  },
+  "2027-01-30_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/570.mp4",
+    "title": "Kuis Kabel LAN: 23AWG atau 24AWG, Kawat Mana yang Lebih Tebal?",
+    "description": "Di AWG, angka makin kecil berarti kawat tembaga makin tebal, jadi 23AWG lebih tebal dari 24AWG. Tulisan lain di badan kabel LAN juga bisa dibaca: CAT6 kelas kabel, UTP tanpa pelindung logam, 4PR empat pasang kawat, CMR kode tahan api versi Amerika untuk jalur antar lantai, dan angka penanda panjang untuk mengukur sisa gulungan.\n\nAmbil kabel LAN terdekat, lalu ketik tulisan yang ada di badannya di komentar. Nanti kita bantu baca.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AWG #KabelLAN #Cat6 #TulisanKabel",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "arti 23awg 24awg",
+      "tulisan di kabel lan",
+      "cara baca kabel lan",
+      "kabel cat6 utp",
+      "arti cmr pada kabel",
+      "4pr artinya"
+    ]
   }
 }

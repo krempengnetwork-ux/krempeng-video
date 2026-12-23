@@ -629,4 +629,4 @@ Total di jadwal: **414 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [WiFi Tamu Kafe Nggak Kasih IP Padahal Sepi? Cek Masa Sewa DHCP](video/557.mp4) |
+| 07.00 | [WiFi Tamu Kafe Nggak Kasih IP Padahal Sepi? Cek Masa Sewa DHCP](https://www.youtube.com/watch?v=XzOO57hEnZk) |

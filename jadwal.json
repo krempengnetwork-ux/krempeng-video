@@ -7666,5 +7666,22 @@
     ],
     "youtube": "Kw2u3m7b3So",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-01_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/579.mp4",
+    "title": "Flashdisk 64 GB Kebaca 59,6 GB? Beda GB dan GiB Dihitung Pakai Python",
+    "description": "Kapasitas yang tertulis di kemasan memakai giga desimal, yaitu 1000 x 1000 x 1000 byte, sedangkan Windows menghitung dengan 1024 tetapi tetap menulisnya GB. Dihitung di Python, 64 miliar byte dibagi 1024 pangkat tiga hasilnya 59,6. Satuan berbasis 1024 punya nama resmi kibi, mebi, gibi (KiB, MiB, GiB), dan 1 GiB sekitar 7 persen lebih besar dari 1 GB.\n\nHP atau laptop lo tertulis berapa giga di kotaknya, dan berapa yang kebaca di pengaturan? Tulis dua angkanya di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#GBvsGiB #Gibibyte #KapasitasPenyimpanan #PythonPemula",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "flashdisk 64gb jadi 59",
+      "gb vs gib",
+      "gibibyte",
+      "kapasitas hardisk berkurang",
+      "1024 atau 1000",
+      "kibi mebi gibi"
+    ]
   }
 }

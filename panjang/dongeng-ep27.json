@@ -16,5 +16,8 @@
  "thumbnail": "../dongeng/ep27.jpg",
  "publishAt": "2027-01-12T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": false
+ "madeForKids": false,
+ "youtube": "vNEX-77by2A",
+ "mfk_ok": false,
+ "thumbnail_ok": true
 }

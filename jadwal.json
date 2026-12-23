@@ -6550,5 +6550,22 @@
     ],
     "youtube": "Eao47M6hgPo",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-20_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/519.mp4",
+    "title": "Router Antena 8 Pasti Lebih Jauh? 2 Anggapan Keliru Soal Antena",
+    "description": "Jumlah antena router lebih banyak dipakai untuk menambah jalur data (MIMO) dan melayani beberapa perangkat sekaligus, bukan untuk menambah jangkauan secara besar; kuat sinyal lebih ditentukan daya pancar dan posisi. HP biasanya hanya punya dua antena, jadi sambungan ikut sisi yang paling sedikit. Untuk kamar yang jauh, pindahkan router atau tambah titik mesh.\n\nRouter di rumah lo antenanya berapa, dan kamar mana yang tetap susah sinyal?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AntenaRouter #MIMO #MitosWiFi #WiFiRumah",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "router antena banyak",
+      "antena router jangkauan",
+      "mimo wifi",
+      "router 8 antena",
+      "wifi kamar jauh",
+      "mesh vs antena"
+    ]
   }
 }

@@ -7609,5 +7609,22 @@
     ],
     "youtube": "BHeqXsCrCf8",
     "diunggah": "2026-12-24"
+  },
+  "2027-01-31_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/576.mp4",
+    "title": "Gabung Kabel atau SMB Multichannel? Biar Copy Satu File ke NAS Lewat Dua Jalur",
+    "description": "Menggabungkan dua kabel lewat teaming atau LACP tetap membuat satu koneksi lewat satu kabel, jadi copy satu file biasanya tidak dua kali lebih cepat. SMB Multichannel membuat beberapa koneksi dalam satu sesi berbagi file sehingga satu file bisa lewat dua jalur bersamaan, dan copy tetap jalan kalau satu kabel dicabut. Di Windows fitur ini nyala bawaan; syaratnya kedua pihak pakai SMB 3, kartu jaringan sama jenis dan kecepatan, dan NAS mendukung.\n\nNAS lo punya berapa port LAN? Sudah pernah cek setelan SMB Multichannel di dalamnya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SMBMultichannel #NAS #CopyFileCepat #JaringanKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "smb multichannel",
+      "copy file ke nas lambat",
+      "dua port lan nas",
+      "nic teaming vs smb multichannel",
+      "smb 3",
+      "link aggregation nas"
+    ]
   }
 }

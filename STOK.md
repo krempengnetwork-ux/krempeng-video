@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **432 video**. Tekan judul untuk menonton.
+Total di jadwal: **433 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -663,3 +663,4 @@ Total di jadwal: **432 video**. Tekan judul untuk menonton.
 | 07.01 | [Satu IP Dipakai Ratusan Web: Server Tahu Tujuan Lo dari SNI dan Header Host](https://www.youtube.com/watch?v=mbD4QvXWE_4) |
 | 07.02 | [Wireshark Buat Pemula: Baca Obrolan Satu Koneksi Pakai Follow TCP Stream](https://www.youtube.com/watch?v=493yQG83MJM) |
 | 07.03 | [Kuis GPON: Satu Serat Fiber Dibagi Banyak Rumah, Upload-nya Barengan atau Gantian?](https://www.youtube.com/watch?v=BHeqXsCrCf8) |
+| 07.04 | [Gabung Kabel atau SMB Multichannel? Biar Copy Satu File ke NAS Lewat Dua Jalur](video/576.mp4) |

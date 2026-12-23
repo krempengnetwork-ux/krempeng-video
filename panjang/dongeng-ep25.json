@@ -16,5 +16,8 @@
  "thumbnail": "../dongeng/ep25.jpg",
  "publishAt": "2027-01-10T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": false
+ "madeForKids": false,
+ "youtube": "CNOUdjU8wjc",
+ "mfk_ok": false,
+ "thumbnail_ok": true
 }

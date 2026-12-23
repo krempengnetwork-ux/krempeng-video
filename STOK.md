@@ -589,4 +589,4 @@ Total di jadwal: **394 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Video Call Patah Tiap Pindah Kamar Padahal Mesh? Cek Fast Roaming](video/537.mp4) |
+| 07.00 | [Video Call Patah Tiap Pindah Kamar Padahal Mesh? Cek Fast Roaming](https://www.youtube.com/watch?v=GVEemPXHSKA) |

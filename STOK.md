@@ -592,4 +592,4 @@ Total di jadwal: **397 video**. Tekan judul untuk menonton.
 | 07.00 | [Video Call Patah Tiap Pindah Kamar Padahal Mesh? Cek Fast Roaming](https://www.youtube.com/watch?v=GVEemPXHSKA) |
 | 07.01 | [Paket Kode Populer Bisa Disusupi: 3 Anggapan Keliru Soal Update Library](https://www.youtube.com/watch?v=uVzBzf0Q6wo) |
 | 07.02 | [Async Python Tetap Lambat? Satu time.sleep Bikin Semua Tugas Antre](https://www.youtube.com/watch?v=PF3YKbc-dmE) |
-| 07.03 | [Kuis IPv6: HP Cuma Dapat IPv6, Web Lama Cuma IPv4, Kok Tetap Kebuka?](video/540.mp4) |
+| 07.03 | [Kuis IPv6: HP Cuma Dapat IPv6, Web Lama Cuma IPv4, Kok Tetap Kebuka?](https://www.youtube.com/watch?v=_4rOObBZBRw) |

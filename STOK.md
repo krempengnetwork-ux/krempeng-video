@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **436 video**. Tekan judul untuk menonton.
+Total di jadwal: **437 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -672,3 +672,4 @@ Total di jadwal: **436 video**. Tekan judul untuk menonton.
 | 07.00 | [WiFi Kos Sinyal Penuh tapi Web Baru Nggak Kebuka Tiap Malam? Cek Tabel Koneksi Router](https://www.youtube.com/watch?v=WfEwinHYJ8w) |
 | 07.01 | [IP Printer Pindah-pindah? Pilih IP Statis atau Reservasi DHCP di Router](https://www.youtube.com/watch?v=Kw2u3m7b3So) |
 | 07.02 | [Flashdisk 64 GB Kebaca 59,6 GB? Beda GB dan GiB Dihitung Pakai Python](https://www.youtube.com/watch?v=7ASLRK9cEcU) |
+| 07.03 | [DNSSEC Itu Apa? Rantai Tanda Tangan dari Akar DNS Biar Jawaban Palsu Ketahuan](video/580.mp4) |

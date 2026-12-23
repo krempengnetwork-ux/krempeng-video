@@ -7685,5 +7685,22 @@
     ],
     "youtube": "7ASLRK9cEcU",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-01_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/580.mp4",
+    "title": "DNSSEC Itu Apa? Rantai Tanda Tangan dari Akar DNS Biar Jawaban Palsu Ketahuan",
+    "description": "DNSSEC menambahkan tanda tangan digital pada jawaban DNS supaya jawaban palsu bisa ketahuan. Tiap zona menandatangani catatannya, zona di atasnya menyimpan sidik jari (DS) kunci zona di bawah, dan rantainya naik sampai akar DNS yang kuncinya tertanam di resolver. Kalau satu mata rantai putus, resolver menjawab SERVFAIL dan web tidak terbuka; DNSSEC juga bukan enkripsi, jadi isi pertanyaan tetap terlihat.\n\nPernah ketemu error SERVFAIL waktu buka web atau ngecek domain? Tulis cerita singkatnya di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DNSSEC #RantaiKepercayaan #KeamananDNS #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "dnssec adalah",
+      "cara kerja dnssec",
+      "ds record dnskey",
+      "servfail dns",
+      "dns palsu",
+      "chain of trust dns"
+    ]
   }
 }

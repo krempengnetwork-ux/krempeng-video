@@ -7401,5 +7401,22 @@
     ],
     "youtube": "0Q6ANKLEHkU",
     "diunggah": "2026-12-24"
+  },
+  "2027-01-29_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/565.mp4",
+    "title": "Sembunyikan Nama WiFi dan Filter MAC Bikin Aman? 2 Mitos yang Masih Dipercaya",
+    "description": "Menyembunyikan nama WiFi (hidden SSID) tidak membuat jaringan hilang dari alat analisa WiFi dan malah bisa membuat HP ikut menyebut nama jaringan itu saat mencari. Filter MAC address juga lemah karena MAC gampang ditiru dan HP sekarang sering memakai MAC acak per WiFi. Saran Apple: matikan dua fitur itu, pakai WPA3 Personal atau mode transisi WPA2/WPA3, plus password kuat.\n\nDi router lo sekarang ada setelan hidden SSID atau MAC filter yang nyala? Habis nonton ini mau dimatiin atau tetap?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HiddenSSID #MACFiltering #KeamananWiFi #WPA3",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "sembunyikan nama wifi",
+      "hidden ssid aman",
+      "mac filtering wifi",
+      "mac address acak",
+      "wifi aman pakai wpa3",
+      "setting router yang disarankan"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **400 video**. Tekan judul untuk menonton.
+Total di jadwal: **401 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -601,3 +601,4 @@ Total di jadwal: **400 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Pindah Provider Internet Tanpa Lama Putus: Urutan 4 Langkah yang Aman](https://www.youtube.com/watch?v=lhog-7TpvLw) |
 | 07.01 | [Netmiko, NAPALM, atau Nornir? Beda Tugas Tiga Alat Otomasi Jaringan Python](https://www.youtube.com/watch?v=VC-onVR3cwE) |
+| 07.02 | [RT/RW Net Pasti Ilegal? 2 Anggapan Keliru Soal Internet dari Tetangga](video/544.mp4) |

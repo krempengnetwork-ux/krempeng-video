@@ -1,0 +1,6 @@
+const rumah3=(t,y,k)=>{[0,1,2].forEach(i=>house(220+i*320,y,.9,''));cable([[220,y+90],[220,y+150],[860,y+150],[860,y+90]],k);cable([[540,y+90],[540,y+150]],k);disc(220,y+150,16,k,0)};
+const V=[[SKY,(t,q)=>{rumah3(t,620,RED);const p=eo(seg(t,.6,1.6));rr(80,900,920,160,30,W);tx('internet tetangga',120,965,48,INK);tx('jauh lebih murah',120,1030,44,RED,'left','Poppins',500);head(t,1.8,['RT/RW Net'],330,120,INK)}],
+[YEL,(t,q)=>{tx('MITOS 1',80,300,70,RED);head(t,.2,['"Pasti ilegal"'],410,96);if(t>q[1]){big(t,q[1],640,'Bisa legal',110,TEAL);kotak(t,q[1]+1.2,540,900,920,240,W,()=>{tx('mitra resmi',-410,-25,54,INK);tx('provider berizin + PKS',-410,45,46,TEAL,'left','Poppins',500)})}}],
+[INK,(t,q)=>{tx('MITOS 2',80,300,70,YEL);head(t,.2,['"Sudah bayar,','boleh dijual lagi"'],410,90,W);if(t>q[1]){kotak(t,q[1],540,830,920,180,RED,()=>{tx('tanpa izin = jual',-410,-10,54,W);tx('kembali ilegal',-410,55,54,W)});verdict(t,q[1]+1.8,['Provider diminta','memutusnya'],W,1050,INK)}}],
+[CRM,(t,q)=>{tx('Perkiraan Komdigi',80,300,80);big(t,.5,560,'> 20.000',180,RED);tx('titik',540,700,60,INK,'center');if(t>q[1])card(t,q[1],920,'Akhir 2026','penertiban nasional dimulai',TEAL)}],
+[TEAL,(t,q)=>{tx('Sebelum',80,300,96,W);tx('langganan, tanya:',80,410,88,W);rows(t,620,210,[[.9,'1','Mitra provider','yang mana?',ORG],[1.9,'2','Ada perjanjian','kerja samanya?',YEL]])}]];

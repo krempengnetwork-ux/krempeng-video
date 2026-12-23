@@ -6683,5 +6683,22 @@
     ],
     "youtube": "zVpHRUdfgZA",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-21_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/526.mp4",
+    "title": "Object Storage Bukan Harddisk di Cloud: Foto Taruh Sini, Database Jangan",
+    "description": "Object storage menyimpan data sebagai objek berisi data, metadata, dan kunci unik di ruang datar tanpa folder sungguhan, dan diakses lewat HTTP seperti PUT dan GET, bukan dipasang sebagai disk. Cocok untuk foto, video, dan cadangan yang jarang berubah; database tetap di block storage yang latensinya lebih rendah. Nama seperti foto/budi.jpg hanyalah bagian dari kunci.\n\nFoto pengguna di aplikasi lo sekarang disimpan di mana, folder server atau sudah object storage?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ObjectStorage #BlockStorage #CloudStorage #BelajarCloud",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "object storage itu apa",
+      "object storage vs block storage",
+      "simpan foto pengguna aplikasi",
+      "s3 untuk pemula",
+      "penyimpanan cloud",
+      "database di block storage"
+    ]
   }
 }

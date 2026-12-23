@@ -58,6 +58,7 @@ Suara sekarang cowok kalem. Tulis **ejaan biasa**, jangan ikut gaya fonetis di n
 - Judul: 35-70 huruf, kata kunci utama di depan, sebut masalah atau manfaat nyata. Jangan menjanjikan hal yang tidak dijawab di video, jangan huruf besar semua. Variasikan bentuknya: pertanyaan, perbandingan, kesalahan umum, langkah, angka.
 - intro: 2-3 kalimat yang merangkum jawaban video, pakai kata yang biasa diketik orang saat mencari.
 - ajakan: pertanyaan khusus topik itu supaya orang mau komentar. Jangan pakai kalimat yang sama berulang.
+- Jangan pakai tanda < atau > di intro dan ajakan (misalnya menu "Settings > Windows Update"): YouTube menolak deskripsinya dan antrean upload macet. Tulis "Settings, lalu Windows Update". `jadwalkan.py tambah` sekarang menolaknya.
 - hashtags: 3-5, dari yang paling spesifik ke umum, misalnya #DHCP #IPAddress #BelajarJaringan. Harus sesuai isi. Jangan pakai #viral, #fyp, atau merek yang tidak dibahas. Paling banyak 2 hashtag sama dengan video lain.
 
 ## Syarat masuk jadwal

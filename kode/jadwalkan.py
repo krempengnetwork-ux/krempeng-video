@@ -39,6 +39,7 @@ else:
     assert 0<len(i['title'])<=90 and '<' not in i['title'],'judul tidak sesuai'
     assert not any(v['title']==i['title'] or v['video']==U+n+'.mp4' for v in J.values()),'sudah ada di jadwal'
     for f in('intro','ajakan','hashtags','tags'):assert i.get(f),f'isi {f} di info.json'
+    assert not any(x in i['intro']+i['ajakan'] for x in '<>'),'YouTube menolak tanda < dan > di deskripsi, ganti dengan kata'
     assert len(i['intro'])>=80 and len(i['ajakan'])>=20,'intro minimal 80 huruf, ajakan minimal 20 huruf'
     assert len(i.get('kini',''))>=40 and i.get('sumber') and all(re.match(r'https?://\S+\.\S+',u) for u in i['sumber']),'ATURAN BARU: materi harus mengikuti zaman. Baca lagi bagian "Materi harus mengikuti zaman" di PANDUAN.md, cek kondisi terbaru topik ini di web, perbaiki naskah kalau perlu, lalu isi "kini" dan "sumber"'
     H=i['hashtags'];assert 3<=len(H)<=5 and len({h.lower() for h in H})==len(H) and all(re.fullmatch(r'#\w+',h) for h in H),'pakai 3-5 hashtag tanpa spasi'

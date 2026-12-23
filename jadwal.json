@@ -7143,5 +7143,21 @@
     ],
     "youtube": "1NspxkjxWiY",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-26_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/551.mp4",
+    "title": "SASE Itu VPN Versi Baru? 2 Anggapan Keliru Soal Keamanan Kerja dari Mana Saja",
+    "description": "SASE (Secure Access Service Edge) menggabungkan jaringan dan pengaman dalam satu layanan cloud, dan pengecekannya dilakukan di titik cloud yang dekat dengan pengguna, bukan dengan memutar semua lalu lintas ke kantor pusat. Isinya SD-WAN, penyaring web (SWG), pengawas aplikasi cloud (CASB), akses zero trust (ZTNA), dan firewall cloud. SSE hanya bagian pengamannya, sedangkan SASE ditambah urusan jaringan.\n\nKantor lo masih memutar semua internet karyawan lewat VPN ke kantor pusat, atau sudah pindah ke cloud?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SASE #SSE #ZeroTrustNetwork #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "sase itu apa",
+      "sase vs vpn",
+      "sase vs sse",
+      "ztna swg casb",
+      "keamanan kerja remote"
+    ]
   }
 }

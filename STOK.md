@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **424 video**. Tekan judul untuk menonton.
+Total di jadwal: **425 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -650,3 +650,4 @@ Total di jadwal: **424 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Semua Web Muncul Your Clock Is Behind? Sertifikat Aman, Jam Laptop yang Salah](https://www.youtube.com/watch?v=NYeW2PmkVxg) |
+| 07.01 | [Pertanyaan DNS Cuma 29 Byte: Disusun Sendiri Byte per Byte Pakai Python](video/568.mp4) |

@@ -7457,5 +7457,22 @@
     ],
     "youtube": "NYeW2PmkVxg",
     "diunggah": "2026-12-24"
+  },
+  "2027-01-30_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/568.mp4",
+    "title": "Pertanyaan DNS Cuma 29 Byte: Disusun Sendiri Byte per Byte Pakai Python",
+    "description": "Sebelum web terbuka, laptop mengirim pertanyaan DNS yang untuk example.com cuma 29 byte. Isinya kepala pesan 12 byte (nomor pesan, tanda minta dicarikan, jumlah pertanyaan), nama domain yang ditulis sebagai panjang tiap bagian (7 example, 3 com, 0 selesai), lalu jenis dan kelas. Semuanya disusun dan dihitung pakai struct di Python.\n\nMau lanjut bedah jawaban DNS-nya juga, bagian alamat IP yang dikirim balik? Tulis 'lanjut' di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PaketDNS #DNSQuery #PythonStruct #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "format pesan dns",
+      "dns query python",
+      "isi paket dns",
+      "dns header 12 byte",
+      "struct pack python",
+      "cara kerja dns"
+    ]
   }
 }

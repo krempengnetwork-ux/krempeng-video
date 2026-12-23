@@ -641,4 +641,4 @@ Total di jadwal: **421 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Main ke Rumah Orang Tua? Daftar Cek 15 Menit Buat Router Mereka](https://www.youtube.com/watch?v=76wt10tKtsk) |
 | 07.01 | [Kuis Subnet: Dua Laptop Satu Switch Tanpa Router, Kok Nggak Bisa Saling Ping?](https://www.youtube.com/watch?v=t_DwfjcMYPY) |
-| 07.02 | [Connection Reset by Peer Artinya Apa? Errornya Dibikin Sendiri Pakai Python](video/564.mp4) |
+| 07.02 | [Connection Reset by Peer Artinya Apa? Errornya Dibikin Sendiri Pakai Python](https://www.youtube.com/watch?v=0Q6ANKLEHkU) |

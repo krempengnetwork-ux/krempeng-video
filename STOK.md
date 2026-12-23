@@ -639,4 +639,4 @@ Total di jadwal: **419 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Main ke Rumah Orang Tua? Daftar Cek 15 Menit Buat Router Mereka](video/562.mp4) |
+| 07.00 | [Main ke Rumah Orang Tua? Daftar Cek 15 Menit Buat Router Mereka](https://www.youtube.com/watch?v=76wt10tKtsk) |

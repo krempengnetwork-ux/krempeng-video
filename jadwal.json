@@ -6927,5 +6927,21 @@
     ],
     "youtube": "uVzBzf0Q6wo",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-24_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/539.mp4",
+    "title": "Async Python Tetap Lambat? Satu time.sleep Bikin Semua Tugas Antre",
+    "description": "Di asyncio, semua tugas dilayani satu event loop. Kalau di dalam fungsi async ada time.sleep atau perintah lain yang bikin diam, event loop ikut berhenti dan tugas lain antre. Di video ini tiga tugas makan 3 detik, lalu jadi sekitar 1 detik setelah satu baris diganti await asyncio.sleep.\n\nPernah nemu kode async yang ternyata jalan satu-satu? Baris apa yang bikin macet?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#EventLoop #AsyncioPython #BlockingCode #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "asyncio lambat",
+      "time.sleep di async",
+      "event loop python",
+      "blocking async",
+      "asyncio.sleep"
+    ]
   }
 }

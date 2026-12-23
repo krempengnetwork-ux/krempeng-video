@@ -680,4 +680,4 @@ Total di jadwal: **440 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Alamat IP Sebenarnya Cuma Satu Angka Besar: 192.168.1.1 Dibongkar Pakai Python](https://www.youtube.com/watch?v=nikK3fxyMcg) |
-| 07.01 | [POP atau IMAP? Kenapa Email Sudah Dibaca di HP tapi di Laptop Masih Baru](video/583.mp4) |
+| 07.01 | [POP atau IMAP? Kenapa Email Sudah Dibaca di HP tapi di Laptop Masih Baru](https://www.youtube.com/watch?v=0enEykWTVTs) |

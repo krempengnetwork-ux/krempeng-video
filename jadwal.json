@@ -7533,5 +7533,22 @@
     ],
     "youtube": "q1bdRURT3uk",
     "diunggah": "2026-12-24"
+  },
+  "2027-01-31_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/572.mp4",
+    "title": "Kenapa Spasi di Link Jadi %20? Percent-Encoding Dicoba Pakai Python",
+    "description": "Alamat web hanya boleh memakai sebagian karakter, jadi spasi diganti %20 dan tanda & yang dipakai sebagai pemisah diganti %26. Huruf di luar abjad biasa seperti é disimpan dua byte UTF-8 sehingga jadi %C3%A9. Dicoba dengan fungsi quote dan unquote di modul urllib.parse Python.\n\nPernah nemu link yang isinya persen-persen panjang banget? Tempel potongannya di komentar, kita tebak isinya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PercentEncoding #URLEncode #Persen20 #PythonPemula",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "arti %20 di link",
+      "url encoding",
+      "percent encoding",
+      "spasi di url",
+      "urllib quote python",
+      "%26 artinya"
+    ]
   }
 }

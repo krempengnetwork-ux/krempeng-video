@@ -58,7 +58,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 
 ## B. Cara kerja TCP dan web
 - Nomor urut TCP: paket datang acak, kok filenya rapi
-- Jendela TCP: kenapa jarak jauh bikin download nggak maksimal
+- Jendela TCP: kenapa jarak jauh bikin download nggak maksimal (sudah dibuat, video 520)
 - Slow start: kenapa download pelan dulu baru kencang (sudah dibuat, video 441)
 - Congestion control: jalan macet, semua ngerem bareng
 - Bufferbloat: ping naik pas ada yang upload
@@ -89,7 +89,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 
 ## C. API dan data
 - API itu apa: pelayan antara aplikasi dan dapur
-- REST, GraphQL, gRPC: beda cara pesan menu
+- REST, GraphQL, gRPC: beda cara pesan menu (sudah dibuat, video 522)
 - JSON: kenapa satu koma bisa bikin error
 - YAML: kenapa spasi bisa bikin sistem gagal
 - Webhook vs polling: dikabari atau nanya terus
@@ -127,7 +127,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Ujian jaringan kini menyertakan AI dan otomasi: apa artinya buat pemula (cek pengumuman resmi)
 
 ## E. Linux dan alat terminal
-- ip a, ip r: ganti ifconfig yang lama
+- ip a, ip r: ganti ifconfig yang lama (sudah dibuat, video 518)
 - ss: lihat port yang terbuka di komputer sendiri
 - curl -v: lihat percakapan browser dan server (sudah dibuat, video 478)
 - dig: baca jawaban DNS baris per baris
@@ -146,15 +146,15 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 ## F. Desain jaringan dan routing
 - Tabel routing: kenapa jalan yang paling spesifik menang (sudah dibuat, 21-12-2026)
 - Default route: jalan terakhir kalau nggak tahu (sudah dibuat, 21-12-2026)
-- OSPF: semua router punya peta yang sama
+- OSPF: semua router punya peta yang sama (sudah dibuat, video 515)
 - BGP komunitas: label kecil penentu jalur
 - Anycast: satu alamat, banyak lokasi (sudah dibuat, video 443)
 - VRRP: gateway cadangan langsung gantiin (sudah dibuat, video 450)
 - STP: kenapa port switch baru nyala setelah beberapa detik (sudah dibuat, video 444)
-- LACP: dua kabel jadi satu jalur
+- LACP: dua kabel jadi satu jalur (sudah dibuat, video 170; video 514 tidak sengaja dobel)
 - VXLAN: VLAN yang bisa lewat antar gedung
 - Spine-leaf: bentuk jaringan pusat data
-- Jaringan buat AI: kenapa antar GPU butuh jalur khusus
+- Jaringan buat AI: kenapa antar GPU butuh jalur khusus (sudah dibuat, video 523)
 - SD-WAN: pilih jalur per aplikasi (sudah dibuat, video 485)
 - SASE: pengaman pindah dari kantor ke cloud
 - CIDR: cara baca /24 tanpa hafalan
@@ -167,12 +167,12 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Multicast IPTV: kenapa switch murah bisa kebanjiran
 
 ## G. Nirkabel dan seluler
-- CSMA/CA: kenapa WiFi harus gantian ngomong
+- CSMA/CA: kenapa WiFi harus gantian ngomong (sudah dibuat, video 511)
 - Hidden node: dua HP nggak saling dengar (sudah dibuat, video 453)
 - Airtime: satu HP lambat bikin semua nunggu (sudah dibuat, 21-12-2026)
 - Target Wake Time: alat pintar baterainya awet (sudah dibuat, video 471)
 - DFS: kenapa WiFi 5 GHz tiba-tiba pindah channel
-- Antena banyak: bukan berarti lebih jauh
+- Antena banyak: bukan berarti lebih jauh (sudah dibuat, video 519)
 - Roaming 802.11k, v, r: pindah titik tanpa putus
 - OpenRoaming: WiFi umum tanpa halaman login (sudah dibuat, video 483)
 - Carrier aggregation: 4G gabungin beberapa jalur (sudah dibuat, video 505)
@@ -232,7 +232,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Server dalam negeri vs luar: beda ping
 - Aplikasi bank nggak jalan waktu VPN nyala
 - NAT tipe ketat di konsol game
-- Kabel LAN digigit tikus: cara nyari titiknya
+- Kabel LAN digigit tikus: cara nyari titiknya (sudah dibuat, video 517)
 - Petir dan kabel jaringan: kapan cabut
 - Pindah provider: urutan biar nggak lama putus
 - Kontrol orang tua di router: bisa apa dan batasnya
@@ -294,3 +294,20 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 ## O. Catatan 23-12-2026
 - Banyak ide lama di bagian A-K sudah dibuat tanpa ditandai. Sebelum pakai satu ide, grep judul di `python3 kode/jadwalkan.py status`.
 - Android 17 Intrusion Logging sudah dibuat (video 497).
+- Sebelum pakai ide, cek juga nama lain topiknya di daftar judul (contoh: LACP = Link Aggregation). Video 514 (23-12) ternyata dobel dengan video 170.
+- Sudah dibuat 23-12: Base64 bukan enkripsi (512), AduanNomor.id (513), internet dedicated vs rumah (516), WiFi 7 khusus 20 MHz (521).
+
+## P. Tambahan 23-12-2026 (belum dibuat, cek dulu nama lain di daftar judul)
+- Spine-leaf: bentuk jaringan pusat data, kenapa semua jalur sama jauhnya
+- Telemetry vs SNMP: alat jaringan lapor sendiri atau ditanya tiap lima menit
+- Antrean pesan (message queue): pesanan ramai nggak hilang waktu server sibuk
+- Object storage vs harddisk server: foto pengguna taruh di mana
+- Baca changelog sebelum update: kata BREAKING, deprecated, security
+- Mesin kasir tetap jalan waktu internet mati: mode offline dan sinkron belakangan
+- Domain .id: yang dicek sebelum beli (cek aturan PANDI terbaru)
+- Pindah provider internet: urutan biar putusnya sebentar
+- rsync vs scp: kirim ulang cuma yang berubah
+- DHCP relay: satu server DHCP buat banyak VLAN
+- IGMP snooping: kenapa IPTV bikin switch murah kebanjiran
+- Network slicing 5G: yang sudah jalan dan yang masih rencana (cek operator Indonesia)
+- Wi-Fi Alliance dan Bluetooth SIG kerja bareng soal berbagi pita 6 GHz (Juni 2026, masih tahap awal; beda dari video Bluetooth rebutan WiFi)

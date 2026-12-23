@@ -1,0 +1,8 @@
+const sensor=(x,y,s)=>at(x,y,s,0,()=>{rr(-110,-150,220,300,40,W);disc(0,-40,50,SKY,8);tx('23\u00b0',0,90,56,INK,'center');wifi(0,-200,.6,INK)});
+const nd=(t,a,x,y,s,k,fc=W,w=0)=>pop(t,a,()=>{c.font='700 40px Poppins';const ww=w||c.measureText(s).width+60;rr(-ww/2,-44,ww,88,44,k,8);tx(s,0,14,40,fc,'center')},x,y);
+const pusat=(t,a,k=INK)=>{nd(t,a,540,820,'WiFi 7 \u00b7 20 MHz',k,YEL,520)};
+const V=[[CRM,(t,q)=>{pop(t,.2,()=>{rr(-330,-260,660,520,30,W);tx('Sensor Pintar',0,-190,56,INK,'center');sensor(0,70,.75)},540,700);if(t>1.6)pill(t,1.6,540,1080,'Wi-Fi 7 \u00b7 20 MHz only',TEAL,W,600);if(t>3)tx('palsu?',540,1320,110,RED,'center')}],
+[INK,(t,q)=>{tx('Sertifikasi resmi',80,300,90,W);pusat(t,.5,TEAL);if(t>q[1]){const p=eo(seg(t,q[1],q[1]+1.4));tx('20 MHz',80,1050,44,GRY);rr(80,1080,920*20/320,60,20,YEL,0);tx('router: sampai 320 MHz',80,1220,44,GRY);rr(80,1250,920*p,60,20,TEAL,0)}}],
+[TEAL,(t,q)=>{tx('Yang tetap ada',80,300,92,W);pusat(t,0);[['MLO',260,560],['MU-MIMO',820,560],['4K-QAM',540,1100]].forEach(([s,x,y],i)=>{const z=.5+i*1.1;if(t>z){line(540,820,x,y,W,8)}nd(t,z,x,y,s,YEL,INK,300)});pusat(t,0)}],
+[YEL,(t,q)=>{tx('Kenapa sempit?',80,300,96);rows(t,450,190,[[.4,'1','Hemat daya','baterai awet',TEAL],[1.2,'2','Lebih kecil','desain sederhana',TEAL],[2,'3','Stabil di tempat ramai','',TEAL]]);if(t>q[1])verdict(t,q[1],['Sensor butuh nyambung,','bukan ratusan Mbps'],INK,1080)}],
+[GRN,(t,q)=>{tx('Yang dicek',80,300,100,W);pop(t,.4,()=>{rr(-300,-110,600,220,30,W);tx('Wi-Fi',0,-20,64,INK,'center');tx('CERTIFIED',0,50,48,TEAL,'center')},540,580);if(t>q[1]){['2,4 GHz','5 GHz','6 GHz'].forEach((s,i)=>pill(t,q[1]+.3+i*.4,230+i*310,900,s,INK,W,260));tx('cocok sama router lo?',540,1080,56,W,'center')}}]];

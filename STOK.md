@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **377 video**. Tekan judul untuk menonton.
+Total di jadwal: **378 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -553,3 +553,4 @@ Total di jadwal: **377 video**. Tekan judul untuk menonton.
 | 07.01 | [ifconfig Command Not Found di Linux? Ganti Pakai ip a, ip r, ip n](https://www.youtube.com/watch?v=Eao47M6hgPo) |
 | 07.02 | [Router Antena 8 Pasti Lebih Jauh? 2 Anggapan Keliru Soal Antena](https://www.youtube.com/watch?v=H0mtjoI2Gjg) |
 | 07.03 | [Kuis TCP Window: Ping 200 ms, Jendela 64 KB, Maksimal Secepat Apa?](https://www.youtube.com/watch?v=VroIQE-BOn0) |
+| 07.04 | [Alat Pintar WiFi 7 tapi Cuma 20 MHz: Palsu atau Memang Begitu?](video/521.mp4) |

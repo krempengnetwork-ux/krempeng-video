@@ -582,4 +582,4 @@ Total di jadwal: **392 video**. Tekan judul untuk menonton.
 | 07.00 | [Flash Sale Bikin Pesanan Hilang? Taruh Antrean Pesan di Tengah](https://www.youtube.com/watch?v=b1-ABpe_0EU) |
 | 07.01 | [Network Slicing 5G: Bisa Beli Jalur Khusus Buat HP? 2 Anggapan Keliru](https://www.youtube.com/watch?v=RolGf8ont4Y) |
 | 07.02 | [Domain Baru .ai.id: Siapa yang Boleh Daftar dan Apa Syaratnya?](https://www.youtube.com/watch?v=HijTINzvF3I) |
-| 07.03 | [Ngetik Alamat Web Lalu Enter: Ada 4 Kali Bolak-Balik Sebelum Halaman Datang](video/535.mp4) |
+| 07.03 | [Ngetik Alamat Web Lalu Enter: Ada 4 Kali Bolak-Balik Sebelum Halaman Datang](https://www.youtube.com/watch?v=Ps5r52ICrzo) |

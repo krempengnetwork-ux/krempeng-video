@@ -7035,5 +7035,21 @@
     ],
     "youtube": "dzqNP1opGpo",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-25_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/545.mp4",
+    "title": "Kuis HTTPS: Siapa yang Nunjukin Sertifikat? Kenalan Sama mTLS Dua Arah",
+    "description": "Saat membuka web HTTPS biasa, hanya server yang menunjukkan sertifikat dan browser yang mengeceknya, jadi autentikasinya satu arah. Pada mTLS (mutual TLS), klien dan server sama-sama menunjukkan sertifikat dan saling cek. mTLS dipakai untuk alat pintar di jaringan umum dan API yang hanya mau menerima pengirim sah, tapi jarang dipakai di web biasa karena tiap pengguna harus disiapkan kuncinya.\n\nLaptop kantor lo pernah diminta pasang sertifikat sebelum bisa buka sistem internal?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#mTLS #MutualTLS #SertifikatDigital #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "mtls itu apa",
+      "mutual tls",
+      "sertifikat klien",
+      "tls dua arah",
+      "autentikasi dua arah"
+    ]
   }
 }

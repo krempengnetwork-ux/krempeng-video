@@ -1,0 +1,7 @@
+const opsi=(t,q,ok)=>[['A','server aja'],['B','lo & server'],['C','nggak ada']].forEach(([h,s],i)=>pop(t,q+i*.9,()=>{disc(0,0,110,ok===undefined?W:(i==ok?GRN:GRY),12);tx(h,0,35,100,INK,'center');tx(s,0,190,40,ok===undefined||i==ok?INK:'#7A8496','center')},200+i*340,800));
+const sertif=(x,y,s,k)=>at(x,y,s,0,()=>{rr(-90,-60,180,120,14,W,8);rr(-70,-40,100,12,6,GRY,0);rr(-70,-15,80,12,6,GRY,0);disc(50,25,24,k,6)});
+const V=[[PNK,(t,q)=>{tx('KUIS HTTPS',80,300,96,RED);tx('Siapa yang wajib',80,430,72);tx('nunjukin sertifikat?',80,520,72);if(t>q[1]-.3)opsi(t,q[1],undefined)}],
+[CRM,(t,q)=>{tx('Jawaban: A',80,300,100,TEAL);opsi(t,-9,0);laptop(220,1200,1,t);server(860,1150,.6,t,2);sertif(700,1280,1,YEL);if(t>2.6){arrow(380,1330,620,1330,INK,12,eo(seg(t,2.6,3.1)));pill(t,3,540,1440,'satu arah',INK,W,340)}}],
+[INK,(t,q)=>{tx('mTLS',80,300,120,YEL);tx('= TLS dua arah',80,420,80,W);laptop(250,800,1.1,t);server(830,760,.7,t,2);sertif(250,1010,1,SKY);sertif(830,1010,1,YEL);if(t>q[1]){const p=eo(seg(t,q[1],q[1]+.6));arrow(380,1150,380+320*p,1150,G,12,p);arrow(700,1250,700-320*p,1250,G,12,p);tx('saling cek',540,1360,56,W,'center')}}],
+[TEAL,(t,q)=>{tx('Dipakai di mana?',80,300,90,W);card(t,.8,560,'Alat pintar','di jaringan umum',INK);card(t,2,780,'API','cuma terima pengirim yang sah',INK)}],
+[YEL,(t,q)=>{tx('Kenapa nggak',80,300,96);tx('di semua web?',80,410,96);pill(t,.8,540,600,'tiap pengguna harus disiapin kunci',INK,W,880);if(t>q[1]){sertif(540,860,1.6,TEAL);verdict(t,q[1]+.4,['Diminta pasang sertifikat?','itu identitas laptop lo'],RED,1060)}}]];

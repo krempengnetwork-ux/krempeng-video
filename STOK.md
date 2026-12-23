@@ -569,4 +569,4 @@ Total di jadwal: **384 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Spine-Leaf Itu Apa? Pola Kabel Pusat Data yang Jaraknya Selalu Sama](video/527.mp4) |
+| 07.00 | [Spine-Leaf Itu Apa? Pola Kabel Pusat Data yang Jaraknya Selalu Sama](https://www.youtube.com/watch?v=XycknMpQ5Jg) |

@@ -1,0 +1,7 @@
+const topeng=(x,y,s)=>at(x,y,s,0,()=>{c.beginPath();c.ellipse(0,0,210,95,0,0,7);c.fillStyle=W;c.fill();disc(-85,0,42,INK,0);disc(85,0,42,INK,0);rr(-260,-14,60,28,14,W,0);rr(200,-14,60,28,14,W,0)});
+const mitos=(t,n,s1,s2)=>{pill(t,.1,250,250,'MITOS '+n,RED,W,300);head(t,.3,s1,400,80)};
+const V=[[INK,(t,q)=>{tx('Mode penyamaran',80,300,92,W);topeng(540,700,1.3);big(t,1.6,1000,'= nggak kelihatan?',80,YEL);if(t>q[0]*.75)pill(t,q[0]*.75,540,1200,'3 anggapan keliru',RED,W,560)}],
+[CRM,(t,q)=>{mitos(t,1,['Admin WiFi & provider','nggak bisa lihat']);if(t>q[1]){pill(t,q[1],200,700,'FAKTA',GRN,W,240);[['sekolah',SKY],['kantor',ORG],['provider',LIL]].forEach(([s,col],i)=>pop(t,q[1]+.5+i*.5,()=>{disc(0,0,110,col,10);tx(s,0,14,36,INK,'center')},220+i*320,940));verdict(t,q[1]+2.2,['Masih bisa mengamati'],INK,1180)}}],
+[SKY,(t,q)=>{mitos(t,2,['Web nggak tahu','itu lo']);if(t>q[1]){pill(t,q[1],200,700,'FAKTA',GRN,W,240);server(300,980,.9,t);balon(t,q[1]+.6,700,900,460,['kunjungan','tetap terlihat'],W,INK,-1,44);pill(t,q[1]+1.6,540,1300,'apalagi kalau login',INK,W,560)}}],
+[YEL,(t,q)=>{mitos(t,3,['Semua jejak hilang','waktu ditutup']);if(t>q[1]){pill(t,q[1],200,700,'FAKTA',GRN,W,240);rows(t,920,210,[[q[1]+.4,'v','File download','tetap ada',TEAL],[q[1]+.9,'v','Bookmark','tetap ada',TEAL]])}}],
+[TEAL,(t,q)=>{tx('Yang dibersihin',80,300,92,W);laptop(540,580,1.1,t,1);['riwayat','cookie','data situs'].forEach((s,i)=>pill(t,.6+i*.4,540,780+i*110,s,W,INK,380));if(t>q[1])verdict(t,q[1],['Buat pinjam laptop,','bukan sembunyi dari jaringan'],INK,1150)}]];

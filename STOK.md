@@ -560,4 +560,4 @@ Total di jadwal: **380 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [REST, GraphQL, atau gRPC? Beda Cara Aplikasi Pesan Data ke Server](https://www.youtube.com/watch?v=mVaYLmLXQu0) |
-| 07.01 | [Kuis AI: Satu Jalur Macet, Ratusan GPU Ikut Nunggu? Kenalan Ultra Ethernet](video/523.mp4) |
+| 07.01 | [Kuis AI: Satu Jalur Macet, Ratusan GPU Ikut Nunggu? Kenalan Ultra Ethernet](https://www.youtube.com/watch?v=lzpIisLDBlk) |

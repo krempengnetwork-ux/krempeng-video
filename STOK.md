@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **368 video**. Tekan judul untuk menonton.
+Total di jadwal: **369 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -534,3 +534,9 @@ Total di jadwal: **368 video**. Tekan judul untuk menonton.
 | 07.02 | [WiFi HaLow vs LoRa: Sensor Jauh di Sawah atau Kebun Pakai yang Mana?](https://www.youtube.com/watch?v=-XmRcXRP3bY) |
 | 07.03 | [Satu Laptop Kena Virus, Kasir dan Kamera Ikut Aneh? Pisahkan Jaringannya](https://www.youtube.com/watch?v=NgL6mWK_MZM) |
 | 07.04 | [Kuis WiFi: Dua HP Kirim Data Barengan, Siapa yang Duluan?](https://www.youtube.com/watch?v=4SVS9bWCVqM) |
+
+## Selasa, 19-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Base64 Bukan Enkripsi: Dibalik Satu Baris Python Tanpa Kunci](video/512.mp4) |

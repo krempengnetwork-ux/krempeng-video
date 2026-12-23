@@ -6417,5 +6417,22 @@
     ],
     "youtube": "4SVS9bWCVqM",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-19_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/512.mp4",
+    "title": "Base64 Bukan Enkripsi: Dibalik Satu Baris Python Tanpa Kunci",
+    "description": "Base64 cuma mengubah cara tulis data supaya aman lewat jalur teks, bukan mengenkripsi. Di video ini teks diubah ke Base64 lalu dibalik lagi pakai satu baris Python tanpa kunci. Login HTTP Basic dan Secret di Kubernetes sama-sama memakai Base64, jadi tetap butuh HTTPS dan enkripsi tambahan.\n\nPernah ngira tulisan berakhiran dua tanda sama dengan itu kode rahasia? Ngaku di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Base64 #HTTPBasic #KubernetesSecret #BelajarPython",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "base64 bukan enkripsi",
+      "base64 python",
+      "b64decode",
+      "http basic auth",
+      "kubernetes secret base64",
+      "encoding vs enkripsi"
+    ]
   }
 }

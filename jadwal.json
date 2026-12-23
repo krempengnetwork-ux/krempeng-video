@@ -7089,5 +7089,21 @@
     ],
     "youtube": "IzW45JJD9sc",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-26_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/548.mp4",
+    "title": "Checksum Header IP Dihitung Pakai Python: Kenapa Tukar Posisi Nggak Ketahuan",
+    "description": "Checksum di header IP adalah angka 16 bit: data dipotong per dua byte, dijumlah, sisa di atas 16 bit dilipat balik, lalu bitnya dibalik. Penerima menghitung ulang termasuk checksum-nya, dan hasil 0 berarti utuh. Di video ini satu huruf diganti langsung ketahuan, tapi dua potongan yang ditukar menghasilkan checksum yang sama, makanya Ethernet tetap pakai CRC dan TLS punya pengecek sendiri.\n\nSebelum nonton ini, lo kira checksum bisa nangkep semua jenis kerusakan data atau nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#InternetChecksum #HeaderIP #PythonJaringan #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "checksum ip",
+      "internet checksum python",
+      "rfc 1071",
+      "one's complement checksum",
+      "cara kerja checksum"
+    ]
   }
 }

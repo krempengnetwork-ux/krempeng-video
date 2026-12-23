@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **404 video**. Tekan judul untuk menonton.
+Total di jadwal: **405 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -610,3 +610,4 @@ Total di jadwal: **404 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Halaman Admin Router Bisa Dibuka dari Internet? Tes 5 Menit Pakai Data HP](https://www.youtube.com/watch?v=IzW45JJD9sc) |
+| 07.01 | [Checksum Header IP Dihitung Pakai Python: Kenapa Tukar Posisi Nggak Ketahuan](video/548.mp4) |

@@ -1,0 +1,6 @@
+const dua=(t,bad)=>{router(250,620,.6,'ok',t);tx('router kantor',250,470,36,INK,'center');router(830,620,.6,bad?'bad':'ok',t);tx('router baru',830,470,36,bad?RED:INK,'center');swbox(540,880,.9,t);line(250,700,460,850,INK,8);line(830,700,620,850,INK,8);for(let i=0;i<4;i++){laptop(180+i*240,1130,.55,t,1);line(180+i*240,1070,420+i*40,920,GRY,6)}};
+const V=[[YEL,(t,q)=>{pill(t,.1,220,250,'KUIS',INK,YEL,220);tx('Router baru dicolok',80,380,72);dua(t,0);if(t>q[1]){pill(t,q[1],540,1330,'A. nggak ngaruh',W,INK,620);pill(t,q[1]+.6,540,1450,'B. putus acak',W,INK,620)}}],
+[CRM,(t,q)=>{pill(t,.1,540,260,'Jawaban: B',RED,W,460);dua(t,1);verdict(t,1,['Ambil tawaran yang','paling cepat jawab'],INK,1300)}],
+[SKY,(t,q)=>{tx('Kebagian yang salah',80,300,84);rows(t,480,200,[[.5,'x','Gateway salah','internet mati',RED],[1.1,'x','DNS salah','web nyasar',RED],[1.7,'x','Alamat bentrok','IP conflict',RED]])}],
+[TEAL,(t,q)=>{tx('Solusinya',80,300,100,W);card(t,.5,600,'Router tambahan','jadi access point, DHCP mati',INK);if(t>q[1]){card(t,q[1],820,'DHCP snooping','di switch managed',ORG);swbox(540,1080,1,t);pill(t,q[1]+1.2,540,1240,'cuma port terpercaya',W,INK,560)}}],
+[INK,(t,q)=>{head(t,.2,['1 jaringan,','1 pembagi alamat'],330,104,W);verdict(t,1.8,['Dua koki satu dapur,','pesanan kacau'],RED,820)}]];

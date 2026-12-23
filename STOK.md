@@ -651,4 +651,4 @@ Total di jadwal: **426 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Semua Web Muncul Your Clock Is Behind? Sertifikat Aman, Jam Laptop yang Salah](https://www.youtube.com/watch?v=NYeW2PmkVxg) |
 | 07.01 | [Pertanyaan DNS Cuma 29 Byte: Disusun Sendiri Byte per Byte Pakai Python](https://www.youtube.com/watch?v=ikzMco_Cmb4) |
-| 07.02 | [Laptop Punya 3 Alamat IPv6 Sekaligus? Peta Tugas Alamat Lokal, Tetap, dan Sementara](video/569.mp4) |
+| 07.02 | [Laptop Punya 3 Alamat IPv6 Sekaligus? Peta Tugas Alamat Lokal, Tetap, dan Sementara](https://www.youtube.com/watch?v=eJWmI1vNrr8) |

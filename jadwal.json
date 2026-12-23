@@ -6740,5 +6740,22 @@
     ],
     "youtube": "KLNG6pJzqc4",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-22_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/529.mp4",
+    "title": "Grafik Bilang Santai, Video Call Patah? SNMP vs Streaming Telemetry",
+    "description": "SNMP menanyai perangkat tiap beberapa menit dan hasilnya rata-rata, sehingga lonjakan singkat (microburst) yang bikin paket antre bisa tidak kelihatan. Streaming telemetry membuat perangkat mengirim data terus tiap beberapa detik tanpa ditanya, dengan model YANG lewat gNMI. Telemetry belum didukung semua alat, datanya besar, dan setelannya lebih rumit, jadi umumnya dipakai bersama SNMP.\n\nMonitoring jaringan di tempat lo ngambil data tiap berapa menit? Pernah kecolongan lonjakan singkat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#StreamingTelemetry #SNMPvsTelemetry #Microburst #MonitoringJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "snmp vs telemetry",
+      "streaming telemetry",
+      "microburst",
+      "gnmi yang",
+      "monitoring jaringan",
+      "polling snmp"
+    ]
   }
 }

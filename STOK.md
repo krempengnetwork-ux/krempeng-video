@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **385 video**. Tekan judul untuk menonton.
+Total di jadwal: **386 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -571,3 +571,4 @@ Total di jadwal: **385 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Spine-Leaf Itu Apa? Pola Kabel Pusat Data yang Jaraknya Selalu Sama](https://www.youtube.com/watch?v=XycknMpQ5Jg) |
 | 07.01 | [Set Top Box TV Internet Bikin Laptop Lemot? Cek IGMP Snooping di Switch](https://www.youtube.com/watch?v=KLNG6pJzqc4) |
+| 07.02 | [Grafik Bilang Santai, Video Call Patah? SNMP vs Streaming Telemetry](video/529.mp4) |

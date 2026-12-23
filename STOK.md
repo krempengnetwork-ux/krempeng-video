@@ -662,4 +662,4 @@ Total di jadwal: **432 video**. Tekan judul untuk menonton.
 | 07.00 | [Kenapa Spasi di Link Jadi %20? Percent-Encoding Dicoba Pakai Python](https://www.youtube.com/watch?v=pyqsbtBDzM0) |
 | 07.01 | [Satu IP Dipakai Ratusan Web: Server Tahu Tujuan Lo dari SNI dan Header Host](https://www.youtube.com/watch?v=mbD4QvXWE_4) |
 | 07.02 | [Wireshark Buat Pemula: Baca Obrolan Satu Koneksi Pakai Follow TCP Stream](https://www.youtube.com/watch?v=493yQG83MJM) |
-| 07.03 | [Kuis GPON: Satu Serat Fiber Dibagi Banyak Rumah, Upload-nya Barengan atau Gantian?](video/575.mp4) |
+| 07.03 | [Kuis GPON: Satu Serat Fiber Dibagi Banyak Rumah, Upload-nya Barengan atau Gantian?](https://www.youtube.com/watch?v=BHeqXsCrCf8) |

@@ -543,4 +543,4 @@ Total di jadwal: **373 video**. Tekan judul untuk menonton.
 | 07.01 | [Nomor Penipu Cuma Lo Blokir di HP? Laporkan ke AduanNomor.id](https://www.youtube.com/watch?v=S3mrdKupzsM) |
 | 07.02 | [Dua Kabel LAN ke NAS Digabung, Kok Copy File Nggak Jadi 2x Cepat?](https://www.youtube.com/watch?v=ZxOgyQXDY_c) |
 | 07.03 | [OSPF Buat Pemula: Kabel Putus, Router Cari Jalan Lain Sendiri](https://www.youtube.com/watch?v=akK8Hbg5JOM) |
-| 07.04 | [Internet Dedicated vs Internet Rumah: Sama 100 Mbps, Kok Beda Kelas?](video/516.mp4) |
+| 07.04 | [Internet Dedicated vs Internet Rumah: Sama 100 Mbps, Kok Beda Kelas?](https://www.youtube.com/watch?v=Qn39oyAogEY) |

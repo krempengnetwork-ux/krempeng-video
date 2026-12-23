@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **393 video**. Tekan judul untuk menonton.
+Total di jadwal: **394 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -584,3 +584,9 @@ Total di jadwal: **393 video**. Tekan judul untuk menonton.
 | 07.02 | [Domain Baru .ai.id: Siapa yang Boleh Daftar dan Apa Syaratnya?](https://www.youtube.com/watch?v=HijTINzvF3I) |
 | 07.03 | [Ngetik Alamat Web Lalu Enter: Ada 4 Kali Bolak-Balik Sebelum Halaman Datang](https://www.youtube.com/watch?v=Ps5r52ICrzo) |
 | 07.04 | [Blokir di Firewall Nggak Mempan? Urutan Aturan Dicoba Pakai Python](https://www.youtube.com/watch?v=3EA61BdXay8) |
+
+## Minggu, 24-01-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Video Call Patah Tiap Pindah Kamar Padahal Mesh? Cek Fast Roaming](video/537.mp4) |

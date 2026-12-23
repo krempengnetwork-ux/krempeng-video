@@ -6891,5 +6891,21 @@
     ],
     "youtube": "3EA61BdXay8",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-24_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/537.mp4",
+    "title": "Video Call Patah Tiap Pindah Kamar Padahal Mesh? Cek Fast Roaming",
+    "description": "Di WiFi mesh, yang memutuskan pindah titik adalah HP, bukan router. iPhone baru mencari titik lain saat sinyal di bawah -70 dBm, lalu harus login ulang, dan jeda itu bikin video call patah. Fitur 802.11k, 802.11v, dan 802.11r membantu perpindahan jadi lebih cepat.\n\nDi rumah lo, video call paling sering patah waktu pindah dari ruangan mana ke mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#FastRoaming #WiFiMesh #80211r #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "fast roaming",
+      "802.11r",
+      "802.11k 802.11v",
+      "wifi mesh video call putus",
+      "roaming wifi"
+    ]
   }
 }

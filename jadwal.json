@@ -6664,5 +6664,22 @@
     ],
     "youtube": "5niUnCmNkBg",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-21_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/525.mp4",
+    "title": "rsync Buat Backup Foto: Jalankan Ulang, Cuma File Baru yang Dikirim",
+    "description": "rsync menyalin folder dan saat dijalankan ulang hanya mengirim file yang berubah, karena memakai quick check ukuran dan waktu ubah file. Di video, rsync -av pertama mengirim 3 file, lalu setelah satu foto ditambah hanya foto4.jpg yang dikirim. Ke komputer lain jalurnya lewat SSH, garis miring di akhir sumber berarti salin isinya, dan coba --dry-run sebelum --delete.\n\nBackup foto lo selama ini pakai apa, copy-paste manual, aplikasi, atau sudah pakai rsync?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#rsync #BackupFoto #LinuxTerminal #BelajarLinux",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "rsync backup",
+      "rsync -av",
+      "rsync hanya file baru",
+      "rsync dry run",
+      "rsync delete",
+      "backup folder linux"
+    ]
   }
 }

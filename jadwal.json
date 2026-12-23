@@ -7742,5 +7742,22 @@
     ],
     "youtube": "nikK3fxyMcg",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-02_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/583.mp4",
+    "title": "POP atau IMAP? Kenapa Email Sudah Dibaca di HP tapi di Laptop Masih Baru",
+    "description": "POP adalah protokol lama yang aslinya dirancang untuk satu komputer: email hanya diunduh dari server, sehingga status baca, folder, dan email terkirim tidak ikut ke perangkat lain. IMAP menyimpan email di server dan menyinkronkan perubahan ke laptop, HP, dan tablet, dan email baru hilang dari server kalau dihapus sendiri. Kalau pakai lebih dari satu perangkat, pilih IMAP saat menambah akun email.\n\nAkun email kantor atau kampus lo diset pakai POP atau IMAP? Pernah ada email yang tiba-tiba cuma ada di satu perangkat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#POPvsIMAP #SetelanEmail #IMAP #TipsKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "pop vs imap",
+      "beda pop3 dan imap",
+      "email tidak sinkron hp laptop",
+      "setting imap",
+      "pop3 adalah",
+      "email kantor di hp"
+    ]
   }
 }

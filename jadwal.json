@@ -6531,5 +6531,22 @@
     ],
     "youtube": "tNuX4hF8uPk",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-20_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/518.mp4",
+    "title": "ifconfig Command Not Found di Linux? Ganti Pakai ip a, ip r, ip n",
+    "description": "Sejak Debian 9, ifconfig dari paket net-tools tidak dipasang bawaan lagi, jadi muncul command not found. Penggantinya perintah ip: ip -br a untuk alamat IP, ip r untuk tabel rute dan gateway, ip n untuk tetangga pengganti arp, dan ss pengganti netstat. Semua hasil di video diambil dari terminal sungguhan.\n\nLo masih refleks ngetik ifconfig atau sudah pindah ke ip? Perintah lama apa lagi yang susah dilupain?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#iproute2 #ifconfig #LinuxJaringan #BelajarLinux",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ifconfig command not found",
+      "ip a linux",
+      "ip route gateway",
+      "ip neigh pengganti arp",
+      "ss pengganti netstat",
+      "net-tools vs iproute2"
+    ]
   }
 }

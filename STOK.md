@@ -660,4 +660,4 @@ Total di jadwal: **430 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Kenapa Spasi di Link Jadi %20? Percent-Encoding Dicoba Pakai Python](https://www.youtube.com/watch?v=pyqsbtBDzM0) |
-| 07.01 | [Satu IP Dipakai Ratusan Web: Server Tahu Tujuan Lo dari SNI dan Header Host](video/573.mp4) |
+| 07.01 | [Satu IP Dipakai Ratusan Web: Server Tahu Tujuan Lo dari SNI dan Header Host](https://www.youtube.com/watch?v=mbD4QvXWE_4) |

@@ -659,4 +659,4 @@ Total di jadwal: **429 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Kenapa Spasi di Link Jadi %20? Percent-Encoding Dicoba Pakai Python](video/572.mp4) |
+| 07.00 | [Kenapa Spasi di Link Jadi %20? Percent-Encoding Dicoba Pakai Python](https://www.youtube.com/watch?v=pyqsbtBDzM0) |

@@ -1,0 +1,6 @@
+const kabel=(t,y,lbl,k,w=1)=>{rr(80,y-20*w,920,40*w,20*w,k,6);rr(880,y-45,120,90,14,GRY,8);tx(lbl,120,y-40*w-10,44,INK)};
+const V=[[ORG,(t,q)=>{tx('Ganti ke Cat8',80,300,100);tx('biar ngebut?',80,410,100,W);kabel(t,700,'Cat6',SKY,.8);kabel(t,900,'Cat8',INK,1.4);if(t>2)big(t,2,1200,'Tunggu dulu',100,INK)}],
+[CRM,(t,q)=>{tx('MITOS 1',80,300,70,RED);head(t,.2,['"Cat8 = internet','lebih cepat"'],410,90);if(t>q[1]){tx('FAKTA',80,720,60,TEAL);rows(t,860,200,[[q[1]+.4,'1','Paket internet','yang nentuin',INK],[q[1]+2,'2','Port rumah 1-2.5 Gbps','Cat6 sudah cukup',TEAL]])}}],
+[YEL,(t,q)=>{tx('MITOS 2',80,300,70,RED);head(t,.2,['"Makin tinggi,','makin jauh"'],410,96);if(t>q[1]){tx('FAKTA',80,720,60,TEAL);const p=eo(seg(t,q[1]+.4,q[1]+1.4));rr(80,820,920*.3*p,90,20,RED,8);tx('Cat8: \u00b1 30 m (40 Gbps)',100,960,48,RED);rr(80,1020,920*p,90,20,TEAL,8);tx('Cat6A: 100 m (10 Gbps)',100,1160,48,TEAL)}}],
+[SKY,(t,q)=>{tx('MITOS 3',80,300,70,RED);head(t,.2,['"Tinggal colok"'],410,96);if(t>q[1]){tx('FAKTA',80,640,60,TEAL);['berpelindung','perlu dibumikan','tebal & kaku'].forEach((s,i)=>pill(t,q[1]+.4+i*.5,540,760+i*130,s,INK,W,560))}}],
+[TEAL,(t,q)=>{head(t,.2,['Uangnya','mending buat:'],330,100,W);card(t,1.2,640,'Router yang bagus','buat semua perangkat',INK);card(t,2.2,860,'Titik akses','di kamar yang lemah',INK)}]];

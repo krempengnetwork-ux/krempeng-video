@@ -7195,5 +7195,21 @@
       "internet kantor lambat pagi",
       "update windows jaringan lokal"
     ]
+  },
+  "2027-01-27_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/554.mp4",
+    "title": "Kabel LAN Cat8 Bikin Internet Rumah Ngebut? 3 Anggapan Keliru Sebelum Beli",
+    "description": "Kabel Cat8 tidak membuat internet rumah lebih cepat, karena kecepatan ditentukan paket internet dan port perangkat yang di rumah biasanya 1 sampai 2,5 Gbps, cukup dengan Cat6. Cat8 dibuat untuk jarak pendek sekitar 30 meter di ruang server untuk 25 dan 40 Gbps, sedangkan Cat6A sanggup 10 Gbps sampai 100 meter. Cat8 biasanya berpelindung, perlu dibumikan, tebal, dan kaku.\n\nKabel LAN di rumah lo sekarang Cat berapa? Pernah kepikiran upgrade?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KabelCat8 #KabelLAN #Cat6A #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "kabel lan cat8",
+      "cat8 vs cat6",
+      "kabel lan buat rumah",
+      "cat8 untuk internet rumah",
+      "cat6a 10 gbps"
+    ]
   }
 }

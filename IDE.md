@@ -42,7 +42,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Coba ulang yang sopan: jeda makin lama, plus acak
 - Satu server banyak client: thread, proses, atau async
 - async di Python: satu pelayan banyak meja
-- Event loop: kenapa satu fungsi lambat bikin semua nunggu
+- Event loop: kenapa satu fungsi lambat bikin semua nunggu (sudah dibuat, video 539)
 - Connection refused vs timed out: artinya beda
 - Connection reset: lawan bicara nutup mendadak
 - Broken pipe: ngomong ke telepon yang sudah ditutup (sudah dibuat, video 503)
@@ -54,7 +54,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Happy Eyeballs: lomba IPv4 dan IPv6 waktu buka web (sudah dibuat, video 455)
 - Bikin program cek internet hidup atau mati sederhana
 - Soket dengan QUIC: apa yang beda dari TCP dan UDP
-- Checksum: cara tahu data rusak di jalan
+- Checksum: cara tahu data rusak di jalan (sudah dibuat, video 548)
 
 ## B. Cara kerja TCP dan web
 - Nomor urut TCP: paket datang acak, kok filenya rapi
@@ -85,7 +85,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - robots.txt dan bot AI: papan izin di depan web
 - Apa isi sertifikat web dan siapa yang tanda tangan
 - Encrypted Client Hello: nyembunyiin nama web yang dituju
-- mTLS: dua-duanya harus nunjukin identitas
+- mTLS: dua-duanya harus nunjukin identitas (sudah dibuat, video 545)
 
 ## C. API dan data
 - API itu apa: pelayan antara aplikasi dan dapur
@@ -105,7 +105,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 ## D. Otomasi jaringan
 - Kenapa teknisi jaringan sekarang belajar Python
 - Ganti setelan 50 switch: manual vs skrip
-- Netmiko, NAPALM, Nornir: beda tugasnya
+- Netmiko, NAPALM, Nornir: beda tugasnya (sudah dibuat, video 543)
 - Ansible: nulis hasil yang dimau, bukan langkahnya
 - Template setelan: satu pola, banyak cabang
 - Git buat setelan router: tahu siapa ngubah apa
@@ -161,7 +161,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Bagi satu jaringan jadi empat: hitung bareng
 - IPv6 SLAAC: alat bikin alamat sendiri (sudah dibuat, video 501)
 - Alamat link-local fe80: selalu ada, jangan panik (sudah dibuat, video 474)
-- Dual stack vs NAT64: dua jalan ke IPv6
+- Dual stack vs NAT64: dua jalan ke IPv6 (NAT64/464XLAT sudah dibuat, video 540)
 - DHCP relay: satu server buat banyak VLAN
 - DHCP snooping: cegah pembagi IP palsu
 - Multicast IPTV: kenapa switch murah bisa kebanjiran
@@ -173,7 +173,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Target Wake Time: alat pintar baterainya awet (sudah dibuat, video 471)
 - DFS: kenapa WiFi 5 GHz tiba-tiba pindah channel
 - Antena banyak: bukan berarti lebih jauh (sudah dibuat, video 519)
-- Roaming 802.11k, v, r: pindah titik tanpa putus
+- Roaming 802.11k, v, r: pindah titik tanpa putus (sudah dibuat, video 537)
 - OpenRoaming: WiFi umum tanpa halaman login (sudah dibuat, video 483)
 - Carrier aggregation: 4G gabungin beberapa jalur (sudah dibuat, video 505)
 - Network slicing 5G: satu jaringan banyak jalur khusus
@@ -196,7 +196,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Honeypot: umpan buat kenal serangan (sudah dibuat, video 500)
 - Log disimpan di tempat lain: kenapa penting
 - SBOM: daftar bahan sebuah aplikasi (sudah dibuat, video 508)
-- Serangan rantai pasok: paket kode populer disusupi
+- Serangan rantai pasok: paket kode populer disusupi (sudah dibuat, video 538)
 - Typosquatting: salah ketik nama paket atau web (sudah dibuat, video 449)
 - Password manager: kenapa satu kunci utama lebih aman
 - Kebocoran data: langkah 10 menit pertama
@@ -234,7 +234,7 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - NAT tipe ketat di konsol game
 - Kabel LAN digigit tikus: cara nyari titiknya (sudah dibuat, video 517)
 - Petir dan kabel jaringan: kapan cabut
-- Pindah provider: urutan biar nggak lama putus
+- Pindah provider: urutan biar nggak lama putus (sudah dibuat, video 542)
 - Kontrol orang tua di router: bisa apa dan batasnya
 
 ## K. Belajar dan karier
@@ -305,11 +305,22 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Baca changelog sebelum update: kata BREAKING, deprecated, security (sudah dibuat, video 530)
 - Mesin kasir tetap jalan waktu internet mati: mode offline dan sinkron belakangan (sudah dibuat, video 524)
 - Domain .id: yang dicek sebelum beli (cek aturan PANDI terbaru) (sebagian dibahas di video 534 soal .ai.id)
-- Pindah provider internet: urutan biar putusnya sebentar
+- Pindah provider internet: urutan biar putusnya sebentar (sudah dibuat, video 542)
 - rsync vs scp: kirim ulang cuma yang berubah (sudah dibuat, video 525)
 - DHCP relay: satu server DHCP buat banyak VLAN (sudah dibuat, video 531)
 - IGMP snooping: kenapa IPTV bikin switch murah kebanjiran (sudah dibuat, video 528)
 - Network slicing 5G: yang sudah jalan dan yang masih rencana (cek operator Indonesia) (sudah dibuat, video 533)
-- Wi-Fi Alliance dan Bluetooth SIG kerja bareng soal berbagi pita 6 GHz (Juni 2026, masih tahap awal; beda dari video Bluetooth rebutan WiFi)
+- Wi-Fi Alliance dan Bluetooth SIG kerja bareng soal berbagi pita 6 GHz (sudah dibuat, video 541)
 - Sudah dibuat 23-12 juga: urutan DNS-TCP-TLS-GET dan hitungan bolak-balik (535).
 - Ide baru belum dibuat: SMB Multichannel (beda dari video Link Aggregation), Keep a Changelog 2.0 penanda Breaking (sebagian di 530), Wi-Fi/Bluetooth koeksistensi 6 GHz, pindah provider tanpa lama putus.
+
+## Q. Catatan 23-12-2026 sore
+- Sudah dibuat: urutan aturan firewall first match (536), RT/RW Net legal vs ilegal (544), cek admin router dari luar pakai data HP (546), Certificate Transparency (547).
+- Ide baru belum dibuat (cek nama lain di daftar judul dulu):
+- VLAN vs VXLAN: kenapa pusat data butuh lebih dari 4094 VLAN
+- SASE: pengaman kantor pindah ke cloud, bedanya sama VPN kantor
+- Congestion control: kenapa semua koneksi ngerem bareng waktu jalur penuh (beda dari slow start 441 dan bufferbloat)
+- Router habis masa dukungan di rumah orang tua: daftar cek waktu mudik (SANS ISC Des 2026; beda dari video router lama nggak dapat update)
+- Local Network Protection Android 17 sudah dibuat (29-12); jangan diulang
+- Batch approval rilis npm dan min-release-age: cara tim kecil ngerem update otomatis (TuxCare Des 2026)
+- Getaddrinfo: satu nama banyak alamat (butuh mesin yang punya IPv6 buat demo; kalau tidak ada, jelaskan konsep saja)

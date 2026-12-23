@@ -669,4 +669,4 @@ Total di jadwal: **434 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [WiFi Kos Sinyal Penuh tapi Web Baru Nggak Kebuka Tiap Malam? Cek Tabel Koneksi Router](video/577.mp4) |
+| 07.00 | [WiFi Kos Sinyal Penuh tapi Web Baru Nggak Kebuka Tiap Malam? Cek Tabel Koneksi Router](https://www.youtube.com/watch?v=WfEwinHYJ8w) |

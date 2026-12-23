@@ -539,4 +539,4 @@ Total di jadwal: **369 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Base64 Bukan Enkripsi: Dibalik Satu Baris Python Tanpa Kunci](video/512.mp4) |
+| 07.00 | [Base64 Bukan Enkripsi: Dibalik Satu Baris Python Tanpa Kunci](https://www.youtube.com/watch?v=MHKZNpMDeIQ) |

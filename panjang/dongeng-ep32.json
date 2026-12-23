@@ -16,5 +16,8 @@
  "thumbnail": "../dongeng/ep32.jpg",
  "publishAt": "2027-01-17T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": false
+ "madeForKids": false,
+ "youtube": "R_g9KO-Ywb4",
+ "mfk_ok": false,
+ "thumbnail_ok": true
 }

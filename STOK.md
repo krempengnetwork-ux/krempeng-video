@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **406 video**. Tekan judul untuk menonton.
+Total di jadwal: **407 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -612,3 +612,4 @@ Total di jadwal: **406 video**. Tekan judul untuk menonton.
 | 07.00 | [Halaman Admin Router Bisa Dibuka dari Internet? Tes 5 Menit Pakai Data HP](https://www.youtube.com/watch?v=IzW45JJD9sc) |
 | 07.01 | [Checksum Header IP Dihitung Pakai Python: Kenapa Tukar Posisi Nggak Ketahuan](https://www.youtube.com/watch?v=K0sYeaWcaCs) |
 | 07.02 | [VLAN vs VXLAN: Kenapa Pusat Data Butuh Lebih dari 4094 Jaringan](https://www.youtube.com/watch?v=op72s7CEQsE) |
+| 07.03 | [Kuis TCP: Satu Paket Hilang Waktu Download, Laptop Lo Ngerem atau Ngebut?](video/550.mp4) |

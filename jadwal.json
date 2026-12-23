@@ -7125,5 +7125,21 @@
     ],
     "youtube": "op72s7CEQsE",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-26_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/550.mp4",
+    "title": "Kuis TCP: Satu Paket Hilang Waktu Download, Laptop Lo Ngerem atau Ngebut?",
+    "description": "Waktu ada paket yang hilang, TCP mengirim ulang lalu mengerem, karena kehilangan paket dianggap tanda jalan macet. Pada CUBIC, cara yang dipakai Linux, Windows, dan Apple, jatah kiriman dipotong jadi 70 persen, lalu naik lagi cepat, melambat di dekat puncak sebelumnya, dan baru mencoba lebih tinggi. Tanpa rem ini, antrean di router meledak dan semua pengguna lemot bareng.\n\nGrafik kecepatan download lo suka naik turun? Sebelum nonton ini, lo kira itu karena apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CongestionControl #TCPCubic #KuisJaringan #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "congestion control tcp",
+      "tcp cubic",
+      "paket hilang tcp",
+      "kenapa download naik turun",
+      "aimd"
+    ]
   }
 }

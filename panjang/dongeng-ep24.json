@@ -16,5 +16,8 @@
  "thumbnail": "../dongeng/ep24.jpg",
  "publishAt": "2027-01-09T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": false
+ "madeForKids": false,
+ "youtube": "8z4N3ZOuibk",
+ "mfk_ok": false,
+ "thumbnail_ok": true
 }

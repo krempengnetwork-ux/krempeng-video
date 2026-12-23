@@ -7780,5 +7780,22 @@
     ],
     "youtube": "i0bIhaSA78o",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-02_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/585.mp4",
+    "title": "Kuis Bandwidth: Kirim 10 TB Lewat Internet 100 Mbps atau Bawa Harddisk Pakai Kurir?",
+    "description": "Memindahkan 10 TB lewat internet 100 Mbps butuh sekitar 800 ribu detik atau 9,3 hari, itu pun kalau jalur terpakai penuh terus, dihitung langsung pakai Python. Harddisk yang dibawa kurir sampai besok justru lebih cepat: sampainya lambat (latency besar) tapi muatannya raksasa (bandwidth besar). Penyedia cloud besar pun pernah menyewakan kotak penyimpanan untuk dikirim fisik.\n\nData paling besar yang pernah lo pindahin sekaligus itu berapa, dan pakai cara apa? Cerita di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Bandwidth #TransferData #LatencyVsBandwidth #HitungInternet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "kirim data besar",
+      "10 tb berapa lama upload",
+      "bandwidth vs latency",
+      "hitung waktu transfer data",
+      "migrasi data ke cloud",
+      "kirim harddisk vs internet"
+    ]
   }
 }

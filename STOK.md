@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **441 video**. Tekan judul untuk menonton.
+Total di jadwal: **442 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -682,3 +682,4 @@ Total di jadwal: **441 video**. Tekan judul untuk menonton.
 | 07.00 | [Alamat IP Sebenarnya Cuma Satu Angka Besar: 192.168.1.1 Dibongkar Pakai Python](https://www.youtube.com/watch?v=nikK3fxyMcg) |
 | 07.01 | [POP atau IMAP? Kenapa Email Sudah Dibaca di HP tapi di Laptop Masih Baru](https://www.youtube.com/watch?v=0enEykWTVTs) |
 | 07.02 | [Mau Cast dari HP ke TV tapi Nama TV Nggak Muncul? Cek 3 Hal di Jaringan Rumah](https://www.youtube.com/watch?v=i0bIhaSA78o) |
+| 07.03 | [Kuis Bandwidth: Kirim 10 TB Lewat Internet 100 Mbps atau Bawa Harddisk Pakai Kurir?](video/585.mp4) |

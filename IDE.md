@@ -326,3 +326,8 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Getaddrinfo: satu nama banyak alamat (butuh mesin yang punya IPv6 buat demo; kalau tidak ada, jelaskan konsep saja)
 - Sudah dibuat juga 23-12 sore: token bucket 429 (552), Delivery Optimization Windows (553), mitos kabel Cat8 (554), kuis jumbo frame (555), 4 tahap WiFi tersambung (556).
 - Ide baru belum dibuat: WPA3 SAE vs WPA2 PSK kenapa tebak password offline lebih susah; Private DNS di Android vs DNS di router; DHCP lease time kantor ramai tamu; Wi-Fi 7 MLO di HP yang beredar (cek spesifikasi resmi); Starlink/satelit langsung ke HP status Indonesia (cek Komdigi).
+
+## R. Catatan 24-12-2026 dini hari
+- Sudah dibuat: port istimewa di bawah 1024 (558), peta jalan email SMTP/MX (559), kabel vs mesh vs powerline (560), kuis Tap to Share Android 17 (561), daftar cek router rumah orang tua (562), kuis beda subnet (563), Connection reset by peer (564), mitos hidden SSID dan filter MAC (565), kabel solid vs serabut (566), Your clock is behind (567), pertanyaan DNS 29 byte (568), alamat IPv6 sementara (569), kuis tulisan di badan kabel/AWG (570), mitos mode penyamaran (571), percent-encoding %20 (572), SNI dan header Host (573), Wireshark Follow TCP Stream (574), kuis GPON (575), SMB Multichannel (576).
+- Catatan sesi: fetch halaman web hanya lancar untuk URL yang muncul di hasil WebSearch; cari dulu, baru buka.
+- Ide baru belum dibuat: GB vs GiB di flashdisk dan kuota; tabel NAT/conntrack penuh bikin router "hang"; DHCP reservation vs IP statis di perangkat; WiFi 8 NPCA (tunggu sumber teknis yang jelas); bug driver WiFi chip router dan pentingnya update (tunggu konfirmasi vendor); ss di Linux buat lihat port terbuka.

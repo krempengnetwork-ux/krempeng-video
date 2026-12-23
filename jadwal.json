@@ -6474,5 +6474,22 @@
     ],
     "youtube": "ZxOgyQXDY_c",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-19_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/515.mp4",
+    "title": "OSPF Buat Pemula: Kabel Putus, Router Cari Jalan Lain Sendiri",
+    "description": "OSPF adalah protokol routing link-state: tiap router menyebarkan info link dan biayanya sampai semua router di satu area punya peta yang sama. Dari peta itu tiap router menghitung jalur termurah dengan algoritma Dijkstra dan menghitung ulang saat ada link putus. Jaringan besar dibagi area yang semuanya terhubung ke area 0 sebagai tulang punggung.\n\nDi lab atau kantor lo, masih pakai rute statis atau sudah coba OSPF? Ceritain topologinya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#OSPF #RoutingDinamis #LinkState #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ospf untuk pemula",
+      "cara kerja ospf",
+      "link state routing",
+      "area 0 ospf",
+      "dijkstra routing",
+      "rute statis vs ospf"
+    ]
   }
 }

@@ -6398,5 +6398,22 @@
     ],
     "youtube": "NgL6mWK_MZM",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-18_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/511.mp4",
+    "title": "Kuis WiFi: Dua HP Kirim Data Barengan, Siapa yang Duluan?",
+    "description": "Di satu channel WiFi, biasanya cuma satu perangkat yang ngirim dalam satu waktu. Aturannya CSMA/CA: dengar dulu, kalau ramai tunggu waktu acak, dan tiap kiriman dibalas tanda terima (ACK). WiFi 6 menambah OFDMA supaya satu kiriman router bisa membawa data beberapa HP.\n\nTebakan pertama lo tadi A, B, atau C? Tulis jujur di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CSMACA #OFDMA #KuisWiFi #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "csma/ca",
+      "cara kerja wifi",
+      "wifi gantian",
+      "ofdma wifi 6",
+      "kenapa wifi lemot banyak hp",
+      "ack wifi"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **367 video**. Tekan judul untuk menonton.
+Total di jadwal: **368 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -533,3 +533,4 @@ Total di jadwal: **367 video**. Tekan judul untuk menonton.
 | 07.01 | [SBOM Itu Apa? Daftar Bahan Aplikasi Biar Cepat Tahu Kena Celah atau Nggak](https://www.youtube.com/watch?v=hpMODjMGHnY) |
 | 07.02 | [WiFi HaLow vs LoRa: Sensor Jauh di Sawah atau Kebun Pakai yang Mana?](https://www.youtube.com/watch?v=-XmRcXRP3bY) |
 | 07.03 | [Satu Laptop Kena Virus, Kasir dan Kamera Ikut Aneh? Pisahkan Jaringannya](https://www.youtube.com/watch?v=NgL6mWK_MZM) |
+| 07.04 | [Kuis WiFi: Dua HP Kirim Data Barengan, Siapa yang Duluan?](video/511.mp4) |

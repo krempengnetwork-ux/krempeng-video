@@ -6778,5 +6778,22 @@
     ],
     "youtube": "81Dmxnm-Tuc",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-22_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/531.mp4",
+    "title": "Tiap VLAN Wajib Punya Server DHCP Sendiri? Kenalan Sama DHCP Relay",
+    "description": "Permintaan DHCP pertama berupa broadcast yang tidak diteruskan router, tapi DHCP relay di router menangkapnya lalu meneruskan ke satu server DHCP sambil mengisi alamat gateway VLAN asal (giaddr), sehingga server tahu kolam alamat mana yang dipakai. Server tetap harus punya kolam alamat untuk tiap VLAN; di router Cisco setelannya dikenal sebagai ip helper-address.\n\nDi kantor lo, server DHCP-nya satu buat semua VLAN atau tiap VLAN punya sendiri?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DHCPRelay #VLAN #IPHelper #JaringanKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "dhcp relay",
+      "ip helper-address",
+      "dhcp beda vlan",
+      "giaddr",
+      "satu server dhcp banyak vlan",
+      "vlan tidak dapat ip"
+    ]
   }
 }

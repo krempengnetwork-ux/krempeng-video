@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **387 video**. Tekan judul untuk menonton.
+Total di jadwal: **388 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -573,3 +573,4 @@ Total di jadwal: **387 video**. Tekan judul untuk menonton.
 | 07.01 | [Set Top Box TV Internet Bikin Laptop Lemot? Cek IGMP Snooping di Switch](https://www.youtube.com/watch?v=KLNG6pJzqc4) |
 | 07.02 | [Grafik Bilang Santai, Video Call Patah? SNMP vs Streaming Telemetry](https://www.youtube.com/watch?v=pmJb3g5G2-8) |
 | 07.03 | [Kuis Versi: 2.4.1 ke 3.0.0 Aman Nggak? Baca 3 Kata di Changelog](https://www.youtube.com/watch?v=81Dmxnm-Tuc) |
+| 07.04 | [Tiap VLAN Wajib Punya Server DHCP Sendiri? Kenalan Sama DHCP Relay](video/531.mp4) |

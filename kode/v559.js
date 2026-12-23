@@ -1,0 +1,9 @@
+const ST=[['Aplikasi email','pengirim'],['DNS','catatan MX'],['Server tujuan','SMTP'],['Kotak masuk','teman lo']];
+const surat=(x,y,s,col=W)=>at(x,y,s,0,()=>{rr(-90,-60,180,120,14,col,10);line(-80,-50,0,10,INK,9);line(80,-50,0,10,INK,9)});
+function peta(t,on,y0=500,dy=200){line(200,y0,200,y0+dy*3,INK,14);ST.forEach(([a,b],i)=>{const y=y0+i*dy,akt=on.includes(i+1);disc(200,y,62,akt?RED:W,12);tx(String(i+1),200,y+24,64,akt?W:INK,'center');c.save();c.globalAlpha=akt?1:.45;tx(a,300,y-4,56,INK);tx(b,300,y+50,40,TEAL,'left','Poppins',500);c.restore()});const k=Math.max(...on);if(k>0){const y=y0+(k-1)*dy-lerp(dy,0,eo(seg(t,.3,1.3)));surat(200,k==1?y0:y,.42,YEL)}}
+const V=[[INK,(t,q)=>{surat(540,640,1.9*back(seg(t,.2,.7)),YEL);head(t,1,['Beberapa detik,','4 pemberhentian'],1000,92,W);if(t>2.8)pill(t,2.8,540,1330,'dari kirim sampai dibaca',TEAL,W,700)}],
+[CRM,(t,q)=>{tx('Peta jalan email',80,300,88);peta(t,[1]);card(t,1.6,1330,'SMTP','kirim ke server pengirim',INK)}],
+[SKY,(t,q)=>{tx('Peta jalan email',80,300,88);peta(t,[2]);if(t>q[1])kotak(t,q[1],540,1330,920,190,W,()=>{tx('domain tujuan',-410,-20,40,TEAL,'left','Poppins',500);tx('MX  10  mail1',-410,52,48,INK,'left',MONO)})}],
+[YEL,(t,q)=>{tx('Angka MX',80,300,100);tx('kecil = duluan',80,420,84,RED);kotak(t,.6,540,760,920,170,W,()=>{tx('MX 10',-410,22,64,INK,'left',MONO);tx('dicoba dulu',260,18,44,GRN,'right')});kotak(t,1.4,540,1000,920,170,W,()=>{tx('MX 20',-410,22,64,INK,'left',MONO);tx('cadangan',380,18,44,GRY,'right')});if(t>q[0]+.6)mark(880,760,.9,'v')}],
+[CRM,(t,q)=>{tx('Peta jalan email',80,300,88);peta(t,t<q[1]?[3]:[3,4]);if(t>q[1])card(t,q[1],1330,'Kotak masuk','diambil lewat aplikasi',TEAL)}],
+[TEAL,(t,q)=>{head(t,.2,['Email nggak','pernah sampai?'],330,100,W);surat(540,820,1.3,W);verdict(t,1.6,['Cek catatan MX:','alamat kantor posnya'],INK,1100)}]];

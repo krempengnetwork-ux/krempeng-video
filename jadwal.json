@@ -7288,5 +7288,22 @@
     ],
     "youtube": "hjMtezcfNMg",
     "diunggah": "2026-12-24"
+  },
+  "2027-01-28_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/559.mp4",
+    "title": "Peta Jalan Email: 4 Pemberhentian dari Tombol Kirim Sampai Kotak Masuk",
+    "description": "Email melewati empat pemberhentian: aplikasi menyerahkan surat ke server pengirim lewat SMTP, server menanyakan catatan MX domain tujuan ke DNS, surat dikirim ke server tujuan lewat SMTP, lalu penerima mengambilnya dari server lewat aplikasi. Kalau catatan MX lebih dari satu, angka paling kecil dicoba lebih dulu dan sisanya jadi cadangan.\n\nPernah kirim email yang mental balik dengan pesan aneh? Tulis isi pesan errornya di komentar, nanti kita bahas.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#MXRecord #SMTP #CaraKerjaEmail #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cara kerja email",
+      "mx record adalah",
+      "smtp itu apa",
+      "email tidak sampai",
+      "prioritas mx record",
+      "dns email"
+    ]
   }
 }

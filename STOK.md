@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **415 video**. Tekan judul untuk menonton.
+Total di jadwal: **416 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -631,3 +631,4 @@ Total di jadwal: **415 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [WiFi Tamu Kafe Nggak Kasih IP Padahal Sepi? Cek Masa Sewa DHCP](https://www.youtube.com/watch?v=XzOO57hEnZk) |
 | 07.01 | [Kenapa Aplikasi Latihan Jalan di Port 8080, Bukan 80? Port Istimewa di Linux](https://www.youtube.com/watch?v=hjMtezcfNMg) |
+| 07.02 | [Peta Jalan Email: 4 Pemberhentian dari Tombol Kirim Sampai Kotak Masuk](video/559.mp4) |

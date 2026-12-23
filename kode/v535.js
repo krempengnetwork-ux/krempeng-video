@@ -1,0 +1,7 @@
+const ND=[['DNS',SKY,250,560],['TCP',YEL,830,560],['TLS',PNK,250,1000],['GET',GRN,830,1000]];
+const peta=(t,n,a0,lc=W)=>{ND.forEach(([s,k,x,y],i)=>{if(i<n){line(540,780,x,y,lc,8);pop(t,a0+i*.2,()=>{disc(0,0,110,k,10);tx(s,0,22,60,INK,'center')},x,y)}});disc(540,780,70,W,10);tx('web',540,795,40,INK,'center')};
+const V=[[SKY,(t,q)=>{pop(t,.2,()=>{rr(-440,-70,880,140,70,W);tx('krempeng.example',-380,18,50,INK,'left',MONO);rr(250,-44,150,88,44,TEAL,0);tx('Enter',325,15,36,W,'center')},540,560);if(t>1.6)tx('berapa kali',540,900,90,INK,'center');if(t>2.2)tx('bolak-balik?',540,1010,90,RED,'center')}],
+[INK,(t,q)=>{tx('1. DNS',80,300,104,W);peta(t,1,.3);if(t>q[1])pill(t,q[1],540,1320,'biasanya tersimpan',TEAL,W,520)}],
+[CRM,(t,q)=>{tx('2. TCP  3. TLS',80,300,96);peta(t,3,-5,INK);if(t>q[1])verdict(t,q[1],['TLS 1.3: 1 kali bolak-balik','TLS 1.2: 2 kali'],INK,1260)}],
+[YEL,(t,q)=>{tx('4. Minta halaman',80,300,92);peta(t,4,-5,INK);pill(t,1.4,540,1320,'potongan pertama \u00b1 14 KB',INK,W,620)}],
+[TEAL,(t,q)=>{tx('Hitungannya',80,300,100,W);[0,1,2,3].forEach(i=>{const p=eo(seg(t,.4+i*.5,.9+i*.5));rr(80,460+i*110,920,80,20,'#0A5C58',0);rr(80,460+i*110,Math.max(340*Math.min(1,p*3),230*(i+1)*p),80,20,ND[i][1],0);tx(ND[i][0]+' +50 = '+(i+1)*50+' ms',110,515+i*110,40,i==3&&p>.5?INK:INK)});if(t>2.6)tx('= \u00b1 200 ms',540,1000,90,YEL,'center');if(t>q[1])verdict(t,q[1],['Server dekat = lebih sigap,','walau paketnya sama'],INK,1160)}]];

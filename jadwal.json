@@ -6854,5 +6854,22 @@
     ],
     "youtube": "HijTINzvF3I",
     "diunggah": "2026-12-23"
+  },
+  "2027-01-23_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/535.mp4",
+    "title": "Ngetik Alamat Web Lalu Enter: Ada 4 Kali Bolak-Balik Sebelum Halaman Datang",
+    "description": "Sebelum byte pertama halaman tiba, browser biasanya bertanya ke DNS (kalau belum tersimpan), melakukan salaman TCP, salaman enkripsi TLS (1 kali bolak-balik di TLS 1.3, 2 kali di TLS 1.2), lalu mengirim permintaan GET yang potongan pertamanya sekitar 14 KB. Dengan ping 50 ms, empat kali bolak-balik menghabiskan sekitar 200 ms, makanya server yang dekat terasa lebih sigap.\n\nCoba ping web favorit lo. Berapa milidetik, dan kalau dikali empat jadi berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CaraKerjaWeb #RoundTrip #TLS13 #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "apa yang terjadi saat buka web",
+      "round trip time",
+      "dns tcp tls http",
+      "tls 1.3 handshake",
+      "kenapa web lambat dibuka",
+      "14kb pertama"
+    ]
   }
 }

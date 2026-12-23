@@ -563,4 +563,4 @@ Total di jadwal: **383 video**. Tekan judul untuk menonton.
 | 07.01 | [Kuis AI: Satu Jalur Macet, Ratusan GPU Ikut Nunggu? Kenalan Ultra Ethernet](https://www.youtube.com/watch?v=lzpIisLDBlk) |
 | 07.02 | [Internet Toko Mati, Aplikasi Kasir Ikut Macet? Cek Mode Offline-nya](https://www.youtube.com/watch?v=5niUnCmNkBg) |
 | 07.03 | [rsync Buat Backup Foto: Jalankan Ulang, Cuma File Baru yang Dikirim](https://www.youtube.com/watch?v=zVpHRUdfgZA) |
-| 07.04 | [Object Storage Bukan Harddisk di Cloud: Foto Taruh Sini, Database Jangan](video/526.mp4) |
+| 07.04 | [Object Storage Bukan Harddisk di Cloud: Foto Taruh Sini, Database Jangan](https://www.youtube.com/watch?v=y3HtK0RiECk) |

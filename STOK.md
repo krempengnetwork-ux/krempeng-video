@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **409 video**. Tekan judul untuk menonton.
+Total di jadwal: **410 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -620,3 +620,4 @@ Total di jadwal: **409 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Error 429 Too Many Requests? Cara Kerja Ember Token Dicoba Pakai Python](https://www.youtube.com/watch?v=fRaU3wZGzdI) |
+| 07.01 | [Internet Kantor Lemot Tiap Pagi? Cek Delivery Optimization Windows Update](video/553.mp4) |

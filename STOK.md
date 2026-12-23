@@ -600,4 +600,4 @@ Total di jadwal: **400 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Pindah Provider Internet Tanpa Lama Putus: Urutan 4 Langkah yang Aman](https://www.youtube.com/watch?v=lhog-7TpvLw) |
-| 07.01 | [Netmiko, NAPALM, atau Nornir? Beda Tugas Tiga Alat Otomasi Jaringan Python](video/543.mp4) |
+| 07.01 | [Netmiko, NAPALM, atau Nornir? Beda Tugas Tiga Alat Otomasi Jaringan Python](https://www.youtube.com/watch?v=VC-onVR3cwE) |

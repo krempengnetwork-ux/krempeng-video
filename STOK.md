@@ -650,4 +650,4 @@ Total di jadwal: **425 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Semua Web Muncul Your Clock Is Behind? Sertifikat Aman, Jam Laptop yang Salah](https://www.youtube.com/watch?v=NYeW2PmkVxg) |
-| 07.01 | [Pertanyaan DNS Cuma 29 Byte: Disusun Sendiri Byte per Byte Pakai Python](video/568.mp4) |
+| 07.01 | [Pertanyaan DNS Cuma 29 Byte: Disusun Sendiri Byte per Byte Pakai Python](https://www.youtube.com/watch?v=ikzMco_Cmb4) |

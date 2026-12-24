@@ -9382,5 +9382,22 @@
     ],
     "youtube": "zDEckiDo_3o",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-19_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/671.mp4",
+    "title": "Rute Statis vs OSPF ke Tujuan Sama: Kenapa Angka Distance Menentukan",
+    "description": "Kalau router punya rute statis dan rute OSPF ke tujuan yang sama, di MikroTik penentunya angka distance: rute statis bawaannya 1, OSPF 110, dan yang paling kecil yang aktif. Masalahnya, rute statis diam saja walau gateway-nya mati. Pasang check-gateway (misalnya ping) supaya rute itu nonaktif saat gateway tidak menjawab dan rute berikutnya maju.\n\nRouter di kantor atau lab lo pakai rute statis, OSPF, atau dua-duanya? Sudah pasang check-gateway?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RuteStatis #DistanceRouting #MikroTik #BelajarRouting",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "rute statis vs ospf",
+      "administrative distance",
+      "distance mikrotik",
+      "check-gateway mikrotik",
+      "static route failover",
+      "routing dinamis"
+    ]
   }
 }

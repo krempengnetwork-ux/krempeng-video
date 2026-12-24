@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **486 video**. Tekan judul untuk menonton.
+Total di jadwal: **487 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -772,3 +772,4 @@ Total di jadwal: **486 video**. Tekan judul untuk menonton.
 | 07.00 | [Kuis Tiket Pesawat Murah di Instagram: Beli di Mana yang Paling Aman?](https://www.youtube.com/watch?v=ZMoGNzGNwrA) |
 | 07.01 | [Subdomain Baru Kebuka di HP Teman, di Laptop Tidak Ditemukan? Cek Cache](https://www.youtube.com/watch?v=RmroM157tUs) |
 | 07.02 | [Port Mirroring di Switch: Peta Cara Wireshark Lihat Lalu Lintas Port Lain](video/629.mp4) |
+| 07.03 | [Sticky Session vs Sesi Bersama: Kenapa Keranjang Belanja Bisa Kosong Sendiri](video/630.mp4) |

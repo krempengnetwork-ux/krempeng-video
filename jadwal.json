@@ -8598,5 +8598,22 @@
       "monitor port",
       "wireshark tidak lihat traffic lain"
     ]
+  },
+  "2027-02-11_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/630.mp4",
+    "title": "Sticky Session vs Sesi Bersama: Kenapa Keranjang Belanja Bisa Kosong Sendiri",
+    "description": "Kalau web menyimpan sesi di memori satu server, load balancer bisa mengirim permintaan berikutnya ke server lain yang tidak kenal lo, jadi keranjang atau login seolah hilang. Sticky session memakai cookie supaya lo selalu ke server yang sama, tapi sesi ikut hilang kalau server itu mati. Menyimpan sesi di penyimpan bersama seperti database atau cache membuat server mana pun bisa melayani.\n\nAplikasi web lo simpan sesi di mana: memori server, database, atau cache bersama?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#StickySession #LoadBalancer #SesiWeb #BelajarServer",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "sticky session",
+      "session affinity load balancer",
+      "sesi hilang load balancer",
+      "keranjang belanja kosong",
+      "penyimpanan sesi bersama",
+      "load balancer cookie"
+    ]
   }
 }

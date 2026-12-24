@@ -732,4 +732,4 @@ Total di jadwal: **467 video**. Tekan judul untuk menonton.
 | 07.00 | [Kode OTP Pakai random di Python? Benih Sama, Angkanya Bisa Ditebak](https://www.youtube.com/watch?v=LUZXZ25adWc) |
 | 07.01 | [Cookie Login Dicuri Program Jahat? Chrome Ikat Sesi ke Chip TPM Laptop](https://www.youtube.com/watch?v=AMjVeDeLLu0) |
 | 07.02 | [CVSS vs EPSS: Skor Parah Belum Tentu Celah yang Paling Diincar](https://www.youtube.com/watch?v=-ltJsHjUdA4) |
-| 07.03 | [SMS Tilang Elektronik Minta Bayar Lewat Link? 2 Anggapan Keliru yang Bikin Rekening Bobol](video/610.mp4) |
+| 07.03 | [SMS Tilang Elektronik Minta Bayar Lewat Link? 2 Anggapan Keliru yang Bikin Rekening Bobol](https://www.youtube.com/watch?v=h_mPsnN97Bg) |

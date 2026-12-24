@@ -8178,5 +8178,21 @@
     ],
     "youtube": "HkNTyJu_puo",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-07_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/607.mp4",
+    "title": "Kode OTP Pakai random di Python? Benih Sama, Angkanya Bisa Ditebak",
+    "description": "Modul random di Python adalah pengacak semu: dengan benih (seed) yang sama, angka yang keluar selalu sama, jadi tidak cocok untuk kode OTP, token reset password, atau kunci. Untuk keperluan keamanan, pakai modul secrets yang mengambil acak dari sistem operasi, misalnya secrets.token_hex.\n\nPernah nemu kode lama yang bikin token pakai random? Ceritain di kolom komentar, dipakai buat apa.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PythonSecrets #AngkaAcak #KeamananAplikasi #BelajarPython",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "python random vs secrets",
+      "random seed python",
+      "token aman python",
+      "secrets token_hex",
+      "kode otp aman"
+    ]
   }
 }

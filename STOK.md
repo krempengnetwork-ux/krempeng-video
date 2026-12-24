@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **463 video**. Tekan judul untuk menonton.
+Total di jadwal: **464 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -724,3 +724,9 @@ Total di jadwal: **463 video**. Tekan judul untuk menonton.
 | 07.02 | [NETCONF, RESTCONF, dan YANG: Peta Cara Skrip Ngobrol dengan Router](https://www.youtube.com/watch?v=Tcg9EZOEF3A) |
 | 07.03 | [Aplikasi di Server Linux Mati Sendiri Malam-malam? Pasang Restart di systemd](https://www.youtube.com/watch?v=mVAtS7RXEhw) |
 | 07.04 | [Sesi Cookie vs JWT: Dua Cara Web Ingat Lo Setelah Login](https://www.youtube.com/watch?v=HkNTyJu_puo) |
+
+## Minggu, 07-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Kode OTP Pakai random di Python? Benih Sama, Angkanya Bisa Ditebak](video/607.mp4) |

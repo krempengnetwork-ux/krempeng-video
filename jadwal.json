@@ -9152,5 +9152,22 @@
       "target slo latency",
       "waktu respons server"
     ]
+  },
+  "2027-02-17_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/659.mp4",
+    "title": "Error 502 Bad Gateway Berarti Internet Lo Rusak? Belum Tentu",
+    "description": "502 Bad Gateway dan 504 Gateway Timeout termasuk kode 5xx, artinya masalah di sisi server, bukan di internet pengunjung. 502 muncul saat perantara seperti proxy atau CDN dapat jawaban tidak valid dari server asal, 504 saat server asal tidak menjawab tepat waktu. Pengunjung cukup cek web lain dan muat ulang nanti, pemilik web cek server asal dan log.\n\nLo lebih sering ketemu 502 atau 504? Biasanya pas buka web apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Error502 #GatewayTimeout #KodeHTTP #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "502 bad gateway artinya",
+      "504 gateway timeout",
+      "error 502 penyebab",
+      "kode http 5xx",
+      "proxy cdn error",
+      "web error 502 cara mengatasi"
+    ]
   }
 }

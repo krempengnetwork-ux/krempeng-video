@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **503 video**. Tekan judul untuk menonton.
+Total di jadwal: **504 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -804,3 +804,9 @@ Total di jadwal: **503 video**. Tekan judul untuk menonton.
 | 07.02 | [Kuis Grafik Bandwidth: Lonjakan 30 Detik Kok Cuma Terlihat 10%?](https://www.youtube.com/watch?v=GZaISlojOTk) |
 | 07.03 | [WiFi Tanpa Password Pasti Nggak Dienkripsi? Kenalan Sama Enhanced Open](https://www.youtube.com/watch?v=wH9VUWkTNxs) |
 | 07.04 | [Colokan Pintar Tanpa Layar Nyambung WiFi? Peta Wi-Fi Easy Connect](https://www.youtube.com/watch?v=YLUEUAUSWOI) |
+
+## Senin, 15-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Jam Alat Jaringan Bisa Mentok? Tahun 2036 dan 2038 Dicek Pakai Python](video/647.mp4) |

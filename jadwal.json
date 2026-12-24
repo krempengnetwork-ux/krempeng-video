@@ -8923,5 +8923,22 @@
     ],
     "youtube": "YLUEUAUSWOI",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-15_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/647.mp4",
+    "title": "Jam Alat Jaringan Bisa Mentok? Tahun 2036 dan 2038 Dicek Pakai Python",
+    "description": "Banyak alat menyimpan waktu sebagai jumlah detik dalam angka 32 bit. Jam NTP dihitung dari 1900 dan habis satu putaran pada 7 Februari 2036, sedangkan jam Unix 32 bit dari 1970 mentok 19 Januari 2038. Di video, dua tanggal itu dihitung dengan modul datetime Python. NTPv5 yang sedang disiapkan menambah nomor era di paket NTP.\n\nDi rumah atau kantor lo masih ada alat jaringan yang firmware-nya nggak pernah di-update sejak dibeli?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Y2038 #NTP #PythonJaringan #JamServer",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "masalah tahun 2038",
+      "ntp 2036 rollover",
+      "unix time 32 bit",
+      "era ntp",
+      "ntpv5",
+      "python datetime epoch"
+    ]
   }
 }

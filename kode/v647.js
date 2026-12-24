@@ -1,0 +1,7 @@
+const KJ=['import datetime as dt','batas = 2**31 - 1','print(dt.datetime.fromtimestamp(batas, dt.UTC))','ntp = dt.timedelta(seconds=2**32)','print(dt.datetime(1900, 1, 1) + ntp)'];
+const ODO=(x,y,s,txt,col)=>at(x,y,s,0,()=>{rr(-420,-80,840,160,24,INK,0);for(let i=0;i<10;i++){rr(-400+i*80,-60,70,120,10,'#2A3856',0);tx(txt[i]||'',-365+i*80,22,64,col,'center',MONO)}});
+const V=[[INK,(t,q)=>{tx('Jam di dalam alat',80,300,92,W);tx('cuma angka detik',80,410,80,YEL);const n=String(2147483600+Math.floor(cl(t-1)*47)).padStart(10,'0');pop(t,.6,()=>ODO(0,0,1,n,G),540,700);if(t>q[1])verdict(t,q[1],['32 bit = ada batasnya'],RED,920)}],
+[CRM,(t,q)=>{tx('Dua titik nol',80,300,100);rows(t,560,230,[[.6,'U','jam Unix','dihitung dari 1970',TEAL],[q[0]*.6,'N','jam NTP di jaringan','dihitung dari 1900',ORG]])}],
+[INK,(t,q)=>{tx('Hitung pakai Python',80,300,88,W);panelKode(t,.3,430,'jam.py',KJ,[[q[1],1],[q[1]+2.6,3]],27,74)}],
+[TEAL,(t,q)=>{tx('Kapan mentok?',80,300,100,W);hasil(t,.3,420,[['2038-01-19 03:14:07+00:00',G,40],['2036-02-07 06:28:16',YEL,40]],'Hasil asli');if(t>q[0]*.45)pill(t,q[0]*.45,540,700,'NTP: 7 Feb 2036',YEL,INK,520);if(t>q[1])pill(t,q[1],540,820,'Unix 32 bit: 19 Jan 2038',W,INK,640)}],
+[YEL,(t,q)=>{head(t,.2,['Yang perlu dicek:','alat lama'],330,100);pop(t,.7,()=>{rr(-380,-90,760,180,30,W);tx('NTP versi 5 (masih disiapkan)',0,-10,42,INK,'center');tx('nomor era ikut di paket',0,50,40,TEAL,'center','Poppins',500)},540,700);if(t>q[1])verdict(t,q[1],['Router, kamera, alat pabrik','yang nggak pernah di-update'],INK,950)}]];

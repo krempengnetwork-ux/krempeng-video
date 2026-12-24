@@ -8284,5 +8284,21 @@
       "baca output tcpdump",
       "syn ack tcpdump"
     ]
+  },
+  "2027-02-08_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/613.mp4",
+    "title": "NAS Ditolak Windows 11 24H2 dengan Pesan Signature Is Invalid? Nyalakan SMB Signing",
+    "description": "Windows 11 versi 24H2 edisi Pro, Enterprise, dan Education mewajibkan tanda tangan SMB, sedangkan edisi Home belum. NAS yang belum menyalakan SMB signing bisa ditolak dengan pesan The cryptographic signature is invalid. Solusinya update firmware NAS, nyalakan SMB signing, dan masuk pakai akun berpassword karena akses tamu ikut tertutup.\n\nNAS atau folder berbagi di tempat lo masih jalan setelah update Windows terakhir? Kalau sempat error, pesannya apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SMBSigning #Windows11 #NASKantor #FileSharing",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "smb signing windows 11 24h2",
+      "nas tidak bisa dibuka windows 11",
+      "the cryptographic signature is invalid",
+      "0xc000a000 nas",
+      "folder berbagi nas ditolak"
+    ]
   }
 }

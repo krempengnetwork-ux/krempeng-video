@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **469 video**. Tekan judul untuk menonton.
+Total di jadwal: **470 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -740,3 +740,4 @@ Total di jadwal: **469 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [tcpdump Buat Pemula: Baca Tanda S, S., P, F, dan R di Laptop Sendiri](video/612.mp4) |
+| 07.01 | [NAS Ditolak Windows 11 24H2 dengan Pesan Signature Is Invalid? Nyalakan SMB Signing](video/613.mp4) |

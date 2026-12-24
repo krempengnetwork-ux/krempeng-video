@@ -779,4 +779,4 @@ Total di jadwal: **489 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [MAC Acak atau Asli? Huruf Kedua Alamat MAC Dicek Pakai Python](video/632.mp4) |
+| 07.00 | [MAC Acak atau Asli? Huruf Kedua Alamat MAC Dicek Pakai Python](https://www.youtube.com/watch?v=xyO3o8o80a0) |

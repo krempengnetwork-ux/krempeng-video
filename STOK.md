@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **518 video**. Tekan judul untuk menonton.
+Total di jadwal: **519 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -834,3 +834,9 @@ Total di jadwal: **518 video**. Tekan judul untuk menonton.
 | 07.02 | [Error 502 Bad Gateway Berarti Internet Lo Rusak? Belum Tentu](https://www.youtube.com/watch?v=zADfsuFqRwo) |
 | 07.03 | [Ubah Setelan Router Kantor Langsung, atau Uji Dulu di Containerlab?](https://www.youtube.com/watch?v=gI00GPR7gMo) |
 | 07.04 | [Roughtime Itu Apa? Peta Jam Internet yang Bisa Dibuktikan](https://www.youtube.com/watch?v=yXBu-KilN6I) |
+
+## Kamis, 18-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Kuis Modul SFP+: Sambung Gedung 2 Km Pakai SR, LR, atau Kabel DAC?](video/662.mp4) |

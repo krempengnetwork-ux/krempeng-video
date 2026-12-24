@@ -9211,5 +9211,22 @@
     ],
     "youtube": "yXBu-KilN6I",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-18_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/662.mp4",
+    "title": "Kuis Modul SFP+: Sambung Gedung 2 Km Pakai SR, LR, atau Kabel DAC?",
+    "description": "Port SFP+ di switch diisi modul sesuai jarak. Menurut datasheet Cisco, modul 10G SR di serat multimode cuma sampai 300 m (OM3) atau 400 m (OM4), kabel DAC tembaga paling panjang 10 m, sedangkan modul 10G LR sanggup sampai 10 km di serat single mode. Jadi untuk 2 km jawabannya LR, dan modul di kedua ujung harus pasangan yang sama.\n\nDi kantor lo port SFP di switch sudah kepakai atau masih kosong? Kalau kepakai, modulnya jenis apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ModulSFP #SFPPlus #FiberOptik #SwitchKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "modul sfp+",
+      "sfp sr vs lr",
+      "10gbase-lr jarak",
+      "kabel dac sfp",
+      "port sfp switch",
+      "sfp-10g-sr om3 om4"
+    ]
   }
 }

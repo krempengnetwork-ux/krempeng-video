@@ -793,4 +793,4 @@ Total di jadwal: **498 video**. Tekan judul untuk menonton.
 | 07.01 | [WireGuard Buat Pemula: Peta Kunci Publik dan Allowed IPs](https://www.youtube.com/watch?v=NhB8w3yQUwA) |
 | 07.02 | [Windows Server 2016 Masih Lancar Berarti Aman? Dukungannya Sudah Habis](https://www.youtube.com/watch?v=A8S3bs8xIBs) |
 | 07.03 | [Kuis Sinyal HP: Pita 700 MHz atau 2,6 GHz yang Cocok Buat Desa Jauh?](https://www.youtube.com/watch?v=MVKjk9b0NIM) |
-| 07.04 | [Laptop Windows 11 Nggak Bisa Buka NAS Lama? Pesan Obsolete SMB1 Protocol](video/641.mp4) |
+| 07.04 | [Laptop Windows 11 Nggak Bisa Buka NAS Lama? Pesan Obsolete SMB1 Protocol](https://www.youtube.com/watch?v=JdNmzkiN2fQ) |

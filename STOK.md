@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **476 video**. Tekan judul untuk menonton.
+Total di jadwal: **477 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -752,3 +752,4 @@ Total di jadwal: **476 video**. Tekan judul untuk menonton.
 | 07.00 | [Kenapa Port 443 Disebut HTTPS? Daftar Nama Port Dibaca Pakai Python](https://www.youtube.com/watch?v=oqdqPeckhDA) |
 | 07.01 | [Password WiFi Baru Diganti, Satu HP Gagal Tersambung Terus? Lupakan Jaringannya Dulu](https://www.youtube.com/watch?v=cQs6o8GPMIo) |
 | 07.02 | [Sinyal 4G Penuh tapi Nggak Bisa Nelpon? Cek VoLTE alias 4G Calling](https://www.youtube.com/watch?v=za6Q8n5HGsU) |
+| 07.03 | [Password Manager Itu Semua Telur di Satu Keranjang? 2 Anggapan Keliru](video/620.mp4) |

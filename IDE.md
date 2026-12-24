@@ -360,3 +360,9 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Slot 2027-02-16 07.04 masih kosong. JANGAN isi dengan topik jam/waktu (15-02 sudah dua video soal waktu).
 - Ide belum dibuat (sumber sudah dicek): Roughtime RFC 10049 (Okt 2026, Experimental): jam kasar yang bisa dibuktikan, nonce, minimal tiga server berantai (rfc-editor.org/rfc/rfc10049.html); taruh jauh dari video waktu lain.
 - Catatan: batas 100 pencarian dan pembukaan halaman per sesi habis di sesi ini sekitar 02.30 WIB.
+
+## W. Catatan 25-12-2026 pagi
+- PERINGATAN: video 656 (backoff+jitter), 658 (kuis P95/p99), dan 659 (mitos 502) ternyata DOBEL topik dengan video 2026-12-19/20 ("Cara Aplikasi Coba Ulang yang Benar", "P95 Itu Apa?", "Error 502, 503, 504"); sudah masuk YouTube sebelum ketahuan. Penyebab: grep pakai regex "a\|b" di Python (tanda | dibaca huruf biasa, hasil 0 palsu). Cek dobel WAJIB pakai `k in teks` per kata, satu kata per kali, di judul+deskripsi+tags.
+- Sudah dibuat: Windows 10 LTSC 2021 habis update (657), containerlab lab tiruan (660), Roughtime RFC 10049 (661), kuis modul SFP+ SR/LR/DAC (662), jasa lunasi pinjol bayar di depan (663), split-brain DNS (664), netsh wlan show wlanreport (665), mitos matikan IPv6 (666), SYN cookie (667).
+- Sudah ada, jangan diulang: RPO/RTO (12-20), NAT type strict (12-20), kontrol orang tua router (12-20), syslog (12-30), Address already in use (12-20), Wake on LAN (12-18), MTU (12-19), cloud gaming (12-19), NOC/SOC (12-20).
+- Ide belum dibuat (sumber sudah dicek): WINS dihapus setelah Windows Server 2025, didukung sampai Nov 2034 (support.microsoft.com/help/5071836); LLMNR/NetBIOS menuju mati bawaan (pengumuman 2022, cek status terbaru dulu).

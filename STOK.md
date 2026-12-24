@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **492 video**. Tekan judul untuk menonton.
+Total di jadwal: **493 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -783,3 +783,4 @@ Total di jadwal: **492 video**. Tekan judul untuk menonton.
 | 07.01 | [Sertifikat Web Dicabut, Browser Tahu dari Mana? Peta OCSP dan CRL](https://www.youtube.com/watch?v=K2r6P4zSQh0) |
 | 07.02 | [NAS Rumah Kemarin Bisa Dibuka dari Luar, Hari Ini Gagal? Pasang DDNS](https://www.youtube.com/watch?v=do2LgW6wCIQ) |
 | 07.03 | [Kuis Sinyal WiFi: Sama-sama -65 dBm, Kok Satu Rumah Lancar Satu Lemot?](https://www.youtube.com/watch?v=EojAQgzvYds) |
+| 07.04 | [SNMP vs NetFlow: Jalur Kantor Penuh 95%, Siapa yang Makan Bandwidth?](video/636.mp4) |

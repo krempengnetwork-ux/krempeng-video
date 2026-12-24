@@ -8714,5 +8714,22 @@
     ],
     "youtube": "EojAQgzvYds",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-12_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/636.mp4",
+    "title": "SNMP vs NetFlow: Jalur Kantor Penuh 95%, Siapa yang Makan Bandwidth?",
+    "description": "Grafik SNMP menunjukkan seberapa penuh port atau jalur, mirip meteran listrik, tapi tidak menunjukkan siapa pemakainya. NetFlow, sFlow, dan IPFIX mencatat percakapan: alamat asal, tujuan, port, dan besarnya, jadi kelihatan perangkat mana yang menyedot jalur. Di jaringan ramai biasanya cukup sebagian percakapan yang dicatat (sampling).\n\nDi kantor lo, kalau internet penuh, biasanya ketahuan siapa pemakainya dari mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NetFlow #SNMPvsNetFlow #MonitoringJaringan #Bandwidth",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "netflow vs snmp",
+      "siapa yang makan bandwidth",
+      "netflow itu apa",
+      "sflow ipfix",
+      "monitoring bandwidth kantor",
+      "flow monitoring"
+    ]
   }
 }

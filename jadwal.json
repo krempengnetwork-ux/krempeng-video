@@ -8615,5 +8615,22 @@
       "penyimpanan sesi bersama",
       "load balancer cookie"
     ]
+  },
+  "2027-02-11_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/631.mp4",
+    "title": "SPF, DKIM, DMARC Beres tapi Email Ditolak Gmail? Cek Catatan PTR",
+    "description": "Selain SPF, DKIM, dan DMARC, aturan pengirim Gmail meminta IP server pengirim punya catatan DNS balik (PTR) yang menunjuk ke nama host, dan nama itu punya catatan A atau AAAA ke IP yang sama. PTR biasanya tidak diatur di panel domain, tapi oleh pemilik IP seperti hosting atau provider, jadi mintalah ke mereka.\n\nServer email lo sudah punya PTR? Coba cek, namanya cocok dua arah nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PTRRecord #ReverseDNS #EmailServer #Gmail",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ptr record email",
+      "reverse dns email ditolak gmail",
+      "forward confirmed reverse dns",
+      "email server sendiri masuk spam",
+      "syarat pengirim gmail",
+      "ptr record hosting"
+    ]
   }
 }

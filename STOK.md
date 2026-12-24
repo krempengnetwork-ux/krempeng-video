@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **468 video**. Tekan judul untuk menonton.
+Total di jadwal: **469 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -734,3 +734,9 @@ Total di jadwal: **468 video**. Tekan judul untuk menonton.
 | 07.02 | [CVSS vs EPSS: Skor Parah Belum Tentu Celah yang Paling Diincar](https://www.youtube.com/watch?v=-ltJsHjUdA4) |
 | 07.03 | [SMS Tilang Elektronik Minta Bayar Lewat Link? 2 Anggapan Keliru yang Bikin Rekening Bobol](https://www.youtube.com/watch?v=h_mPsnN97Bg) |
 | 07.04 | [Kuis WPA3: Salaman WiFi Direkam Orang, Password Bisa Ditebak Semalaman?](https://www.youtube.com/watch?v=mt6lEdr-2_Q) |
+
+## Senin, 08-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [tcpdump Buat Pemula: Baca Tanda S, S., P, F, dan R di Laptop Sendiri](video/612.mp4) |

@@ -8268,5 +8268,21 @@
     ],
     "youtube": "mt6lEdr-2_Q",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-08_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/612.mp4",
+    "title": "tcpdump Buat Pemula: Baca Tanda S, S., P, F, dan R di Laptop Sendiri",
+    "description": "tcpdump merekam paket langsung dari terminal Linux. Dicoba di laptop sendiri: server latihan di port 8000, lalu sudo tcpdump -i lo -n port 8000. Tanda [S], [S.], dan [.] adalah salaman tiga langkah TCP, P berarti data dikirim, F penutupan normal, dan R koneksi diputus mendadak.\n\nKalau lo rekam satu koneksi dan yang muncul cuma [S] berulang-ulang tanpa balasan, menurut lo masalahnya di mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#tcpdump #TCPFlags #BelajarLinux #AnalisaPaket",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "tcpdump pemula",
+      "arti flags tcpdump",
+      "tcpdump filter port",
+      "baca output tcpdump",
+      "syn ack tcpdump"
+    ]
   }
 }

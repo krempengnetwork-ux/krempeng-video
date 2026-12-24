@@ -7890,5 +7890,21 @@
     ],
     "youtube": "JAMrA7O00TY",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-03_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/591.mp4",
+    "title": "Peta Jam NTP: Dari Jam Atom Sampai Jam Laptop Lo, Stratum 0 Sampai 16",
+    "description": "Jam laptop, HP, dan router bisa pas karena rantai NTP. Stratum 0 adalah jam atom atau GPS, stratum 1 server yang terhubung langsung ke jam itu, lalu waktu dibagi turun sampai stratum 15. Stratum 16 artinya belum sinkron.\n\nRouter atau CCTV lo jamnya pernah ngaco setelah listrik mati? Diatur pakai server NTP yang mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NTP #SinkronWaktu #Stratum #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ntp itu apa",
+      "stratum ntp",
+      "jam router salah",
+      "sinkron waktu jaringan",
+      "ntp pool"
+    ]
   }
 }

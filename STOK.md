@@ -773,4 +773,4 @@ Total di jadwal: **488 video**. Tekan judul untuk menonton.
 | 07.01 | [Subdomain Baru Kebuka di HP Teman, di Laptop Tidak Ditemukan? Cek Cache](https://www.youtube.com/watch?v=RmroM157tUs) |
 | 07.02 | [Port Mirroring di Switch: Peta Cara Wireshark Lihat Lalu Lintas Port Lain](https://www.youtube.com/watch?v=LSAtwNHFZRY) |
 | 07.03 | [Sticky Session vs Sesi Bersama: Kenapa Keranjang Belanja Bisa Kosong Sendiri](https://www.youtube.com/watch?v=FDyICXMHtfI) |
-| 07.04 | [SPF, DKIM, DMARC Beres tapi Email Ditolak Gmail? Cek Catatan PTR](video/631.mp4) |
+| 07.04 | [SPF, DKIM, DMARC Beres tapi Email Ditolak Gmail? Cek Catatan PTR](https://www.youtube.com/watch?v=K991nM5WyHk) |

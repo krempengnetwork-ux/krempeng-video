@@ -863,4 +863,4 @@ Total di jadwal: **533 video**. Tekan judul untuk menonton.
 | 07.01 | [PXE Boot Itu Apa? Peta Instal Ulang Komputer Kantor Lewat Jaringan](https://www.youtube.com/watch?v=elEGgbVpy-c) |
 | 07.02 | [Kuis FTP, FTPS, SFTP: Mana yang Jalan Lewat SSH?](https://www.youtube.com/watch?v=1aDVEz3DynU) |
 | 07.03 | [iSCSI vs SMB di NAS: Dibagi Jadi Disk atau Jadi Folder Bersama?](https://www.youtube.com/watch?v=DDJEOvVIMs8) |
-| 07.04 | [Matikan WiFi dari Control Center iPhone Berarti Mati Total? Belum Tentu](video/676.mp4) |
+| 07.04 | [Matikan WiFi dari Control Center iPhone Berarti Mati Total? Belum Tentu](https://www.youtube.com/watch?v=oSbZGc73jXw) |

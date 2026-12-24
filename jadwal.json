@@ -8034,5 +8034,21 @@
     ],
     "youtube": "B6x8XLjCyTM",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-05_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/599.mp4",
+    "title": "Kabel Fiber Kuning vs Oranye vs Aqua: Single Mode atau Multimode?",
+    "description": "Warna jaket kabel fiber menandai jenis seratnya. Kuning itu single mode dengan inti sekitar 9 mikron, oranye (OM1/OM2) dan aqua (OM3/OM4) itu multimode dengan inti 62,5 atau 50 mikron. Keduanya umumnya tidak bisa dicampur, dan konektor UPC biru tidak boleh dipertemukan dengan APC hijau.\n\nKabel fiber di rumah atau kantor lo warnanya apa? Konektornya biru atau hijau?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KabelFiber #SingleMode #Multimode #FiberOptik",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "single mode vs multimode",
+      "warna kabel fiber optik",
+      "om3 om4 aqua",
+      "konektor upc apc",
+      "kabel patch fiber"
+    ]
   }
 }

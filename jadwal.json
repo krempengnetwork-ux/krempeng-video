@@ -7926,5 +7926,21 @@
     ],
     "youtube": "cnH8MzM6N8w",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-04_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/593.mp4",
+    "title": "Switch Tahu Printer Ada di Port Mana? Peta Cara Tabel MAC Diisi",
+    "description": "Switch mengisi tabel MAC sendiri dari alamat pengirim tiap paket. Kalau alamat tujuan belum tercatat, paket disebar ke semua port kecuali port asal, lalu balasannya ikut dicatat sehingga kiriman berikutnya langsung ke satu port. Catatan yang lama tidak dipakai dihapus, di switch Cisco bawaannya 300 detik.\n\nPernah buka tabel MAC di switch kantor? Ada berapa baris di satu port uplink?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TabelMAC #CaraKerjaSwitch #MACAddress #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "mac address table",
+      "cara kerja switch",
+      "unknown unicast flooding",
+      "mac aging time",
+      "switch belajar mac"
+    ]
   }
 }

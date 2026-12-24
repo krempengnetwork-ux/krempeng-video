@@ -8676,5 +8676,22 @@
     ],
     "youtube": "K2r6P4zSQh0",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-12_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/634.mp4",
+    "title": "NAS Rumah Kemarin Bisa Dibuka dari Luar, Hari Ini Gagal? Pasang DDNS",
+    "description": "IP publik rumah bisa berganti, misalnya setelah modem restart, sehingga akses NAS atau CCTV dari luar lewat alamat IP lama gagal. DDNS (DNS dinamis) membuat router atau NAS rutin melapor IP terbaru, jadi satu nama selalu menunjuk ke IP yang benar. Tapi kalau IP WAN router diawali 100.64 sampai 100.127 (CGNAT) atau 10.x, DDNS tidak menolong karena ada NAT lain di depan router.\n\nIP WAN di router lo diawali angka berapa? Sudah IP publik atau masih CGNAT?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DDNS #DNSDinamis #NASRumah #IPPublik",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ddns itu apa",
+      "dns dinamis router",
+      "ip publik berubah",
+      "akses nas dari luar",
+      "ddns cgnat tidak bisa",
+      "ip wan 100.64"
+    ]
   }
 }

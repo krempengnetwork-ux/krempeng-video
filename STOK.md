@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **459 video**. Tekan judul untuk menonton.
+Total di jadwal: **460 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -720,3 +720,4 @@ Total di jadwal: **459 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Empat Rute Cabang Jadi Satu: Peringkasan Rute /22 Dicoba Pakai Python](https://www.youtube.com/watch?v=YuJf0GBwfDA) |
+| 07.01 | [Kuis Skor Celah Keamanan 10 dari 10: Pasti Diserang atau Paling Parah?](video/603.mp4) |

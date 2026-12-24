@@ -8106,5 +8106,21 @@
     ],
     "youtube": "YuJf0GBwfDA",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-06_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/603.mp4",
+    "title": "Kuis Skor Celah Keamanan 10 dari 10: Pasti Diserang atau Paling Parah?",
+    "description": "Skor CVSS 0 sampai 10 mengukur seberapa parah sebuah celah, dengan 9 sampai 10 masuk kritis, tapi tidak mengukur risiko di jaringan lo. Contohnya peringatan BSSN Desember 2026 soal celah skor 10 di firewall dan VPN kantor: gentingnya karena sudah dipakai menyerang, dan yang kena hanya alat dengan VPN web aktif. Tanyakan juga: alatnya dipakai, fiturnya nyala, dan sudah ada serangan atau belum.\n\nKalau ada dua celah, skor 10 di alat yang nggak lo pakai dan skor 7 yang sudah diserang di router lo, mana yang lo beresin duluan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CVSS #SkorKerentanan #BSSN #UpdateKeamanan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "skor cvss artinya",
+      "cvss 10 kritis",
+      "celah keamanan firewall vpn",
+      "prioritas patch",
+      "bssn peringatan celah"
+    ]
   }
 }

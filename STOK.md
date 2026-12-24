@@ -743,4 +743,4 @@ Total di jadwal: **473 video**. Tekan judul untuk menonton.
 | 07.01 | [NAS Ditolak Windows 11 24H2 dengan Pesan Signature Is Invalid? Nyalakan SMB Signing](https://www.youtube.com/watch?v=S5SaBx3nEE4) |
 | 07.02 | [Microwave Bikin WiFi Putus? Cuma Jalur 2,4 GHz yang Biasanya Kena](https://www.youtube.com/watch?v=XSHH1CD5kiA) |
 | 07.03 | [Lokasi Perkiraan vs Lokasi Tepat di Android: Aturan Google Play Mulai 27 Januari 2027](https://www.youtube.com/watch?v=bG4hni4PukY) |
-| 07.04 | [Switch PoE 8 Port tapi Kamera Kelima Mati? Peta Jatah Watt dan Anggaran Total](video/616.mp4) |
+| 07.04 | [Switch PoE 8 Port tapi Kamera Kelima Mati? Peta Jatah Watt dan Anggaran Total](https://www.youtube.com/watch?v=eCh2LVQbMts) |

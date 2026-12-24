@@ -16,5 +16,8 @@
  "thumbnail": "../dongeng/ep43.jpg",
  "publishAt": "2027-01-28T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": false
+ "madeForKids": false,
+ "youtube": "i7zBRbeOdm0",
+ "mfk_ok": false,
+ "thumbnail_ok": true
 }

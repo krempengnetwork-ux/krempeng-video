@@ -1,0 +1,7 @@
+const FR=[['Preamble','8',GRY,90],['MAC tujuan','6',SKY,150],['MAC pengirim','6',SKY,150],['Type','2',YEL,80],['Data','46-1500',GRN,290],['FCS','4',ORG,90]];
+function bingkai(t,y,hl,dim){let x=80;FR.forEach(([n,b,col,w],i)=>{const on=hl.includes(i),off=dim&&dim.includes(i);c.save();c.globalAlpha=off?.25:1;rr(x,y,w-8,150,16,on?col:W,9);c.restore();x+=w});x=80;FR.forEach(([n,b,col,w],i)=>{if(hl.includes(i)){c.save();c.translate(x+(w-8)/2,y+170);c.rotate(.9);tx(n,0,0,38,INK,'left');c.restore();tx(b,x+(w-8)/2,y+95,i==4?34:44,INK,'center')}x+=w})}
+const V=[[CRM,(t,q)=>{tx('Isi satu frame',80,300,92);bingkai(t,520,FR.map((_,i)=>i).filter(i=>t>.6+i*.35),[]);tx('angka = bait',80,1120,48,INK,'left','Poppins',500)}],
+[CRM,(t,q)=>{badge(t,'1');tx('Depan',260,300,80);bingkai(t,520,t>q[1]?[0,1,2]:[0],[]);if(t>q[1])card(t,q[1]+.3,1180,'MAC = alamat kartu','tujuan dulu, baru pengirim',TEAL)}],
+[CRM,(t,q)=>{badge(t,'2');tx('Tengah',260,300,80);bingkai(t,520,t>q[1]?[3,4]:[3],[]);['IPv4','ARP','IPv6'].forEach((s,i)=>pill(t,.6+i*.3,240+i*300,460,s,INK,YEL,240));if(t>q[1]+1)card(t,q[1]+1,1180,'Kurang dari minimal?','ditambal sampai 64 bait',GRN)}],
+[CRM,(t,q)=>{badge(t,'3');tx('Belakang',260,300,80);bingkai(t,520,[5],[]);kotak(t,.8,540,1120,820,160,ORG,()=>{tx('FCS = pengecek rusak',0,18,52,W,'center')})}],
+[INK,(t,q)=>{tx('Di Wireshark',80,300,92,W);bingkai(t,520,[1,2,3,4],[0,5]);if(t>q[0]*.4){line(90,530,152,660,RED,12);line(850,530,912,660,RED,12)}if(t>q[1])verdict(t,q[1],['Amplop yang sudah','dibuka sebagian'],YEL,1180,INK)}]];

@@ -7998,5 +7998,21 @@
     ],
     "youtube": "ZskWri_DVuE",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-05_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/597.mp4",
+    "title": "Isi Satu Frame Ethernet: Peta MAC, Type, Data, dan FCS dari Depan ke Belakang",
+    "description": "Satu frame Ethernet berisi preamble 8 bait, MAC tujuan dan MAC pengirim masing-masing 6 bait, kode jenis isi 2 bait, data 46 sampai 1500 bait, dan FCS 4 bait buat cek kerusakan. Frame yang terlalu pendek ditambal sampai 64 bait, dan Wireshark biasanya tidak menampilkan preamble maupun FCS.\n\nPernah buka satu paket di Wireshark dan lihat bagian Ethernet II-nya? Kode Type yang paling sering lo temuin apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#FrameEthernet #EtherType #Wireshark #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "struktur frame ethernet",
+      "ethernet frame fcs",
+      "ethertype ipv4 arp ipv6",
+      "ukuran minimal frame 64 byte",
+      "preamble ethernet"
+    ]
   }
 }

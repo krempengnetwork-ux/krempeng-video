@@ -762,4 +762,4 @@ Total di jadwal: **482 video**. Tekan judul untuk menonton.
 | 07.00 | [Izin Log Panggilan Buat Verifikasi Nomor? Aturan Google Play Berubah](https://www.youtube.com/watch?v=aJRZmQ7jCWA) |
 | 07.01 | [ss -tlnp di Linux: Cari Program yang Lagi Pegang Port di Server](https://www.youtube.com/watch?v=0fd8Jr0GusM) |
 | 07.02 | [Loss 50% di Hop Tengah Hasil mtr? Belum Tentu Jalurnya Rusak](https://www.youtube.com/watch?v=k13RKkQdleA) |
-| 07.03 | [Kuis IPv6: Router Dapat /56 dari Provider, Bisa Bikin Berapa Jaringan?](video/625.mp4) |
+| 07.03 | [Kuis IPv6: Router Dapat /56 dari Provider, Bisa Bikin Berapa Jaringan?](https://www.youtube.com/watch?v=xCLCK4qxPxc) |

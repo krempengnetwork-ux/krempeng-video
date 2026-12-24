@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **521 video**. Tekan judul untuk menonton.
+Total di jadwal: **522 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -842,3 +842,4 @@ Total di jadwal: **521 video**. Tekan judul untuk menonton.
 | 07.00 | [Kuis Modul SFP+: Sambung Gedung 2 Km Pakai SR, LR, atau Kabel DAC?](https://www.youtube.com/watch?v=JHh4ZCAZNVk) |
 | 07.01 | [Ditawari Jasa Lunasi Utang Pinjol, Tapi Bayar Biaya di Depan? Hati-hati](https://www.youtube.com/watch?v=VZvduystFqc) |
 | 07.02 | [Split-Brain DNS: Nama Web Sama, Alamat Beda di Dalam dan Luar Kantor](video/664.mp4) |
+| 07.03 | [WiFi Laptop Putus-putus? Bikin Laporan WLAN Bawaan Windows](video/665.mp4) |

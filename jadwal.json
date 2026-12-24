@@ -9266,5 +9266,22 @@
       "web kantor tidak bisa dibuka dari dalam",
       "zone scope dns"
     ]
+  },
+  "2027-02-18_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/665.mp4",
+    "title": "WiFi Laptop Putus-putus? Bikin Laporan WLAN Bawaan Windows",
+    "description": "Windows 10 dan 11 punya laporan jaringan nirkabel bawaan yang mencatat sesi WiFi tiga hari terakhir. Buka Command Prompt sebagai administrator, ketik netsh wlan show wlanreport, lalu buka file HTML-nya di browser. Lingkaran merah di grafik ringkasan menandai error, dan tiap sesi mencatat alasan putusnya.\n\nLaptop lo pernah putus WiFi berkali-kali tanpa sebab jelas? Setelah lihat laporannya, alasan putus apa yang paling sering muncul?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WLANReport #WiFiPutus #Windows11 #TipsLaptop",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "netsh wlan show wlanreport",
+      "wifi laptop putus putus",
+      "laporan wifi windows",
+      "wireless network report",
+      "wifi disconnect windows 11",
+      "cara cek riwayat wifi laptop"
+    ]
   }
 }

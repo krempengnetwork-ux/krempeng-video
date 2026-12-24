@@ -749,4 +749,4 @@ Total di jadwal: **474 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Kenapa Port 443 Disebut HTTPS? Daftar Nama Port Dibaca Pakai Python](video/617.mp4) |
+| 07.00 | [Kenapa Port 443 Disebut HTTPS? Daftar Nama Port Dibaca Pakai Python](https://www.youtube.com/watch?v=oqdqPeckhDA) |

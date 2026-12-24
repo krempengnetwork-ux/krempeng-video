@@ -8769,5 +8769,22 @@
       "cryptokey routing",
       "wireguard tidak connect"
     ]
+  },
+  "2027-02-13_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/639.mp4",
+    "title": "Windows Server 2016 Masih Lancar Berarti Aman? Dukungannya Sudah Habis",
+    "description": "Dukungan tambahan (extended support) semua edisi Windows Server 2016 berakhir 13 Januari 2027. Sesudahnya tidak ada lagi update keamanan bulanan, kecuali perangkat ikut program Extended Security Updates (ESU) yang berbayar. Server yang masih lancar tetap tidak menerima tambalan untuk celah baru, jadi data layanannya, rencanakan pindah ke versi yang masih didukung, dan batasi aksesnya dari internet.\n\nDi kantor lo masih ada server versi lama yang belum dipindah? Apa yang bikin susah migrasinya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WindowsServer2016 #EndOfSupport #ServerKantor #UpdateKeamanan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "windows server 2016 end of support",
+      "windows server 2016 13 januari 2027",
+      "esu windows server 2016",
+      "server kantor tidak dapat update",
+      "migrasi windows server",
+      "extended support berakhir"
+    ]
   }
 }

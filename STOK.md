@@ -770,4 +770,4 @@ Total di jadwal: **485 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Kuis Tiket Pesawat Murah di Instagram: Beli di Mana yang Paling Aman?](https://www.youtube.com/watch?v=ZMoGNzGNwrA) |
-| 07.01 | [Subdomain Baru Kebuka di HP Teman, di Laptop Tidak Ditemukan? Cek Cache](video/628.mp4) |
+| 07.01 | [Subdomain Baru Kebuka di HP Teman, di Laptop Tidak Ditemukan? Cek Cache](https://www.youtube.com/watch?v=RmroM157tUs) |

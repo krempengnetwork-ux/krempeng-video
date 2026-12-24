@@ -869,4 +869,4 @@ Total di jadwal: **534 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Email Balik dengan Kode 5.1.1? Cara Baca Kode Gagal Kirim Email](video/677.mp4) |
+| 07.00 | [Email Balik dengan Kode 5.1.1? Cara Baca Kode Gagal Kirim Email](https://www.youtube.com/watch?v=IF1XXM2i0Ys) |

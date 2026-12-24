@@ -1,0 +1,9 @@
+const KP=['import ipaddress as ip','for p in ["192.168.1.0/30",','          "192.168.1.0/31"]:','    n = ip.ip_network(p)','    print(p, n.num_addresses,','          len(list(n.hosts())))'];
+const blok=(t,a,y,L)=>L.forEach(([s,col],i)=>pop(t,a+i*.25,()=>{rr(-100,-70,200,140,22,col,10);tx(s,0,18,44,col==W?INK:W,'center',MONO)},540+(i-(L.length-1)/2)*220,y));
+const rt=(y)=>{router(240,y,.5,'ok',0);router(840,y,.5,'ok',0);line(330,y,750,y,INK,10)};
+const V=[[LIL,(t,q)=>{tx('Tiap jaringan',80,300,92);tx('buang 2 alamat?',80,410,92,RED);blok(t,.8,720,[['.0',GRY],['.1',W],['.2',W],['.3',GRY]]);if(t>q[0]*.6){tx('nama',230,860,40,INK,'center');tx('broadcast',870,860,40,INK,'center')}if(t>q[1])big(t,q[1],1100,'nggak selalu',90,RED)}],
+[ORG,(t,q)=>{pill(t,.1,220,260,'MITOS',INK,W,260);tx('Antar router: /30',80,420,76);rt(640);blok(t,.8,860,[['.0',GRY],['.1',W],['.2',W],['.3',GRY]]);mark(540,1110,1,'x')}],
+[GRN,(t,q)=>{pill(t,.1,220,260,'FAKTA',INK,W,260);tx('/31 juga boleh',80,420,84,W);rt(640);blok(t,.8,860,[['.0',W],['.1',W]]);if(t>q[0]*.4)pill(t,q[0]*.4,540,1080,'RFC 3021 (2000)',INK,YEL,460);if(t>q[1])mark(540,1260,1,'v',INK)}],
+[INK,(t,q)=>{tx('Dicek Python',80,300,88,W);panelKode(t,.3,380,'p31.py',KP,[[.6,1],[q[1],2]],40,66);if(t>q[0]*.6)hasil(t,q[0]*.6,920,[['192.168.1.0/30 4 2',G,44]]);if(t>q[1]+.5)hasil(t,q[1]+.5,1110,[['192.168.1.0/31 2 2',YEL,44]])}],
+[YEL,(t,q)=>{tx('Syaratnya',80,300,96);router(240,700,.6,'ok',t);router(840,700,.6,t>q[0]*.6?'bad':'ok',t);line(340,700,740,700,INK,10);pill(t,.8,240,900,'dukung /31',GRN,W,320);pill(t,q[0]*.6,840,900,'nggak?',RED,W,260);card(t,q[0]*.75,1150,'Dua ujung harus sama','kalau nggak, bisa bermasalah',INK)}],
+[TEAL,(t,q)=>{head(t,.2,['Bukan aturan','mati'],330,108,W);big(t,1,820,'/30 \u2192 /31',120,YEL);verdict(t,1.8,['Hemat separuh alamat','di tiap sambungan'],INK,1080)}]];

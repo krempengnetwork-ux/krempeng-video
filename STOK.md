@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **448 video**. Tekan judul untuk menonton.
+Total di jadwal: **449 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -694,3 +694,9 @@ Total di jadwal: **448 video**. Tekan judul untuk menonton.
 | 07.02 | [Alamat Web Kembar tapi Beda Tujuan: Huruf Sirilik Ketahuan Pakai Python](https://www.youtube.com/watch?v=MZlLETHUm8s) |
 | 07.03 | [Request Timed Out vs Destination Host Unreachable: Beda Arti Ping Gagal](https://www.youtube.com/watch?v=JAMrA7O00TY) |
 | 07.04 | [Peta Jam NTP: Dari Jam Atom Sampai Jam Laptop Lo, Stratum 0 Sampai 16](https://www.youtube.com/watch?v=fwUT5GrTFzw) |
+
+## Kamis, 04-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Tiap Subnet Pasti Buang 2 Alamat? Mitos /30 di Kabel Antar Router](video/592.mp4) |

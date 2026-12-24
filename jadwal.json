@@ -7908,5 +7908,21 @@
     ],
     "youtube": "fwUT5GrTFzw",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-04_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/592.mp4",
+    "title": "Tiap Subnet Pasti Buang 2 Alamat? Mitos /30 di Kabel Antar Router",
+    "description": "Subnet biasa memang memakai satu alamat buat nama jaringan dan satu buat broadcast. Tapi RFC 3021 membolehkan /31 di sambungan titik ke titik antar router, jadi dua alamatnya sama-sama dipakai. Python membuktikan /30 berisi 4 alamat dengan 2 terpakai, sedangkan /31 berisi 2 alamat dan dua-duanya terpakai.\n\nDi lab atau kantor lo, link antar router masih pakai /30 atau sudah /31? Ada alat yang nggak mau nerima /31?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Subnet31 #RFC3021 #IPv4 #Subnetting",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "subnet /31",
+      "rfc 3021",
+      "point to point /30 vs /31",
+      "hemat ip address",
+      "ipaddress python hosts"
+    ]
   }
 }

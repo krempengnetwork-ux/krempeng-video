@@ -9072,7 +9072,9 @@
       "persistent prefix ipv6",
       "ripe-690",
       "akses nas ipv6 dari luar"
-    ]
+    ],
+    "youtube": "jSl_gj4lWPY",
+    "diunggah": "2026-12-25"
   },
   "2027-02-16_07-03": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/655.mp4",
@@ -9089,7 +9091,9 @@
       "tls 1.2 1.3",
       "microsoft tls deprecation",
       "aplikasi gagal koneksi tls"
-    ]
+    ],
+    "youtube": "IfX20GYxtkA",
+    "diunggah": "2026-12-25"
   },
   "2027-02-16_07-04": {
     "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/656.mp4",
@@ -9107,6 +9111,8 @@
       "thundering herd",
       "retry storm",
       "random uniform python"
-    ]
+    ],
+    "youtube": "cj9B7e7tpGA",
+    "diunggah": "2026-12-25"
   }
 }

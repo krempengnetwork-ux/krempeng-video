@@ -8999,5 +8999,22 @@
     ],
     "youtube": "fhv_p2669NQ",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-15_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/651.mp4",
+    "title": "Kuis LLDP: Laptop di Switch A, Switch B Bisa Kenal Laptop Itu Nggak?",
+    "description": "LLDP (IEEE 802.1AB) membuat perangkat mengumumkan kabar singkat ke tetangga langsungnya: nama sistem, port, kemampuan, dan alamat pengelolaan. Pesan LLDP tidak diteruskan oleh switch, jadi switch B hanya kenal switch A, bukan laptop di belakangnya. Tabel tetangga LLDP membantu mencari ujung kabel tanpa mencabut satu-satu, dan di Wireshark bisa disaring dengan filter lldp.\n\nSwitch di kantor lo sudah nyalain LLDP? Pernah dipakai buat nyari kabel nyambung ke mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LLDP #SwitchJaringan #Wireshark #KuisJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "lldp itu apa",
+      "lldp neighbor",
+      "cari kabel switch port",
+      "802.1ab",
+      "wireshark lldp filter",
+      "tetangga switch"
+    ]
   }
 }

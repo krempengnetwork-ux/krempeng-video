@@ -8942,5 +8942,22 @@
     ],
     "youtube": "0z6ZUIQKAzY",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-15_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/648.mp4",
+    "title": "Kartu GPS Lama Bikin Tanggal Mundur ke 2006? Penghitung Minggu 10 Bit",
+    "description": "Pada Juli 2026, layanan sebuah operator seluler di Australia terganggu setelah restart perawatan, karena kartu GPS yang belum di-update memberi tanggal 1.024 minggu ke belakang (November 2006). Penghitung minggu di sinyal GPS lama hanya 10 bit, jadi setelah 1023 kembali ke nol, kira-kira tiap 19,6 tahun. Pelajarannya: update firmware penerima GPS dan server waktu, dan pakai lebih dari satu sumber waktu.\n\nKantor lo ambil jam dari mana: NTP internet, GPS, atau server sendiri? Ada cadangannya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#GPSWeekRollover #ServerWaktu #NTP #KasusJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "gps week rollover",
+      "tanggal gps mundur",
+      "1024 minggu gps",
+      "server waktu gps",
+      "sumber waktu jaringan",
+      "gangguan jam jaringan"
+    ]
   }
 }

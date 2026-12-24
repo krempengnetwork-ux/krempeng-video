@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **483 video**. Tekan judul untuk menonton.
+Total di jadwal: **484 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -764,3 +764,9 @@ Total di jadwal: **483 video**. Tekan judul untuk menonton.
 | 07.02 | [Loss 50% di Hop Tengah Hasil mtr? Belum Tentu Jalurnya Rusak](https://www.youtube.com/watch?v=k13RKkQdleA) |
 | 07.03 | [Kuis IPv6: Router Dapat /56 dari Provider, Bisa Bikin Berapa Jaringan?](https://www.youtube.com/watch?v=xCLCK4qxPxc) |
 | 07.04 | [Kode Aplikasi Autentikator Ditolak Padahal Benar? Cek Jam di HP Lo](https://www.youtube.com/watch?v=Xy434T2PgQk) |
+
+## Kamis, 11-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Kuis Tiket Pesawat Murah di Instagram: Beli di Mana yang Paling Aman?](video/627.mp4) |

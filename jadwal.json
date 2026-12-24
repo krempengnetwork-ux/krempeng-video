@@ -9401,5 +9401,22 @@
     ],
     "youtube": "BcZHpjb-J4c",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-20_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/672.mp4",
+    "title": "NAS Bisa Dibuka dari Luar, dari WiFi Rumah Gagal? Kenalan Hairpin NAT",
+    "description": "Server atau NAS yang dibuka lewat IP publik bisa gagal kalau diakses dari jaringan rumah sendiri. Router meneruskan permintaan ke NAS, tapi NAS membalas langsung ke laptop karena satu jaringan, dan laptop membuang balasan yang bukan dari alamat publik. Solusinya hairpin NAT atau NAT loopback: aturan tambahan agar permintaan dari dalam seolah datang dari router, dengan efek log NAS mencatat alamat router.\n\nLo pernah ngalamin CCTV atau NAS bisa dibuka pakai data HP tapi gagal pas nyambung WiFi rumah? Routernya merek apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HairpinNAT #NATLoopback #PortForwarding #NASRumah",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "hairpin nat",
+      "nat loopback",
+      "port forwarding tidak bisa dari dalam",
+      "nas tidak bisa dibuka dari wifi rumah",
+      "akses ip publik dari lan",
+      "masquerade hairpin"
+    ]
   }
 }

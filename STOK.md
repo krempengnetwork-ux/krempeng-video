@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **528 video**. Tekan judul untuk menonton.
+Total di jadwal: **529 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -854,3 +854,9 @@ Total di jadwal: **528 video**. Tekan judul untuk menonton.
 | 07.02 | [Kuis Menyingkat Alamat IPv6: Titik Dua Ganda Taruh di Mana?](https://www.youtube.com/watch?v=vwfbYPK9w0s) |
 | 07.03 | [Ganti DNS Bikin Download Ngebut? Ini yang Sebenarnya Diubah DNS](https://www.youtube.com/watch?v=zDEckiDo_3o) |
 | 07.04 | [Rute Statis vs OSPF ke Tujuan Sama: Kenapa Angka Distance Menentukan](https://www.youtube.com/watch?v=BcZHpjb-J4c) |
+
+## Sabtu, 20-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [NAS Bisa Dibuka dari Luar, dari WiFi Rumah Gagal? Kenalan Hairpin NAT](video/672.mp4) |

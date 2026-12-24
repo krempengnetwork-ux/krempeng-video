@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **488 video**. Tekan judul untuk menonton.
+Total di jadwal: **489 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -774,3 +774,9 @@ Total di jadwal: **488 video**. Tekan judul untuk menonton.
 | 07.02 | [Port Mirroring di Switch: Peta Cara Wireshark Lihat Lalu Lintas Port Lain](https://www.youtube.com/watch?v=LSAtwNHFZRY) |
 | 07.03 | [Sticky Session vs Sesi Bersama: Kenapa Keranjang Belanja Bisa Kosong Sendiri](https://www.youtube.com/watch?v=FDyICXMHtfI) |
 | 07.04 | [SPF, DKIM, DMARC Beres tapi Email Ditolak Gmail? Cek Catatan PTR](https://www.youtube.com/watch?v=K991nM5WyHk) |
+
+## Jumat, 12-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [MAC Acak atau Asli? Huruf Kedua Alamat MAC Dicek Pakai Python](video/632.mp4) |

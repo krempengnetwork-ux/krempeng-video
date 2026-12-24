@@ -8638,5 +8638,22 @@
     ],
     "youtube": "K991nM5WyHk",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-12_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/632.mp4",
+    "title": "MAC Acak atau Asli? Huruf Kedua Alamat MAC Dicek Pakai Python",
+    "description": "MAC address yang huruf keduanya 2, 6, A, atau E punya bit locally administered yang menyala, artinya alamat itu dibuat sendiri oleh perangkat, bukan dari pabrik. Android 10 ke atas memakai MAC acak bawaan dengan bit ini dinyalakan. Di video, fungsi Python 3 baris membaca byte pertama dan mengecek bit tersebut.\n\nCoba buka daftar perangkat di router lo: ada berapa MAC yang huruf keduanya 2, 6, A, atau E?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#MACAcak #LocallyAdministered #PythonJaringan #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "mac acak",
+      "cek mac address acak",
+      "locally administered bit",
+      "mac randomization android",
+      "perangkat tidak dikenal di router",
+      "python mac address"
+    ]
   }
 }

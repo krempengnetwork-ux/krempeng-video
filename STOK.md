@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **508 video**. Tekan judul untuk menonton.
+Total di jadwal: **509 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -814,3 +814,9 @@ Total di jadwal: **508 video**. Tekan judul untuk menonton.
 | 07.02 | [Email Ada Logo Merek dan Centang, Isinya Pasti Aman? Mitos Soal BIMI](https://www.youtube.com/watch?v=fSnOwMeUdw4) |
 | 07.03 | [Redirect 301 vs 302: Web Pindah Alamat Pakai Kode yang Mana?](https://www.youtube.com/watch?v=fhv_p2669NQ) |
 | 07.04 | [Kuis LLDP: Laptop di Switch A, Switch B Bisa Kenal Laptop Itu Nggak?](https://www.youtube.com/watch?v=mhmKr86tZw4) |
+
+## Selasa, 16-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Kode OTP Terisi Sendiri, Aplikasi Baca Semua SMS? Peta SMS Retriever](video/652.mp4) |

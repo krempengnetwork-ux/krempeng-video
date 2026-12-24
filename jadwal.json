@@ -9018,5 +9018,22 @@
     ],
     "youtube": "mhmKr86tZw4",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-16_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/652.mp4",
+    "title": "Kode OTP Terisi Sendiri, Aplikasi Baca Semua SMS? Peta SMS Retriever",
+    "description": "Lewat SMS Retriever, aplikasi Android bisa menerima kode verifikasi otomatis tanpa izin membaca SMS: pesan membawa penanda khusus aplikasi, dan Android hanya menyerahkan pesan itu ke aplikasinya. Kalau format SMS tidak bisa diubah, ada SMS User Consent yang meminta izin lo untuk satu pesan saja. Aplikasi yang cuma butuh OTP tidak perlu izin baca semua SMS.\n\nAplikasi apa di HP lo yang minta izin baca SMS? Buat apa katanya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SMSRetriever #KodeOTP #IzinAplikasi #PrivasiAndroid",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "otp terisi otomatis",
+      "sms retriever api",
+      "sms user consent",
+      "izin baca sms android",
+      "verifikasi sms tanpa izin",
+      "privasi sms"
+    ]
   }
 }

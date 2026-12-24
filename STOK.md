@@ -840,4 +840,4 @@ Total di jadwal: **520 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Kuis Modul SFP+: Sambung Gedung 2 Km Pakai SR, LR, atau Kabel DAC?](https://www.youtube.com/watch?v=JHh4ZCAZNVk) |
-| 07.01 | [Ditawari Jasa Lunasi Utang Pinjol, Tapi Bayar Biaya di Depan? Hati-hati](video/663.mp4) |
+| 07.01 | [Ditawari Jasa Lunasi Utang Pinjol, Tapi Bayar Biaya di Depan? Hati-hati](https://www.youtube.com/watch?v=VZvduystFqc) |

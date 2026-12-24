@@ -8196,5 +8196,21 @@
     ],
     "youtube": "LUZXZ25adWc",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-07_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/608.mp4",
+    "title": "Cookie Login Dicuri Program Jahat? Chrome Ikat Sesi ke Chip TPM Laptop",
+    "description": "Program pencuri data (infostealer) bisa menyalin cookie login sehingga akun dibuka di komputer lain tanpa password. Fitur Device Bound Session Credentials (DBSC) di Chrome mengikat sesi ke kunci di chip TPM laptop, membuat cookie berumur pendek, dan hanya memperbaruinya kalau Chrome bisa membuktikan memegang kunci itu. Webnya harus ikut mendukung, dan laptop yang terinfeksi tetap harus dibersihkan.\n\nMenurut lo, web mana yang paling perlu pasang pengaman sesi kayak gini duluan: email, bank, atau media sosial?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DBSC #Infostealer #ChromeSecurity #KeamananAkun",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "device bound session credentials",
+      "cookie dicuri infostealer",
+      "chrome tpm sesi login",
+      "pencurian cookie login",
+      "dbsc chrome windows"
+    ]
   }
 }

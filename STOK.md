@@ -759,4 +759,4 @@ Total di jadwal: **479 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Izin Log Panggilan Buat Verifikasi Nomor? Aturan Google Play Berubah](video/622.mp4) |
+| 07.00 | [Izin Log Panggilan Buat Verifikasi Nomor? Aturan Google Play Berubah](https://www.youtube.com/watch?v=aJRZmQ7jCWA) |

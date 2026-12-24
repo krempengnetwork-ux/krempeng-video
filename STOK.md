@@ -820,4 +820,4 @@ Total di jadwal: **510 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Kode OTP Terisi Sendiri, Aplikasi Baca Semua SMS? Peta SMS Retriever](https://www.youtube.com/watch?v=CZ8C7lOKlDY) |
-| 07.01 | [MAC Acak Android Persisten vs Non-Persisten: Tetap atau Ganti Terus?](video/653.mp4) |
+| 07.01 | [MAC Acak Android Persisten vs Non-Persisten: Tetap atau Ganti Terus?](https://www.youtube.com/watch?v=cJO6ZvXUQs4) |

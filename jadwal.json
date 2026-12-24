@@ -9456,5 +9456,22 @@
       "kirim file ke server",
       "openssh sftp"
     ]
+  },
+  "2027-02-20_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/675.mp4",
+    "title": "iSCSI vs SMB di NAS: Dibagi Jadi Disk atau Jadi Folder Bersama?",
+    "description": "Penyimpanan NAS bisa dibagi lewat SMB sebagai folder bersama, atau lewat iSCSI sebagai blok penyimpanan yang muncul seperti disk di komputer penerima. SMB cocok untuk dokumen yang dibuka banyak orang karena server yang mengurus file. iSCSI cocok untuk aplikasi yang butuh penyimpanan blok, boot tanpa disk, dan lab, dan biasanya satu disk iSCSI dipakai satu komputer kecuali sistemnya dirancang untuk cluster.\n\nNAS di rumah atau kantor lo dipakai lewat folder bersama atau iSCSI? Buat nyimpen apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#iSCSI #SMBShare #NASKantor #Penyimpanan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "iscsi vs smb",
+      "iscsi adalah",
+      "nas iscsi",
+      "block storage vs file storage",
+      "folder bersama smb",
+      "iscsi target windows server"
+    ]
   }
 }

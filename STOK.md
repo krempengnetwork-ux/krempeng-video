@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **531 video**. Tekan judul untuk menonton.
+Total di jadwal: **532 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -862,3 +862,4 @@ Total di jadwal: **531 video**. Tekan judul untuk menonton.
 | 07.00 | [NAS Bisa Dibuka dari Luar, dari WiFi Rumah Gagal? Kenalan Hairpin NAT](https://www.youtube.com/watch?v=uCGnnMVispw) |
 | 07.01 | [PXE Boot Itu Apa? Peta Instal Ulang Komputer Kantor Lewat Jaringan](https://www.youtube.com/watch?v=elEGgbVpy-c) |
 | 07.02 | [Kuis FTP, FTPS, SFTP: Mana yang Jalan Lewat SSH?](video/674.mp4) |
+| 07.03 | [iSCSI vs SMB di NAS: Dibagi Jadi Disk atau Jadi Folder Bersama?](video/675.mp4) |

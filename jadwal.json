@@ -8809,5 +8809,22 @@
     ],
     "youtube": "MVKjk9b0NIM",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-13_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/641.mp4",
+    "title": "Laptop Windows 11 Nggak Bisa Buka NAS Lama? Pesan Obsolete SMB1 Protocol",
+    "description": "Windows 11 tidak memasang SMB1 dari awal, jadi folder di NAS atau perangkat lama yang hanya bisa SMB1 menampilkan pesan share requires the obsolete SMB1 protocol. Microsoft sangat menyarankan tidak memasang ulang SMB1 karena punya masalah keamanan terkait ransomware. Solusinya update firmware perangkat supaya mendukung SMB 2 atau 3, atau ganti perangkat kalau update sudah tidak ada.\n\nDi rumah atau kantor lo masih ada NAS, printer, atau perangkat lama yang cuma bisa SMB1?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SMB1 #NASLama #Windows11 #FileSharing",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "obsolete smb1 protocol",
+      "windows 11 tidak bisa buka nas",
+      "smb1 windows 11",
+      "share requires smb1",
+      "nas lama tidak terbaca",
+      "smb2 smb3 nas"
+    ]
   }
 }

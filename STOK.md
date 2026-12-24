@@ -829,4 +829,4 @@ Total di jadwal: **514 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Komputer Kasir Pakai Windows 10 LTSC 2021? Update Rutinnya Sudah Berhenti](video/657.mp4) |
+| 07.00 | [Komputer Kasir Pakai Windows 10 LTSC 2021? Update Rutinnya Sudah Berhenti](https://www.youtube.com/watch?v=Q7K3VHSBVXI) |

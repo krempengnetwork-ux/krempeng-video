@@ -831,4 +831,4 @@ Total di jadwal: **516 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Komputer Kasir Pakai Windows 10 LTSC 2021? Update Rutinnya Sudah Berhenti](https://www.youtube.com/watch?v=Q7K3VHSBVXI) |
 | 07.01 | [Kuis Rata-rata Respons Server 251 ms: Berapa Pengguna yang Nunggu 5 Detik?](https://www.youtube.com/watch?v=vQq7OCZyO5g) |
-| 07.02 | [Error 502 Bad Gateway Berarti Internet Lo Rusak? Belum Tentu](video/659.mp4) |
+| 07.02 | [Error 502 Bad Gateway Berarti Internet Lo Rusak? Belum Tentu](https://www.youtube.com/watch?v=zADfsuFqRwo) |

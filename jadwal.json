@@ -8581,5 +8581,22 @@
     ],
     "youtube": "RmroM157tUs",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-11_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/629.mp4",
+    "title": "Port Mirroring di Switch: Peta Cara Wireshark Lihat Lalu Lintas Port Lain",
+    "description": "Di jaringan switch, laptop yang menjalankan Wireshark biasanya hanya melihat lalu lintasnya sendiri plus broadcast. Managed switch punya fitur port mirroring (di Cisco disebut SPAN) yang menyalin lalu lintas satu port ke port lain tempat laptop dicolok. Port salinan harus minimal secepat port yang diawasi, kalau tidak sebagian paket hilang. Pakai hanya di jaringan yang lo kelola sendiri.\n\nSwitch di kantor atau lab lo sudah managed dan punya menu port mirroring belum?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PortMirroring #SPAN #Wireshark #ManagedSwitch",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "port mirroring",
+      "span port switch",
+      "capture wireshark di switch",
+      "managed switch mirroring",
+      "monitor port",
+      "wireshark tidak lihat traffic lain"
+    ]
   }
 }

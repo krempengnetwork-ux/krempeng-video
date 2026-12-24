@@ -8866,5 +8866,22 @@
     ],
     "youtube": "Nryxw9-9O4o",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-14_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/644.mp4",
+    "title": "Kuis Grafik Bandwidth: Lonjakan 30 Detik Kok Cuma Terlihat 10%?",
+    "description": "Grafik pemakaian internet dari SNMP biasanya diambil tiap 1 sampai 5 menit, lalu jumlah byte dibagi rata. Lonjakan 100% selama 30 detik dalam jendela 5 menit hanya terlihat sekitar 10% (30 dibagi 300), padahal video call bisa patah saat itu. Untuk melihat lonjakan, ambil data lebih rapat atau pakai alat yang melapor sendiri (telemetri).\n\nGrafik monitoring di kantor lo diambil tiap berapa menit? Pernah keluhan pengguna nggak cocok sama grafik?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#GrafikBandwidth #SNMPPolling #MonitoringJaringan #KuisJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "grafik bandwidth snmp",
+      "lonjakan trafik tidak terlihat",
+      "polling snmp 5 menit",
+      "rata-rata bandwidth",
+      "microburst",
+      "monitoring internet kantor"
+    ]
   }
 }

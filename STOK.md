@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **514 video**. Tekan judul untuk menonton.
+Total di jadwal: **515 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -830,3 +830,4 @@ Total di jadwal: **514 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Komputer Kasir Pakai Windows 10 LTSC 2021? Update Rutinnya Sudah Berhenti](https://www.youtube.com/watch?v=Q7K3VHSBVXI) |
+| 07.01 | [Kuis Rata-rata Respons Server 251 ms: Berapa Pengguna yang Nunggu 5 Detik?](video/658.mp4) |

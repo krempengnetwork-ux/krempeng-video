@@ -9134,5 +9134,23 @@
     ],
     "youtube": "Q7K3VHSBVXI",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-17_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/658.mp4",
+    "title": "Kuis Rata-rata Respons Server 251 ms: Berapa Pengguna yang Nunggu 5 Detik?",
+    "description": "Rata-rata waktu respons bisa menipu: 95 permintaan selesai 1 milidetik dan 5 permintaan butuh 5 detik tetap menghasilkan rata-rata sekitar 251 ms. Persentil membongkarnya: p50 cuma 1 ms, tapi p99 sampai 5000 ms. Makanya target layanan lebih baik ditulis sebagai persentase, misalnya 99 persen permintaan selesai di bawah 3 detik.\n\nLo biasanya lihat angka rata-rata, p95, atau p99 waktu ngecek server lambat? Jawaban kuis lo tadi A, B, atau C?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Persentil #LatencyServer #Monitoring #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "p99 latency",
+      "p95 p99 artinya",
+      "persentil vs rata-rata",
+      "rata-rata menipu",
+      "statistics quantiles python",
+      "target slo latency",
+      "waktu respons server"
+    ]
   }
 }

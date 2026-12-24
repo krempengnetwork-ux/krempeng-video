@@ -1,0 +1,6 @@
+const URL2=(x,y,a,b,col)=>{rr(x-440,y-100,880,200,28,W);tx(a,x-400,y-20,44,INK,'left',MONO);tx('\u2192 '+b,x-400,y+60,44,col,'left',MONO)};
+const V=[[CRM,(t,q)=>{tx('Web pindah alamat',80,300,92);tx('kode yang mana?',80,410,92,RED);[[0,'301',INK],[1,'302',TEAL]].forEach(([i,s,col])=>pop(t,.7+i*.4,()=>{disc(0,0,150,col,0);tx(s,0,40,110,W,'center')},300+i*480,800))}],
+[INK,(t,q)=>{pill(t,.2,320,250,'301: PERMANEN',YEL,INK,460);tx('Pindah selamanya',80,420,92,W);if(t>.6)URL2(540,620,'lama.example','baru.example',ORG);if(t>q[1]-.3)verdict(t,q[1]-.3,['Mesin pencari ganti','ke alamat baru'],TEAL,860)}],
+[TEAL,(t,q)=>{pill(t,.2,330,250,'302: SEMENTARA',W,INK,460);tx('Cuma sebentar',80,420,92,W);if(t>.6)URL2(540,620,'/promo','/promo-baru',TEAL);if(t>q[0]*.6)verdict(t,q[0]*.6,['Mesin pencari tetap','ingat alamat lama'],INK,860);if(t>q[1])pill(t,q[1],540,1120,'halaman promo, perawatan',YEL,INK,0)}],
+[SKY,(t,q)=>{tx('Saudaranya',80,300,100);tabel(t,460,['','berubah?','POST...'],[[.5,'301 / 302','bisa','bisa jadi GET'],[q[0]*.6,'307 / 308','tidak','tetap POST']],RED,TEAL,150);if(t>q[1])verdict(t,q[1],['Penting buat kiriman','formulir'],INK,900)}],
+[YEL,(t,q)=>{head(t,.2,['Selamanya: 301','Sebentar: 302'],330,104);tabel(t,640,['','permanen','sementara'],[[.6,'kode biasa','301','302'],[q[0]*.5,'jaga metode','308','307']],INK,TEAL,140)}]];

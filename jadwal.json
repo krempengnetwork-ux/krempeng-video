@@ -8980,5 +8980,22 @@
     ],
     "youtube": "fSnOwMeUdw4",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-15_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/650.mp4",
+    "title": "Redirect 301 vs 302: Web Pindah Alamat Pakai Kode yang Mana?",
+    "description": "Kode 301 Moved Permanently dipakai kalau alamat web pindah selamanya, dan mesin pencari memperbarui catatannya ke alamat baru. Kode 302 Found untuk pindah sementara, misalnya halaman promo atau perawatan, dan mesin pencari tetap mengingat alamat lama. Kode 307 dan 308 menjamin metode dan isi kiriman seperti POST formulir tidak berubah.\n\nWeb atau toko online lo pernah pindah domain? Redirect-nya pakai kode berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Redirect301 #KodeHTTP #PindahDomain #BelajarWeb",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "redirect 301 vs 302",
+      "301 moved permanently",
+      "302 found",
+      "307 308 redirect",
+      "pindah domain seo",
+      "kode status http redirect"
+    ]
   }
 }

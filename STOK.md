@@ -751,4 +751,4 @@ Total di jadwal: **476 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Kenapa Port 443 Disebut HTTPS? Daftar Nama Port Dibaca Pakai Python](https://www.youtube.com/watch?v=oqdqPeckhDA) |
 | 07.01 | [Password WiFi Baru Diganti, Satu HP Gagal Tersambung Terus? Lupakan Jaringannya Dulu](https://www.youtube.com/watch?v=cQs6o8GPMIo) |
-| 07.02 | [Sinyal 4G Penuh tapi Nggak Bisa Nelpon? Cek VoLTE alias 4G Calling](video/619.mp4) |
+| 07.02 | [Sinyal 4G Penuh tapi Nggak Bisa Nelpon? Cek VoLTE alias 4G Calling](https://www.youtube.com/watch?v=za6Q8n5HGsU) |

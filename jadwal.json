@@ -9285,5 +9285,22 @@
       "wifi disconnect windows 11",
       "cara cek riwayat wifi laptop"
     ]
+  },
+  "2027-02-18_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/666.mp4",
+    "title": "Matikan IPv6 Biar Internet Laptop Ngebut? Mitos yang Bisa Bikin Error",
+    "description": "Mematikan IPv6 di Windows bukan jalan pintas biar internet ngebut. Microsoft tidak menyarankan mematikan IPv6 atau mencabut centangnya di adaptor, karena IPv6 bagian wajib Windows dan dipakai di dalam sistem, sehingga sebagian fitur bisa tidak jalan. Kalau memang ada masalah IPv6, opsi yang disarankan adalah mendahulukan IPv4, setelah sumber masalah di router atau provider dicek.\n\nLo pernah disuruh matikan IPv6 waktu internet bermasalah? Hasilnya beneran membaik atau nggak ngaruh?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IPv6 #MitosInternet #WindowsTips #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "matikan ipv6 windows",
+      "disable ipv6 internet lebih cepat",
+      "ipv6 perlu dimatikan",
+      "prefer ipv4 over ipv6",
+      "centang ipv6 adaptor wifi",
+      "disabledcomponents ipv6"
+    ]
   }
 }

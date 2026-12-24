@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **522 video**. Tekan judul untuk menonton.
+Total di jadwal: **523 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -843,3 +843,4 @@ Total di jadwal: **522 video**. Tekan judul untuk menonton.
 | 07.01 | [Ditawari Jasa Lunasi Utang Pinjol, Tapi Bayar Biaya di Depan? Hati-hati](https://www.youtube.com/watch?v=VZvduystFqc) |
 | 07.02 | [Split-Brain DNS: Nama Web Sama, Alamat Beda di Dalam dan Luar Kantor](https://www.youtube.com/watch?v=A9Ga4mRq0lY) |
 | 07.03 | [WiFi Laptop Putus-putus? Bikin Laporan WLAN Bawaan Windows](video/665.mp4) |
+| 07.04 | [Matikan IPv6 Biar Internet Laptop Ngebut? Mitos yang Bisa Bikin Error](video/666.mp4) |

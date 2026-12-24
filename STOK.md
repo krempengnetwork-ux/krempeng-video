@@ -789,5 +789,5 @@ Total di jadwal: **495 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Alamat IP Pakai Nol di Depan Bisa Nyasar? 192.168.010.1 Dicoba di Python](video/637.mp4) |
+| 07.00 | [Alamat IP Pakai Nol di Depan Bisa Nyasar? 192.168.010.1 Dicoba di Python](https://www.youtube.com/watch?v=2MAS_IxCO38) |
 | 07.01 | [WireGuard Buat Pemula: Peta Kunci Publik dan Allowed IPs](video/638.mp4) |

@@ -733,4 +733,4 @@ Total di jadwal: **468 video**. Tekan judul untuk menonton.
 | 07.01 | [Cookie Login Dicuri Program Jahat? Chrome Ikat Sesi ke Chip TPM Laptop](https://www.youtube.com/watch?v=AMjVeDeLLu0) |
 | 07.02 | [CVSS vs EPSS: Skor Parah Belum Tentu Celah yang Paling Diincar](https://www.youtube.com/watch?v=-ltJsHjUdA4) |
 | 07.03 | [SMS Tilang Elektronik Minta Bayar Lewat Link? 2 Anggapan Keliru yang Bikin Rekening Bobol](https://www.youtube.com/watch?v=h_mPsnN97Bg) |
-| 07.04 | [Kuis WPA3: Salaman WiFi Direkam Orang, Password Bisa Ditebak Semalaman?](video/611.mp4) |
+| 07.04 | [Kuis WPA3: Salaman WiFi Direkam Orang, Password Bisa Ditebak Semalaman?](https://www.youtube.com/watch?v=mt6lEdr-2_Q) |

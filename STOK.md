@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **525 video**. Tekan judul untuk menonton.
+Total di jadwal: **526 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -851,3 +851,4 @@ Total di jadwal: **525 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [SYN Cookie Itu Apa? Peta Server Tahan Banjir Jabat Tangan TCP Palsu](https://www.youtube.com/watch?v=77yCGmTRDb4) |
 | 07.01 | [Aplikasi Kantor Masih Pakai WINS? Windows Server 2025 Jadi yang Terakhir](https://www.youtube.com/watch?v=gRQeKqHCuTs) |
+| 07.02 | [Kuis Menyingkat Alamat IPv6: Titik Dua Ganda Taruh di Mana?](video/669.mp4) |

@@ -9344,5 +9344,22 @@
     ],
     "youtube": "gRQeKqHCuTs",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-19_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/669.mp4",
+    "title": "Kuis Menyingkat Alamat IPv6: Titik Dua Ganda Taruh di Mana?",
+    "description": "Alamat IPv6 2001:0DB8:0000:0000:00AB:0000:0000:0010 paling rapi ditulis 2001:db8::ab:0:0:10. Menurut RFC 5952, nol di depan tiap bagian dibuang, huruf ditulis kecil, tanda :: hanya sekali, dan kalau ada dua deretan nol sama panjang yang disingkat deretan pertama. Hasilnya dicek pakai modul ipaddress Python.\n\nLo tadi pilih A, B, atau C? Pernah lihat alamat IPv6 di router atau laptop lo, panjangnya kayak apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IPv6 #RFC5952 #PythonIPaddress #KuisJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cara menyingkat alamat ipv6",
+      "titik dua ganda ipv6",
+      "rfc 5952",
+      "ipv6 compressed",
+      "ipaddress python ipv6",
+      "penulisan alamat ipv6"
+    ]
   }
 }

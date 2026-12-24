@@ -8448,5 +8448,22 @@
     ],
     "youtube": "5QlF-ro-JSc",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-10_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/622.mp4",
+    "title": "Izin Log Panggilan Buat Verifikasi Nomor? Aturan Google Play Berubah",
+    "description": "Sejak 27 Januari 2027, Google Play tidak lagi menerima verifikasi nomor lewat panggilan telepon sebagai alasan aplikasi meminta izin membaca log panggilan. Penggantinya cara tanpa izin luas, seperti kode SMS yang dibaca otomatis (SMS Retriever) atau Digital Credentials API. Kalau aplikasi yang bukan aplikasi telepon atau pemblokir spam minta log panggilan, tolak dulu izinnya.\n\nAplikasi apa di HP lo yang pernah minta izin log panggilan, dan lo izinin nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#IzinAplikasi #LogPanggilan #GooglePlay #PrivasiHP",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "izin log panggilan",
+      "verifikasi nomor hp",
+      "read_call_log google play",
+      "izin aplikasi android",
+      "sms retriever",
+      "privasi android"
+    ]
   }
 }

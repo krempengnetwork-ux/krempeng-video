@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **478 video**. Tekan judul untuk menonton.
+Total di jadwal: **479 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -754,3 +754,9 @@ Total di jadwal: **478 video**. Tekan judul untuk menonton.
 | 07.02 | [Sinyal 4G Penuh tapi Nggak Bisa Nelpon? Cek VoLTE alias 4G Calling](https://www.youtube.com/watch?v=za6Q8n5HGsU) |
 | 07.03 | [Password Manager Itu Semua Telur di Satu Keranjang? 2 Anggapan Keliru](https://www.youtube.com/watch?v=PjoK2NxT8Bw) |
 | 07.04 | [Kuis MAC Address: Kirim ke Server Internet, MAC Tujuannya Punya Siapa?](https://www.youtube.com/watch?v=5QlF-ro-JSc) |
+
+## Rabu, 10-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Izin Log Panggilan Buat Verifikasi Nomor? Aturan Google Play Berubah](video/622.mp4) |

@@ -9475,5 +9475,22 @@
       "folder bersama smb",
       "iscsi target windows server"
     ]
+  },
+  "2027-02-20_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/676.mp4",
+    "title": "Matikan WiFi dari Control Center iPhone Berarti Mati Total? Belum Tentu",
+    "description": "Menurut Apple, menekan tombol WiFi dan Bluetooth di Control Center iPhone hanya memutus sambungan ke WiFi dan aksesori Bluetooth. Radionya tetap tersedia untuk AirDrop, Apple Watch, layanan lokasi, dan fitur lain, dan sambung otomatis hanya ditunda sampai tombol ditekan lagi, HP direstart, atau jam 5 pagi waktu setempat. Untuk mematikan total, buka Settings lalu matikan WiFi atau Bluetooth dari sana.\n\nSelama ini lo matiin WiFi iPhone lewat Control Center atau lewat Settings? Pernah heran kok nyambung lagi sendiri?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ControlCenter #WiFiiPhone #BluetoothiPhone #TipsHP",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "control center wifi tidak mati",
+      "matikan wifi iphone",
+      "wifi nyala sendiri iphone",
+      "bluetooth control center iphone",
+      "wifi bluetooth settings iphone",
+      "mitos iphone"
+    ]
   }
 }

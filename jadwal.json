@@ -9325,5 +9325,22 @@
     ],
     "youtube": "77yCGmTRDb4",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-19_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/668.mp4",
+    "title": "Aplikasi Kantor Masih Pakai WINS? Windows Server 2025 Jadi yang Terakhir",
+    "description": "Microsoft mengumumkan Windows Server 2025 menjadi rilis LTSC terakhir yang membawa WINS; rilis sesudahnya tanpa WINS. Di Windows Server 2025, WINS masih didukung sampai siklus hidupnya habis pada November 2034. Langkahnya: data aplikasi yang bergantung pada nama NetBIOS, pindahkan ke DNS misalnya dengan daftar akhiran pencarian, dan jangan menambal pakai file hosts.\n\nDi kantor lo masih ada aplikasi atau printer lama yang dipanggil pakai nama pendek? Sudah dicek pakai DNS atau WINS?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WINS #WindowsServer2025 #NetBIOS #DNSKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "wins dihapus windows server",
+      "windows server 2025 wins",
+      "wins removal",
+      "migrasi wins ke dns",
+      "nama netbios",
+      "dns suffix search list"
+    ]
   }
 }

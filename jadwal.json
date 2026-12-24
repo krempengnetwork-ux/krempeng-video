@@ -8484,5 +8484,22 @@
       "listening port linux",
       "ss command"
     ]
+  },
+  "2027-02-10_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/624.mp4",
+    "title": "Loss 50% di Hop Tengah Hasil mtr? Belum Tentu Jalurnya Rusak",
+    "description": "Packet loss yang muncul di satu hop tengah pada hasil mtr atau traceroute sering bukan masalah, karena router mendahulukan meneruskan data dan membatasi balasan untuk pesan cek. Lihat baris tujuan akhir: kalau 0%, data sampai dengan selamat. Masalah beneran terlihat kalau loss mulai di satu hop dan terus terbawa sampai tujuan.\n\nPernah panik lihat angka loss merah di tengah hasil mtr? Tujuan akhirnya waktu itu berapa persen?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#mtr #PacketLoss #CekJaringan #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "mtr packet loss hop tengah",
+      "cara baca mtr",
+      "loss di traceroute",
+      "icmp rate limit router",
+      "packet loss palsu",
+      "mtr pemula"
+    ]
   }
 }

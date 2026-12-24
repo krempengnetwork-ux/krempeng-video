@@ -713,4 +713,4 @@ Total di jadwal: **458 video**. Tekan judul untuk menonton.
 | 07.01 | [Kuis Kelas IP: Alamat 10.x Itu Kelas A, Jadi Wajib Subnet /8?](https://www.youtube.com/watch?v=B6x8XLjCyTM) |
 | 07.02 | [Kabel Fiber Kuning vs Oranye vs Aqua: Single Mode atau Multimode?](https://www.youtube.com/watch?v=DtEOVSetFbM) |
 | 07.03 | [AB dan BA Dijumlah Hasilnya Sama: CRC-32 Dicoba Pakai Python](https://www.youtube.com/watch?v=BPPFcBrQ8ck) |
-| 07.04 | [HTTP/2 Sudah Bebas Antrean? Satu Paket Hilang, Semua File Ikut Nunggu](video/601.mp4) |
+| 07.04 | [HTTP/2 Sudah Bebas Antrean? Satu Paket Hilang, Semua File Ikut Nunggu](https://www.youtube.com/watch?v=5ZvPsJt9G9o) |

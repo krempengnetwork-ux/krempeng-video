@@ -719,4 +719,4 @@ Total di jadwal: **459 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Empat Rute Cabang Jadi Satu: Peringkasan Rute /22 Dicoba Pakai Python](video/602.mp4) |
+| 07.00 | [Empat Rute Cabang Jadi Satu: Peringkasan Rute /22 Dicoba Pakai Python](https://www.youtube.com/watch?v=YuJf0GBwfDA) |

@@ -1,6 +1,0 @@
-const tog=(x,y,on)=>{rr(x-55,y-30,110,60,30,on?GRN:GRY,0);disc(on?x+25:x-25,y,24,W,0)};
-const V=[[ORG,(t,q)=>{tx('Nyambung WiFi,',80,300,92);tx('kuota tetap turun',80,410,92,W);phone(540,860,.75,t);wifi(540,540,.7,INK,1);const k=Math.max(0,100-seg(t,.8,4)*40);pop(t,.6,()=>{rr(-160,-60,320,120,30,W,10);tx('kuota '+Math.round(k)+'%',0,18,48,RED,'center')},540,1220)}],
-[SKY,(t,q)=>{tx('Pindah otomatis',80,300,92);wifi(260,700,.9,INK,1);arrow(400,700,640,700,RED,16,seg(t,.8,1.6));tx('4G/5G',800,725,80,INK,'center');pill(t,q[0]*.6,540,950,'Adaptive connectivity',INK,YEL,620);if(t>q[1])card(t,q[1],1180,'Data charges may apply','biaya data bisa berlaku',RED)}],
-[W,(t,q)=>{tx('Cek di Pixel',80,300,92);['Settings','Network & internet','Adaptive connectivity'].forEach((s,i)=>pop(t,.4+i*.5,()=>{rr(-380,-48,760,96,24,CRM,8);tx(s,-340,14,40,INK)},540,460+i*125));if(t>q[1]-.5)kotak(t,q[1]-.5,540,940,860,140,W,()=>{tx('Auto-switch to mobile',-390,14,40,INK);tog(330,0,t<q[1]+1.2)});if(t>q[1]+1)tx('menu bisa beda tiap versi/merek',540,1150,40,DG,'center','Poppins',500)}],
-[TEAL,(t,q)=>{head(t,.2,['Beresin','WiFi-nya'],330,108,W);router(540,880,1,'ok',t);wifi(540,580,.8,W,3);verdict(t,1.8,['WiFi kuat, HP nggak','kabur ke data'],INK,1120)}]];
-const DG='#6B7590';

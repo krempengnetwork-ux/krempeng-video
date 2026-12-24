@@ -8885,5 +8885,22 @@
     ],
     "youtube": "GZaISlojOTk",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-14_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/645.mp4",
+    "title": "WiFi Tanpa Password Pasti Nggak Dienkripsi? Kenalan Sama Enhanced Open",
+    "description": "Enhanced Open (OWE, RFC 8110) mengenkripsi WiFi terbuka tanpa password: HP dan access point membuat kunci otomatis, jadi lalu lintas teracak bagi yang nguping. Tapi mode ini tidak mengautentikasi jaringan, jadi WiFi palsu dengan nama sama tetap bisa menipu. Di mode transisi, alat lama masuk ke jaringan terbuka biasa yang tidak dienkripsi.\n\nLo pernah lihat tulisan Enhanced Open atau OWE di HP atau router? Di mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#EnhancedOpen #OWE #WiFiPublik #KeamananWiFi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "enhanced open wifi",
+      "owe wifi",
+      "wifi tanpa password aman",
+      "wifi publik terenkripsi",
+      "opportunistic wireless encryption",
+      "owe transition mode"
+    ]
   }
 }

@@ -8230,5 +8230,21 @@
       "skor celah keamanan",
       "cve mana yang ditambal dulu"
     ]
+  },
+  "2027-02-07_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/610.mp4",
+    "title": "SMS Tilang Elektronik Minta Bayar Lewat Link? 2 Anggapan Keliru yang Bikin Rekening Bobol",
+    "description": "Pemberitahuan tilang elektronik (ETLE) resmi tidak dikirim lewat SMS, tetapi lewat pos dan media elektronik seperti WhatsApp atau email, lengkap dengan foto kendaraan dan nomor referensi. Link di SMS tilang palsu bisa meminta data kartu, dan ada juga yang menyelipkan file APK. Cek status tilang dengan mengetik sendiri alamat situs resmi kepolisian.\n\nLo atau keluarga pernah dapat SMS tilang kayak gini? Isinya nyuruh bayar ke mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TilangElektronik #ETLE #PenipuanSMS #AmanDigital",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "sms tilang elektronik palsu",
+      "penipuan etle",
+      "cek tilang elektronik resmi",
+      "link bayar denda tilang",
+      "file apk penipuan"
+    ]
   }
 }

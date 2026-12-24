@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **466 video**. Tekan judul untuk menonton.
+Total di jadwal: **467 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -732,3 +732,4 @@ Total di jadwal: **466 video**. Tekan judul untuk menonton.
 | 07.00 | [Kode OTP Pakai random di Python? Benih Sama, Angkanya Bisa Ditebak](https://www.youtube.com/watch?v=LUZXZ25adWc) |
 | 07.01 | [Cookie Login Dicuri Program Jahat? Chrome Ikat Sesi ke Chip TPM Laptop](https://www.youtube.com/watch?v=AMjVeDeLLu0) |
 | 07.02 | [CVSS vs EPSS: Skor Parah Belum Tentu Celah yang Paling Diincar](video/609.mp4) |
+| 07.03 | [SMS Tilang Elektronik Minta Bayar Lewat Link? 2 Anggapan Keliru yang Bikin Rekening Bobol](video/610.mp4) |

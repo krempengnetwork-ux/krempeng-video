@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **473 video**. Tekan judul untuk menonton.
+Total di jadwal: **474 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -744,3 +744,9 @@ Total di jadwal: **473 video**. Tekan judul untuk menonton.
 | 07.02 | [Microwave Bikin WiFi Putus? Cuma Jalur 2,4 GHz yang Biasanya Kena](https://www.youtube.com/watch?v=XSHH1CD5kiA) |
 | 07.03 | [Lokasi Perkiraan vs Lokasi Tepat di Android: Aturan Google Play Mulai 27 Januari 2027](https://www.youtube.com/watch?v=bG4hni4PukY) |
 | 07.04 | [Switch PoE 8 Port tapi Kamera Kelima Mati? Peta Jatah Watt dan Anggaran Total](https://www.youtube.com/watch?v=eCh2LVQbMts) |
+
+## Selasa, 09-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Kenapa Port 443 Disebut HTTPS? Daftar Nama Port Dibaca Pakai Python](video/617.mp4) |

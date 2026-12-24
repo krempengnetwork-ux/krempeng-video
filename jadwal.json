@@ -8358,5 +8358,21 @@
     ],
     "youtube": "eCh2LVQbMts",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-09_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/617.mp4",
+    "title": "Kenapa Port 443 Disebut HTTPS? Daftar Nama Port Dibaca Pakai Python",
+    "description": "Nama dan nomor port punya daftar resmi yang dikelola IANA: port sistem 0-1023, port pengguna 1024-49151, dan 49152-65535 untuk dipakai sementara. Salinannya ada di file /etc/services di Linux, dan modul socket Python bisa membacanya: https 443, ssh 22, port 53 bernama domain (DNS), dan 3389 bernama ms-wbt-server alias Remote Desktop. Nama port hanya kesepakatan, jadi tetap cek program yang memakainya.\n\nCoba tebak, port 25 nama resminya apa? Tulis jawaban lo sebelum nyari.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NomorPort #IANA #PythonSocket #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "daftar nomor port",
+      "etc services linux",
+      "getservbyname python",
+      "port 3389 remote desktop",
+      "port sistem dan port pengguna"
+    ]
   }
 }

@@ -9363,5 +9363,22 @@
     ],
     "youtube": "vwfbYPK9w0s",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-19_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/670.mp4",
+    "title": "Ganti DNS Bikin Download Ngebut? Ini yang Sebenarnya Diubah DNS",
+    "description": "DNS itu buku telepon internet: tugasnya menerjemahkan nama web jadi alamat IP, lalu browser meminta datanya langsung ke alamat itu. Jadi DNS cuma berpengaruh di awal saat mencari alamat, dan sering dipercepat cache di laptop atau provider. Kecepatan download tetap ditentukan jalur internet dan server tujuan.\n\nLo pernah ganti DNS karena internet terasa lemot? Yang terasa berubah apa, kecepatan download atau cuma waktu buka web pertama?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DNS #MitosInternet #InternetLemot #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ganti dns biar cepat",
+      "dns bikin internet cepat",
+      "fungsi dns",
+      "dns cache",
+      "dns lambat",
+      "kecepatan download dns"
+    ]
   }
 }

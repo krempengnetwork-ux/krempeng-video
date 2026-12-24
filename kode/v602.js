@@ -1,0 +1,7 @@
+const KA=['from ipaddress import *','n=[ip_network(f"192.168.{i}.0/24")','   for i in range(4)]','print(list(collapse_addresses(n)))'];
+const KB=['from ipaddress import *','n=[ip_network(f"192.168.{i}.0/24")','   for i in [0, 1, 2, 4]]','print(list(collapse_addresses(n)))'];
+const V=[[CRM,(t,q)=>{tx('4 cabang',80,300,96);router(540,560,.6,'ok',t);[0,1,2,3].forEach(i=>{const x=180+i*240;line(540,620,x,820,INK,8);house(x,900,.6,''+i);pill(t,.5+i*.25,x,1060,'.'+i+'.0/24',INK,W,200)});if(t>q[0]*.6)big(t,q[0]*.6,1250,'4 rute atau 1?',80,RED)}],
+[INK,(t,q)=>{tx('Diringkas Python',80,300,84,W);panelKode(t,.3,400,'ringkas.py',KA,[[.6,2],[q[0]*.7,3]],40,72);if(t>q[1])hasil(t,q[1],820,[["[IPv4Network('192.168.0.0/22')]",G,40]]);if(t>q[1]+1)big(t,q[1]+1,1150,'1 rute: /22',96,YEL)}],
+[INK,(t,q)=>{tx('Kalau bolong',80,300,92,W);panelKode(t,.3,400,'ringkas.py',KB,[[.4,2]],40,72);if(t>q[0]*.6)hasil(t,q[0]*.6,820,[["[IPv4Network('192.168.0.0/23'),",ORG,40],[" IPv4Network('192.168.2.0/24'),",ORG,40],[" IPv4Network('192.168.4.0/24')]",ORG,40]]);if(t>q[1])big(t,q[1],1260,'3 rute',96,RED)}],
+[SKY,(t,q)=>{tx('Peringkasan rute',80,300,84);tabel(t,440,['Tabel','sebelum','sesudah'],[[.6,'jumlah rute','4','1']],INK,GRN,140);pill(t,q[0]*.5,540,820,'route summarization',INK,YEL,600);card(t,q[0]*.75,1020,'CIDR (RFC 4632)','memang dirancang buat agregasi',TEAL)}],
+[TEAL,(t,q)=>{head(t,.2,['Rapi di depan,','hemat di belakang'],330,96,W);[0,1,2,3].forEach(i=>pill(t,.8+i*.3,180+i*240,820,'.'+i,W,INK,160));verdict(t,q[0]*.6,['Bagi alamat cabang','berurutan dari awal'],INK,1080)}]];

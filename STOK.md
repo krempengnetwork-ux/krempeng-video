@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **458 video**. Tekan judul untuk menonton.
+Total di jadwal: **459 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -714,3 +714,9 @@ Total di jadwal: **458 video**. Tekan judul untuk menonton.
 | 07.02 | [Kabel Fiber Kuning vs Oranye vs Aqua: Single Mode atau Multimode?](https://www.youtube.com/watch?v=DtEOVSetFbM) |
 | 07.03 | [AB dan BA Dijumlah Hasilnya Sama: CRC-32 Dicoba Pakai Python](https://www.youtube.com/watch?v=BPPFcBrQ8ck) |
 | 07.04 | [HTTP/2 Sudah Bebas Antrean? Satu Paket Hilang, Semua File Ikut Nunggu](https://www.youtube.com/watch?v=5ZvPsJt9G9o) |
+
+## Sabtu, 06-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Empat Rute Cabang Jadi Satu: Peringkasan Rute /22 Dicoba Pakai Python](video/602.mp4) |

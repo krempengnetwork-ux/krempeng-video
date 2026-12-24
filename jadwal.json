@@ -8088,5 +8088,21 @@
     ],
     "youtube": "5ZvPsJt9G9o",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-06_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/602.mp4",
+    "title": "Empat Rute Cabang Jadi Satu: Peringkasan Rute /22 Dicoba Pakai Python",
+    "description": "Empat jaringan cabang 192.168.0.0/24 sampai 192.168.3.0/24 bisa diringkas jadi satu rute 192.168.0.0/22 dengan collapse_addresses di Python. Kalau urutannya bolong, misalnya 0, 1, 2, lalu 4, hasilnya tiga rute. Peringkasan rute memendekkan tabel routing, dan karena itu alamat cabang sebaiknya dibagi berurutan sejak awal.\n\nAlamat jaringan cabang di kantor lo dibagi berurutan atau loncat-loncat? Kalau diringkas, jadi berapa rute?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RouteSummarization #RingkasRute #ipaddress #Routing",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "route summarization",
+      "peringkasan rute",
+      "collapse_addresses python",
+      "supernet /22",
+      "agregasi rute cidr"
+    ]
   }
 }

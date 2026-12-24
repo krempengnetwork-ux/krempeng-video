@@ -1,0 +1,6 @@
+const OPT=(t,a,y,h,s,sub,col,mk)=>pop(t,a,()=>{rr(-460,-90,920,180,36,W);disc(-370,0,52,col,0);tx(h,-370,20,56,W,'center');tx(s,-280,-2,60,INK);tx(sub,-280,48,32,TEAL,'left','Poppins',500);if(mk)mark(390,0,.7,mk)},540,y);
+const V=[[INK,(t,q)=>{pill(t,.2,220,250,'KUIS',YEL,INK,220);['FTP','FTPS','SFTP'].forEach((s,i)=>pop(t,.6+i*.5,()=>{rr(-140,-70,280,140,30,[GRY,ORG,TEAL][i]);tx(s,0,24,68,i?W:INK,'center')},220+i*320,620));if(t>q[1])balon(t,q[1],540,980,760,['Mana yang lewat SSH?'],W,INK,-1,56)}],
+[CRM,(t,q)=>{tx('Pilih satu',80,300,100);OPT(t,.3,560,'A','FTP','',GRY);OPT(t,1.6,790,'B','FTPS','',ORG);OPT(t,3,1020,'C','SFTP','',TEAL)}],
+[TEAL,(t,q)=>{tx('Jawaban: C',80,300,100,YEL);OPT(t,.3,540,'C','SFTP','bagian dari OpenSSH',TEAL,'v');if(t>q[1])pop(t,q[1],()=>{rr(-420,-150,840,300,30,'#0E1628',0);tx('jalur SSH terenkripsi',-380,-60,44,G);tx('login pakai kunci publik',-380,10,44,YEL);kunci(330,40,.45,false,YEL)},540,900)}],
+[INK,(t,q)=>{tx('Dua lainnya',80,300,100,W);OPT(t,.4,560,'B','FTPS','FTP + TLS (AUTH TLS)',ORG);OPT(t,q[1],800,'A','FTP','polos, tanpa enkripsi',GRY,'x')}],
+[YEL,(t,q)=>{head(t,.2,['Sudah ada SSH?','SFTP aja'],300,100);kunci(330,820,1,false,TEAL);kunci(750,820,1,false,ORG);if(t>q[1])verdict(t,q[1],['Huruf S-nya mirip,','gemboknya beda pabrik'],INK,1080)}]];

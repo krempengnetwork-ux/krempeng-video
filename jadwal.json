@@ -9439,5 +9439,22 @@
     ],
     "youtube": "elEGgbVpy-c",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-20_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/674.mp4",
+    "title": "Kuis FTP, FTPS, SFTP: Mana yang Jalan Lewat SSH?",
+    "description": "Tiga nama mirip, cara amannya beda. SFTP adalah bagian dari OpenSSH: semua operasi lewat jalur SSH terenkripsi dan bisa login pakai kunci publik. FTPS adalah FTP yang ditambah TLS lewat perintah AUTH TLS di port kontrol FTP biasa. FTP polos tidak dienkripsi. Kalau server sudah punya SSH, SFTP biasanya pilihan paling gampang.\n\nKirim file ke server atau hosting, lo biasanya pakai FTP, FTPS, atau SFTP? Aplikasinya apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SFTP #FTPS #TransferFile #KuisJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "beda ftp ftps sftp",
+      "sftp ssh",
+      "ftps auth tls",
+      "ftp tidak aman",
+      "kirim file ke server",
+      "openssh sftp"
+    ]
   }
 }

@@ -8902,5 +8902,22 @@
       "opportunistic wireless encryption",
       "owe transition mode"
     ]
+  },
+  "2027-02-14_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/646.mp4",
+    "title": "Colokan Pintar Tanpa Layar Nyambung WiFi? Peta Wi-Fi Easy Connect",
+    "description": "Wi-Fi Easy Connect (DPP) memungkinkan alat tanpa layar seperti colokan pintar tersambung WiFi dengan memindai kode QR-nya pakai HP sebagai pengatur. Kode QR memuat kunci publik alat, lalu HP mengirim akses jaringan khusus untuk alat itu tanpa mengetik password. Mendukung jaringan WPA2 dan WPA3 selama router dan HP mendukung.\n\nAlat pintar di rumah lo ada kode QR di badannya nggak? Masih disimpan kardusnya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WiFiEasyConnect #DPP #AlatPintar #SmartHome",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "wi-fi easy connect",
+      "dpp wifi",
+      "sambung wifi pakai qr code",
+      "colokan pintar wifi",
+      "onboarding iot",
+      "wpa3 easy connect"
+    ]
   }
 }

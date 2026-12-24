@@ -9496,5 +9496,22 @@
     ],
     "youtube": "oSbZGc73jXw",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-21_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/677.mp4",
+    "title": "Email Balik dengan Kode 5.1.1? Cara Baca Kode Gagal Kirim Email",
+    "description": "Balasan otomatis email gagal membawa kode tiga bagian: kelas, subjek, dan detail. Angka 4 di depan berarti gagal sementara dan mungkin berhasil nanti, angka 5 berarti gagal permanen. Kode 5.1.1 artinya kotak surat tujuan tidak ada, sering karena salah ketik alamat; 4.2.2 berarti kotak surat penuh, dan 5.7.1 berarti pengirim tidak diizinkan, misalnya kena penyaringan.\n\nEmail lo pernah balik dengan kode apa? Ternyata penyebabnya apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#EmailBounce #KodeSMTP #EmailGagalTerkirim #TipsKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "kode 5.1.1 email",
+      "email gagal terkirim",
+      "arti kode bounce email",
+      "550 5.1.1",
+      "5.7.1 email ditolak",
+      "mailbox full 4.2.2"
+    ]
   }
 }

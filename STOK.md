@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **533 video**. Tekan judul untuk menonton.
+Total di jadwal: **534 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -864,3 +864,9 @@ Total di jadwal: **533 video**. Tekan judul untuk menonton.
 | 07.02 | [Kuis FTP, FTPS, SFTP: Mana yang Jalan Lewat SSH?](https://www.youtube.com/watch?v=1aDVEz3DynU) |
 | 07.03 | [iSCSI vs SMB di NAS: Dibagi Jadi Disk atau Jadi Folder Bersama?](https://www.youtube.com/watch?v=DDJEOvVIMs8) |
 | 07.04 | [Matikan WiFi dari Control Center iPhone Berarti Mati Total? Belum Tentu](https://www.youtube.com/watch?v=oSbZGc73jXw) |
+
+## Minggu, 21-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Email Balik dengan Kode 5.1.1? Cara Baca Kode Gagal Kirim Email](video/677.mp4) |

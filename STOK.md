@@ -689,4 +689,4 @@ Total di jadwal: **444 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Scan Keamanan Bikin Cloud Tumbang: Kenapa Perubahan Harus Bertahap](video/587.mp4) |
+| 07.00 | [Scan Keamanan Bikin Cloud Tumbang: Kenapa Perubahan Harus Bertahap](https://www.youtube.com/watch?v=sQ6b2IBMkHg) |

@@ -9418,5 +9418,22 @@
       "akses ip publik dari lan",
       "masquerade hairpin"
     ]
+  },
+  "2027-02-20_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/673.mp4",
+    "title": "PXE Boot Itu Apa? Peta Instal Ulang Komputer Kantor Lewat Jaringan",
+    "description": "PXE adalah boot lewat jaringan: saat menyala, kartu jaringan meminta alamat ke DHCP, dan jawabannya ikut berisi alamat server boot serta nama file boot. Komputer lalu mengunduh file itu lewat TFTP atau HTTP (UEFI), memuat menu, kernel, dan installer, lalu mengambil sisa file instalasi dari server. Syaratnya boot jaringan aktif di BIOS atau UEFI, dan file boot keduanya berbeda.\n\nDi kantor atau lab lo, instal ulang komputer masih pakai flashdisk atau sudah lewat jaringan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PXEBoot #BootJaringan #DHCP #ITKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "pxe boot",
+      "boot lewat jaringan",
+      "pxe dhcp tftp",
+      "network boot uefi",
+      "instal ulang banyak komputer",
+      "next-server boot file"
+    ]
   }
 }

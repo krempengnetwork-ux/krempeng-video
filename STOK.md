@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **529 video**. Tekan judul untuk menonton.
+Total di jadwal: **530 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -860,3 +860,4 @@ Total di jadwal: **529 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [NAS Bisa Dibuka dari Luar, dari WiFi Rumah Gagal? Kenalan Hairpin NAT](video/672.mp4) |
+| 07.01 | [PXE Boot Itu Apa? Peta Instal Ulang Komputer Kantor Lewat Jaringan](video/673.mp4) |

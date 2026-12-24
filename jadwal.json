@@ -8733,5 +8733,22 @@
     ],
     "youtube": "pG-Q8V-UFAw",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-13_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/637.mp4",
+    "title": "Alamat IP Pakai Nol di Depan Bisa Nyasar? 192.168.010.1 Dicoba di Python",
+    "description": "Sebagian program lama membaca angka IP berawalan nol sebagai oktal (basis 8), jadi 010 dianggap 8. Di Python, socket.inet_aton mengubah 192.168.010.1 menjadi 192.168.8.1, sedangkan modul ipaddress menolaknya dengan ValueError karena sejak Python 3.9.5 nol di depan dianggap error. Tulis alamat IP tanpa nol di depan.\n\nPernah nulis IP dengan nol di depan biar rapi, misalnya 192.168.001.010? Hasilnya ke mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AlamatIP #Oktal #PythonIndonesia #ipaddress",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ip address nol di depan",
+      "192.168.010.1",
+      "ip oktal",
+      "inet_aton oktal",
+      "python ipaddress leading zero",
+      "salah tulis ip"
+    ]
   }
 }

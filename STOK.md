@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **493 video**. Tekan judul untuk menonton.
+Total di jadwal: **494 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -784,3 +784,9 @@ Total di jadwal: **493 video**. Tekan judul untuk menonton.
 | 07.02 | [NAS Rumah Kemarin Bisa Dibuka dari Luar, Hari Ini Gagal? Pasang DDNS](https://www.youtube.com/watch?v=do2LgW6wCIQ) |
 | 07.03 | [Kuis Sinyal WiFi: Sama-sama -65 dBm, Kok Satu Rumah Lancar Satu Lemot?](https://www.youtube.com/watch?v=EojAQgzvYds) |
 | 07.04 | [SNMP vs NetFlow: Jalur Kantor Penuh 95%, Siapa yang Makan Bandwidth?](https://www.youtube.com/watch?v=pG-Q8V-UFAw) |
+
+## Sabtu, 13-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Alamat IP Pakai Nol di Depan Bisa Nyasar? 192.168.010.1 Dicoba di Python](video/637.mp4) |

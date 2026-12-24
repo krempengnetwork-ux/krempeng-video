@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **523 video**. Tekan judul untuk menonton.
+Total di jadwal: **524 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -844,3 +844,9 @@ Total di jadwal: **523 video**. Tekan judul untuk menonton.
 | 07.02 | [Split-Brain DNS: Nama Web Sama, Alamat Beda di Dalam dan Luar Kantor](https://www.youtube.com/watch?v=A9Ga4mRq0lY) |
 | 07.03 | [WiFi Laptop Putus-putus? Bikin Laporan WLAN Bawaan Windows](https://www.youtube.com/watch?v=xuSELVan1Yw) |
 | 07.04 | [Matikan IPv6 Biar Internet Laptop Ngebut? Mitos yang Bisa Bikin Error](https://www.youtube.com/watch?v=hlXz4-qgxVw) |
+
+## Jumat, 19-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [SYN Cookie Itu Apa? Peta Server Tahan Banjir Jabat Tangan TCP Palsu](video/667.mp4) |

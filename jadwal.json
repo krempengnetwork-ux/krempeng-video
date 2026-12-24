@@ -9306,5 +9306,22 @@
     ],
     "youtube": "hlXz4-qgxVw",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-19_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/667.mp4",
+    "title": "SYN Cookie Itu Apa? Peta Server Tahan Banjir Jabat Tangan TCP Palsu",
+    "description": "Tiap koneksi TCP diawali jabat tangan SYN, SYN-ACK, ACK, dan biasanya server menyimpan catatan sambil menunggu langkah ketiga. Banjir SYN palsu bisa memenuhi antrean itu sampai tamu asli ditolak. SYN cookie membuat server tidak menyimpan catatan dulu: infonya diselipkan di nomor urut balasan, dan catatan baru dibuat saat ACK datang. Di Linux setelannya net.ipv4.tcp_syncookies, bawaan Ubuntu bernilai 1.\n\nServer Linux lo hasil sysctl -n net.ipv4.tcp_syncookies-nya berapa? 0, 1, atau 2?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SYNCookie #SYNFlood #ServerLinux #KeamananJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "syn cookie",
+      "syn flood",
+      "tcp_syncookies",
+      "jabat tangan tcp",
+      "three way handshake",
+      "sysctl linux keamanan"
+    ]
   }
 }

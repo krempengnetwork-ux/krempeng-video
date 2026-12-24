@@ -8750,5 +8750,22 @@
       "python ipaddress leading zero",
       "salah tulis ip"
     ]
+  },
+  "2027-02-13_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/638.mp4",
+    "title": "WireGuard Buat Pemula: Peta Kunci Publik dan Allowed IPs",
+    "description": "WireGuard adalah VPN yang membungkus paket IP lewat UDP, dipakai untuk masuk ke jaringan rumah atau kantor sendiri dari luar. Tiap perangkat punya kunci rahasia dan kunci publik; kunci publik ditukar dan jadi tanda pengenal. Tiap kunci dipasangkan dengan Allowed IPs, yang dipakai untuk memilih tujuan paket keluar dan menyaring paket masuk.\n\nLo pakai VPN buat masuk ke jaringan rumah atau kantor? Pernah gagal gara-gara kunci atau Allowed IPs?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WireGuard #VPNRumah #AllowedIPs #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "wireguard itu apa",
+      "wireguard allowed ips",
+      "wireguard kunci publik",
+      "vpn rumah wireguard",
+      "cryptokey routing",
+      "wireguard tidak connect"
+    ]
   }
 }

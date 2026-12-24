@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **454 video**. Tekan judul untuk menonton.
+Total di jadwal: **455 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -710,3 +710,4 @@ Total di jadwal: **454 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Isi Satu Frame Ethernet: Peta MAC, Type, Data, dan FCS dari Depan ke Belakang](https://www.youtube.com/watch?v=gl3146h1d_w) |
+| 07.01 | [Kuis Kelas IP: Alamat 10.x Itu Kelas A, Jadi Wajib Subnet /8?](video/598.mp4) |

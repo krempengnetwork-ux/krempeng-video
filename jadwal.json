@@ -8016,5 +8016,21 @@
     ],
     "youtube": "gl3146h1d_w",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-05_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/598.mp4",
+    "title": "Kuis Kelas IP: Alamat 10.x Itu Kelas A, Jadi Wajib Subnet /8?",
+    "description": "Alamat 10.x dulu disebut kelas A, tapi pembagian kelas A, B, dan C sudah lama diganti sistem tanpa kelas (CIDR). Panjang jaringan ditulis setelah garis miring dan harus ikut dibawa, jadi 10.1.2.0/24 dan 192.168.0.0/23 sama-sama sah.\n\nWaktu belajar subnet dulu, lo diajarin pakai kelas A, B, C atau langsung pakai garis miring? Mana yang lebih bikin paham?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#KelasIP #CIDR #SubnetMask #IPv4",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "kelas ip a b c",
+      "cidr tanpa kelas",
+      "subnet mask 10.0.0.0",
+      "classful vs classless",
+      "rfc 4632"
+    ]
   }
 }

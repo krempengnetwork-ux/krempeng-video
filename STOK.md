@@ -760,5 +760,5 @@ Total di jadwal: **481 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Izin Log Panggilan Buat Verifikasi Nomor? Aturan Google Play Berubah](https://www.youtube.com/watch?v=aJRZmQ7jCWA) |
-| 07.01 | [ss -tlnp di Linux: Cari Program yang Lagi Pegang Port di Server](video/623.mp4) |
+| 07.01 | [ss -tlnp di Linux: Cari Program yang Lagi Pegang Port di Server](https://www.youtube.com/watch?v=0fd8Jr0GusM) |
 | 07.02 | [Loss 50% di Hop Tengah Hasil mtr? Belum Tentu Jalurnya Rusak](video/624.mp4) |

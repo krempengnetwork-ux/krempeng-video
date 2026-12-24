@@ -729,4 +729,4 @@ Total di jadwal: **464 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Kode OTP Pakai random di Python? Benih Sama, Angkanya Bisa Ditebak](video/607.mp4) |
+| 07.00 | [Kode OTP Pakai random di Python? Benih Sama, Angkanya Bisa Ditebak](https://www.youtube.com/watch?v=LUZXZ25adWc) |

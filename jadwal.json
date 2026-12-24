@@ -8961,5 +8961,22 @@
     ],
     "youtube": "LrYTW74tH9o",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-15_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/649.mp4",
+    "title": "Email Ada Logo Merek dan Centang, Isinya Pasti Aman? Mitos Soal BIMI",
+    "description": "Logo merek di samping pengirim email berasal dari BIMI, yang mensyaratkan DMARC dengan kebijakan quarantine atau reject. Di Gmail, tanda centang muncul untuk pengirim yang diverifikasi dengan sertifikat VMC. Itu membuktikan email memang dari domain tersebut, tapi bukan jaminan isi dan link-nya aman, jadi tetap tolak permintaan OTP atau password dan cek alamat link.\n\nEmail dari merek apa yang lo lihat sudah pakai logo dan centang di Gmail?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#BIMI #CentangGmail #KeamananEmail #DMARC",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "bimi email",
+      "centang biru gmail",
+      "logo di email gmail",
+      "vmc certificate",
+      "email phishing logo",
+      "dmarc bimi"
+    ]
   }
 }

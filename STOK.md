@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **505 video**. Tekan judul untuk menonton.
+Total di jadwal: **506 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -811,3 +811,4 @@ Total di jadwal: **505 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Jam Alat Jaringan Bisa Mentok? Tahun 2036 dan 2038 Dicek Pakai Python](https://www.youtube.com/watch?v=0z6ZUIQKAzY) |
 | 07.01 | [Kartu GPS Lama Bikin Tanggal Mundur ke 2006? Penghitung Minggu 10 Bit](https://www.youtube.com/watch?v=LrYTW74tH9o) |
+| 07.02 | [Email Ada Logo Merek dan Centang, Isinya Pasti Aman? Mitos Soal BIMI](video/649.mp4) |

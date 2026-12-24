@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **450 video**. Tekan judul untuk menonton.
+Total di jadwal: **451 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -701,3 +701,4 @@ Total di jadwal: **450 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Tiap Subnet Pasti Buang 2 Alamat? Mitos /30 di Kabel Antar Router](https://www.youtube.com/watch?v=cnH8MzM6N8w) |
 | 07.01 | [Switch Tahu Printer Ada di Port Mana? Peta Cara Tabel MAC Diisi](https://www.youtube.com/watch?v=teHfnybEOFc) |
+| 07.02 | [Laptop Nggak Kelihatan di Jaringan Rumah? Cek Profil Public atau Private](video/594.mp4) |

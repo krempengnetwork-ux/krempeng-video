@@ -7944,5 +7944,21 @@
     ],
     "youtube": "teHfnybEOFc",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-04_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/594.mp4",
+    "title": "Laptop Nggak Kelihatan di Jaringan Rumah? Cek Profil Public atau Private",
+    "description": "WiFi baru di Windows 11 otomatis memakai profil Public: laptop disembunyikan dari perangkat lain dan berbagi file serta printer tidak jalan. Cek di Settings, Network and internet, Wi-Fi, Manage known networks, lalu Network profile type. Ganti ke Private hanya di jaringan yang dikenal dan dipercaya, dan biarkan Public di kafe atau hotel.\n\nLaptop lo di rumah sekarang pakai profil Public atau Private? Pernah gagal buka folder bersama gara-gara ini?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ProfilJaringan #Windows11 #BerbagiFile #JaringanRumah",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "network profile public private windows 11",
+      "laptop tidak terlihat di jaringan",
+      "file sharing windows 11",
+      "network discovery",
+      "ganti jaringan ke private"
+    ]
   }
 }

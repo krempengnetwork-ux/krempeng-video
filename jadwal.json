@@ -7818,5 +7818,21 @@
     ],
     "youtube": "xMupnFB0mDw",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-03_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/587.mp4",
+    "title": "Scan Keamanan Bikin Cloud Tumbang: Kenapa Perubahan Harus Bertahap",
+    "description": "Pertengahan Desember 2026, pemindaian keamanan internal memicu bug di agen server Azure dan penyimpanan cloud tumbang belasan jam di beberapa wilayah. Pelajarannya: perubahan besar dijalankan bertahap, mulai dari sebagian kecil server, supaya kesalahan cepat ketahuan dan bisa direm.\n\nKalau lo ngubah setelan di banyak switch atau router, biasanya langsung semua atau dicoba satu dulu?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RilisBertahap #CloudOutage #ChangeManagement #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "azure outage desember 2026",
+      "rilis bertahap",
+      "canary deployment",
+      "perubahan jaringan aman",
+      "host agent azure"
+    ]
   }
 }

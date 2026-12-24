@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **443 video**. Tekan judul untuk menonton.
+Total di jadwal: **444 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -684,3 +684,9 @@ Total di jadwal: **443 video**. Tekan judul untuk menonton.
 | 07.02 | [Mau Cast dari HP ke TV tapi Nama TV Nggak Muncul? Cek 3 Hal di Jaringan Rumah](https://www.youtube.com/watch?v=i0bIhaSA78o) |
 | 07.03 | [Kuis Bandwidth: Kirim 10 TB Lewat Internet 100 Mbps atau Bawa Harddisk Pakai Kurir?](https://www.youtube.com/watch?v=ZgbdtPWVdXc) |
 | 07.04 | [Login Pakai Akun Lain di Aplikasi Baru: Peta OAuth Kenapa Password Lo Nggak Dikirim](https://www.youtube.com/watch?v=xMupnFB0mDw) |
+
+## Rabu, 03-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Scan Keamanan Bikin Cloud Tumbang: Kenapa Perubahan Harus Bertahap](video/587.mp4) |

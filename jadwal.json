@@ -8505,5 +8505,22 @@
     ],
     "youtube": "k13RKkQdleA",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-10_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/625.mp4",
+    "title": "Kuis IPv6: Router Dapat /56 dari Provider, Bisa Bikin Berapa Jaringan?",
+    "description": "Awalan IPv6 /56 dari provider bisa dibagi menjadi 256 jaringan /64, karena dari 56 ke 64 ada sisa 8 bit dan 2 pangkat 8 sama dengan 256. Hasilnya dicek dengan modul ipaddress di Python. Dengan begitu WiFi utama, WiFi tamu, dan alat pintar bisa dipisah, masing-masing tetap /64 supaya SLAAC jalan.\n\nRouter lo dapat awalan IPv6 berapa dari provider: /56, /60, atau cuma /64?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PrefixDelegation #IPv6 #SubnetIPv6 #KuisJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ipv6 /56 berapa jaringan",
+      "prefix delegation ipv6",
+      "subnet ipv6 /64",
+      "ipv6 rumah",
+      "dhcpv6-pd",
+      "python ipaddress ipv6"
+    ]
   }
 }

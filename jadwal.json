@@ -8847,5 +8847,22 @@
     ],
     "youtube": "f8iZHznDgfg",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-14_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/643.mp4",
+    "title": "Menu PMF di Router: Pilih Mati, Opsional, atau Wajib?",
+    "description": "PMF (Protected Management Frames, 802.11w) melindungi pesan pengatur WiFi seperti perintah putus sambungan (deauthentication dan disassociation) supaya tidak bisa dipalsukan. Mode Mati tidak melindungi, Opsional melindungi alat yang mendukung sambil tetap menerima alat lama, Wajib menolak alat yang tidak mendukung. WPA3 selalu memakai PMF.\n\nRouter lo punya menu PMF atau 802.11w? Sekarang disetel apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PMF #80211w #KeamananWiFi #SetelanRouter",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "pmf wifi",
+      "protected management frames",
+      "802.11w router",
+      "pmf opsional atau wajib",
+      "wpa3 pmf",
+      "management frame protection"
+    ]
   }
 }

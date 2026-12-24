@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **499 video**. Tekan judul untuk menonton.
+Total di jadwal: **500 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -800,3 +800,4 @@ Total di jadwal: **499 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Header HTTP Itu Apa? Diintip Pakai Python, Browser Kirim 13 Catatan](https://www.youtube.com/watch?v=f8iZHznDgfg) |
+| 07.01 | [Menu PMF di Router: Pilih Mati, Opsional, atau Wajib?](video/643.mp4) |

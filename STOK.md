@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **446 video**. Tekan judul untuk menonton.
+Total di jadwal: **447 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -692,3 +692,4 @@ Total di jadwal: **446 video**. Tekan judul untuk menonton.
 | 07.00 | [Scan Keamanan Bikin Cloud Tumbang: Kenapa Perubahan Harus Bertahap](https://www.youtube.com/watch?v=sQ6b2IBMkHg) |
 | 07.01 | [Kuis TTL di Balasan Ping: Angka 117 Artinya Lewat Berapa Router?](https://www.youtube.com/watch?v=HxZwUOUZhvY) |
 | 07.02 | [Alamat Web Kembar tapi Beda Tujuan: Huruf Sirilik Ketahuan Pakai Python](https://www.youtube.com/watch?v=MZlLETHUm8s) |
+| 07.03 | [Request Timed Out vs Destination Host Unreachable: Beda Arti Ping Gagal](video/590.mp4) |

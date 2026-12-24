@@ -7872,5 +7872,21 @@
     ],
     "youtube": "MZlLETHUm8s",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-03_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/590.mp4",
+    "title": "Request Timed Out vs Destination Host Unreachable: Beda Arti Ping Gagal",
+    "description": "Request timed out artinya tidak ada balasan sama sekali sampai batas waktu, bisa karena alat mati, paket hilang, atau firewall yang diam. Destination host unreachable artinya ada yang menjawab bahwa jalan ke tujuan tidak ketemu, dan alamat di depan pesannya menunjukkan siapa yang melapor.\n\nWaktu ping lo gagal, pesan mana yang lebih sering muncul: timed out atau unreachable? Waktu itu ternyata penyebabnya apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RequestTimedOut #HostUnreachable #ICMP #TroubleshootingJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "request timed out artinya",
+      "destination host unreachable",
+      "ping gagal",
+      "arti pesan ping",
+      "icmp unreachable"
+    ]
   }
 }

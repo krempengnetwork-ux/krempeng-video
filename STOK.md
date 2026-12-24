@@ -699,4 +699,4 @@ Total di jadwal: **449 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Tiap Subnet Pasti Buang 2 Alamat? Mitos /30 di Kabel Antar Router](video/592.mp4) |
+| 07.00 | [Tiap Subnet Pasti Buang 2 Alamat? Mitos /30 di Kabel Antar Router](https://www.youtube.com/watch?v=cnH8MzM6N8w) |

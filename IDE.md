@@ -354,3 +354,9 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Sudah dibuat juga: MAC acak bit lokal Python (632), OCSP vs CRL (633), DDNS (634), kuis SNR (635), SNMP vs NetFlow (636), IP nol di depan dibaca oktal (637), peta WireGuard (638), mitos Windows Server 2016 (639), kuis 700 MHz vs 2,6 GHz (640), SMB1 di Windows 11 (641).
 - Sudah dibuat juga: header HTTP diintip Python vs Chromium (642), menu PMF (643), kuis grafik SNMP 5 menit vs lonjakan 30 detik (644). Slot 2027-02-14 07.03 dan 07.04 masih kosong: isi dengan bentuk mitos/peta/kasus.
 - Ide belum dibuat (cek deskripsi dulu): Windows 10 LTSC 2021 habis update 12 Jan 2027; NTLM dimatikan (cek Microsoft); deteksi penipuan AI OJK (hati-hati dobel kloning suara 12-21).
+
+## V. Catatan 25-12-2026 dini hari
+- Sudah dibuat: mitos Enhanced Open/OWE (645), peta Wi-Fi Easy Connect (646), jam 2036/2038 Python (647), kasus GPS week rollover 10 bit (648), mitos BIMI/centang Gmail (649), redirect 301 vs 302 (650), kuis LLDP (651), peta SMS Retriever (652), MAC acak persisten vs non-persisten (653), kasus prefix IPv6 berganti RIPE-690 (654), mitos TLS 1.0 (655).
+- Slot 2027-02-16 07.04 masih kosong. JANGAN isi dengan topik jam/waktu (15-02 sudah dua video soal waktu).
+- Ide belum dibuat (sumber sudah dicek): Roughtime RFC 10049 (Okt 2026, Experimental): jam kasar yang bisa dibuktikan, nonce, minimal tiga server berantai (rfc-editor.org/rfc/rfc10049.html); taruh jauh dari video waktu lain.
+- Catatan: batas 100 pencarian dan pembukaan halaman per sesi habis di sesi ini sekitar 02.30 WIB.

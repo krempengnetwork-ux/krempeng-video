@@ -8052,5 +8052,21 @@
     ],
     "youtube": "DtEOVSetFbM",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-05_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/600.mp4",
+    "title": "AB dan BA Dijumlah Hasilnya Sama: CRC-32 Dicoba Pakai Python",
+    "description": "Menjumlahkan bait data tidak bisa mendeteksi urutan yang tertukar: AB dan BA sama-sama 131. CRC 32 bit ikut menghitung posisi, jadi hasil zlib.crc32 untuk AB dan BA beda jauh. Ekor frame Ethernet (FCS) juga memakai CRC-32, tapi CRC hanya pendeteksi kerusakan, bukan pengaman.\n\nSelain di frame Ethernet, lo pernah lihat angka CRC di mana? File ZIP, harddisk, atau statistik error di switch?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CRC32 #DeteksiError #Python #FrameEthernet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "crc32 python zlib",
+      "crc vs checksum",
+      "fcs ethernet crc",
+      "deteksi error data",
+      "cyclic redundancy check"
+    ]
   }
 }

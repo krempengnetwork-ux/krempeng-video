@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **512 video**. Tekan judul untuk menonton.
+Total di jadwal: **513 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -823,3 +823,4 @@ Total di jadwal: **512 video**. Tekan judul untuk menonton.
 | 07.01 | [MAC Acak Android Persisten vs Non-Persisten: Tetap atau Ganti Terus?](https://www.youtube.com/watch?v=cJO6ZvXUQs4) |
 | 07.02 | [Modem Restart, Alamat IPv6 Semua Alat Ganti? Kasus Awalan Nggak Tetap](video/654.mp4) |
 | 07.03 | [Printer Lama Masih Pakai TLS 1.0, Tetap Aman Kan? Mitos Enkripsi Usang](video/655.mp4) |
+| 07.04 | [Gagal Konek, Coba Ulang Tiap Detik? Exponential Backoff dan Jitter](video/656.mp4) |

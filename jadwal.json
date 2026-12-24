@@ -9090,5 +9090,23 @@
       "microsoft tls deprecation",
       "aplikasi gagal koneksi tls"
     ]
+  },
+  "2027-02-16_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/656.mp4",
+    "title": "Gagal Konek, Coba Ulang Tiap Detik? Exponential Backoff dan Jitter",
+    "description": "Kalau ribuan aplikasi mencoba ulang di detik yang sama, server yang baru pulih bisa tumbang lagi. Solusinya exponential backoff: jarak tunggu dibikin makin lama (1, 2, 4, 8 detik) dengan batas atas, lalu diacak alias jitter, dan jumlah percobaan dibatasi. Di video ini kodenya dijalankan pakai Python.\n\nAplikasi atau skrip lo kalau gagal konek nyoba lagi berapa kali, dan jedanya berapa lama?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ExponentialBackoff #Jitter #PythonJaringan #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "exponential backoff",
+      "jitter retry",
+      "retry python",
+      "coba ulang koneksi",
+      "thundering herd",
+      "retry storm",
+      "random uniform python"
+    ]
   }
 }

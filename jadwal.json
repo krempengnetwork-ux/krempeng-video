@@ -9515,5 +9515,22 @@
     ],
     "youtube": "IF1XXM2i0Ys",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-21_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/678.mp4",
+    "title": "Certificate Pinning Itu Apa? Peta Aplikasi yang Cuma Percaya Satu Kunci",
+    "description": "Biasanya aplikasi menerima sertifikat web yang ditandatangani lembaga sertifikat terpercaya di HP. Certificate pinning membuatnya lebih ketat: aplikasi menyimpan hash kunci publik server, dan rantai sertifikat hanya sah kalau berisi salah satu kunci itu, sehingga sertifikat lain yang sah pun bisa ditolak. Risikonya, kalau server ganti kunci tanpa kunci cadangan, aplikasi harus diupdate dulu; dokumentasi Android menyarankan selalu menyertakan kunci cadangan.\n\nPernah ada aplikasi yang jalan di data seluler tapi gagal di WiFi kantor atau kampus? Aplikasi apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CertificatePinning #KeamananAplikasi #AndroidDev #HTTPS",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "certificate pinning",
+      "ssl pinning",
+      "pin-set android",
+      "network security config",
+      "aplikasi gagal di wifi kantor",
+      "kunci publik sertifikat"
+    ]
   }
 }

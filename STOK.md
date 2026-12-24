@@ -693,4 +693,4 @@ Total di jadwal: **448 video**. Tekan judul untuk menonton.
 | 07.01 | [Kuis TTL di Balasan Ping: Angka 117 Artinya Lewat Berapa Router?](https://www.youtube.com/watch?v=HxZwUOUZhvY) |
 | 07.02 | [Alamat Web Kembar tapi Beda Tujuan: Huruf Sirilik Ketahuan Pakai Python](https://www.youtube.com/watch?v=MZlLETHUm8s) |
 | 07.03 | [Request Timed Out vs Destination Host Unreachable: Beda Arti Ping Gagal](https://www.youtube.com/watch?v=JAMrA7O00TY) |
-| 07.04 | [Peta Jam NTP: Dari Jam Atom Sampai Jam Laptop Lo, Stratum 0 Sampai 16](video/591.mp4) |
+| 07.04 | [Peta Jam NTP: Dari Jam Atom Sampai Jam Laptop Lo, Stratum 0 Sampai 16](https://www.youtube.com/watch?v=fwUT5GrTFzw) |

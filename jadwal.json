@@ -8250,5 +8250,21 @@
     ],
     "youtube": "h_mPsnN97Bg",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-07_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/611.mp4",
+    "title": "Kuis WPA3: Salaman WiFi Direkam Orang, Password Bisa Ditebak Semalaman?",
+    "description": "Di WPA2-Personal, rekaman salaman saat HP tersambung bisa dipakai untuk mencocokkan tebakan password secara offline. WPA3-Personal memakai SAE, jadi tiap tebakan harus dicoba langsung ke router. Mode campuran WPA2/WPA3 memakai password yang sama sehingga celah lama tetap ada, dan password pendek tetap berisiko.\n\nRouter lo sekarang pakai WPA2, WPA3, atau mode campuran? Coba cek di halaman admin, lalu tulis hasilnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#WPA3 #SAE #KeamananWiFi #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "wpa3 sae",
+      "wpa2 vs wpa3 tebak password",
+      "mode campuran wpa2 wpa3",
+      "transition mode wpa3",
+      "keamanan wifi rumah"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **511 video**. Tekan judul untuk menonton.
+Total di jadwal: **512 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -822,3 +822,4 @@ Total di jadwal: **511 video**. Tekan judul untuk menonton.
 | 07.00 | [Kode OTP Terisi Sendiri, Aplikasi Baca Semua SMS? Peta SMS Retriever](https://www.youtube.com/watch?v=CZ8C7lOKlDY) |
 | 07.01 | [MAC Acak Android Persisten vs Non-Persisten: Tetap atau Ganti Terus?](https://www.youtube.com/watch?v=cJO6ZvXUQs4) |
 | 07.02 | [Modem Restart, Alamat IPv6 Semua Alat Ganti? Kasus Awalan Nggak Tetap](video/654.mp4) |
+| 07.03 | [Printer Lama Masih Pakai TLS 1.0, Tetap Aman Kan? Mitos Enkripsi Usang](video/655.mp4) |

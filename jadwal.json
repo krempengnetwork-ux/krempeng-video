@@ -9073,5 +9073,22 @@
       "ripe-690",
       "akses nas ipv6 dari luar"
     ]
+  },
+  "2027-02-16_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/655.mp4",
+    "title": "Printer Lama Masih Pakai TLS 1.0, Tetap Aman Kan? Mitos Enkripsi Usang",
+    "description": "TLS 1.0 dan 1.1 sudah dipensiunkan: Microsoft mematikannya di produk Microsoft 365 serta WinHTTP dan WinINet, dan di Windows 11 versi uji coba sejak 2024 keduanya mati dari awal, dengan dukungan yang bisa dihapus total nanti. Kalau aplikasi gagal tersambung, cari versi baru yang mendukung TLS 1.2 atau 1.3, dan cek firmware alat lama. Menyalakan lagi lewat registry hanya jalan terakhir.\n\nAda alat atau aplikasi di kantor lo yang masih nyangkut di TLS lama? Apa itu?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TLS10 #EnkripsiUsang #Windows11 #KeamananKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "tls 1.0 tidak aman",
+      "tls 1.1 dimatikan",
+      "tls 1.0 printer lama",
+      "tls 1.2 1.3",
+      "microsoft tls deprecation",
+      "aplikasi gagal koneksi tls"
+    ]
   }
 }

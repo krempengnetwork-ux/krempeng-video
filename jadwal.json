@@ -8467,5 +8467,22 @@
     ],
     "youtube": "aJRZmQ7jCWA",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-10_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/623.mp4",
+    "title": "ss -tlnp di Linux: Cari Program yang Lagi Pegang Port di Server",
+    "description": "Perintah ss -tlnp di Linux menampilkan port TCP yang sedang menunggu sambungan beserta program dan nomor prosesnya. t berarti TCP, l hanya yang listening, n menampilkan angka port, p menampilkan program. Kalau kolom program kosong, port itu biasanya milik pengguna lain, jadi ulangi dengan sudo.\n\nWaktu lo jalanin ss -tlnp di server sendiri, port apa yang paling bikin lo kaget?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ss #LinuxServer #PortTerbuka #BelajarLinux",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ss -tlnp",
+      "cek port terbuka linux",
+      "program yang memakai port linux",
+      "pengganti netstat",
+      "listening port linux",
+      "ss command"
+    ]
   }
 }

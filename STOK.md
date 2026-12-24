@@ -741,5 +741,5 @@ Total di jadwal: **472 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [tcpdump Buat Pemula: Baca Tanda S, S., P, F, dan R di Laptop Sendiri](https://www.youtube.com/watch?v=tS8ipJ10TYM) |
 | 07.01 | [NAS Ditolak Windows 11 24H2 dengan Pesan Signature Is Invalid? Nyalakan SMB Signing](https://www.youtube.com/watch?v=S5SaBx3nEE4) |
-| 07.02 | [Microwave Bikin WiFi Putus? Cuma Jalur 2,4 GHz yang Biasanya Kena](video/614.mp4) |
+| 07.02 | [Microwave Bikin WiFi Putus? Cuma Jalur 2,4 GHz yang Biasanya Kena](https://www.youtube.com/watch?v=XSHH1CD5kiA) |
 | 07.03 | [Lokasi Perkiraan vs Lokasi Tepat di Android: Aturan Google Play Mulai 27 Januari 2027](video/615.mp4) |

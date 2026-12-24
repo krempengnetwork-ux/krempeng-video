@@ -8302,5 +8302,21 @@
       "0xc000a000 nas",
       "folder berbagi nas ditolak"
     ]
+  },
+  "2027-02-08_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/614.mp4",
+    "title": "Microwave Bikin WiFi Putus? Cuma Jalur 2,4 GHz yang Biasanya Kena",
+    "description": "Microwave bekerja di sekitar 2,45 GHz dan sebagian kecil gelombangnya bisa lolos keluar, jadi yang biasanya terganggu hanya WiFi 2,4 GHz saat microwave menyala. WiFi 5 GHz dan 6 GHz biasanya aman. Cukup sambungkan HP ke 5 GHz atau beri jarak beberapa meter; kalau internet mati total tiap microwave nyala, minta microwave dicek.\n\nDi rumah lo, microwave sama router jaraknya berapa langkah? Pernah ngerasa WiFi lemot pas lagi manasin makanan?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Microwave #WiFi24GHz #GangguanWiFi #TipsWiFi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "microwave ganggu wifi",
+      "wifi putus saat microwave nyala",
+      "2.4 ghz vs 5 ghz microwave",
+      "interferensi wifi rumah",
+      "video call patah microwave"
+    ]
   }
 }

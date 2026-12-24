@@ -9173,5 +9173,22 @@
     ],
     "youtube": "zADfsuFqRwo",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-17_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/660.mp4",
+    "title": "Ubah Setelan Router Kantor Langsung, atau Uji Dulu di Containerlab?",
+    "description": "Mengubah setelan router langsung di jaringan asli memang cepat, tapi satu baris salah bisa memutus semua cabang. Cara kedua: bikin kembaran jaringan di laptop pakai containerlab, router virtual jalan sebagai container dan disusun dari satu file YAML berisi nama lab, daftar alat, dan kabelnya. Kalau rusak, lab tinggal dihapus lalu dibuat ulang.\n\nLo pernah ngetes setelan jaringan di lab dulu, atau biasanya langsung di alat asli?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Containerlab #LabJaringan #NetworkAutomation #UjiSetelan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "containerlab",
+      "lab jaringan virtual",
+      "uji konfigurasi router",
+      "digital twin jaringan",
+      "clab yml",
+      "router virtual container"
+    ]
   }
 }

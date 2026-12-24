@@ -7854,5 +7854,21 @@
     ],
     "youtube": "HxZwUOUZhvY",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-03_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/589.mp4",
+    "title": "Alamat Web Kembar tapi Beda Tujuan: Huruf Sirilik Ketahuan Pakai Python",
+    "description": "Satu huruf o di alamat web bisa diganti huruf o Sirilik yang bentuknya sama persis. Python membuktikan dua alamat itu beda dan menunjukkan nama aslinya dalam bentuk punycode berawalan xn--. Chrome biasanya menampilkan punycode kalau satu nama mencampur huruf Latin dengan Sirilik atau Yunani.\n\nPernah lihat alamat web berawalan xn-- di browser atau di link yang dikirim ke lo? Ceritain di komentar.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Punycode #DomainPalsu #Phishing #Python",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "punycode xn--",
+      "domain huruf mirip",
+      "homograph attack",
+      "idn chrome",
+      "cek link palsu"
+    ]
   }
 }

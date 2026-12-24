@@ -8695,5 +8695,22 @@
     ],
     "youtube": "do2LgW6wCIQ",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-12_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/635.mp4",
+    "title": "Kuis Sinyal WiFi: Sama-sama -65 dBm, Kok Satu Rumah Lancar Satu Lemot?",
+    "description": "Kuat sinyal saja belum cukup; yang menentukan adalah SNR, selisih antara sinyal dan derau (noise floor). Sinyal -65 dBm dengan derau -90 dBm memberi SNR 25 dB, sedangkan dengan derau -80 dBm hanya 15 dB. Patokan umum dari panduan Cisco Meraki: minimal 20 dB untuk data dan 25 dB untuk aplikasi suara.\n\nAplikasi analisa WiFi di HP lo menampilkan angka derau nggak? Berapa SNR di kamar lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SNR #NoiseFloor #SinyalWiFi #KuisJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "snr wifi",
+      "signal to noise ratio wifi",
+      "noise floor dbm",
+      "sinyal wifi kuat tapi lemot",
+      "berapa snr yang bagus",
+      "dbm wifi"
+    ]
   }
 }

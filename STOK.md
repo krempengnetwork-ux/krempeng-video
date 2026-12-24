@@ -709,4 +709,4 @@ Total di jadwal: **454 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Isi Satu Frame Ethernet: Peta MAC, Type, Data, dan FCS dari Depan ke Belakang](video/597.mp4) |
+| 07.00 | [Isi Satu Frame Ethernet: Peta MAC, Type, Data, dan FCS dari Depan ke Belakang](https://www.youtube.com/watch?v=gl3146h1d_w) |

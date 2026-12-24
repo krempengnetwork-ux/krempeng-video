@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **444 video**. Tekan judul untuk menonton.
+Total di jadwal: **445 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -690,3 +690,4 @@ Total di jadwal: **444 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Scan Keamanan Bikin Cloud Tumbang: Kenapa Perubahan Harus Bertahap](https://www.youtube.com/watch?v=sQ6b2IBMkHg) |
+| 07.01 | [Kuis TTL di Balasan Ping: Angka 117 Artinya Lewat Berapa Router?](video/588.mp4) |

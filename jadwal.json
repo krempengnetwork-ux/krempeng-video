@@ -7836,5 +7836,21 @@
     ],
     "youtube": "sQ6b2IBMkHg",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-03_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/588.mp4",
+    "title": "Kuis TTL di Balasan Ping: Angka 117 Artinya Lewat Berapa Router?",
+    "description": "TTL di balasan ping adalah jatah lompatan yang berkurang satu tiap lewat router. Windows biasanya mulai dari 128, Linux dan Mac dari 64, jadi TTL 117 kemungkinan berarti sekitar 11 router. Tapi ini cuma perkiraan, bukan kepastian.\n\nCoba ping web favorit lo, TTL-nya keluar angka berapa? Tulis di komentar dan tebak sendiri jumlah routernya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TTL #PerintahPing #Router #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ttl ping artinya",
+      "ttl 128 windows",
+      "ttl 64 linux",
+      "menghitung hop ping",
+      "time to live"
+    ]
   }
 }

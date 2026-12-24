@@ -8124,5 +8124,21 @@
     ],
     "youtube": "v2ocFimqT9o",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-06_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/604.mp4",
+    "title": "NETCONF, RESTCONF, dan YANG: Peta Cara Skrip Ngobrol dengan Router",
+    "description": "Tampilan CLI dibuat buat manusia, bukan buat otomasi. YANG adalah model data yang menetapkan bentuk setelan, NETCONF mengirim perintah XML lewat sambungan aman dan bisa mengunci setelan, sedangkan RESTCONF memberi pintu berbasis HTTP dengan JSON atau XML ke data yang sama. RESTCONF bukan pengganti NETCONF.\n\nLo lebih nyaman ngatur router lewat CLI atau sudah pernah coba RESTCONF pakai JSON? Ceritain alat yang lo pakai.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NETCONF #RESTCONF #YANGModel #OtomasiJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "netconf restconf yang",
+      "model data yang",
+      "otomasi jaringan",
+      "netconf xml",
+      "restconf json"
+    ]
   }
 }

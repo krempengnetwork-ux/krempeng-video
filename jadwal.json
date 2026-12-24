@@ -8376,5 +8376,21 @@
     ],
     "youtube": "oqdqPeckhDA",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-09_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/618.mp4",
+    "title": "Password WiFi Baru Diganti, Satu HP Gagal Tersambung Terus? Lupakan Jaringannya Dulu",
+    "description": "Setelah password WiFi diganti, HP bisa terus mencoba password lama yang tersimpan sehingga gagal tersambung. Lupakan jaringan itu (di Pixel: Setelan, Jaringan dan internet, Internet, Jaringan tersimpan, Lupakan), lalu sambungkan lagi dengan password baru dan perhatikan huruf besar-kecil. Kalau masih gagal, matikan-nyalakan WiFi, pastikan jam HP otomatis, baru restart HP atau router.\n\nDi HP lo, menu buat melupakan jaringan WiFi namanya apa? Tulis merek HP lo juga.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LupakanJaringan #WiFiGagalTersambung #TipsHP #WiFiRumah",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "hp gagal tersambung wifi setelah ganti password",
+      "lupakan jaringan wifi android",
+      "jaringan tersimpan wifi",
+      "wifi saved tapi tidak tersambung",
+      "cara sambung ulang wifi"
+    ]
   }
 }

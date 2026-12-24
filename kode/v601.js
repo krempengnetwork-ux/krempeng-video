@@ -1,0 +1,7 @@
+const COL=[SKY,YEL,PNK];
+function jalur(t,y,stop,lostAt){rr(80,y-70,920,140,70,W,10);for(let i=0;i<9;i++){const k=i%3;let x=140+((t*160+i*110)%880);if(stop!=null&&t>stop)x=Math.min(x,140+((stop*160+i*110)%880));if(lostAt!=null&&i==4&&t>lostAt){pkt(x,y+90+(t-lostAt)*60,RED,0,Math.max(0,1-(t-lostAt)));continue}if(x<980)pkt(x,y,COL[k])}}
+const V=[[LIL,(t,q)=>{tx('HTTP/2 =',80,300,96);tx('tanpa antre?',80,410,96,RED);jalur(t,700,null,null);tx('satu jalur, selang-seling',540,860,48,INK,'center');if(t>q[0]*.7)big(t,q[0]*.7,1080,'separuh benar',90,RED)}],
+[ORG,(t,q)=>{pill(t,.1,220,260,'MITOS',INK,W,260);tx('File lain aman',80,420,84);jalur(t,720,null,null);mark(540,1000,1,'x')}],
+[GRN,(t,q)=>{pill(t,.1,220,260,'FAKTA',INK,W,260);tx('1 hilang, semua',80,420,84,W);tx('nunggu',80,520,84,INK);jalur(t,780,1.2,1);if(t>1.6)pill(t,1.6,540,1000,'kirim ulang\u2026',INK,YEL,380);if(t>q[1])kotak(t,q[1],540,1220,880,150,W,()=>tx('head-of-line blocking',0,18,56,INK,'center',MONO))}],
+[SKY,(t,q)=>{tx('HTTP/3 (QUIC)',80,300,96);[0,1,2].forEach(i=>{const y=560+i*200;rr(80,y-60,920,120,60,W,10);const s=i==1&&t>1;for(let j=0;j<3;j++){const x=s?300+j*110:140+((t*160+j*300)%840);pkt(x,y,i==1&&s&&j==2?RED:COL[i])}});pill(t,q[0]*.6,540,1200,'yang kena cuma 1 aliran',INK,W,600)}],
+[TEAL,(t,q)=>{head(t,.2,['Rapi belum tentu','tahan bocor'],330,96,W);tabel(t,600,['Paket hilang','HTTP/1.1','HTTP/2'],[[.8,'banyak','bisa unggul','ketahan']],TEAL,RED,130);verdict(t,q[1],['Satu jalur rapi, belum','tentu tahan bocor'],INK,1120)}]];

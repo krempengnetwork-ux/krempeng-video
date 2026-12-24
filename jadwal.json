@@ -8070,5 +8070,21 @@
     ],
     "youtube": "BPPFcBrQ8ck",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-05_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/601.mp4",
+    "title": "HTTP/2 Sudah Bebas Antrean? Satu Paket Hilang, Semua File Ikut Nunggu",
+    "description": "HTTP/2 mengirim banyak file selang-seling lewat satu sambungan TCP, jadi antrean di level HTTP berkurang. Tapi kalau satu paket TCP hilang, semua aliran ikut tertahan sampai paket itu dikirim ulang: inilah head-of-line blocking. HTTP/3 memakai QUIC dengan pemulihan per aliran, sehingga paket hilang hanya menahan aliran yang kena.\n\nWeb yang sering lo buka sudah pakai h2 atau h3? Coba cek kolom Protocol di tab Network browser dan tulis hasilnya.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HeadOfLineBlocking #HTTP2 #QUIC #CaraKerjaWeb",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "head of line blocking",
+      "http2 vs http3 packet loss",
+      "quic per stream",
+      "tcp paket hilang",
+      "multiplexing http2"
+    ]
   }
 }

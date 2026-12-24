@@ -8340,5 +8340,21 @@
     ],
     "youtube": "bG4hni4PukY",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-08_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/616.mp4",
+    "title": "Switch PoE 8 Port tapi Kamera Kelima Mati? Peta Jatah Watt dan Anggaran Total",
+    "description": "Tiap switch PoE punya dua batas: jatah per port (PoE biasa sampai 15,4 watt dari switch, sebagian hilang di kabel; PoE+ sampai 25,5 watt di alat) dan anggaran daya total yang tertulis di datasheet. Kalau anggaran habis, sebagian switch menolak alat baru dan sebagian mematikan port bernomor paling besar. Hitung watt kamera dan access point sebelum membeli switch.\n\nLo pakai switch PoE buat CCTV atau access point? Coba cek datasheet-nya, anggaran PoE-nya berapa watt?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PoEBudget #SwitchPoE #CCTVKantor #PerangkatJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "anggaran daya poe switch",
+      "poe budget cctv",
+      "kamera poe tidak menyala",
+      "poe 802.3af vs 802.3at",
+      "hitung watt switch poe"
+    ]
   }
 }

@@ -9249,5 +9249,22 @@
     ],
     "youtube": "VZvduystFqc",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-18_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/664.mp4",
+    "title": "Split-Brain DNS: Nama Web Sama, Alamat Beda di Dalam dan Luar Kantor",
+    "description": "Split-brain DNS memberi dua versi jawaban untuk satu nama: penanya dari luar dapat alamat publik dan masuk lewat internet, penanya dari dalam kantor dapat alamat lokal dan jalannya langsung. Di Windows Server, pembedanya diatur lewat kebijakan DNS berdasarkan jalur atau alamat penanya. Kalau versi dalam lupa diperbarui, web bisa kebuka dari rumah tapi gagal di kantor.\n\nDi kantor lo ada aplikasi atau web internal yang alamatnya beda waktu dibuka dari rumah? Pernah bikin bingung?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SplitBrainDNS #DNSKantor #WindowsServer #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "split brain dns",
+      "split horizon dns",
+      "dns internal eksternal",
+      "dns policy windows server",
+      "web kantor tidak bisa dibuka dari dalam",
+      "zone scope dns"
+    ]
   }
 }

@@ -813,4 +813,4 @@ Total di jadwal: **508 video**. Tekan judul untuk menonton.
 | 07.01 | [Kartu GPS Lama Bikin Tanggal Mundur ke 2006? Penghitung Minggu 10 Bit](https://www.youtube.com/watch?v=LrYTW74tH9o) |
 | 07.02 | [Email Ada Logo Merek dan Centang, Isinya Pasti Aman? Mitos Soal BIMI](https://www.youtube.com/watch?v=fSnOwMeUdw4) |
 | 07.03 | [Redirect 301 vs 302: Web Pindah Alamat Pakai Kode yang Mana?](https://www.youtube.com/watch?v=fhv_p2669NQ) |
-| 07.04 | [Kuis LLDP: Laptop di Switch A, Switch B Bisa Kenal Laptop Itu Nggak?](video/651.mp4) |
+| 07.04 | [Kuis LLDP: Laptop di Switch A, Switch B Bisa Kenal Laptop Itu Nggak?](https://www.youtube.com/watch?v=mhmKr86tZw4) |

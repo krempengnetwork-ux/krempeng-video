@@ -810,4 +810,4 @@ Total di jadwal: **505 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Jam Alat Jaringan Bisa Mentok? Tahun 2036 dan 2038 Dicek Pakai Python](https://www.youtube.com/watch?v=0z6ZUIQKAzY) |
-| 07.01 | [Kartu GPS Lama Bikin Tanggal Mundur ke 2006? Penghitung Minggu 10 Bit](video/648.mp4) |
+| 07.01 | [Kartu GPS Lama Bikin Tanggal Mundur ke 2006? Penghitung Minggu 10 Bit](https://www.youtube.com/watch?v=LrYTW74tH9o) |

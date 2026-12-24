@@ -870,4 +870,4 @@ Total di jadwal: **535 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Email Balik dengan Kode 5.1.1? Cara Baca Kode Gagal Kirim Email](https://www.youtube.com/watch?v=IF1XXM2i0Ys) |
-| 07.01 | [Certificate Pinning Itu Apa? Peta Aplikasi yang Cuma Percaya Satu Kunci](video/678.mp4) |
+| 07.01 | [Certificate Pinning Itu Apa? Peta Aplikasi yang Cuma Percaya Satu Kunci](https://www.youtube.com/watch?v=1pYXLNRMRhY) |

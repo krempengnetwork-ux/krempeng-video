@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **513 video**. Tekan judul untuk menonton.
+Total di jadwal: **514 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -824,3 +824,9 @@ Total di jadwal: **513 video**. Tekan judul untuk menonton.
 | 07.02 | [Modem Restart, Alamat IPv6 Semua Alat Ganti? Kasus Awalan Nggak Tetap](https://www.youtube.com/watch?v=jSl_gj4lWPY) |
 | 07.03 | [Printer Lama Masih Pakai TLS 1.0, Tetap Aman Kan? Mitos Enkripsi Usang](https://www.youtube.com/watch?v=IfX20GYxtkA) |
 | 07.04 | [Gagal Konek, Coba Ulang Tiap Detik? Exponential Backoff dan Jitter](https://www.youtube.com/watch?v=cj9B7e7tpGA) |
+
+## Rabu, 17-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Komputer Kasir Pakai Windows 10 LTSC 2021? Update Rutinnya Sudah Berhenti](video/657.mp4) |

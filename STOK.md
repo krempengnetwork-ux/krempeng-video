@@ -833,4 +833,4 @@ Total di jadwal: **518 video**. Tekan judul untuk menonton.
 | 07.01 | [Kuis Rata-rata Respons Server 251 ms: Berapa Pengguna yang Nunggu 5 Detik?](https://www.youtube.com/watch?v=vQq7OCZyO5g) |
 | 07.02 | [Error 502 Bad Gateway Berarti Internet Lo Rusak? Belum Tentu](https://www.youtube.com/watch?v=zADfsuFqRwo) |
 | 07.03 | [Ubah Setelan Router Kantor Langsung, atau Uji Dulu di Containerlab?](https://www.youtube.com/watch?v=gI00GPR7gMo) |
-| 07.04 | [Roughtime Itu Apa? Peta Jam Internet yang Bisa Dibuktikan](video/661.mp4) |
+| 07.04 | [Roughtime Itu Apa? Peta Jam Internet yang Bisa Dibuktikan](https://www.youtube.com/watch?v=yXBu-KilN6I) |

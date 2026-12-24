@@ -8142,5 +8142,21 @@
     ],
     "youtube": "Tcg9EZOEF3A",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-06_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/605.mp4",
+    "title": "Aplikasi di Server Linux Mati Sendiri Malam-malam? Pasang Restart di systemd",
+    "description": "Layanan systemd bawaannya Restart=no, jadi aplikasi yang jatuh tidak dinyalakan lagi. Tambahkan Restart=on-failure di file layanan supaya program dinyalakan ulang saat keluar dengan error, kena sinyal, atau melewati batas waktu, dengan jeda RestartSec yang bawaannya 100 milidetik. Ada batas jumlah start, jadi tetap baca log untuk mencari penyebabnya.\n\nLayanan apa di server atau laptop Linux lo yang paling sering mati sendiri? Sudah pakai Restart di systemd belum?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#systemd #ServerLinux #RestartOnFailure #HomeServer",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "systemd restart on-failure",
+      "aplikasi linux mati sendiri",
+      "restartsec",
+      "startlimitburst",
+      "service linux nyala otomatis"
+    ]
   }
 }

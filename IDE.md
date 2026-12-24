@@ -352,4 +352,5 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Sudah ada, jangan diulang: WPS dimatikan (12-31), kuota hangus (12-29), celah chip WiFi MediaTek (12-27), notifikasi FCM (01-09), kabel laut (12-26).
 - Catatan teknis: `ss` belum terpasang di container, pasang dengan `apt-get install -y iproute2`. Push yang bentrok dengan commit konektor: ambil jadwal.json dari origin, tambahkan entri baru, lalu jalankan `jadwalkan.py status` untuk menulis ulang STOK.md.
 - Sudah dibuat juga: MAC acak bit lokal Python (632), OCSP vs CRL (633), DDNS (634), kuis SNR (635), SNMP vs NetFlow (636), IP nol di depan dibaca oktal (637), peta WireGuard (638), mitos Windows Server 2016 (639), kuis 700 MHz vs 2,6 GHz (640), SMB1 di Windows 11 (641).
-- Ide belum dibuat (cek deskripsi dulu): PMF 802.11w di WPA3; Windows 10 LTSC 2021 habis update 12 Jan 2027; NTLM dimatikan (cek Microsoft); deteksi penipuan AI OJK (hati-hati dobel kloning suara 12-21).
+- Sudah dibuat juga: header HTTP diintip Python vs Chromium (642), menu PMF (643), kuis grafik SNMP 5 menit vs lonjakan 30 detik (644). Slot 2027-02-14 07.03 dan 07.04 masih kosong: isi dengan bentuk mitos/peta/kasus.
+- Ide belum dibuat (cek deskripsi dulu): Windows 10 LTSC 2021 habis update 12 Jan 2027; NTLM dimatikan (cek Microsoft); deteksi penipuan AI OJK (hati-hati dobel kloning suara 12-21).

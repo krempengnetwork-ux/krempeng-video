@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **484 video**. Tekan judul untuk menonton.
+Total di jadwal: **485 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -770,3 +770,4 @@ Total di jadwal: **484 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Kuis Tiket Pesawat Murah di Instagram: Beli di Mana yang Paling Aman?](https://www.youtube.com/watch?v=ZMoGNzGNwrA) |
+| 07.01 | [Subdomain Baru Kebuka di HP Teman, di Laptop Tidak Ditemukan? Cek Cache](video/628.mp4) |

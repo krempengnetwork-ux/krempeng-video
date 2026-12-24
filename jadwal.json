@@ -8562,5 +8562,22 @@
     ],
     "youtube": "ZMoGNzGNwrA",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-11_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/628.mp4",
+    "title": "Subdomain Baru Kebuka di HP Teman, di Laptop Tidak Ditemukan? Cek Cache",
+    "description": "Kalau laptop sempat menanyakan subdomain sebelum catatan DNS-nya dibuat, jawaban tidak ditemukan (NXDOMAIN) ikut disimpan di cache. Lamanya mengikuti angka yang lebih kecil antara TTL catatan SOA dan kolom minimum SOA (negative caching, RFC 2308). Hapus cache di Windows dengan ipconfig /flushdns; kalau masih gagal, cache ada di DNS provider, jadi tunggu waktunya habis.\n\nBerapa angka minimum di catatan SOA domain lo? Pernah kejebak cache nggak ada begini?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NegativeCaching #NXDOMAIN #SOA #DNSIndonesia",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "subdomain baru tidak bisa dibuka",
+      "nxdomain cache",
+      "negative caching dns",
+      "soa minimum ttl",
+      "flushdns domain baru",
+      "dns cache tidak ditemukan"
+    ]
   }
 }

@@ -8524,5 +8524,22 @@
     ],
     "youtube": "xCLCK4qxPxc",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-10_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/626.mp4",
+    "title": "Kode Aplikasi Autentikator Ditolak Padahal Benar? Cek Jam di HP Lo",
+    "description": "Kode dari aplikasi autentikator (TOTP) dihitung dari kunci rahasia dan jam saat itu, dan biasanya berganti tiap 30 detik. Kalau jam HP meleset, misalnya telat satu menit, kode bisa dianggap kedaluwarsa oleh server. Nyalakan tanggal dan waktu otomatis, dan di Google Authenticator Android pakai Time correction for codes, lalu Sync now.\n\nPernah dikunci dari akun gara-gara kode autentikator ditolak? Ternyata jam HP-nya meleset nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TOTP #Autentikator #Verifikasi2Langkah #KeamananAkun",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "kode authenticator tidak valid",
+      "google authenticator kode salah",
+      "totp jam hp",
+      "sinkron waktu authenticator",
+      "kode 2fa ditolak",
+      "time correction for codes"
+    ]
   }
 }

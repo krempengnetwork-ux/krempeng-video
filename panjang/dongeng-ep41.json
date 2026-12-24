@@ -16,5 +16,8 @@
  "thumbnail": "../dongeng/ep41.jpg",
  "publishAt": "2027-01-26T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": false
+ "madeForKids": false,
+ "youtube": "g8Gi7LPuCbc",
+ "mfk_ok": false,
+ "thumbnail_ok": true
 }

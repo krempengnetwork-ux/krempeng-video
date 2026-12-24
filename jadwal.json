@@ -9037,5 +9037,22 @@
     ],
     "youtube": "CZ8C7lOKlDY",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-16_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/653.mp4",
+    "title": "MAC Acak Android Persisten vs Non-Persisten: Tetap atau Ganti Terus?",
+    "description": "Sejak Android 10, HP memakai MAC acak bawaan yang persisten: tiap WiFi dapat satu MAC acak dan tetap sama sampai reset pabrik, jadi router rumah tetap mengenali HP. Mulai Android 12, mode non-persisten mengganti MAC saat menyambung lagi bila sudah putus lebih dari 4 jam dan sewa DHCP habis, atau MAC berumur lebih dari 24 jam. Opsi pengembang bisa memaksa non-persisten di semua jaringan.\n\nHP lo di WiFi rumah pakai MAC acak, MAC perangkat, atau sudah coba opsi non-persisten?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#MACAcakAndroid #MACRandomization #PrivasiWiFi #AndroidTips",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "mac acak persisten",
+      "non persistent mac randomization",
+      "mac address android berubah",
+      "mac acak router rumah",
+      "opsi pengembang mac",
+      "android mac randomization"
+    ]
   }
 }

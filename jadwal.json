@@ -7799,5 +7799,22 @@
     ],
     "youtube": "ZgbdtPWVdXc",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-02_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/586.mp4",
+    "title": "Login Pakai Akun Lain di Aplikasi Baru: Peta OAuth Kenapa Password Lo Nggak Dikirim",
+    "description": "Saat masuk ke aplikasi baru memakai akun dari penyedia besar, alurnya OAuth: aplikasi mengoper lo ke halaman login penyedia akun, lo login dan menyetujui daftar izin, penyedia memberi kode singkat ke aplikasi, lalu aplikasi menukarnya dengan token akses yang hanya berlaku untuk izin itu dan punya masa berlaku. Password tidak pernah sampai ke aplikasi, dan token bisa dicabut dari setelan akun.\n\nCoba buka setelan akun lo, bagian aplikasi yang terhubung: ada berapa aplikasi di sana yang sudah lupa lo pakai?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#OAuth #LoginAman #TokenAkses #KeamananAkun",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "oauth adalah",
+      "login dengan akun google aman",
+      "cara kerja oauth",
+      "token akses",
+      "izin aplikasi pihak ketiga",
+      "cabut akses aplikasi"
+    ]
   }
 }

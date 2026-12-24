@@ -9192,5 +9192,22 @@
     ],
     "youtube": "gI00GPR7gMo",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-17_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/661.mp4",
+    "title": "Roughtime Itu Apa? Peta Jam Internet yang Bisa Dibuktikan",
+    "description": "Roughtime (RFC 10049, eksperimental, Oktober 2026) membantu alat yang baru nyala dan belum tahu jam berapa, supaya sertifikat web tidak salah ditolak. Petanya ada tiga: nonce acak yang ikut ditandatangani server, radius yang menyebut ketelitian jam, dan rantai beberapa server sehingga server yang bohong bisa dibuktikan. Roughtime bukan pengganti NTP.\n\nPernah lihat HP atau laptop yang jamnya balik ke tahun lama setelah baterainya habis? Apa yang kejadian waktu itu?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Roughtime #RFC10049 #SinkronisasiJam #KeamananInternet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "roughtime",
+      "rfc 10049",
+      "roughtime vs ntp",
+      "sinkronisasi waktu aman",
+      "nonce tanda tangan server",
+      "jam alat salah sertifikat"
+    ]
   }
 }

@@ -8828,5 +8828,22 @@
     ],
     "youtube": "JdNmzkiN2fQ",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-14_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/642.mp4",
+    "title": "Header HTTP Itu Apa? Diintip Pakai Python, Browser Kirim 13 Catatan",
+    "description": "Header HTTP adalah catatan kecil yang ikut di setiap permintaan ke web. Server Python 6 baris di laptop sendiri (127.0.0.1) mencetak header yang datang: dari urllib Python hanya 4 header, dari browser Chromium ada 13, termasuk jenis browser, sistem operasi, dan format gambar yang bisa dibaca. Host menunjukkan web tujuan, User-Agent memperkenalkan aplikasinya.\n\nMenurut lo, header mana yang paling banyak membocorkan info soal perangkat lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HeaderHTTP #UserAgent #PythonIndonesia #BelajarWeb",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "header http itu apa",
+      "user agent",
+      "http request header",
+      "python http.server",
+      "host header",
+      "header browser"
+    ]
   }
 }

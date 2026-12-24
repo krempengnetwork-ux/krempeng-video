@@ -8428,5 +8428,21 @@
       "semua password di satu tempat",
       "cara simpan password"
     ]
+  },
+  "2027-02-09_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/621.mp4",
+    "title": "Kuis MAC Address: Kirim ke Server Internet, MAC Tujuannya Punya Siapa?",
+    "description": "Saat laptop mengirim data ke server di luar jaringan rumah, MAC address tujuan di frame Ethernet adalah milik router (default gateway), bukan server web. Alamat IP tujuan tetap alamat server sampai akhir. Laptop mencari MAC router lewat ARP, dan di tiap router bungkus frame diganti baru.\n\nKalau server tujuannya printer di jaringan yang sama, MAC tujuannya punya siapa? Tulis jawaban lo.\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#MACAddress #DefaultGateway #ARP #DasarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "mac address tujuan beda jaringan",
+      "default gateway mac address",
+      "arp gateway",
+      "ip vs mac address",
+      "frame ethernet ke internet"
+    ]
   }
 }

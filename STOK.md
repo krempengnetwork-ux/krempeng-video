@@ -819,4 +819,4 @@ Total di jadwal: **509 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Kode OTP Terisi Sendiri, Aplikasi Baca Semua SMS? Peta SMS Retriever](video/652.mp4) |
+| 07.00 | [Kode OTP Terisi Sendiri, Aplikasi Baca Semua SMS? Peta SMS Retriever](https://www.youtube.com/watch?v=CZ8C7lOKlDY) |

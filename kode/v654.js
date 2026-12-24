@@ -1,0 +1,6 @@
+const P6=(x,y,pre,suf,col)=>{rr(x-440,y-60,880,120,26,W);tx(pre+suf,x,y+16,46,col,'center',MONO)};
+const V=[[RED,(t,q)=>{pill(t,.2,220,250,'KASUS',INK,YEL,260);head(t,.35,['Modem restart,','IPv6 rumah ganti semua'],420,84,W);house(540,860,1.3,'NAS');if(t>q[1]){phone(870,1150,.45,t);mark(700,1080,.7,'x',INK)}}],
+[CRM,(t,q)=>{tx('Awalan dari provider',80,300,84);tx('nggak tetap',80,410,92,RED);if(t>.6)P6(540,600,'2001:db8:0:ab00','::15',TEAL);if(t>q[0]*.5){arrow(540,670,540,760,INK,12,1);P6(540,830,'2001:db8:0:c700','::15',RED)}if(t>q[1])verdict(t,q[1],['Awalan baru,','semua alamat ikut baru'],INK,1020)}],
+[INK,(t,q)=>{tx('Pedoman RIPE-690',80,300,92,W);rows(t,520,230,[[.6,'v','awalan tetap','lebih aman & sederhana',GRN],[q[0]*.6,'x','awalan berganti','dianggap merugikan',RED]])}],
+[TEAL,(t,q)=>{tx('Yang bisa lo lakukan',80,300,86,W);rows(t,520,230,[[.6,'1','tanya provider','ada awalan IPv6 tetap?',ORG],[q[1]-.3,'2','pakai DDNS','yang mendukung IPv6',INK]])}],
+[YEL,(t,q)=>{head(t,.2,['Alamat pindah-pindah','= aturan ikut basi'],330,90);pop(t,.7,()=>{rr(-400,-90,800,180,30,W);tx('izinkan 2001:db8:0:ab00::15',0,-4,36,INK,'center',MONO);line(-360,-16,360,-16,RED,6);tx('aturan firewall lama',0,56,40,RED,'center','Poppins',500)},540,760)}]];

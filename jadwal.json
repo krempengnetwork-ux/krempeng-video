@@ -9056,5 +9056,22 @@
     ],
     "youtube": "cJO6ZvXUQs4",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-16_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/654.mp4",
+    "title": "Modem Restart, Alamat IPv6 Semua Alat Ganti? Kasus Awalan Nggak Tetap",
+    "description": "Kalau provider memberi awalan (prefix) IPv6 yang tidak tetap, setiap modem restart semua alamat IPv6 di rumah ikut berganti, sehingga akses ke NAS dari luar dan aturan firewall yang menulis alamat lama jadi basi. Pedoman operator RIPE-690 menyebut awalan tetap lebih aman dan sederhana, sedangkan awalan berganti dianggap merugikan. Tanyakan awalan tetap ke provider, atau pakai DDNS yang mendukung IPv6.\n\nAwalan IPv6 di rumah lo tetap atau berubah tiap modem restart? Pernah lo cek?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PrefixIPv6 #IPv6Rumah #RIPE690 #ProviderInternet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ipv6 berubah tiap restart",
+      "prefix ipv6 dinamis",
+      "ipv6 prefix tetap",
+      "persistent prefix ipv6",
+      "ripe-690",
+      "akses nas ipv6 dari luar"
+    ]
   }
 }

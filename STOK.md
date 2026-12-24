@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **496 video**. Tekan judul untuk menonton.
+Total di jadwal: **497 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -792,3 +792,4 @@ Total di jadwal: **496 video**. Tekan judul untuk menonton.
 | 07.00 | [Alamat IP Pakai Nol di Depan Bisa Nyasar? 192.168.010.1 Dicoba di Python](https://www.youtube.com/watch?v=2MAS_IxCO38) |
 | 07.01 | [WireGuard Buat Pemula: Peta Kunci Publik dan Allowed IPs](https://www.youtube.com/watch?v=NhB8w3yQUwA) |
 | 07.02 | [Windows Server 2016 Masih Lancar Berarti Aman? Dukungannya Sudah Habis](https://www.youtube.com/watch?v=A8S3bs8xIBs) |
+| 07.03 | [Kuis Sinyal HP: Pita 700 MHz atau 2,6 GHz yang Cocok Buat Desa Jauh?](video/640.mp4) |

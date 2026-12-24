@@ -803,4 +803,4 @@ Total di jadwal: **503 video**. Tekan judul untuk menonton.
 | 07.01 | [Menu PMF di Router: Pilih Mati, Opsional, atau Wajib?](https://www.youtube.com/watch?v=Nryxw9-9O4o) |
 | 07.02 | [Kuis Grafik Bandwidth: Lonjakan 30 Detik Kok Cuma Terlihat 10%?](https://www.youtube.com/watch?v=GZaISlojOTk) |
 | 07.03 | [WiFi Tanpa Password Pasti Nggak Dienkripsi? Kenalan Sama Enhanced Open](https://www.youtube.com/watch?v=wH9VUWkTNxs) |
-| 07.04 | [Colokan Pintar Tanpa Layar Nyambung WiFi? Peta Wi-Fi Easy Connect](video/646.mp4) |
+| 07.04 | [Colokan Pintar Tanpa Layar Nyambung WiFi? Peta Wi-Fi Easy Connect](https://www.youtube.com/watch?v=YLUEUAUSWOI) |

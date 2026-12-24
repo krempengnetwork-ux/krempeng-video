@@ -8657,5 +8657,22 @@
     ],
     "youtube": "xyO3o8o80a0",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-12_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/633.mp4",
+    "title": "Sertifikat Web Dicabut, Browser Tahu dari Mana? Peta OCSP dan CRL",
+    "description": "Sertifikat HTTPS bisa dicabut sebelum kedaluwarsa, misalnya karena kunci rahasianya bocor. Dengan OCSP, browser bertanya ke penerbit setiap membuka web, sehingga penerbit tahu web apa yang dibuka dari IP mana. Karena itu Let's Encrypt mematikan layanan OCSP pada Agustus 2025 dan kini hanya menerbitkan CRL, daftar sertifikat yang dicabut.\n\nMenurut lo, lebih penting cepat tahu sertifikat dicabut atau privasi riwayat web lo?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#OCSP #CRL #SertifikatSSL #PrivasiInternet",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "ocsp itu apa",
+      "crl sertifikat",
+      "sertifikat dicabut",
+      "lets encrypt ocsp berhenti",
+      "certificate revocation",
+      "privasi ocsp"
+    ]
   }
 }

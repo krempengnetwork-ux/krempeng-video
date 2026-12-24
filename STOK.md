@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **489 video**. Tekan judul untuk menonton.
+Total di jadwal: **490 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -780,3 +780,4 @@ Total di jadwal: **489 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [MAC Acak atau Asli? Huruf Kedua Alamat MAC Dicek Pakai Python](https://www.youtube.com/watch?v=xyO3o8o80a0) |
+| 07.01 | [Sertifikat Web Dicabut, Browser Tahu dari Mana? Peta OCSP dan CRL](video/633.mp4) |

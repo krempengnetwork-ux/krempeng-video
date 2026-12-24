@@ -781,4 +781,4 @@ Total di jadwal: **491 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [MAC Acak atau Asli? Huruf Kedua Alamat MAC Dicek Pakai Python](https://www.youtube.com/watch?v=xyO3o8o80a0) |
 | 07.01 | [Sertifikat Web Dicabut, Browser Tahu dari Mana? Peta OCSP dan CRL](https://www.youtube.com/watch?v=K2r6P4zSQh0) |
-| 07.02 | [NAS Rumah Kemarin Bisa Dibuka dari Luar, Hari Ini Gagal? Pasang DDNS](video/634.mp4) |
+| 07.02 | [NAS Rumah Kemarin Bisa Dibuka dari Luar, Hari Ini Gagal? Pasang DDNS](https://www.youtube.com/watch?v=do2LgW6wCIQ) |

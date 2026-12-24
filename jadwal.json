@@ -8214,5 +8214,21 @@
     ],
     "youtube": "AMjVeDeLLu0",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-07_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/609.mp4",
+    "title": "CVSS vs EPSS: Skor Parah Belum Tentu Celah yang Paling Diincar",
+    "description": "CVSS memberi skor 0 sampai 10 untuk seberapa parah dampak sebuah celah keamanan. EPSS dari FIRST memberi angka 0 sampai 1 untuk peluang celah itu dipakai menyerang dalam 30 hari ke depan. Karena hanya sebagian kecil celah yang benar-benar dipakai penyerang, urutan tambalan sebaiknya melihat dampak dan peluang sekaligus.\n\nDi kantor lo, urutan tambal update ditentukan pakai apa: skor, tanggal rilis, atau keluhan pengguna?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#EPSS #CVSS #ManajemenCelah #KeamananSiber",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "epss vs cvss",
+      "exploit prediction scoring system",
+      "prioritas patch keamanan",
+      "skor celah keamanan",
+      "cve mana yang ditambal dulu"
+    ]
   }
 }

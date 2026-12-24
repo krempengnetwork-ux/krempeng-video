@@ -8158,5 +8158,21 @@
       "startlimitburst",
       "service linux nyala otomatis"
     ]
+  },
+  "2027-02-06_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/606.mp4",
+    "title": "Sesi Cookie vs JWT: Dua Cara Web Ingat Lo Setelah Login",
+    "description": "Sesi di server menyimpan data login di server, sedangkan browser hanya memegang nomor acak di cookie. JWT membawa isinya sendiri dalam tiga bagian, header, payload, dan tanda tangan, sehingga server cukup mengecek tanda tangan. Isi JWT bisa dibaca siapa saja yang memegangnya, jadi jangan taruh rahasia di dalamnya.\n\nKalau lo bikin aplikasi web pertama, bakal pilih sesi di server atau JWT? Kenapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#JWT #SesiLogin #KeamananWeb #BelajarBackend",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "jwt vs session cookie",
+      "json web token",
+      "isi jwt bisa dibaca",
+      "cara web mengingat login",
+      "token login"
+    ]
   }
 }

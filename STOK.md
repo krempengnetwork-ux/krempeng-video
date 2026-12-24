@@ -799,4 +799,4 @@ Total di jadwal: **499 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Header HTTP Itu Apa? Diintip Pakai Python, Browser Kirim 13 Catatan](video/642.mp4) |
+| 07.00 | [Header HTTP Itu Apa? Diintip Pakai Python, Browser Kirim 13 Catatan](https://www.youtube.com/watch?v=f8iZHznDgfg) |

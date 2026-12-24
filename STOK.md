@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **452 video**. Tekan judul untuk menonton.
+Total di jadwal: **453 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -703,3 +703,4 @@ Total di jadwal: **452 video**. Tekan judul untuk menonton.
 | 07.01 | [Switch Tahu Printer Ada di Port Mana? Peta Cara Tabel MAC Diisi](https://www.youtube.com/watch?v=teHfnybEOFc) |
 | 07.02 | [Laptop Nggak Kelihatan di Jaringan Rumah? Cek Profil Public atau Private](https://www.youtube.com/watch?v=Uucp1qEGX6c) |
 | 07.03 | [Kuis Penipuan: Kartu Dipakai Orang atau Transfer Karena Dibujuk, Mana yang Bisa Balik?](https://www.youtube.com/watch?v=TwvkMH94pOE) |
+| 07.04 | [Link Ada Nama Bank tapi Bukan Web Bank? Bedah Nama Host Pakai Python](video/596.mp4) |

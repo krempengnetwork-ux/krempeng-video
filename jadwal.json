@@ -7980,5 +7980,21 @@
     ],
     "youtube": "TwvkMH94pOE",
     "diunggah": "2026-12-24"
+  },
+  "2027-02-04_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/596.mp4",
+    "title": "Link Ada Nama Bank tapi Bukan Web Bank? Bedah Nama Host Pakai Python",
+    "description": "Nama bank di depan link bisa cuma subdomain, dan nama bank setelah garis miring cuma jalur di dalam web. Pemilik web ditentukan dari nama host, dibaca dari ujung kanan sebelum garis miring pertama. Python urlsplit menunjukkan host asli dua link contoh: bank.co.id.tipu.example dan tipu.example.\n\nCoba cek link terakhir yang masuk ke chat lo: nama host paling kanannya apa? Sesuai sama pengirimnya nggak?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CekLink #Subdomain #urlsplit #KeamananOnline",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cara cek link asli",
+      "subdomain palsu bank",
+      "nama host url",
+      "urlsplit python",
+      "link phishing"
+    ]
   }
 }

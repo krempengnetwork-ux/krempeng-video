@@ -872,4 +872,4 @@ Total di jadwal: **537 video**. Tekan judul untuk menonton.
 | 07.00 | [Email Balik dengan Kode 5.1.1? Cara Baca Kode Gagal Kirim Email](https://www.youtube.com/watch?v=IF1XXM2i0Ys) |
 | 07.01 | [Certificate Pinning Itu Apa? Peta Aplikasi yang Cuma Percaya Satu Kunci](https://www.youtube.com/watch?v=1pYXLNRMRhY) |
 | 07.02 | [Kuis Rx Power Modem Fiber: -5, -18, atau -29 dBm, Mana yang Sehat?](https://www.youtube.com/watch?v=3J-4XW3UNkk) |
-| 07.03 | [Port Security Switch: Mode Protect, Restrict, atau Shutdown?](video/680.mp4) |
+| 07.03 | [Port Security Switch: Mode Protect, Restrict, atau Shutdown?](https://www.youtube.com/watch?v=7Wzm1G2MKYc) |

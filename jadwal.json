@@ -9629,5 +9629,22 @@
     ],
     "youtube": "F6MWCGOu00U",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-22_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/684.mp4",
+    "title": "Catatan CAA di DNS: Cara Membatasi Siapa yang Boleh Bikin Sertifikat Domain Lo",
+    "description": "Tanpa aturan khusus, lembaga sertifikat (CA) publik mana pun boleh menerbitkan sertifikat untuk domain lo asal bisa membuktikan kendali atas domain itu. Catatan DNS CAA membatasinya, misalnya hanya letsencrypt.org; CA wajib mengeceknya sebelum menerbitkan, mulai dari nama yang diminta lalu naik ke induknya sampai ketemu. Tag issue untuk sertifikat biasa, issuewild untuk wildcard, iodef untuk alamat laporan; CAA hanya dicek saat penerbitan.\n\nDomain lo sudah punya catatan CAA belum? Coba cek di panel DNS, isinya CA siapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CAARecord #SertifikatSSL #DNS #KeamananWeb",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "caa record",
+      "caa dns",
+      "letsencrypt caa",
+      "issuewild",
+      "sertifikat ssl domain",
+      "rfc 8659"
+    ]
   }
 }

@@ -900,5 +900,5 @@ Total di jadwal: **551 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Kuis IPv6: Padanan 192.168 di IPv6 Itu fe80, fd, atau 2001:db8?](https://www.youtube.com/watch?v=uKibpP_1Sac) |
-| 07.01 | [Satu Komputer Kantor Putus-putus, Lainnya Lancar? Cek Angka CRC Error](video/693.mp4) |
-| 07.02 | [Download Putus Bisa Lanjut? HTTP Range dan 206 Partial Content Dicoba Pakai Python](video/694.mp4) |
+| 07.01 | [Satu Komputer Kantor Putus-putus, Lainnya Lancar? Cek Angka CRC Error](https://www.youtube.com/watch?v=Eia91usA5tA) |
+| 07.02 | [Download Putus Bisa Lanjut? HTTP Range dan 206 Partial Content Dicoba Pakai Python](https://www.youtube.com/watch?v=aNMGxed5nY4) |

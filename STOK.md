@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **538 video**. Tekan judul untuk menonton.
+Total di jadwal: **539 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -874,3 +874,9 @@ Total di jadwal: **538 video**. Tekan judul untuk menonton.
 | 07.02 | [Kuis Rx Power Modem Fiber: -5, -18, atau -29 dBm, Mana yang Sehat?](https://www.youtube.com/watch?v=3J-4XW3UNkk) |
 | 07.03 | [Port Security Switch: Mode Protect, Restrict, atau Shutdown?](https://www.youtube.com/watch?v=7Wzm1G2MKYc) |
 | 07.04 | [Native VLAN Beda di Dua Ujung Trunk Nggak Masalah? Mitos yang Bikin Nyasar](https://www.youtube.com/watch?v=iJLChfcv6lU) |
+
+## Senin, 22-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [ETag dan 304 Not Modified: Cara Browser Nanya File Masih Sama atau Nggak](video/682.mp4) |

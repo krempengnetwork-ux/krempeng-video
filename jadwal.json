@@ -9591,5 +9591,22 @@
     ],
     "youtube": "iJLChfcv6lU",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-22_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/682.mp4",
+    "title": "ETag dan 304 Not Modified: Cara Browser Nanya File Masih Sama atau Nggak",
+    "description": "Waktu membuka web yang sama lagi, browser bisa mengirim permintaan bersyarat berisi label versi (ETag) lewat header If-None-Match. Kalau file di server belum berubah, server menjawab 304 Not Modified tanpa isi sama sekali, lalu browser memakai salinan yang tersimpan. Di video ini dicoba langsung pakai Python di 127.0.0.1: jawaban pertama 200 dengan 28000 byte, jawaban kedua 304 dengan 0 byte.\n\nPernah buka tab Network di DevTools dan lihat banyak status 304? Sekarang lo tahu artinya, file apa yang paling sering muncul?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ETag #HTTP304 #CacheBrowser #PythonJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "etag http",
+      "304 not modified",
+      "if-none-match",
+      "cache browser",
+      "conditional request http",
+      "python urllib"
+    ]
   }
 }

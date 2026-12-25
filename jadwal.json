@@ -9553,5 +9553,22 @@
     ],
     "youtube": "3J-4XW3UNkk",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-21_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/680.mp4",
+    "title": "Port Security Switch: Mode Protect, Restrict, atau Shutdown?",
+    "description": "Port security di switch membatasi alamat MAC yang boleh lewat satu port. Kalau alat asing dicolok, mode protect membuang paketnya diam-diam, restrict membuang sambil menulis log, mengirim peringatan SNMP, dan menghitung pelanggaran, sedangkan shutdown langsung mematikan port jadi err-disabled. Di switch Cisco, mode bawaannya shutdown dengan batas satu alamat MAC per port.\n\nKalau lo yang pegang switch kantor, port di meja tamu bakal lo pasang mode yang mana, dan kenapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PortSecurity #SwitchCisco #KeamananLAN #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "port security switch",
+      "switchport port-security",
+      "violation protect restrict shutdown",
+      "err-disabled port",
+      "sticky mac address",
+      "keamanan port switch"
+    ]
   }
 }

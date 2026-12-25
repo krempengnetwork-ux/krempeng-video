@@ -890,4 +890,4 @@ Total di jadwal: **545 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Router Diganti, IP Sama, Laptop Tetap Nggak Bisa Internet? Cek Catatan ARP](https://www.youtube.com/watch?v=wJmIH1Pr22o) |
-| 07.01 | [Routing Antar VLAN: Router on a Stick atau Switch Layer 3?](video/688.mp4) |
+| 07.01 | [Routing Antar VLAN: Router on a Stick atau Switch Layer 3?](https://www.youtube.com/watch?v=z_sxVrU8zTo) |

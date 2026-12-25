@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **543 video**. Tekan judul untuk menonton.
+Total di jadwal: **544 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -884,3 +884,9 @@ Total di jadwal: **543 video**. Tekan judul untuk menonton.
 | 07.02 | [Catatan CAA di DNS: Cara Membatasi Siapa yang Boleh Bikin Sertifikat Domain Lo](https://www.youtube.com/watch?v=eIJtc08Rzcc) |
 | 07.03 | [Kuis MSS: MTU 1500 Byte, Data TCP per Paket Sebenarnya Berapa?](https://www.youtube.com/watch?v=hsN9y3jJxFM) |
 | 07.04 | [Backhaul Mesh WiFi: Nirkabel Bersama, Tri-Band, atau Kabel LAN?](https://www.youtube.com/watch?v=N3R_cUKMnug) |
+
+## Selasa, 23-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Router Diganti, IP Sama, Laptop Tetap Nggak Bisa Internet? Cek Catatan ARP](video/687.mp4) |

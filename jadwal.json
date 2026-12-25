@@ -9686,5 +9686,22 @@
     ],
     "youtube": "N3R_cUKMnug",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-23_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/687.mp4",
+    "title": "Router Diganti, IP Sama, Laptop Tetap Nggak Bisa Internet? Cek Catatan ARP",
+    "description": "Setelah router diganti dengan alamat IP yang sama, sebagian laptop bisa masih menyimpan catatan ARP lama yang memasangkan IP router dengan MAC router lama. Alat baru biasanya mengumumkan diri lewat gratuitous ARP; RFC 5227 menyebut pengumuman ini untuk mencegah catatan basi, tapi tidak semua alat langsung memperbarui. Cara cepatnya putus-sambung WiFi atau kabel, atau jalankan arp -d * di Command Prompt sebagai admin.\n\nPernah ganti router atau modem lalu ada satu-dua laptop yang ngambek? Akhirnya beres pakai cara apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#GratuitousARP #ARPCache #GantiRouter #TipsJaringanKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "arp cache",
+      "gratuitous arp",
+      "arp -d",
+      "ganti router laptop tidak bisa internet",
+      "ip sama mac beda",
+      "hapus cache arp windows"
+    ]
   }
 }

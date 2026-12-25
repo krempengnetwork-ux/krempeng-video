@@ -883,4 +883,4 @@ Total di jadwal: **543 video**. Tekan judul untuk menonton.
 | 07.01 | [Modem 4G Sinyal Penuh tapi Lambat? Cek Angka RSRP, RSRQ, dan SINR](https://www.youtube.com/watch?v=F6MWCGOu00U) |
 | 07.02 | [Catatan CAA di DNS: Cara Membatasi Siapa yang Boleh Bikin Sertifikat Domain Lo](https://www.youtube.com/watch?v=eIJtc08Rzcc) |
 | 07.03 | [Kuis MSS: MTU 1500 Byte, Data TCP per Paket Sebenarnya Berapa?](https://www.youtube.com/watch?v=hsN9y3jJxFM) |
-| 07.04 | [Backhaul Mesh WiFi: Nirkabel Bersama, Tri-Band, atau Kabel LAN?](video/686.mp4) |
+| 07.04 | [Backhaul Mesh WiFi: Nirkabel Bersama, Tri-Band, atau Kabel LAN?](https://www.youtube.com/watch?v=N3R_cUKMnug) |

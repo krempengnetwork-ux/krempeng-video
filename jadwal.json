@@ -9743,5 +9743,22 @@
     ],
     "youtube": "iomvLk1q5CY",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-23_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/690.mp4",
+    "title": "Kuis DTIM WiFi: Beacon 102,4 ms dan DTIM 3, HP Tidur Dikabari Tiap Berapa?",
+    "description": "Saat HP di WiFi masuk mode hemat daya, router menyimpan paket untuknya dan setiap beacon membawa daftar alat yang punya kiriman (TIM). Pesan siaran dan multicast dikirim setelah beacon DTIM; dengan beacon 102,4 ms dan DTIM 3, itu sekitar tiap 307 ms. DTIM besar membuat baterai lebih awet tapi pesan siaran lebih telat, jadi kalau tidak ada masalah biarkan setelan bawaan router.\n\nCoba buka setelan WiFi lanjutan di router lo: angka DTIM dan beacon interval-nya berapa? Pernah diubah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DTIM #BeaconWiFi #HematDayaWiFi #KuisWiFi",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "dtim wifi",
+      "dtim interval router",
+      "beacon interval 100",
+      "wifi power save",
+      "setelan dtim terbaik",
+      "tim beacon wifi"
+    ]
   }
 }

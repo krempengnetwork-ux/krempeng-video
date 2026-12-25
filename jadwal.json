@@ -9762,5 +9762,22 @@
     ],
     "youtube": "-q2imr2nroc",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-23_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/691.mp4",
+    "title": "0-RTT Bikin Web Lebih Cepat Tanpa Risiko? Mitos Soal Data Awal TLS 1.3",
+    "description": "0-RTT (early data) di TLS 1.3 dan QUIC hanya berlaku untuk pengunjung yang pernah tersambung: permintaan dikirim bersama sapaan pertama tanpa menunggu jabat tangan selesai. Risikonya, data awal itu bisa direkam lalu diulang penyerang, yang menurut RFC 8470 adalah risiko utamanya. Karena itu Cloudflare hanya mengizinkan GET, HEAD, dan OPTIONS (bukan POST), fiturnya mati secara bawaan, dan server bisa menjawab 425 Too Early.\n\nYang punya web di Cloudflare, fitur 0-RTT lo nyala atau mati? Ada endpoint yang nggak boleh jalan dua kali?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ZeroRTT #TLS13 #EarlyData #KeamananWeb",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "0-rtt tls 1.3",
+      "early data replay",
+      "425 too early",
+      "cloudflare 0-rtt",
+      "quic 0-rtt",
+      "rfc 8470"
+    ]
   }
 }

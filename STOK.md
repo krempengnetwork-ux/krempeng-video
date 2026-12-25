@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **547 video**. Tekan judul untuk menonton.
+Total di jadwal: **548 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -893,3 +893,4 @@ Total di jadwal: **547 video**. Tekan judul untuk menonton.
 | 07.01 | [Routing Antar VLAN: Router on a Stick atau Switch Layer 3?](https://www.youtube.com/watch?v=z_sxVrU8zTo) |
 | 07.02 | [HP Dijambret Lalu Internetnya Dimatikan? Peta Kunci Otomatis Android](https://www.youtube.com/watch?v=iomvLk1q5CY) |
 | 07.03 | [Kuis DTIM WiFi: Beacon 102,4 ms dan DTIM 3, HP Tidur Dikabari Tiap Berapa?](https://www.youtube.com/watch?v=-q2imr2nroc) |
+| 07.04 | [0-RTT Bikin Web Lebih Cepat Tanpa Risiko? Mitos Soal Data Awal TLS 1.3](video/691.mp4) |

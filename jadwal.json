@@ -9800,5 +9800,22 @@
     ],
     "youtube": "uKibpP_1Sac",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-24_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/693.mp4",
+    "title": "Satu Komputer Kantor Putus-putus, Lainnya Lancar? Cek Angka CRC Error",
+    "description": "Kalau hanya satu komputer yang putus-putus dan lambat padahal di switch yang sama, cek penghitung error: netstat -e di Windows atau hitungan CRC di port switch. CRC error berarti frame yang datang rusak di jalan sehingga kode pengecek (FCS) tidak cocok dan frame dibuang. Panduan Cisco menyebut penyebab paling umum adalah media fisik yang rusak; ganti kabel dengan yang pasti bagus, lewati patch panel, coba port lain, dan lihat angkanya masih naik atau berhenti.\n\nCoba ketik netstat -e di Command Prompt laptop lo: angka Errors di kolom Received berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CRCError #KabelLAN #TroubleshootingJaringan #NetstatE",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "crc error switch",
+      "netstat -e errors",
+      "komputer kantor putus putus",
+      "fcs error kabel lan",
+      "input errors port switch",
+      "kabel lan rusak tanda"
+    ]
   }
 }

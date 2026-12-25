@@ -879,4 +879,4 @@ Total di jadwal: **539 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [ETag dan 304 Not Modified: Cara Browser Nanya File Masih Sama atau Nggak](video/682.mp4) |
+| 07.00 | [ETag dan 304 Not Modified: Cara Browser Nanya File Masih Sama atau Nggak](https://www.youtube.com/watch?v=a1Pe7qDTvwo) |

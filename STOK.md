@@ -873,4 +873,4 @@ Total di jadwal: **538 video**. Tekan judul untuk menonton.
 | 07.01 | [Certificate Pinning Itu Apa? Peta Aplikasi yang Cuma Percaya Satu Kunci](https://www.youtube.com/watch?v=1pYXLNRMRhY) |
 | 07.02 | [Kuis Rx Power Modem Fiber: -5, -18, atau -29 dBm, Mana yang Sehat?](https://www.youtube.com/watch?v=3J-4XW3UNkk) |
 | 07.03 | [Port Security Switch: Mode Protect, Restrict, atau Shutdown?](https://www.youtube.com/watch?v=7Wzm1G2MKYc) |
-| 07.04 | [Native VLAN Beda di Dua Ujung Trunk Nggak Masalah? Mitos yang Bikin Nyasar](video/681.mp4) |
+| 07.04 | [Native VLAN Beda di Dua Ujung Trunk Nggak Masalah? Mitos yang Bikin Nyasar](https://www.youtube.com/watch?v=iJLChfcv6lU) |

@@ -371,7 +371,8 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Catatan sesi: batas 100 pencarian dan pembukaan halaman hampir habis sekitar 08.30 WIB.
 
 ## X. Catatan 25-12-2026 siang
-- Sudah dibuat: kuis Rx Power ONT (679), port security protect/restrict/shutdown (680), mitos native VLAN (681), ETag/304 Python (682), RSRP/RSRQ/SINR modem 4G (683), peta CAA (684), kuis MSS 1460 (685), backhaul mesh (686).
-- Ide belum dibuat (sumber sudah dicek): inter-VLAN routing router-on-a-stick vs switch L3/SVI (ciscopress.com/articles/article.asp?p=3004580; jangan taruh sehari dengan video VLAN lain).
-- Ide belum dibuat (cek dulu): gratuitous ARP; Nagle/TCP_NODELAY; LLMNR/NetBIOS (halaman Microsoft tidak bisa dibaca isinya, cari sumber lain); 0-RTT TLS 1.3 risiko replay; peering vs transit; DHCPv6 vs SLAAC; ULA fd00::/8; band steering.
+- Sudah dibuat: kuis Rx Power ONT (679), port security protect/restrict/shutdown (680), mitos native VLAN (681), ETag/304 Python (682), RSRP/RSRQ/SINR modem 4G (683), peta CAA (684), kuis MSS 1460 (685), backhaul mesh (686), ARP basi setelah ganti router (687), router on a stick vs SVI (688), peta theft protection Android (689), kuis DTIM (690), mitos 0-RTT (691), kuis ULA fd00 (692), CRC error netstat -e (693), HTTP Range 206 Python (694), PoE aktif vs pasif (695), mitos mode pesawat iPhone (696).
+- Ide belum dibuat (cek dulu): Nagle/TCP_NODELAY; LLMNR/NetBIOS (halaman Microsoft tidak bisa dibaca isinya, cari sumber lain); DHCPv6 vs SLAAC; LLDP-MED voice VLAN telepon IP.
+- Catatan: kode di layar minimal ukuran 40 (video 682 dan 692 terlanjur 34). Slot 2027-02-25 belum terisi.
+- Catatan sesi: batas 100 pencarian dan pembukaan halaman hampir habis sekitar 10.50 WIB 25-12.
 - Catatan teknis: push sering bentrok dengan commit konektor; ambil jadwal.json dari origin, tambah entri baru, jalankan status, lanjut rebase.

@@ -9838,5 +9838,22 @@
     ],
     "youtube": "aNMGxed5nY4",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-24_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/695.mp4",
+    "title": "PoE Aktif vs PoE Pasif: Salah Colok Bisa Bikin Kamera atau AP Rusak",
+    "description": "Tidak semua tulisan PoE itu sama. PoE aktif mengikuti standar IEEE 802.3af, at, atau bt dan mengetes alat di ujung kabel sebelum mengirim daya, jadi alat tanpa rangkaian PoE tidak dikirimi tegangan tinggi. PoE pasif mengirim tegangan tetap, misalnya 24V, tanpa jabat tangan, sehingga alat dengan kebutuhan tegangan yang tidak cocok bisa rusak permanen; baca label alat dan cocokkan dengan switch atau adaptornya.\n\nKamera atau access point lo pakai PoE aktif atau pasif? Pernah ada alat yang nggak mau nyala gara-gara adaptornya beda?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PoEPasif #PoEAktif #8023af #PerangkatJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "poe aktif vs pasif",
+      "passive poe 24v",
+      "802.3af 802.3at",
+      "poe injector",
+      "kamera poe tidak nyala",
+      "access point poe rusak"
+    ]
   }
 }

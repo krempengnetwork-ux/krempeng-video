@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **552 video**. Tekan judul untuk menonton.
+Total di jadwal: **553 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -903,3 +903,4 @@ Total di jadwal: **552 video**. Tekan judul untuk menonton.
 | 07.01 | [Satu Komputer Kantor Putus-putus, Lainnya Lancar? Cek Angka CRC Error](https://www.youtube.com/watch?v=Eia91usA5tA) |
 | 07.02 | [Download Putus Bisa Lanjut? HTTP Range dan 206 Partial Content Dicoba Pakai Python](https://www.youtube.com/watch?v=aNMGxed5nY4) |
 | 07.03 | [PoE Aktif vs PoE Pasif: Salah Colok Bisa Bikin Kamera atau AP Rusak](video/695.mp4) |
+| 07.04 | [Mode Pesawat iPhone Matikan Semua Sinyal? Ternyata Bluetooth Dibiarkan Nyala](video/696.mp4) |

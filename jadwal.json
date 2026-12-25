@@ -9855,5 +9855,22 @@
       "kamera poe tidak nyala",
       "access point poe rusak"
     ]
+  },
+  "2027-02-24_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/696.mp4",
+    "title": "Mode Pesawat iPhone Matikan Semua Sinyal? Ternyata Bluetooth Dibiarkan Nyala",
+    "description": "Menurut halaman bantuan Apple, mode pesawat di iPhone mematikan seluler dan WiFi tapi membiarkan Bluetooth tetap nyala. WiFi dan Bluetooth boleh dinyalakan lagi di mode pesawat kalau maskapai mengizinkan, dan kalau Bluetooth dimatikan sekali saat mode pesawat, berikutnya Bluetooth ikut mati. Di darat, mode pesawat juga bisa menghemat baterai, menekan biaya roaming, dan menyegarkan sinyal.\n\nLo biasa pakai mode pesawat buat apa: di pesawat, hemat baterai, atau buat ngereset sinyal yang ngadat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ModePesawat #AirplaneMode #iPhoneTips #SinyalHP",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "mode pesawat iphone",
+      "airplane mode bluetooth tetap nyala",
+      "mode pesawat wifi",
+      "mode pesawat hemat baterai",
+      "reset sinyal hp",
+      "bluetooth mode pesawat"
+    ]
   }
 }

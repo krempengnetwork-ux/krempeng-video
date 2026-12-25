@@ -1,0 +1,8 @@
+const PLANE=(x,y,s,col)=>at(x,y,s,-.5,()=>{c.fillStyle=col;c.beginPath();c.moveTo(0,-120);c.lineTo(22,-40);c.lineTo(110,10);c.lineTo(110,35);c.lineTo(22,10);c.lineTo(18,80);c.lineTo(45,105);c.lineTo(45,120);c.lineTo(0,105);c.lineTo(-45,120);c.lineTo(-45,105);c.lineTo(-18,80);c.lineTo(-22,10);c.lineTo(-110,35);c.lineTo(-110,10);c.lineTo(-22,-40);c.closePath();c.fill()});
+const RAD=(t,a,y,lab,on)=>pop(t,a,()=>{rr(-430,-65,860,130,30,W);tx(lab,-390,16,48,INK);rr(250,-36,140,72,36,on?GRN:GRY,0);disc(on?354:286,0,28,W,0);tx(on?'nyala':'mati',200,16,36,on?GRN:RED,'right')},540,y);
+const V=[[INK,(t,q)=>{pill(t,.2,220,250,'MITOS',RED,W,240);head(t,.5,['Mode pesawat =','semua mati?'],420,100,W);PLANE(540,920,1.6,YEL)}],
+[SKY,(t,q)=>{tx('Kata Apple',80,300,100);PLANE(880,320,.5,INK);RAD(t,.6,560,'Seluler',false);RAD(t,1.2,720,'WiFi',false);if(t>q[1])RAD(t,q[1],880,'Bluetooth',true)}],
+[TEAL,(t,q)=>{tx('Boleh nyala lagi',80,300,92,W);RAD(t,.5,560,'WiFi',true);RAD(t,.9,720,'Bluetooth',true);if(t>2.4)verdict(t,2.4,['Kalau maskapai','mengizinkan'],INK,920)}],
+[ORG,(t,q)=>{tx('Bluetooth ikut mati?',80,300,80,W);RAD(t,.5,560,'Bluetooth',t<1.6);if(t>q[1]){pop(t,q[1],()=>{rr(-430,-100,860,200,30,INK,0);tx('mode pesawat berikutnya:',0,-14,40,GRY,'center','Poppins',600);tx('Bluetooth ikut mati',0,50,52,YEL,'center')},540,860)}}],
+[CRM,(t,q)=>{tx('Di darat juga guna',80,300,84);rows(t,560,210,[[.8,'1','hemat baterai','',TEAL],[2,'2','tekan biaya roaming','',ORG],[3.2,'3','segarkan sinyal','',INK]])}],
+[YEL,(t,q)=>{head(t,.2,['Lepas landas,','earphone nyambung'],300,96);PLANE(320,900,1,INK);pop(t,1.4,()=>{rr(-170,-70,340,140,40,TEAL,0);tx('Bluetooth',0,18,44,W,'center')},760,900)}]];

@@ -9572,5 +9572,22 @@
     ],
     "youtube": "7Wzm1G2MKYc",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-21_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/681.mp4",
+    "title": "Native VLAN Beda di Dua Ujung Trunk Nggak Masalah? Mitos yang Bikin Nyasar",
+    "description": "Di kabel trunk 802.1Q, tiap frame diberi label nomor VLAN, kecuali native VLAN yang dikirim tanpa label. Switch penerima memasukkan frame tanpa label ke native VLAN miliknya, jadi kalau satu ujung native VLAN 1 dan ujung lain VLAN 99, lalu lintas bisa nyasar ke VLAN yang salah. Panduan Cisco menyebut native VLAN harus sama di kedua switch; bawaannya VLAN 1.\n\nDi switch kantor atau lab lo, native VLAN di trunk masih VLAN 1 bawaan atau sudah diganti? Kenapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#NativeVLAN #Trunk8021Q #VLAN #BelajarSwitching",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "native vlan",
+      "native vlan mismatch",
+      "trunk 802.1q",
+      "frame untagged vlan",
+      "switchport trunk native vlan",
+      "vlan 1 bawaan switch"
+    ]
   }
 }

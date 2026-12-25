@@ -881,4 +881,4 @@ Total di jadwal: **541 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [ETag dan 304 Not Modified: Cara Browser Nanya File Masih Sama atau Nggak](https://www.youtube.com/watch?v=a1Pe7qDTvwo) |
 | 07.01 | [Modem 4G Sinyal Penuh tapi Lambat? Cek Angka RSRP, RSRQ, dan SINR](https://www.youtube.com/watch?v=F6MWCGOu00U) |
-| 07.02 | [Catatan CAA di DNS: Cara Membatasi Siapa yang Boleh Bikin Sertifikat Domain Lo](video/684.mp4) |
+| 07.02 | [Catatan CAA di DNS: Cara Membatasi Siapa yang Boleh Bikin Sertifikat Domain Lo](https://www.youtube.com/watch?v=eIJtc08Rzcc) |

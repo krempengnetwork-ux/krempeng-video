@@ -369,3 +369,9 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Ide belum dibuat: LLMNR/NetBIOS menuju mati bawaan (pengumuman Microsoft 2022, cek status terbaru dulu); native VLAN mismatch; daya terima optik ONT (cari sumber ITU/vendor); port security switch.
 - Slot 2027-02-21 07.02-07.04 masih kosong: hindari bentuk kasus dan peta (sudah dipakai 677 dan 678).
 - Catatan sesi: batas 100 pencarian dan pembukaan halaman hampir habis sekitar 08.30 WIB.
+
+## X. Catatan 25-12-2026 siang
+- Sudah dibuat: kuis Rx Power ONT (679), port security protect/restrict/shutdown (680), mitos native VLAN (681), ETag/304 Python (682), RSRP/RSRQ/SINR modem 4G (683), peta CAA (684), kuis MSS 1460 (685), backhaul mesh (686).
+- Ide belum dibuat (sumber sudah dicek): inter-VLAN routing router-on-a-stick vs switch L3/SVI (ciscopress.com/articles/article.asp?p=3004580; jangan taruh sehari dengan video VLAN lain).
+- Ide belum dibuat (cek dulu): gratuitous ARP; Nagle/TCP_NODELAY; LLMNR/NetBIOS (halaman Microsoft tidak bisa dibaca isinya, cari sumber lain); 0-RTT TLS 1.3 risiko replay; peering vs transit; DHCPv6 vs SLAAC; ULA fd00::/8; band steering.
+- Catatan teknis: push sering bentrok dengan commit konektor; ambil jadwal.json dari origin, tambah entri baru, jalankan status, lanjut rebase.

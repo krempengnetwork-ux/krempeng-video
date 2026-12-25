@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **539 video**. Tekan judul untuk menonton.
+Total di jadwal: **540 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -880,3 +880,4 @@ Total di jadwal: **539 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [ETag dan 304 Not Modified: Cara Browser Nanya File Masih Sama atau Nggak](https://www.youtube.com/watch?v=a1Pe7qDTvwo) |
+| 07.01 | [Modem 4G Sinyal Penuh tapi Lambat? Cek Angka RSRP, RSRQ, dan SINR](video/683.mp4) |

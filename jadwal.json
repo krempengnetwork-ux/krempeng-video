@@ -9610,5 +9610,22 @@
     ],
     "youtube": "a1Pe7qDTvwo",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-22_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/683.mp4",
+    "title": "Modem 4G Sinyal Penuh tapi Lambat? Cek Angka RSRP, RSRQ, dan SINR",
+    "description": "Ikon batang sinyal di modem 4G terlalu kasar untuk menilai koneksi. Di halaman admin modem ada RSRP (kuat sinyal dari menara) serta RSRQ dan SINR (seberapa bersih sinyal dari gangguan). Contohnya RSRP -85 dBm sudah cukup kuat, tapi SINR 2 dB menurut panduan Teltonika masuk kategori sedang ke buruk; geser modem ke dekat jendela, jauhi logam, dan cek ulang angkanya tiap pindah.\n\nYang pakai modem atau router 4G di rumah, angka SINR di halaman admin lo berapa? Sudah pernah coba pindahin modemnya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SINR #RSRP #Modem4G #SinyalLemah",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "rsrp rsrq sinr",
+      "modem 4g lambat",
+      "sinyal penuh tapi lemot",
+      "sinr bagus berapa",
+      "posisi modem 4g",
+      "router 4g rumah"
+    ]
   }
 }

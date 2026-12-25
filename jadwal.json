@@ -9648,5 +9648,22 @@
     ],
     "youtube": "eIJtc08Rzcc",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-22_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/685.mp4",
+    "title": "Kuis MSS: MTU 1500 Byte, Data TCP per Paket Sebenarnya Berapa?",
+    "description": "MTU 1500 byte bukan berarti satu paket TCP membawa 1500 byte data. Dikurangi header IP 20 byte dan header TCP 20 byte, sisanya 1460 byte, yang disebut MSS (maximum segment size) dan diumumkan kedua pihak saat jabat tangan TCP. Lewat terowongan GRE ada tambahan 24 byte, jadi di contoh dokumentasi Cloudflare MTU menjadi 1476 dan MSS 1436.\n\nJawaban lo tadi A, B, atau C? Pernah ketemu web yang nyangkut gara-gara MSS atau MTU nggak pas di VPN?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#MSS #TCPIP #MTUJaringan #KuisJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "mss tcp",
+      "maximum segment size",
+      "mss 1460",
+      "mtu vs mss",
+      "mss clamping",
+      "gre mtu 1476"
+    ]
   }
 }

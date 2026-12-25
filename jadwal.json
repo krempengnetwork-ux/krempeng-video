@@ -9667,5 +9667,22 @@
     ],
     "youtube": "hsN9y3jJxFM",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-22_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/686.mp4",
+    "title": "Backhaul Mesh WiFi: Nirkabel Bersama, Tri-Band, atau Kabel LAN?",
+    "description": "Backhaul adalah jalur antar titik mesh. Pada mesh dual-band, backhaul nirkabel memakai pita 5 GHz yang sama dengan HP sehingga makin ramai makin rebutan; mesh tri-band punya satu pita 5 GHz tambahan khusus backhaul; dan backhaul kabel LAN memisahkan jalurnya dari WiFi sehingga lebih stabil. Di panduan Deco mode router, titik tambahan dicolok ke port LAN titik utama atau switch di belakangnya, bukan ke modem di depannya, karena bisa membuat loop.\n\nMesh di rumah lo pakai backhaul apa: nirkabel, tri-band, atau sudah dikabel? Titik mana yang paling lambat?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Backhaul #MeshWiFi #EthernetBackhaul #WiFiRumah",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "backhaul mesh wifi",
+      "ethernet backhaul",
+      "mesh tri band",
+      "wireless backhaul lambat",
+      "deco ethernet backhaul",
+      "mesh titik terjauh lambat"
+    ]
   }
 }

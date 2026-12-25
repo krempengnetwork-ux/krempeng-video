@@ -892,4 +892,4 @@ Total di jadwal: **547 video**. Tekan judul untuk menonton.
 | 07.00 | [Router Diganti, IP Sama, Laptop Tetap Nggak Bisa Internet? Cek Catatan ARP](https://www.youtube.com/watch?v=wJmIH1Pr22o) |
 | 07.01 | [Routing Antar VLAN: Router on a Stick atau Switch Layer 3?](https://www.youtube.com/watch?v=z_sxVrU8zTo) |
 | 07.02 | [HP Dijambret Lalu Internetnya Dimatikan? Peta Kunci Otomatis Android](https://www.youtube.com/watch?v=iomvLk1q5CY) |
-| 07.03 | [Kuis DTIM WiFi: Beacon 102,4 ms dan DTIM 3, HP Tidur Dikabari Tiap Berapa?](video/690.mp4) |
+| 07.03 | [Kuis DTIM WiFi: Beacon 102,4 ms dan DTIM 3, HP Tidur Dikabari Tiap Berapa?](https://www.youtube.com/watch?v=-q2imr2nroc) |

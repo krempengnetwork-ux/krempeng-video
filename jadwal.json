@@ -9705,5 +9705,22 @@
     ],
     "youtube": "wJmIH1Pr22o",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-23_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/688.mp4",
+    "title": "Routing Antar VLAN: Router on a Stick atau Switch Layer 3?",
+    "description": "VLAN berbeda berarti jaringan berbeda, jadi perlu routing supaya bisa saling terhubung. Router on a stick memakai satu kabel trunk ke router dengan satu subinterface per VLAN: murah dan cukup dengan switch layer 2, tapi lalu lintas bolak-balik di satu kabel dan router jadi titik gagal. Switch layer 3 memberi tiap VLAN antarmuka virtual (SVI) sebagai gateway, dengan syarat perintah ip routing diaktifkan.\n\nDi kantor atau lab lo, routing antar VLAN dikerjakan router atau switch layer 3? Pernah kena macet di kabel trunk-nya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#InterVLANRouting #RouterOnAStick #SwitchLayer3 #BelajarRouting",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "routing antar vlan",
+      "inter vlan routing",
+      "router on a stick",
+      "switch layer 3 svi",
+      "interface vlan gateway",
+      "ip routing switch"
+    ]
   }
 }

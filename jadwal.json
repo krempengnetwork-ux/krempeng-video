@@ -9781,5 +9781,22 @@
     ],
     "youtube": "_PT3JZDmlHg",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-24_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/692.mp4",
+    "title": "Kuis IPv6: Padanan 192.168 di IPv6 Itu fe80, fd, atau 2001:db8?",
+    "description": "Padanan alamat dalam rumah seperti 192.168 di IPv6 adalah unique local address (ULA) dari blok fc00::/7 menurut RFC 4193; yang dipakai biasanya diawali fd dengan 40 bit acak. Alamat fe80:: adalah link-local yang hanya berlaku di satu jaringan, sedangkan 2001:db8:: adalah alamat contoh untuk dokumentasi. ULA tidak berubah saat ganti provider, tapi tidak dirutekan ke internet; di video dicek langsung pakai modul ipaddress Python.\n\nCoba ketik ipconfig atau ip a di laptop lo: ada alamat IPv6 yang diawali fd nggak? Atau cuma fe80?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ULA #IPv6Privat #RFC4193 #KuisIPv6",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "unique local address ipv6",
+      "fd00 ipv6",
+      "ipv6 privat",
+      "fc00::/7",
+      "alamat ipv6 lokal",
+      "ipaddress python ipv6"
+    ]
   }
 }

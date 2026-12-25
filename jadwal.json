@@ -9534,5 +9534,22 @@
     ],
     "youtube": "1pYXLNRMRhY",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-21_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/679.mp4",
+    "title": "Kuis Rx Power Modem Fiber: -5, -18, atau -29 dBm, Mana yang Sehat?",
+    "description": "Halaman modem fiber biasanya menampilkan daya cahaya yang diterima (Rx Power) dalam dBm. Sebagai contoh, panduan Ubiquiti menyebut modem GPON kelas B+ bekerja di rentang -8 sampai -28 dBm; di bawah itu terlalu lemah, di atas -8 terlalu kuat, dan data bisa tidak lewat. Splitter 1:32 saja menghabiskan sekitar 15 dB atau lebih, belum sambungan dan kabel tertekuk.\n\nCoba intip halaman modem fiber lo: angka Rx Power-nya berapa dBm? Masih di dalam rentang aman atau mepet?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#RxPower #ModemFiber #RedamanOptik #InternetRumah",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "rx power modem fiber",
+      "redaman fiber optik",
+      "rx power ont normal berapa",
+      "dbm modem fiber",
+      "splitter 1:32 loss",
+      "gpon class b+"
+    ]
   }
 }

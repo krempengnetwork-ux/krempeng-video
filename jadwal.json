@@ -9817,5 +9817,22 @@
       "input errors port switch",
       "kabel lan rusak tanda"
     ]
+  },
+  "2027-02-24_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/694.mp4",
+    "title": "Download Putus Bisa Lanjut? HTTP Range dan 206 Partial Content Dicoba Pakai Python",
+    "description": "Download yang putus bisa dilanjutkan kalau server mendukung range request: klien mengirim header Range, misalnya bytes=60000-, dan server menjawab 206 Partial Content hanya dengan sisanya. Di video ini dicoba di 127.0.0.1 pakai Python: hasilnya 206, Content-Range bytes 60000-102399/102400, dan 42400 byte. Server yang tidak mendukung mengirim 200 dengan file utuh, dan header If-Range menjaga agar potongan lama tidak tercampur versi baru.\n\nAplikasi download atau browser lo pernah bisa lanjut setelah putus, atau malah ulang dari nol? File apa yang paling bikin kesel?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HTTPRange #PartialContent #ResumeDownload #BelajarHTTP",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "http range request",
+      "206 partial content",
+      "resume download",
+      "accept-ranges bytes",
+      "if-range header",
+      "python urllib range"
+    ]
   }
 }

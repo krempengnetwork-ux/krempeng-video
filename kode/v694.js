@@ -1,0 +1,8 @@
+const PBAR=(t,y,done,rest,a)=>{rr(100,y-40,880,80,40,W);const w=880*done;rr(100,y-40,w,80,[40,0,0,40],GRN,0);if(rest)rr(100+w,y-40,(880-w)*seg(t,a,a+1.5),80,[0,40,40,0],YEL,0)};
+const CODE=["h = {'Range': 'bytes=60000-'}","r = urlopen(Request(URL, headers=h))","print(r.status)","print(r.headers['Content-Range'])","print(len(r.read()))"];
+const V=[[CRM,(t,q)=>{head(t,.2,['Download putus','di tengah'],300,100);PBAR(t,700,.58,false);if(t>1)mark(640,560,.6,'x');tx('58%',540,820,48,INK,'center',MONO);if(t>q[1])balon(t,q[1],540,1080,780,['Lanjut, atau','ulang dari nol?'],W,INK,-1,52)}],
+[INK,(t,q)=>{pill(t,.2,330,250,'DEMO  127.0.0.1',YEL,INK,500);panelKode(t,.5,380,'lanjut.py',CODE,[[q[1],0]],40,66);tx('URL = file di 127.0.0.1, 60000 byte sudah ada',540,880,32,GRY,'center','Poppins',600)}],
+[TEAL,(t,q)=>{tx('Jawaban server',80,300,92,W);hasil(t,.5,430,[['206',G,56],['bytes 60000-102399/102400',G,40],['42400',G,56]],'Hasil asli');PBAR(t,880,60000/102400,true,1);if(t>q[1])tx('cuma sisanya: 42.400 byte',540,1010,46,W,'center')}],
+[SKY,(t,q)=>{tx('Tanda dukungan',80,300,92);pop(t,.6,()=>{rr(-430,-60,860,120,30,INK,0);tx('Accept-Ranges: bytes',0,16,48,YEL,'center',MONO)},540,500);if(t>2.6){pop(t,2.6,()=>{rr(-430,-90,860,180,30,W);tx('nggak dukung?',0,-14,44,INK,'center');tx('200 + file utuh',0,50,48,RED,'center',MONO)},540,760)}}],
+[ORG,(t,q)=>{tx('Jaga versinya',80,300,96,W);pop(t,.6,()=>{rr(-430,-60,860,120,30,INK,0);tx('If-Range: "etag-lama"',0,16,46,YEL,'center',MONO)},540,520);rows(t,760,200,[[1.6,'=','file sama','206, lanjut sisanya',GRN],[2.6,'\u2260','file berubah','200, kirim utuh',RED]])}],
+[YEL,(t,q)=>{head(t,.2,['Nggak harus','dari nol'],300,104);PBAR(t,860,60000/102400,true,.8);tx('asal servernya mau dipotong',540,1000,44,INK,'center')}]];

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **550 video**. Tekan judul untuk menonton.
+Total di jadwal: **551 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -901,3 +901,4 @@ Total di jadwal: **550 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Kuis IPv6: Padanan 192.168 di IPv6 Itu fe80, fd, atau 2001:db8?](https://www.youtube.com/watch?v=uKibpP_1Sac) |
 | 07.01 | [Satu Komputer Kantor Putus-putus, Lainnya Lancar? Cek Angka CRC Error](video/693.mp4) |
+| 07.02 | [Download Putus Bisa Lanjut? HTTP Range dan 206 Partial Content Dicoba Pakai Python](video/694.mp4) |

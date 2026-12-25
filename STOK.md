@@ -889,4 +889,4 @@ Total di jadwal: **544 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Router Diganti, IP Sama, Laptop Tetap Nggak Bisa Internet? Cek Catatan ARP](video/687.mp4) |
+| 07.00 | [Router Diganti, IP Sama, Laptop Tetap Nggak Bisa Internet? Cek Catatan ARP](https://www.youtube.com/watch?v=wJmIH1Pr22o) |

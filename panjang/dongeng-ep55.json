@@ -16,5 +16,8 @@
  "thumbnail": "../dongeng/ep55.jpg",
  "publishAt": "2027-02-09T07:00:00+07:00",
  "categoryId": "1",
- "madeForKids": false
+ "madeForKids": false,
+ "youtube": "mmEJRcxZmGs",
+ "mfk_ok": false,
+ "thumbnail_ok": true
 }

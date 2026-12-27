@@ -10294,5 +10294,22 @@
     ],
     "youtube": "xd9yvFuXGvc",
     "diunggah": "2026-12-27"
+  },
+  "2027-03-01_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/719.mp4",
+    "title": "Scan QR eSIM, Nomor Langsung Aktif: Peta Jalan Profil dari Server Operator ke HP",
+    "description": "Kode QR eSIM berisi petunjuk alamat server operator yang disebut SM-DP+, bukan nomor itu sendiri. Asisten profil di HP (LPA) menyambung ke server itu lewat internet, dan menurut GSMA profil dikirim terenkripsi sampai ke chip eSIM yang hanya bisa dibuka chip itu; selain QR ada jalur aplikasi operator dan server penemuan.\n\nLo sudah pernah pindah ke eSIM? Pasangnya lewat scan QR, aplikasi operator, atau datang ke gerai?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#eSIMIndonesia #SMDP #KartuSIM #TeknologiSeluler",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cara kerja esim",
+      "qr code esim",
+      "sm-dp+",
+      "lpa esim",
+      "aktivasi esim",
+      "profil esim"
+    ]
   }
 }

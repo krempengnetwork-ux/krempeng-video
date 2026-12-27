@@ -243,6 +243,39 @@ def upload_pagi(auth, j, hari, mulai):
     print("Semua video sudah di YouTube.")
 
 
+def periksa(auth, j):
+    """Cuma membaca: status upload dan pemrosesan semua video di YouTube (Short dan video panjang)."""
+    import collections, glob
+    daftar = {v["youtube"]: v["title"] for v in j.values() if v.get("youtube")}
+    for f in glob.glob(os.path.join(ROOT, "panjang", "*.json")) + glob.glob(os.path.join(ROOT, "dongeng", "*.json")):
+        try:
+            v = json.load(open(f))
+        except Exception:
+            continue
+        if isinstance(v, dict) and v.get("youtube"):
+            daftar[v["youtube"]] = v.get("title", f)
+    ids, hitung, aneh, ketemu = list(daftar), collections.Counter(), [], set()
+    for i in range(0, len(ids), 50):
+        for it in ambil(auth, "videos", part="status,processingDetails", id=",".join(ids[i:i + 50])).get("items", []):
+            ketemu.add(it["id"])
+            st, pr = it.get("status", {}), it.get("processingDetails", {})
+            kunci = (st.get("uploadStatus"), pr.get("processingStatus"))
+            hitung[kunci] += 1
+            if kunci != ("processed", "succeeded") or st.get("failureReason") or st.get("rejectionReason"):
+                aneh.append(f"  {it['id']} {kunci} gagal={st.get('failureReason')} tolak={st.get('rejectionReason')} "
+                            f"privasi={st.get('privacyStatus')} tayang={st.get('publishAt')} | {daftar[it['id']]}")
+    print(f"Diperiksa {len(ids)} video, ditemukan di YouTube {len(ketemu)}.")
+    for k, n in hitung.most_common():
+        print(f"  upload={k[0]} proses={k[1]}: {n} video")
+    hilang = [x for x in ids if x not in ketemu]
+    if hilang:
+        print(f"Tidak ditemukan (sudah dihapus atau tidak bisa dilihat): {len(hilang)}")
+        for x in hilang:
+            print(" ", x, daftar[x])
+    print(f"Bermasalah atau belum selesai diproses: {len(aneh)}")
+    print("\n".join(aneh))
+
+
 def main():
     perintah = sys.argv[1] if len(sys.argv) > 1 else "cek"
     if perintah.startswith("upload") and os.path.exists(BERHENTI):
@@ -264,6 +297,9 @@ def main():
         for k in antre:
             print(" ", k, j[k]["title"])
         return
+    if perintah == "periksa":
+        periksa(auth, j)
+        return
     if perintah == "jadwal-ulang":
         simpan(jadwal_ulang(auth, j))
         return
@@ -274,7 +310,7 @@ def main():
         upload_semua(auth, j, hari)
         return
     if perintah != "upload":
-        raise Gagal("perintah hanya cek, upload, upload-pagi, upload-semua, atau jadwal-ulang")
+        raise Gagal("perintah hanya cek, periksa, upload, upload-pagi, upload-semua, atau jadwal-ulang")
     j = rapikan(j, kunci_youtube(j))
     antre = [k for k in sorted(j) if not j[k].get("youtube") and waktu(k) > batas]
     simpan(j)

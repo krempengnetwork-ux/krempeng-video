@@ -1,0 +1,6 @@
+const MAIL=(t,a,x,y,s,L,col)=>pop(t,a,()=>{rr(-400,-170,800,340,30,W);rr(-400,-170,800,70,[30,30,0,0],col,0);tx('Email',-360,-122,36,W);L.forEach((l,i)=>tx(l,-360,-40+i*64,42,INK,'left','Poppins',500))},x,y);
+const V=[[CRM,(t,q)=>{pill(t,.2,220,250,'MITOS',RED,W,240);head(t,.5,['Penipuan pasti','salah ketik?'],400,100);MAIL(t,1.2,540,900,1,['Akun anda di blokir,','segra klik link ini!!','trims'],GRY);if(t>2.4){line(250,880,420,880,RED,8);tx('?',900,780,100,RED,'center')}}],
+[INK,(t,q)=>{tx('Sekarang rapi',80,300,100,W);MAIL(t,.6,540,640,1,['Halo Rina, invoice proyek','sudah saya revisi.','Mohon cek sebelum jam 3.'],TEAL);if(t>q[1])verdict(t,q[1],['tanda lama: hampir nggak berguna'],RED,960)}],
+[SKY,(t,q)=>{tx('Cek permintaannya',80,300,90);rows(t,520,210,[[.6,'!','buru-buru?','"sebelum jam 3"',ORG],[q[1],'Rp','transfer?','',RED],[q[1]+.5,'#','kode / login?','',INK]])}],
+[TEAL,(t,q)=>{tx('Cek jalurnya',80,300,96,W);pop(t,.5,()=>{rr(-430,-60,860,120,26,W,0);tx('pr0yek-invoice.example',0,16,44,RED,'center',MONO)},540,500);tx('arahkan dulu, lihat tujuannya',540,630,40,W,'center');if(t>q[1]){phone(300,1000,.5,t,true);orang(760,990,.9,YEL);arrow(420,1000,640,1000,W,14,seg(t,q[1]+.4,q[1]+1));tx('nomor tersimpan',540,1260,42,W,'center')}}],
+[YEL,(t,q)=>{head(t,.2,['Bahasa rapi','\u2260 asli'],300,120);perisai(540,980,1.1,ORG,'?')}]];

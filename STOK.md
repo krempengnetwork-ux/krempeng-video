@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **567 video**. Tekan judul untuk menonton.
+Total di jadwal: **568 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -933,3 +933,4 @@ Total di jadwal: **567 video**. Tekan judul untuk menonton.
 | 07.01 | [Chunked Transfer Encoding: Server Kirim Jawaban Tanpa Tahu Panjangnya, Dicoba di Python](https://www.youtube.com/watch?v=9lijXWb6-Cg) |
 | 07.02 | [Port LAN Router Kurang: Tambah Switch atau Pasang Router Kedua?](https://www.youtube.com/watch?v=JrWQ2iQjg00) |
 | 07.03 | [Kuis UUID: ID Pesanan Mana yang Urut Waktu, Versi 4 atau Versi 7?](https://www.youtube.com/watch?v=QFjrGbBhItw) |
+| 07.04 | [Email Penipuan Pasti Banyak Salah Ketik? Mitos yang Nggak Berlaku Lagi di Era AI](video/711.mp4) |

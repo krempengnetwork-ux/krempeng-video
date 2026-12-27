@@ -10085,5 +10085,22 @@
     ],
     "youtube": "Zr6lUOhvxX8",
     "diunggah": "2026-12-27"
+  },
+  "2027-02-27_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/708.mp4",
+    "title": "Chunked Transfer Encoding: Server Kirim Jawaban Tanpa Tahu Panjangnya, Dicoba di Python",
+    "description": "Di HTTP/1.1, server yang belum tahu panjang total jawabannya bisa memakai Transfer-Encoding: chunked tanpa Content-Length. Tiap potongan diawali panjangnya dalam heksadesimal dan diakhiri potongan nol; di demo Python di laptop sendiri, isi mentah 5 Halo, 6 dunia, 0 disambung urllib jadi Halo, dunia, sementara HTTP/2 melarang header ini.\n\nPernah lihat angka aneh seperti 1a atau 0 di awal isi respons waktu ngetes server pakai socket mentah?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#ChunkedEncoding #TransferEncoding #HTTP11 #PythonHTTP",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "transfer-encoding chunked",
+      "chunked http python",
+      "content-length",
+      "http 1.1 streaming",
+      "http.server python chunked",
+      "respons http mentah"
+    ]
   }
 }

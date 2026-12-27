@@ -10235,5 +10235,22 @@
       "hotspot pixel 6 ghz",
       "laptop lama tidak lihat wifi 5ghz"
     ]
+  },
+  "2027-02-28_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/716.mp4",
+    "title": "Kuis Loopback: Server di 127.0.0.5 Bisa Dibuka, atau Cuma 127.0.0.1?",
+    "description": "RFC 5735 menyebut seluruh blok 127.0.0.0/8 sebagai loopback yang kembali ke komputer itu sendiri, tapi biasanya yang dipakai cuma 127.0.0.1. Di Linux sesi ini, server Python di 127.0.0.5 bisa tersambung, sementara draf IETF mencatat sebagian sistem lain hanya mengaktifkan 127.0.0.1, jadi untuk aplikasi latihan pakai 127.0.0.1 atau localhost.\n\nAplikasi latihan lo biasanya dijalankan di localhost, 127.0.0.1, atau 0.0.0.0?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Loopback #Localhost #PythonSocket #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "127.0.0.0/8 loopback",
+      "127.0.0.5",
+      "localhost vs 127.0.0.1",
+      "loopback address",
+      "python bind 127.0.0.5",
+      "alamat ip khusus"
+    ]
   }
 }

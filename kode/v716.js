@@ -1,0 +1,5 @@
+const V=[[SKY,(t,q)=>{pill(t,.2,200,250,'KUIS',RED,W,200);tx('Bisa dibuka?',80,400,90);laptop(540,760,1.4,t);pop(t,1,()=>{rr(-330,-60,660,120,30,INK,0);tx('127.0.0.5:8080',0,18,52,YEL,'center',MONO)},540,1000);pop(t,1.6,()=>{rr(-200,-44,400,88,44,W,8);tx('bukan .1',0,14,40,RED,'center')},540,1150)}],
+[CRM,(t,q)=>{tx('Pilih satu',80,300,100);rows(t,540,220,[[.3,'A','bisa','',TEAL],[1.2,'B','nggak bisa','cuma .1 yang loopback',ORG],[q[1],'C','tergantung OS','',RED]])}],
+[INK,(t,q)=>{tx('Jawaban: C',80,300,104,YEL);pop(t,.6,()=>{rr(-430,-130,860,260,30,'#2A3856',0);tx('RFC 5735:',-390,-60,40,GRY);tx('127.0.0.0/8 = loopback',-390,0,44,W,'left',MONO);tx('biasanya cuma 127.0.0.1',-390,70,40,YEL)},540,560);if(t>q[1])hasil(t,q[1],780,[['>>> net.num_addresses',W,40],['16777216',G,48]],'ipaddress: 127.0.0.0/8')}],
+[TEAL,(t,q)=>{tx('Dicoba di Linux',80,300,96,W);hasil(t,.5,420,[["('127.0.0.5', 8080)",G,44],['True',G,44]],'python3 lo.py');if(t>q[1]){rows(t,820,210,[[q[1],'v','Linux sesi ini','tersambung',GRN],[q[1]+.6,'?','sistem lain','bisa cuma .1',ORG]])}}],
+[YEL,(t,q)=>{head(t,.2,['Aman di semua laptop:','127.0.0.1 / localhost'],300,78);laptop(540,950,1.4,t)}]];

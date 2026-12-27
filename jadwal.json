@@ -10216,5 +10216,22 @@
       "auto reboot router",
       "internet putus tiap beberapa jam"
     ]
+  },
+  "2027-02-28_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/715.mp4",
+    "title": "Hotspot HP Nggak Kelihatan di Laptop Lama? Pilih 2,4 GHz atau 5 GHz",
+    "description": "Hotspot HP di pita 5 GHz lebih kencang dan lebih lega tapi jangkauannya pendek dan sebagian alat lama tidak bisa melihatnya, sedangkan 2,4 GHz lebih jauh dan hampir semua alat bisa tapi biasanya lebih pelan. Di HP Pixel pilihannya ada di Wi-Fi hotspot, lalu Speed and compatibility, dengan bawaan 2,4 dan 5 GHz sekaligus dan opsi 6 GHz yang paling kencang tapi sedikit alat yang mendukung.\n\nLo biasa nyalain hotspot HP buat laptop, tablet, atau TV? Pernah kejadian alatnya nggak nemu nama hotspot-nya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HotspotHP #WiFi5GHz #Tethering #TipsAndroid",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "hotspot hp tidak terdeteksi laptop",
+      "hotspot 2.4 ghz atau 5 ghz",
+      "speed and compatibility hotspot",
+      "extend compatibility hotspot",
+      "hotspot pixel 6 ghz",
+      "laptop lama tidak lihat wifi 5ghz"
+    ]
   }
 }

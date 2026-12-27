@@ -10026,5 +10026,22 @@
       "webhook signature sha256",
       "keamanan webhook"
     ]
+  },
+  "2027-02-26_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/705.mp4",
+    "title": "Source of Truth Jaringan: Peta Satu Catatan yang Dipercaya Orang dan Skrip",
+    "description": "Kalau alamat IP, VLAN, dan kabel dicatat di Excel, grup chat, dan router secara terpisah, isinya cepat beda. Source of truth adalah satu catatan resmi tentang keadaan jaringan yang seharusnya, misalnya NetBox versi komunitas yang open source, dibaca skrip otomasi lewat API dan dibandingkan dengan temuan di jaringan untuk mencari yang melenceng.\n\nCatatan alamat IP dan kabel di kantor lo sekarang disimpan di mana: Excel, buku, aplikasi, atau cuma di kepala satu orang?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SourceOfTruth #NetBox #IPAM #DokumentasiJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "source of truth jaringan",
+      "netbox",
+      "ipam",
+      "dokumentasi jaringan kantor",
+      "otomasi jaringan api",
+      "catatan alamat ip"
+    ]
   }
 }

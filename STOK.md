@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **578 video**. Tekan judul untuk menonton.
+Total di jadwal: **579 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -954,3 +954,9 @@ Total di jadwal: **578 video**. Tekan judul untuk menonton.
 | 07.02 | [Scan QR eSIM, Nomor Langsung Aktif: Peta Jalan Profil dari Server Operator ke HP](https://www.youtube.com/watch?v=dsVDWhS5DF4) |
 | 07.03 | [Skrip Python Connection Refused ke Server Lokal yang Nyala? Cek Sisa HTTP_PROXY](https://www.youtube.com/watch?v=jtRIK2chwrQ) |
 | 07.04 | [Kuis DNS: Jawaban Kepanjangan Buat UDP, Dipotong, Pindah TCP, atau Dipecah?](https://www.youtube.com/watch?v=LK-ajCBYAFw) |
+
+## Selasa, 02-03-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [TCP Keepalive vs HTTP Keep-Alive: Namanya Mirip, Kerjanya Beda Jauh](video/722.mp4) |

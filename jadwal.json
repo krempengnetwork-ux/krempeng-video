@@ -10351,5 +10351,22 @@
     ],
     "youtube": "LK-ajCBYAFw",
     "diunggah": "2026-12-27"
+  },
+  "2027-03-02_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/722.mp4",
+    "title": "TCP Keepalive vs HTTP Keep-Alive: Namanya Mirip, Kerjanya Beda Jauh",
+    "description": "TCP keepalive adalah pengecekan: kalau koneksi diam lama, sistem mengirim paket kecil untuk memastikan lawan masih ada, dan di Linux sesi ini bawaannya mati dengan cek pertama setelah 7200 detik diam. HTTP keep-alive adalah pakai ulang satu koneksi untuk banyak permintaan dengan header seperti Keep-Alive: timeout=5, max=200, yang menurut MDN dilarang di HTTP/2 dan HTTP/3.\n\nLo pernah ketukar dua keep-alive ini waktu baca setelan server atau load balancer? Yang mana yang bikin bingung?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TCPKeepalive #HTTPKeepAlive #KoneksiPersisten #PemrogramanJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "tcp keepalive vs http keep-alive",
+      "so_keepalive python",
+      "tcp_keepidle 7200",
+      "keep-alive header",
+      "persistent connection http",
+      "keep-alive http2 dilarang"
+    ]
   }
 }

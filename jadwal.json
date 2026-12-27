@@ -10332,5 +10332,22 @@
     ],
     "youtube": "jtRIK2chwrQ",
     "diunggah": "2026-12-27"
+  },
+  "2027-03-01_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/721.mp4",
+    "title": "Kuis DNS: Jawaban Kepanjangan Buat UDP, Dipotong, Pindah TCP, atau Dipecah?",
+    "description": "Kalau jawaban DNS tidak muat di batas UDP, server memberi tanda terpotong (TC=1) dan resolver wajib bertanya ulang lewat TCP port 53. DNS Flag Day 2020 menyarankan batas EDNS 1232 byte supaya tidak bergantung pada pecahan paket IP yang sering gagal, jadi admin jangan memblokir TCP 53 di server DNS.\n\nFirewall di kantor atau server lo membuka DNS lewat TCP 53, atau cuma UDP 53?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#DNSFlagDay #EDNS #DNSoverTCP #AdminServer",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "dns tcp 53",
+      "edns buffer 1232",
+      "dns truncated tc flag",
+      "dns udp terlalu besar",
+      "dns flag day 2020",
+      "firewall dns tcp"
+    ]
   }
 }

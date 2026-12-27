@@ -1,0 +1,6 @@
+const PAK=(t,a,x,y,w,lab,col)=>pop(t,a,()=>{rr(-w/2,-50,w,100,20,col,8);tx(lab,0,16,40,W,'center',MONO)},x,y);
+const V=[[SKY,(t,q)=>{pill(t,.2,200,250,'KUIS',RED,W,200);tx('DNS kepanjangan',80,400,90);PAK(t,.8,540,660,860,'contoh: jawaban 3000 byte',ORG);pop(t,1.4,()=>{rr(-200,-50,400,100,20,W,8);tx('1 paket UDP',0,16,40,INK,'center')},540,840);if(t>q[1])tx('server ngapain?',540,1050,60,INK,'center')}],
+[CRM,(t,q)=>{tx('Pilih satu',80,300,100);rows(t,540,220,[[.3,'A','dipotong','hilang begitu saja',TEAL],[q[1],'B','tanda terpotong','klien ulang lewat TCP',ORG],[q[2],'C','dipecah-pecah','sebanyak mungkin',RED]])}],
+[TEAL,(t,q)=>{tx('Jawaban: B',80,300,104,W);laptop(230,640,.9,t);server(850,640,.6,t);PAK(t,.6,540,560,260,'TC=1',RED);if(t>q[1]){arrow(360,800,720,800,W,14,seg(t,q[1],q[1]+.8));pill(t,q[1]+.6,540,880,'ulang via TCP',YEL,INK,380);verdict(t,q[1]+1.6,['DNS Flag Day 2020: wajib'],INK,1080)}}],
+[ORG,(t,q)=>{tx('Kenapa bukan C?',80,300,96,W);for(let i=0;i<5;i++){pop(t,.5+i*.15,()=>{rr(-70,-40,140,80,14,i==2?GRY:W,8)},170+i*185,560);}if(t>1.4)mark(540,560,.6,'x');tx('pecahan IP sering gagal',540,720,46,W,'center');if(t>q[1])pop(t,q[1],()=>{rr(-330,-70,660,140,30,INK,0);tx('UDP 1232 byte',0,22,64,YEL,'center',MONO)},540,920)}],
+[YEL,(t,q)=>{head(t,.2,['Jangan blokir','TCP 53'],300,120);perisai(330,960,1,TEAL,'53');server(780,960,.7,t)}]];

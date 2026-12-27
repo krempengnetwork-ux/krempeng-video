@@ -940,4 +940,4 @@ Total di jadwal: **570 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Halaman Login WiFi Hotel Muncul Sendiri: Peta Cara HP Tahu Ada Captive Portal](https://www.youtube.com/watch?v=dvbMkArgFkI) |
-| 07.01 | [Perpanjang SSL Otomatis Bisa Gagal Diam-diam: Bikin Pengecek Sisa Hari Pakai Python](video/713.mp4) |
+| 07.01 | [Perpanjang SSL Otomatis Bisa Gagal Diam-diam: Bikin Pengecek Sisa Hari Pakai Python](https://www.youtube.com/watch?v=N8V4ksUX-rI) |

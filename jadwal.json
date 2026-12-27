@@ -10047,5 +10047,22 @@
     ],
     "youtube": "5XQ4b0jk4C4",
     "diunggah": "2026-12-27"
+  },
+  "2027-02-26_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/706.mp4",
+    "title": "Kuis SSH: Muncul REMOTE HOST IDENTIFICATION HAS CHANGED Setelah Reset Router, Terus?",
+    "description": "Peringatan REMOTE HOST IDENTIFICATION HAS CHANGED muncul karena kunci yang dikirim server SSH beda dengan yang tercatat di known_hosts laptop. Bisa jadi kuncinya memang baru setelah router di-reset, bisa juga ada yang menyadap, jadi cocokkan dulu sidik jari kunci baru lewat layar router atau admin, baru hapus catatan lama dengan ssh-keygen -R.\n\nPas muncul peringatan kunci SSH berubah, lo biasanya langsung hapus known_hosts atau cek dulu ke admin?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SSH #KnownHosts #OpenSSH #AdminJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "remote host identification has changed",
+      "ssh known_hosts",
+      "ssh-keygen -R",
+      "sidik jari kunci ssh",
+      "host key berubah",
+      "ssh router reset"
+    ]
   }
 }

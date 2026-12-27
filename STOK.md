@@ -943,4 +943,4 @@ Total di jadwal: **573 video**. Tekan judul untuk menonton.
 | 07.01 | [Perpanjang SSL Otomatis Bisa Gagal Diam-diam: Bikin Pengecek Sisa Hari Pakai Python](https://www.youtube.com/watch?v=N8V4ksUX-rI) |
 | 07.02 | [Router Restart Sendiri Tiap Beberapa Jam? Cek Listrik, Panas, dan Jadwal Reboot](https://www.youtube.com/watch?v=dL_mipNb5sg) |
 | 07.03 | [Hotspot HP Nggak Kelihatan di Laptop Lama? Pilih 2,4 GHz atau 5 GHz](https://www.youtube.com/watch?v=HWo4JbeWUic) |
-| 07.04 | [Kuis Loopback: Server di 127.0.0.5 Bisa Dibuka, atau Cuma 127.0.0.1?](video/716.mp4) |
+| 07.04 | [Kuis Loopback: Server di 127.0.0.5 Bisa Dibuka, atau Cuma 127.0.0.1?](https://www.youtube.com/watch?v=aBzUKaAO9y8) |

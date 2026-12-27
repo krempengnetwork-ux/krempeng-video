@@ -949,4 +949,4 @@ Total di jadwal: **574 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Cache-Control no-cache Artinya Nggak Disimpan? Mitos yang Bikin Salah Setel Server](video/717.mp4) |
+| 07.00 | [Cache-Control no-cache Artinya Nggak Disimpan? Mitos yang Bikin Salah Setel Server](https://www.youtube.com/watch?v=wvLNDH9cvyM) |

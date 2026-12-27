@@ -922,4 +922,4 @@ Total di jadwal: **562 video**. Tekan judul untuk menonton.
 | 07.00 | [Ubah Firewall Router dari Jauh Malah Terkunci? Nyalakan Safe Mode MikroTik Dulu](https://www.youtube.com/watch?v=uAVKg4RE9As) |
 | 07.01 | [Agen AI Buat Jaringan Langsung Dikasih Akun Admin? Mitos yang Berisiko](https://www.youtube.com/watch?v=sWKFxqU3jzc) |
 | 07.02 | [Webhook Palsu Bisa Masuk ke Server Toko? Cek Tanda Tangan HMAC Pakai Python](https://www.youtube.com/watch?v=IyzuibBhVe8) |
-| 07.03 | [Source of Truth Jaringan: Peta Satu Catatan yang Dipercaya Orang dan Skrip](video/705.mp4) |
+| 07.03 | [Source of Truth Jaringan: Peta Satu Catatan yang Dipercaya Orang dan Skrip](https://www.youtube.com/watch?v=5XQ4b0jk4C4) |

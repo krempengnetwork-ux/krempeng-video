@@ -10180,5 +10180,22 @@
     ],
     "youtube": "dvbMkArgFkI",
     "diunggah": "2026-12-27"
+  },
+  "2027-02-28_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/713.mp4",
+    "title": "Perpanjang SSL Otomatis Bisa Gagal Diam-diam: Bikin Pengecek Sisa Hari Pakai Python",
+    "description": "Perpanjangan sertifikat HTTPS otomatis tetap bisa gagal tanpa ketahuan, jadi perlu pengecek yang membaca tanggal notAfter dari sertifikat server dan menghitung sisa hari. Di demo Python di laptop sendiri, sertifikat contoh 64 hari menampilkan sisa 64 hari, sedangkan yang tinggal 15 hari memunculkan tulisan perpanjang dengan batas sekitar sepertiga umur sertifikat.\n\nLo pernah kena web atau aplikasi kantor error gara-gara sertifikatnya kedaluwarsa? Ketahuannya dari mana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CekSertifikat #SSLPython #MonitoringServer #HTTPS",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cek masa berlaku sertifikat python",
+      "ssl getpeercert notafter",
+      "monitoring sertifikat ssl",
+      "sertifikat kedaluwarsa",
+      "cert_time_to_seconds",
+      "peringatan perpanjang ssl"
+    ]
   }
 }

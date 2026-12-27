@@ -9990,5 +9990,22 @@
     ],
     "youtube": "uAVKg4RE9As",
     "diunggah": "2026-12-27"
+  },
+  "2027-02-26_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/703.mp4",
+    "title": "Agen AI Buat Jaringan Langsung Dikasih Akun Admin? Mitos yang Berisiko",
+    "description": "Agen AI untuk mengurus jaringan sebaiknya tidak langsung diberi akun admin. Daftar risiko OWASP untuk aplikasi agen AI memuat penyalahgunaan alat, yaitu agen yang tetap di dalam izinnya tapi bisa bikin kerusakan, jadi mulai dari akses baca seperti log, status port, dan tabel routing, lalu perubahan setelan lewat persetujuan orang dengan rencana mundur.\n\nKalau kantor lo pakai agen AI buat bantu urus jaringan, tugas pertama yang paling aman lo kasih apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#AgenAI #OWASP #OtomasiJaringan #KeamananAI",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "agen ai jaringan",
+      "owasp top 10 agentic",
+      "least agency",
+      "ai akses admin router",
+      "otomasi jaringan aman",
+      "persetujuan manusia ai"
+    ]
   }
 }

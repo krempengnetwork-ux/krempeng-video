@@ -9876,5 +9876,22 @@
     ],
     "youtube": "009sIiVNhsU",
     "diunggah": "2026-12-25"
+  },
+  "2027-02-25_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/697.mp4",
+    "title": "Balasan Program Telat 40 ms? Nagle dan TCP_NODELAY Dicoba Pakai Python",
+    "description": "Program yang mengirim pesan kecil dalam dua potong lewat TCP bisa telat sekitar 40 milidetik per balasan karena algoritma Nagle bertemu delayed ACK. Di demo Python di laptop sendiri, opsi TCP_NODELAY menurunkannya jadi 0,04 milidetik, dan menggabungkan potongan jadi satu kiriman memberi hasil yang sama tanpa mematikan Nagle.\n\nPernah nemu aplikasi chat, game, atau API buatan sendiri yang lambatnya pas di angka 40 atau 200 milidetik terus?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#TCPNoDelay #AlgoritmaNagle #PythonSocket #PemrogramanJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "tcp_nodelay python",
+      "nagle algorithm",
+      "delayed ack 40ms",
+      "socket python lambat",
+      "latency tcp kecil",
+      "setsockopt tcp_nodelay"
+    ]
   }
 }

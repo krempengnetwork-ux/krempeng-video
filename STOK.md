@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **553 video**. Tekan judul untuk menonton.
+Total di jadwal: **554 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -904,3 +904,9 @@ Total di jadwal: **553 video**. Tekan judul untuk menonton.
 | 07.02 | [Download Putus Bisa Lanjut? HTTP Range dan 206 Partial Content Dicoba Pakai Python](https://www.youtube.com/watch?v=aNMGxed5nY4) |
 | 07.03 | [PoE Aktif vs PoE Pasif: Salah Colok Bisa Bikin Kamera atau AP Rusak](https://www.youtube.com/watch?v=Nwx1Du8FEzg) |
 | 07.04 | [Mode Pesawat iPhone Matikan Semua Sinyal? Ternyata Bluetooth Dibiarkan Nyala](https://www.youtube.com/watch?v=009sIiVNhsU) |
+
+## Kamis, 25-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Balasan Program Telat 40 ms? Nagle dan TCP_NODELAY Dicoba Pakai Python](video/697.mp4) |

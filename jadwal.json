@@ -10313,5 +10313,22 @@
     ],
     "youtube": "dsVDWhS5DF4",
     "diunggah": "2026-12-27"
+  },
+  "2027-03-01_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/720.mp4",
+    "title": "Skrip Python Connection Refused ke Server Lokal yang Nyala? Cek Sisa HTTP_PROXY",
+    "description": "Kalau browser bisa membuka server tes di laptop tapi skrip Python dapat Connection refused, cek variabel lingkungan proxy. Dokumentasi Python menyebut urllib otomatis membaca variabel berakhiran _proxy, jadi sisa HTTP_PROXY ke proxy kantor yang mati ikut membelokkan permintaan; di demo, menambah NO_PROXY untuk 127.0.0.1 membuat hasilnya kembali 200.\n\nPernah kena error aneh di terminal yang ternyata gara-gara setelan proxy lama? Ketemunya gimana?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HTTPProxy #NoProxy #PythonUrllib #ConnectionRefused",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "http_proxy python",
+      "no_proxy",
+      "connection refused localhost",
+      "urllib proxy environment",
+      "proxy kantor terminal",
+      "env grep proxy"
+    ]
   }
 }

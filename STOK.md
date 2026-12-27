@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **576 video**. Tekan judul untuk menonton.
+Total di jadwal: **577 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -952,3 +952,4 @@ Total di jadwal: **576 video**. Tekan judul untuk menonton.
 | 07.00 | [Cache-Control no-cache Artinya Nggak Disimpan? Mitos yang Bikin Salah Setel Server](https://www.youtube.com/watch?v=wvLNDH9cvyM) |
 | 07.01 | [Gzip vs Zstd: Data JSON 25 Ribu Byte Dikecilkan, Dicoba Pakai Python 3.14](https://www.youtube.com/watch?v=xd9yvFuXGvc) |
 | 07.02 | [Scan QR eSIM, Nomor Langsung Aktif: Peta Jalan Profil dari Server Operator ke HP](https://www.youtube.com/watch?v=dsVDWhS5DF4) |
+| 07.03 | [Skrip Python Connection Refused ke Server Lokal yang Nyala? Cek Sisa HTTP_PROXY](video/720.mp4) |

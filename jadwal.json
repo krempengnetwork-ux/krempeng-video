@@ -10123,5 +10123,22 @@
     ],
     "youtube": "JrWQ2iQjg00",
     "diunggah": "2026-12-27"
+  },
+  "2027-02-27_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/710.mp4",
+    "title": "Kuis UUID: ID Pesanan Mana yang Urut Waktu, Versi 4 atau Versi 7?",
+    "description": "UUID versi 4 isinya acak, jadi kalau diurutkan tidak mengikuti waktu dibuat, sedangkan UUID versi 7 menyimpan cap waktu 48 bit dalam milidetik di bagian depannya sehingga ID baru selalu lebih besar. Dicoba dengan uuid7 di Python 3.14: urutan v4 False, urutan v7 True, tapi waktu pembuatan ID v7 ikut bisa dibaca.\n\nDatabase lo pakai ID angka berurutan, UUID versi 4, atau sudah coba UUID versi 7?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#UUIDv7 #UUID #Python314 #Database",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "uuid v7",
+      "uuid4 vs uuid7",
+      "python 3.14 uuid7",
+      "rfc 9562",
+      "id urut waktu",
+      "primary key uuid"
+    ]
   }
 }

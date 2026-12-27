@@ -909,4 +909,4 @@ Total di jadwal: **554 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Balasan Program Telat 40 ms? Nagle dan TCP_NODELAY Dicoba Pakai Python](video/697.mp4) |
+| 07.00 | [Balasan Program Telat 40 ms? Nagle dan TCP_NODELAY Dicoba Pakai Python](https://www.youtube.com/watch?v=7bwMpSyGEcw) |

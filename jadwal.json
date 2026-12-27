@@ -9952,5 +9952,22 @@
     ],
     "youtube": "wvrrtgalxeQ",
     "diunggah": "2026-12-27"
+  },
+  "2027-02-25_07-04": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/701.mp4",
+    "title": "Sertifikat Let's Encrypt Jadi 64 Hari: Cron Perpanjang Tiap 60 Hari vs ARI",
+    "description": "Let's Encrypt menjadwalkan sertifikat baru di profil bawaan berumur 64 hari mulai 10 Februari 2027, dan berencana turun ke 45 hari pada 2028. Skrip yang memperpanjang di angka mati seperti hari ke-60 bisa telat, jadi pakai klien ACME yang mendukung ARI atau perpanjang di sekitar dua pertiga umur sertifikat.\n\nSertifikat HTTPS web atau server lo diperpanjang pakai apa: Certbot, fitur hosting, atau masih manual?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LetsEncrypt #SertifikatHTTPS #ACME #AdminServer",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "let's encrypt 64 hari",
+      "sertifikat 45 hari",
+      "acme renewal information",
+      "ari let's encrypt",
+      "certbot cron renew",
+      "perpanjang ssl otomatis"
+    ]
   }
 }

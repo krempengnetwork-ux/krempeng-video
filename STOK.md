@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **557 video**. Tekan judul untuk menonton.
+Total di jadwal: **558 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -913,3 +913,4 @@ Total di jadwal: **557 video**. Tekan judul untuk menonton.
 | 07.01 | [Telepon IP dan Komputer Satu Kabel: Peta Voice VLAN dan LLDP-MED](https://www.youtube.com/watch?v=QPpANsBj2Ws) |
 | 07.02 | [Salah Ketik Nama Folder Kantor, Laptop Malah Nanya Satu Jaringan: Matikan LLMNR](https://www.youtube.com/watch?v=H9l9yjrtS1c) |
 | 07.03 | [Kuis Subnet CCTV Toko: 5 Kamera, NVR, dan Router Muat di /29 atau Nggak?](https://www.youtube.com/watch?v=wvrrtgalxeQ) |
+| 07.04 | [Sertifikat Let's Encrypt Jadi 64 Hari: Cron Perpanjang Tiap 60 Hari vs ARI](video/701.mp4) |

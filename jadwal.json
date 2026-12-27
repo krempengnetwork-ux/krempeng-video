@@ -9914,5 +9914,22 @@
     ],
     "youtube": "QPpANsBj2Ws",
     "diunggah": "2026-12-27"
+  },
+  "2027-02-25_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/699.mp4",
+    "title": "Salah Ketik Nama Folder Kantor, Laptop Malah Nanya Satu Jaringan: Matikan LLMNR",
+    "description": "Kalau nama server salah ketik dan tidak ada di DNS, Windows bisa bertanya ke seluruh jaringan lokal lewat LLMNR, dan perangkat mana pun bisa menjawab. CISA menyebut celah ini dipakai untuk mencuri data login, jadi catat semua nama server di DNS lalu matikan LLMNR lewat Group Policy Turn off multicast name resolution setelah diuji.\n\nKomputer kantor lo buka folder bersama pakai nama server atau langsung pakai alamat IP?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#LLMNR #GroupPolicy #KeamananJaringan #WindowsKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "llmnr",
+      "matikan llmnr",
+      "turn off multicast name resolution",
+      "netbios name resolution",
+      "keamanan jaringan kantor windows",
+      "salah ketik nama server"
+    ]
   }
 }

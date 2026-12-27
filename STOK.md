@@ -930,5 +930,5 @@ Total di jadwal: **566 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Chat WhatsApp Direkam Sekarang, Dibuka Nanti? Enkripsi Pasca Kuantum Mulai Dipasang](https://www.youtube.com/watch?v=Zr6lUOhvxX8) |
-| 07.01 | [Chunked Transfer Encoding: Server Kirim Jawaban Tanpa Tahu Panjangnya, Dicoba di Python](video/708.mp4) |
+| 07.01 | [Chunked Transfer Encoding: Server Kirim Jawaban Tanpa Tahu Panjangnya, Dicoba di Python](https://www.youtube.com/watch?v=9lijXWb6-Cg) |
 | 07.02 | [Port LAN Router Kurang: Tambah Switch atau Pasang Router Kedua?](video/709.mp4) |

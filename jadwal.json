@@ -9931,5 +9931,22 @@
       "keamanan jaringan kantor windows",
       "salah ketik nama server"
     ]
+  },
+  "2027-02-25_07-03": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/700.mp4",
+    "title": "Kuis Subnet CCTV Toko: 5 Kamera, NVR, dan Router Muat di /29 atau Nggak?",
+    "description": "Jaringan /29 berisi 8 alamat, tapi alamat pertama dipakai sebagai alamat jaringan dan yang terakhir sebagai broadcast, jadi cuma 6 yang bisa dipasang ke alat. Lima kamera CCTV, satu NVR, dan satu router butuh 7 alamat, jadi /29 kurang satu dan /28 dengan 14 alamat terpakai lebih aman.\n\nJaringan CCTV di rumah atau toko lo dipisah dari WiFi biasa, atau masih campur jadi satu?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SubnetCCTV #HitungSubnet #CIDR #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "subnet 29 berapa host",
+      "subnet cctv",
+      "hitung ip cctv",
+      "cidr 28",
+      "alamat broadcast",
+      "python ipaddress hosts"
+    ]
   }
 }

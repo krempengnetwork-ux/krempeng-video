@@ -1,0 +1,7 @@
+const ALAT=(t,a,x,y,k)=>pop(t,a,()=>{if(k=='cam')cctv(0,0,.45,0);else if(k=='nvr'){rr(-90,-40,180,80,16,INK,0);disc(50,0,10,GRN,0);tx('NVR',-30,14,34,W,'center')}else router(0,0,.4,'ok',t)},x,y);
+const KOTAK=(t,y,n,isi,lbl)=>{for(let i=0;i<n;i++){const x=110+(i%8)*110,yy=y+Math.floor(i/8)*110;const col=i==0||i==n-1?GRY:(i<=isi?TEAL:W);pop(t,.3+i*.08,()=>{rr(-48,-48,96,96,18,col,8);tx(String(i),0,14,36,i==0||i==n-1?INK:(i<=isi?W:INK),'center',MONO)},x+38,yy)}};
+const V=[[SKY,(t,q)=>{pill(t,.2,200,250,'KUIS',RED,W,200);tx('Toko butuh berapa alamat?',80,400,64);for(let i=0;i<5;i++)ALAT(t,.6+i*.2,170+i*185,620,'cam');ALAT(t,1.8,330,850,'nvr');ALAT(t,2.1,750,850,'rtr');if(t>q[1])pop(t,q[1],()=>{rr(-300,-80,600,160,40,INK,0);tx('/29 cukup?',0,30,80,YEL,'center',MONO)},540,1180)}],
+[CRM,(t,q)=>{tx('Pilih satu',80,300,100);rows(t,560,230,[[.4,'A','cukup, masih sisa','',TEAL],[1.6,'B','pas banget','',ORG],[2.8,'C','kurang satu alamat','',RED]])}],
+[INK,(t,q)=>{tx('Jawaban: C',80,300,104,YEL);KOTAK(t,480,8,6);tx('nama jaringan',150,640,34,GRY);tx('broadcast',930,640,34,GRY,'right');if(t>q[2])hasil(t,q[2],760,[['>>> len(list(net.hosts()))',W,38],['6',G,56]],'192.168.1.0/29');if(t>q[2]+2)verdict(t,q[2]+2,['butuh 7, tersedia 6'],RED,1120)}],
+[TEAL,(t,q)=>{tx('Naik ke /28',80,300,104,W);KOTAK(t,470,16,7);tx('16 alamat, 14 bisa dipakai',540,800,52,W,'center');if(t>q[1])pop(t,q[1],()=>{rr(-380,-70,760,140,30,YEL,0);tx('sisa 7 buat tambahan',0,20,50,INK,'center')},540,960)}],
+[YEL,(t,q)=>{head(t,.2,['8 alamat','\u2260 8 alat'],330,130);KOTAK(t,820,8,6)}]];

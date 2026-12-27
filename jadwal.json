@@ -10256,5 +10256,22 @@
     ],
     "youtube": "aBzUKaAO9y8",
     "diunggah": "2026-12-27"
+  },
+  "2027-03-01_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/717.mp4",
+    "title": "Cache-Control no-cache Artinya Nggak Disimpan? Mitos yang Bikin Salah Setel Server",
+    "description": "Menurut MDN, header Cache-Control: no-cache tidak berarti jangan disimpan; jawaban boleh disimpan tapi wajib dicek ke server sebelum dipakai lagi. Kalau benar-benar tidak boleh disimpan pakai no-store, sedangkan max-age=60 berarti jawaban dianggap segar 60 detik tanpa perlu bertanya.\n\nWeb atau aplikasi yang lo urus pakai setelan cache apa buat halaman login dan halaman data pribadi?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CacheControl #NoCache #HTTPHeader #WebDeveloper",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "cache-control no-cache",
+      "no-cache vs no-store",
+      "max-age cache",
+      "header cache http",
+      "browser cache server",
+      "setelan cache web"
+    ]
   }
 }

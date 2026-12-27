@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **573 video**. Tekan judul untuk menonton.
+Total di jadwal: **574 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -944,3 +944,9 @@ Total di jadwal: **573 video**. Tekan judul untuk menonton.
 | 07.02 | [Router Restart Sendiri Tiap Beberapa Jam? Cek Listrik, Panas, dan Jadwal Reboot](https://www.youtube.com/watch?v=dL_mipNb5sg) |
 | 07.03 | [Hotspot HP Nggak Kelihatan di Laptop Lama? Pilih 2,4 GHz atau 5 GHz](https://www.youtube.com/watch?v=HWo4JbeWUic) |
 | 07.04 | [Kuis Loopback: Server di 127.0.0.5 Bisa Dibuka, atau Cuma 127.0.0.1?](https://www.youtube.com/watch?v=aBzUKaAO9y8) |
+
+## Senin, 01-03-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Cache-Control no-cache Artinya Nggak Disimpan? Mitos yang Bikin Salah Setel Server](video/717.mp4) |

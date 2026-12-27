@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **560 video**. Tekan judul untuk menonton.
+Total di jadwal: **561 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -921,3 +921,4 @@ Total di jadwal: **560 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Ubah Firewall Router dari Jauh Malah Terkunci? Nyalakan Safe Mode MikroTik Dulu](https://www.youtube.com/watch?v=uAVKg4RE9As) |
 | 07.01 | [Agen AI Buat Jaringan Langsung Dikasih Akun Admin? Mitos yang Berisiko](https://www.youtube.com/watch?v=sWKFxqU3jzc) |
+| 07.02 | [Webhook Palsu Bisa Masuk ke Server Toko? Cek Tanda Tangan HMAC Pakai Python](video/704.mp4) |

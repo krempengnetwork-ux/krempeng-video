@@ -10009,5 +10009,22 @@
     ],
     "youtube": "sWKFxqU3jzc",
     "diunggah": "2026-12-27"
+  },
+  "2027-02-26_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/704.mp4",
+    "title": "Webhook Palsu Bisa Masuk ke Server Toko? Cek Tanda Tangan HMAC Pakai Python",
+    "description": "Alamat webhook bisa dikirimi siapa saja, jadi server penerima perlu mengecek tanda tangan HMAC SHA-256 yang dibuat dari isi pesan dan kunci rahasia bersama. Di demo Python, isi asli menghasilkan True dan nomor pesanan yang diubah satu angka menghasilkan False; bandingkan dengan hmac.compare_digest, bukan tanda sama dengan biasa, dan simpan kuncinya di luar kode.\n\nLo pernah bikin penerima webhook dari payment gateway, GitHub, atau bot chat? Tanda tangannya dicek atau langsung dipercaya?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#HMAC #Webhook #PythonKeamanan #PemrogramanWeb",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "hmac python",
+      "verifikasi webhook",
+      "x-hub-signature-256",
+      "compare_digest",
+      "webhook signature sha256",
+      "keamanan webhook"
+    ]
   }
 }

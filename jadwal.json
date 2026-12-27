@@ -10275,5 +10275,22 @@
     ],
     "youtube": "wvLNDH9cvyM",
     "diunggah": "2026-12-27"
+  },
+  "2027-03-01_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/718.mp4",
+    "title": "Gzip vs Zstd: Data JSON 25 Ribu Byte Dikecilkan, Dicoba Pakai Python 3.14",
+    "description": "Browser memberi tahu format kompresi yang didukung lewat Accept-Encoding, lalu server menjawab dengan Content-Encoding seperti gzip, br, atau zstd. Di demo Python 3.14 yang punya modul zstd bawaan, data JSON contoh 25.390 byte jadi 1.359 byte dengan gzip dan 560 byte dengan zstd, dan dibuka lagi isinya sama persis, tapi hasil di data lain bisa beda.\n\nServer atau API yang lo urus sudah pakai kompresi apa: gzip, Brotli, zstd, atau belum sama sekali?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#Zstd #Gzip #ContentEncoding #Python314",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "gzip vs zstd",
+      "zstandard python",
+      "compression.zstd python 3.14",
+      "content-encoding zstd",
+      "kompresi json api",
+      "accept-encoding"
+    ]
   }
 }

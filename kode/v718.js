@@ -1,0 +1,8 @@
+const KODE=['import gzip','from compression import zstd','g = gzip.compress(data)','z = zstd.compress(data)','print(len(data), len(g), len(z))'];
+const BAR2=(t,a,y,lab,n,col)=>{const w=860*n/25390*seg(t,a,a+.8);tx(lab,100,y-20,44,W,'left',MONO);rr(100,y,Math.max(16,w),60,30,col,0);if(t>a+.8)tx(String(n),980,y-20,44,W,'right',MONO)};
+const V=[[CRM,(t,q)=>{head(t,.2,['25 ribu byte,','bisa lebih kecil?'],300,96);server(300,880,.9,t);pop(t,.8,()=>{rr(-170,-110,340,220,24,W);tx('{ "id": 0,',-140,-40,34,INK,'left',MONO);tx('  "status":',-140,10,34,INK,'left',MONO);tx('  ...500x',-140,60,34,RED,'left',MONO)},760,880)}],
+[SKY,(t,q)=>{tx('Tawar-menawar',80,300,96);laptop(250,620,.9,t);server(830,620,.6,t);balon(t,.6,560,840,760,['Accept-Encoding:','gzip, br, zstd'],W,INK,-1,44);if(t>q[1])balon(t,q[1],560,1110,760,['Content-Encoding:','zstd'],YEL,INK,1,44)}],
+[INK,(t,q)=>{pill(t,.2,320,250,'DEMO  python3.14',YEL,INK,500);panelKode(t,.4,330,'kompres.py',KODE,[[1.2,1],[2.2,2],[2.8,3],[3.6,4]],40,70)}],
+[TEAL,(t,q)=>{tx('Hasil asli',80,300,100,W);BAR2(t,.4,480,'asli',25390,GRY);BAR2(t,.9,660,'gzip',1359,ORG);if(t>q[1]){BAR2(t,q[1],840,'zstd',560,YEL);hasil(t,q[1]+1.5,1000,[['25390 1359 560',W,44],['True',G,48]],'output kompres.py')}}],
+[ORG,(t,q)=>{tx('Hati-hati angka',80,300,96,W);pop(t,.6,()=>{rr(-430,-90,860,180,30,W);tx('data contoh: isinya mirip',0,-10,46,INK,'center');tx('data lain bisa beda',0,50,42,RED,'center')},540,560);if(t>q[1])verdict(t,q[1],['ukur pakai data asli lo'],INK,780)}],
+[YEL,(t,q)=>{head(t,.2,['Kecil di jalan,','utuh di tujuan'],300,104);const p=seg(t,1,2.6);at(lerp(260,820,p),860,2,0,()=>pkt(0,0,TEAL));server(230,1100,.9,t);laptop(830,1100,1.3,t)}]];

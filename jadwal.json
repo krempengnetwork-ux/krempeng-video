@@ -9895,5 +9895,22 @@
     ],
     "youtube": "7bwMpSyGEcw",
     "diunggah": "2026-12-27"
+  },
+  "2027-02-25_07-01": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/698.mp4",
+    "title": "Telepon IP dan Komputer Satu Kabel: Peta Voice VLAN dan LLDP-MED",
+    "description": "Telepon IP kantor dan komputer bisa berbagi satu kabel LAN karena suara dipisah ke voice VLAN. Switch memberi tahu telepon nomor VLAN suara, tanda VLAN, dan prioritasnya lewat kebijakan jaringan LLDP-MED, sementara data komputer di belakang telepon diteruskan apa adanya.\n\nDi kantor lo, telepon IP dicolok sendiri ke switch atau komputernya numpang lewat port di belakang telepon?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#VoiceVLAN #LLDPMED #TeleponIP #JaringanKantor",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "voice vlan",
+      "lldp-med",
+      "telepon ip kantor",
+      "voip vlan",
+      "network policy lldp",
+      "dscp suara"
+    ]
   }
 }

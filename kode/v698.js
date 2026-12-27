@@ -1,0 +1,9 @@
+const DESK=(x,y,s)=>at(x,y,s,0,()=>{rr(-170,-90,340,180,30,W);rr(-150,-70,110,140,20,INK,0);rr(-20,-70,150,70,12,SKY,8);for(let i=0;i<3;i++)for(let j=0;j<2;j++)disc(10+i*44,30+j*34,12,GRY,0)});
+const PC=(x,y,s)=>at(x,y,s,0,()=>{rr(-150,-110,300,190,20,INK,0);rr(-130,-90,260,150,8,W,0);rr(-25,80,50,40,0,INK,0);rr(-90,115,180,22,11,INK,0)});
+const NODE=(t,a,x,y,w,L,col,fc=W)=>pop(t,a,()=>{const h=40+L.length*52;rr(-w/2,-h/2,w,h,26,col,9);L.forEach((l,i)=>tx(l,0,-h/2+58+i*52,40,fc,'center'))},x,y);
+const PETA=(t,k,d=0)=>{swbox(540,470+d,1.3,t);line(540,550+d,540,700+d,INK,12);DESK(540,800+d,1.1);line(540,900+d,540,1080+d,INK,12);PC(540,1200+d,1);if(k>0){line(470,550+d,470,700+d,ORG,10);line(470,900+d,470,1080+d,TEAL,10);line(610,550+d,610,700+d,TEAL,10)}};
+const V=[[CRM,(t,q)=>{head(t,.2,['Satu kabel,','dua penumpang?'],300,104);DESK(540,900,1.4);line(540,1030,540,1170,INK,14);PC(540,1290,1);if(t>q[1])balon(t,q[1],720,660,520,['suara?','data?'],YEL,INK,1,52)}],
+[LIL,(t,q)=>{tx('Voice VLAN',80,300,108);PETA(t,1);if(t>q[1]){NODE(t,q[1],200,680,230,['VLAN','suara'],ORG);NODE(t,q[1]+.4,860,1200,230,['VLAN','data'],TEAL)}}],
+[SKY,(t,q)=>{tx('Switch yang ngasih tahu',80,300,72);swbox(540,470,1.3,t);DESK(540,1180,1.1);const p=seg(t,.8,2.2);if(p>0){arrow(540,560,540,lerp(560,1060,p),INK,14,1)}pill(t,.9,780,800,'LLDP-MED',INK,YEL,320);if(t>q[1]){NODE(t,q[1],270,700,360,['nomor VLAN'],W,INK);NODE(t,q[1]+.6,270,850,360,['bertanda?'],W,INK);NODE(t,q[1]+1.2,270,1000,360,['prioritas'],W,INK)}}],
+[TEAL,(t,q)=>{tx('Contoh panduan Cisco',80,300,78,W);tabel(t,420,['Isi kebijakan','suara',''],[[.5,'VLAN','10',''],[1.1,'Tanda','tagged',''],[1.7,'DSCP','63','']],YEL,YEL,120);if(t>q[1]){PC(300,1150,.9);arrow(440,1150,880,1150,W,14,seg(t,q[1]+.2,q[1]+1));tx('apa adanya',660,1260,42,W,'center')}}],
+[YEL,(t,q)=>{head(t,.2,['Colok, langsung','dapat jalurnya'],300,92);PETA(t,1,50);if(t>q[1])verdict(t,q[1],['1 kabel di meja, 2 jalur di dalamnya'],INK,1395)}]];

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **554 video**. Tekan judul untuk menonton.
+Total di jadwal: **555 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -910,3 +910,4 @@ Total di jadwal: **554 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Balasan Program Telat 40 ms? Nagle dan TCP_NODELAY Dicoba Pakai Python](https://www.youtube.com/watch?v=7bwMpSyGEcw) |
+| 07.01 | [Telepon IP dan Komputer Satu Kabel: Peta Voice VLAN dan LLDP-MED](video/698.mp4) |

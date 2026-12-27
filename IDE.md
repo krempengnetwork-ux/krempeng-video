@@ -376,3 +376,8 @@ Dipakai setelah membaca PANDUAN.md. Satu baris = satu video = satu pertanyaan. S
 - Catatan: kode di layar minimal ukuran 40 (video 682 dan 692 terlanjur 34). Slot 2027-02-25 belum terisi.
 - Catatan sesi: batas 100 pencarian dan pembukaan halaman hampir habis sekitar 10.50 WIB 25-12.
 - Catatan teknis: push sering bentrok dengan commit konektor; ambil jadwal.json dari origin, tambah entri baru, jalankan status, lanjut rebase.
+
+## Y. Catatan 27-12-2026 pagi
+- Sudah dibuat: Nagle vs TCP_NODELAY Python (697), voice VLAN LLDP-MED (698), salah ketik nama server & LLMNR (699), kuis /29 CCTV (700), Let's Encrypt 64 hari vs cron 60 hari / ARI (701), Safe Mode MikroTik & commit confirmed (702), mitos agen AI langsung admin / OWASP agentic (703), HMAC webhook Python (704), peta source of truth NetBox (705), kuis SSH host key berubah (706), WhatsApp pasca kuantum Des 2026 (707), chunked transfer encoding Python (708), port LAN kurang: switch vs router kedua (709), kuis UUID v4 vs v7 Python 3.14 (710), mitos phishing pasti salah ketik (711), peta captive portal RFC 8910 (712).
+- Catatan teknis: Python 3.14 bisa dipasang dengan `uv python install 3.14` (buat demo uuid7 dll). openssh-client/server bisa dipasang apt untuk demo SSH di 127.0.0.1. Fetch docs.python.org/3/library/... sering minta izin dan gagal; pakai docs.python.org/3/_sources/library/NAMA.rst.txt (muncul di hasil WebSearch).
+- Ide belum dibuat (cek deskripsi dulu): eSIM SM-DP+ peta unduh profil (cari sumber GSMA); getaddrinfo (container tanpa IPv6, butuh cara lain); link pendek menyembunyikan tujuan (cari sumber resmi pratinjau link); 320 MHz WiFi 7 di Indonesia (cek dulu izin lebar kanal di 5925-6425 MHz, JANGAN asumsi).

@@ -932,4 +932,4 @@ Total di jadwal: **567 video**. Tekan judul untuk menonton.
 | 07.00 | [Chat WhatsApp Direkam Sekarang, Dibuka Nanti? Enkripsi Pasca Kuantum Mulai Dipasang](https://www.youtube.com/watch?v=Zr6lUOhvxX8) |
 | 07.01 | [Chunked Transfer Encoding: Server Kirim Jawaban Tanpa Tahu Panjangnya, Dicoba di Python](https://www.youtube.com/watch?v=9lijXWb6-Cg) |
 | 07.02 | [Port LAN Router Kurang: Tambah Switch atau Pasang Router Kedua?](https://www.youtube.com/watch?v=JrWQ2iQjg00) |
-| 07.03 | [Kuis UUID: ID Pesanan Mana yang Urut Waktu, Versi 4 atau Versi 7?](video/710.mp4) |
+| 07.03 | [Kuis UUID: ID Pesanan Mana yang Urut Waktu, Versi 4 atau Versi 7?](https://www.youtube.com/watch?v=QFjrGbBhItw) |

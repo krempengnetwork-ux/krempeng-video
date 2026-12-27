@@ -919,4 +919,4 @@ Total di jadwal: **559 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Ubah Firewall Router dari Jauh Malah Terkunci? Nyalakan Safe Mode MikroTik Dulu](video/702.mp4) |
+| 07.00 | [Ubah Firewall Router dari Jauh Malah Terkunci? Nyalakan Safe Mode MikroTik Dulu](https://www.youtube.com/watch?v=uAVKg4RE9As) |

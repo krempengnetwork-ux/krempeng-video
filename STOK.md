@@ -923,4 +923,4 @@ Total di jadwal: **563 video**. Tekan judul untuk menonton.
 | 07.01 | [Agen AI Buat Jaringan Langsung Dikasih Akun Admin? Mitos yang Berisiko](https://www.youtube.com/watch?v=sWKFxqU3jzc) |
 | 07.02 | [Webhook Palsu Bisa Masuk ke Server Toko? Cek Tanda Tangan HMAC Pakai Python](https://www.youtube.com/watch?v=IyzuibBhVe8) |
 | 07.03 | [Source of Truth Jaringan: Peta Satu Catatan yang Dipercaya Orang dan Skrip](https://www.youtube.com/watch?v=5XQ4b0jk4C4) |
-| 07.04 | [Kuis SSH: Muncul REMOTE HOST IDENTIFICATION HAS CHANGED Setelah Reset Router, Terus?](video/706.mp4) |
+| 07.04 | [Kuis SSH: Muncul REMOTE HOST IDENTIFICATION HAS CHANGED Setelah Reset Router, Terus?](https://www.youtube.com/watch?v=5S4rF1sCKLQ) |

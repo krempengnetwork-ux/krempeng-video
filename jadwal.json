@@ -9971,5 +9971,22 @@
     ],
     "youtube": "gK8hvKr3txc",
     "diunggah": "2026-12-27"
+  },
+  "2027-02-26_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/702.mp4",
+    "title": "Ubah Firewall Router dari Jauh Malah Terkunci? Nyalakan Safe Mode MikroTik Dulu",
+    "description": "Saat mengubah setelan router kantor dari jauh, nyalakan Safe Mode MikroTik dengan Ctrl+X supaya perubahan dibatalkan otomatis kalau koneksi lo putus. Tekan Ctrl+X lagi untuk menyimpan, ingat batas 100 perubahan, dan di Juniper fungsi serupa bernama commit confirmed yang balik sendiri setelah 10 menit tanpa konfirmasi.\n\nPernah ngunci diri sendiri dari router atau server gara-gara salah aturan firewall? Akhirnya balikin pakai cara apa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#SafeModeMikroTik #CommitConfirmed #MikroTik #AdminJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "safe mode mikrotik",
+      "ctrl x mikrotik",
+      "commit confirmed juniper",
+      "remote router terkunci firewall",
+      "rollback setelan router",
+      "routeros safe mode"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **558 video**. Tekan judul untuk menonton.
+Total di jadwal: **559 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -914,3 +914,9 @@ Total di jadwal: **558 video**. Tekan judul untuk menonton.
 | 07.02 | [Salah Ketik Nama Folder Kantor, Laptop Malah Nanya Satu Jaringan: Matikan LLMNR](https://www.youtube.com/watch?v=H9l9yjrtS1c) |
 | 07.03 | [Kuis Subnet CCTV Toko: 5 Kamera, NVR, dan Router Muat di /29 atau Nggak?](https://www.youtube.com/watch?v=wvrrtgalxeQ) |
 | 07.04 | [Sertifikat Let's Encrypt Jadi 64 Hari: Cron Perpanjang Tiap 60 Hari vs ARI](https://www.youtube.com/watch?v=gK8hvKr3txc) |
+
+## Jumat, 26-02-2027
+
+| Jam (WIB) | Video |
+|---|---|
+| 07.00 | [Ubah Firewall Router dari Jauh Malah Terkunci? Nyalakan Safe Mode MikroTik Dulu](video/702.mp4) |

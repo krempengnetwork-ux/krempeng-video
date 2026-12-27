@@ -297,6 +297,24 @@ def main():
         for k in antre:
             print(" ", k, j[k]["title"])
         return
+    if perintah == "hapus":
+        # Hapus satu video yang sudah tidak dipakai (misalnya upload lama yang macet). Video yang ada di jadwal ditolak.
+        import glob
+        vid = sys.argv[2]
+        dipakai = {v.get("youtube") for v in j.values()}
+        for f in glob.glob(os.path.join(ROOT, "panjang", "*.json")) + glob.glob(os.path.join(ROOT, "dongeng", "*.json")):
+            try:
+                dipakai.add(json.load(open(f)).get("youtube"))
+            except Exception:
+                pass
+        if vid in dipakai:
+            raise Gagal(f"{vid} masih dipakai di jadwal, tidak dihapus")
+        it = ambil(auth, "videos", part="snippet,status", id=vid).get("items") or []
+        if not it:
+            raise Gagal(f"{vid} tidak ditemukan di channel")
+        minta(f"{API}/youtube/v3/videos?id={vid}", None, auth, "DELETE")
+        print(f"Dihapus {vid}: {it[0]['snippet']['title']} ({it[0]['status'].get('uploadStatus')})")
+        return
     if perintah == "ulang":
         # Upload ulang satu video yang macet diproses YouTube, di slot jadwal yang sama. Yang macet tidak dihapus.
         lama = sys.argv[2]

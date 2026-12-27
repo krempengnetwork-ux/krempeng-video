@@ -5,7 +5,7 @@ on:
       perintah:
         description: Cek login saja, upload, atau jadwal-ulang (pindahkan video terjadwal ke 5 per hari)
         type: choice
-        options: [cek, periksa, ulang, upload, upload-pagi, upload-semua, jadwal-ulang]
+        options: [cek, periksa, ulang, hapus, upload, upload-pagi, upload-semua, jadwal-ulang]
         default: cek
       jumlah:
         description: Jumlah video kalau upload (paling banyak 100), atau ID video yang macet kalau ulang

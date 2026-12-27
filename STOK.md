@@ -920,4 +920,4 @@ Total di jadwal: **560 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Ubah Firewall Router dari Jauh Malah Terkunci? Nyalakan Safe Mode MikroTik Dulu](https://www.youtube.com/watch?v=uAVKg4RE9As) |
-| 07.01 | [Agen AI Buat Jaringan Langsung Dikasih Akun Admin? Mitos yang Berisiko](video/703.mp4) |
+| 07.01 | [Agen AI Buat Jaringan Langsung Dikasih Akun Admin? Mitos yang Berisiko](https://www.youtube.com/watch?v=sWKFxqU3jzc) |

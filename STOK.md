@@ -953,4 +953,4 @@ Total di jadwal: **578 video**. Tekan judul untuk menonton.
 | 07.01 | [Gzip vs Zstd: Data JSON 25 Ribu Byte Dikecilkan, Dicoba Pakai Python 3.14](https://www.youtube.com/watch?v=xd9yvFuXGvc) |
 | 07.02 | [Scan QR eSIM, Nomor Langsung Aktif: Peta Jalan Profil dari Server Operator ke HP](https://www.youtube.com/watch?v=dsVDWhS5DF4) |
 | 07.03 | [Skrip Python Connection Refused ke Server Lokal yang Nyala? Cek Sisa HTTP_PROXY](https://www.youtube.com/watch?v=jtRIK2chwrQ) |
-| 07.04 | [Kuis DNS: Jawaban Kepanjangan Buat UDP, Dipotong, Pindah TCP, atau Dipecah?](video/721.mp4) |
+| 07.04 | [Kuis DNS: Jawaban Kepanjangan Buat UDP, Dipotong, Pindah TCP, atau Dipecah?](https://www.youtube.com/watch?v=LK-ajCBYAFw) |

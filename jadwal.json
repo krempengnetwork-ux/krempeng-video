@@ -10161,5 +10161,22 @@
     ],
     "youtube": "AkSmzMiMH28",
     "diunggah": "2026-12-27"
+  },
+  "2027-02-28_07-00": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/712.mp4",
+    "title": "Halaman Login WiFi Hotel Muncul Sendiri: Peta Cara HP Tahu Ada Captive Portal",
+    "description": "Dulu HP mendeteksi halaman login WiFi hotel atau kafe dengan membuka alamat uji lewat HTTP, lalu menganggap ada captive portal kalau jawabannya dibelokkan, padahal tidak ada alamat uji standar. RFC 8910 memberi cara baru: router menitipkan alamat API portal lewat DHCP opsi 114, dan Android 11 ke atas mendukungnya termasuk info sisa waktu dan sisa kuota, dengan cara lama tetap jadi cadangan.\n\nWiFi umum mana yang halaman login-nya paling sering nggak muncul di HP lo: hotel, kafe, kampus, atau bandara?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#CaptivePortal #RFC8910 #WiFiHotel #DHCP",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "captive portal",
+      "halaman login wifi",
+      "rfc 8910",
+      "dhcp option 114",
+      "captive portal api android",
+      "wifi hotel login"
+    ]
   }
 }

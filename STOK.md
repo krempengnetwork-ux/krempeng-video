@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **570 video**. Tekan judul untuk menonton.
+Total di jadwal: **571 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -941,3 +941,4 @@ Total di jadwal: **570 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Halaman Login WiFi Hotel Muncul Sendiri: Peta Cara HP Tahu Ada Captive Portal](https://www.youtube.com/watch?v=dvbMkArgFkI) |
 | 07.01 | [Perpanjang SSL Otomatis Bisa Gagal Diam-diam: Bikin Pengecek Sisa Hari Pakai Python](https://www.youtube.com/watch?v=N8V4ksUX-rI) |
+| 07.02 | [Router Restart Sendiri Tiap Beberapa Jam? Cek Listrik, Panas, dan Jadwal Reboot](video/714.mp4) |

@@ -1,0 +1,7 @@
+const PORTS=(t,x,y,n,isi)=>{for(let i=0;i<n;i++){rr(x+i*120,y,100,80,12,i<isi?TEAL:W,8)}};
+const ALAT=['PC','TV','konsol','NAS','CCTV'];
+const V=[[CRM,(t,q)=>{head(t,.2,['4 port,','5 alat'],300,120);router(540,760,1,'ok',t);PORTS(t,300,900,4,Math.min(4,Math.floor(seg(t,.8,2.4)*5)));ALAT.forEach((a,i)=>pill(t,1+i*.3,170+i*185,1120,a,i<4?TEAL:RED,W,170));if(t>q[1])tx('kurang 1!',540,1300,64,RED,'center')}],
+[TEAL,(t,q)=>{pill(t,.2,250,250,'PILIHAN 1',YEL,INK,280);tx('Switch tanpa setelan',80,400,74,W);router(300,640,.7,'ok',t);swbox(700,880,1.2,t);line(300,720,300,880,INK,12);line(300,880,390,880,INK,12);tx('port LAN',220,1000,40,W);if(t>q[1])verdict(t,q[1],['1 jaringan, alamat dari router utama'],INK,1150)}],
+[ORG,(t,q)=>{pill(t,.2,250,250,'PILIHAN 2',INK,W,280);tx('Router kedua lewat WAN',80,400,68,W);router(270,660,.6,'ok',t);router(760,660,.6,'ok',t);arrow(380,660,640,660,INK,12,seg(t,.6,1.2));tx('WAN',650,780,40,INK,'center');if(t>q[1]){rr(100,860,400,180,26,W);tx('jaringan A',300,970,44,INK,'center');rr(580,860,400,180,26,W);tx('jaringan B',780,970,44,RED,'center');verdict(t,q[1]+1,['NAT bertumpuk, TV & printer','nggak saling kelihatan'],INK,1110)}}],
+[SKY,(t,q)=>{tx('Router bekas jadi switch',80,300,70);rows(t,480,200,[[.6,'1','matikan DHCP','di router bekas',RED],[2.2,'2','alamat satu jaringan','di luar jatah DHCP',ORG],[3.8,'3','LAN ke LAN','port WAN dibiarkan',TEAL]])}],
+[YEL,(t,q)=>{head(t,.2,['Butuh colokan,','bukan router'],300,108);swbox(540,900,1.6,t)}]];

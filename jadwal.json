@@ -10102,5 +10102,22 @@
       "http.server python chunked",
       "respons http mentah"
     ]
+  },
+  "2027-02-27_07-02": {
+    "video": "https://raw.githubusercontent.com/krempengnetwork-ux/krempeng-video/main/video/709.mp4",
+    "title": "Port LAN Router Kurang: Tambah Switch atau Pasang Router Kedua?",
+    "description": "Kalau port LAN router kurang, cara paling simpel adalah switch tanpa setelan yang dicolok ke port LAN router, jadi semua alat tetap satu jaringan dan dapat alamat dari router utama. Router bekas yang dipasang lewat port WAN membuat NAT bertumpuk dan jaringan terpisah; kalau terpaksa pakai, matikan DHCP-nya, beri alamat di jaringan yang sama, dan sambung LAN ke LAN.\n\nDi rumah lo, alat apa saja yang dicolok kabel LAN ke router, dan port-nya masih sisa berapa?\n\nAnimasi dan suara dibuat dengan bantuan AI.\n\n#PortLAN #SwitchJaringan #RouterRumah #BelajarJaringan",
+    "tags": [
+      "jaringan",
+      "networking",
+      "belajar jaringan",
+      "perjalanan krempeng",
+      "port lan router kurang",
+      "tambah port lan",
+      "switch unmanaged",
+      "router kedua double nat",
+      "router bekas jadi switch",
+      "colok switch ke router"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 # Stok video Perjalanan Krempeng
 
-Total di jadwal: **565 video**. Tekan judul untuk menonton.
+Total di jadwal: **566 video**. Tekan judul untuk menonton.
 
 ## Kamis, 17-12-2026
 
@@ -931,3 +931,4 @@ Total di jadwal: **565 video**. Tekan judul untuk menonton.
 |---|---|
 | 07.00 | [Chat WhatsApp Direkam Sekarang, Dibuka Nanti? Enkripsi Pasca Kuantum Mulai Dipasang](https://www.youtube.com/watch?v=Zr6lUOhvxX8) |
 | 07.01 | [Chunked Transfer Encoding: Server Kirim Jawaban Tanpa Tahu Panjangnya, Dicoba di Python](video/708.mp4) |
+| 07.02 | [Port LAN Router Kurang: Tambah Switch atau Pasang Router Kedua?](video/709.mp4) |

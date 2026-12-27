@@ -297,6 +297,15 @@ def main():
         for k in antre:
             print(" ", k, j[k]["title"])
         return
+    if perintah == "ulang":
+        # Upload ulang satu video yang macet diproses YouTube, di slot jadwal yang sama. Yang macet tidak dihapus.
+        lama = sys.argv[2]
+        k = next(k for k, v in j.items() if v.get("youtube") == lama)
+        baru = upload(auth, k, j[k])
+        j[k]["youtube"], j[k]["diunggah"] = baru, hari
+        simpan(j)
+        print(f"Diupload ulang {k}: {baru} (yang macet {lama} belum dihapus) | {j[k]['title']}")
+        return
     if perintah == "periksa":
         periksa(auth, j)
         return

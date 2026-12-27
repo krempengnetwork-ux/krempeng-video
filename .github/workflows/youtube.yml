@@ -5,10 +5,10 @@ on:
       perintah:
         description: Cek login saja, upload, atau jadwal-ulang (pindahkan video terjadwal ke 5 per hari)
         type: choice
-        options: [cek, periksa, upload, upload-pagi, upload-semua, jadwal-ulang]
+        options: [cek, periksa, ulang, upload, upload-pagi, upload-semua, jadwal-ulang]
         default: cek
       jumlah:
-        description: Jumlah video kalau upload (paling banyak 100)
+        description: Jumlah video kalau upload (paling banyak 100), atau ID video yang macet kalau ulang
         default: "1"
   # Upload Private terjadwal paling banyak 100 per hari; yang TAYANG 5 per hari, bareng jam 07.00 WIB (konektor/rapikan.py).
   # Tiap hari jam 10.17, 13.47, 15.17, dan 22.47 WIB, sampai jatah hari itu habis.

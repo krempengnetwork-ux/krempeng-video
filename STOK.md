@@ -950,4 +950,4 @@ Total di jadwal: **575 video**. Tekan judul untuk menonton.
 | Jam (WIB) | Video |
 |---|---|
 | 07.00 | [Cache-Control no-cache Artinya Nggak Disimpan? Mitos yang Bikin Salah Setel Server](https://www.youtube.com/watch?v=wvLNDH9cvyM) |
-| 07.01 | [Gzip vs Zstd: Data JSON 25 Ribu Byte Dikecilkan, Dicoba Pakai Python 3.14](video/718.mp4) |
+| 07.01 | [Gzip vs Zstd: Data JSON 25 Ribu Byte Dikecilkan, Dicoba Pakai Python 3.14](https://www.youtube.com/watch?v=xd9yvFuXGvc) |

@@ -939,4 +939,4 @@ Total di jadwal: **569 video**. Tekan judul untuk menonton.
 
 | Jam (WIB) | Video |
 |---|---|
-| 07.00 | [Halaman Login WiFi Hotel Muncul Sendiri: Peta Cara HP Tahu Ada Captive Portal](video/712.mp4) |
+| 07.00 | [Halaman Login WiFi Hotel Muncul Sendiri: Peta Cara HP Tahu Ada Captive Portal](https://www.youtube.com/watch?v=dvbMkArgFkI) |
